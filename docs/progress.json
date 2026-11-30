@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
   "updated": "2026-11-30",
-  "current": "M2",
-  "overall_percent": 42,
+  "current": "M3",
+  "overall_percent": 52,
   "milestones": [
     {
       "id": "M0",
@@ -40,13 +40,15 @@
       "id": "M2",
       "name": "推荐引擎与 Agent 循环",
       "status": "in_progress",
-      "percent": 33,
+      "percent": 78,
       "items": [
         { "name": "加权打分引擎（纯函数）", "done": true },
-        { "name": "评分单测 8/8", "done": true },
-        { "name": "硬约束过滤 + 混合召回", "done": false },
-        { "name": "LangGraph.js 状态图", "done": false },
-        { "name": "6 个工具实现", "done": false },
+        { "name": "硬约束过滤 + FTS5 召回", "done": true },
+        { "name": "证据聚合子分入库（91×10）", "done": true },
+        { "name": "LangGraph.js 状态图 + 工具", "done": true },
+        { "name": "/api/agent 路由 + 冒烟通过", "done": true },
+        { "name": "单测 19/19", "done": true },
+        { "name": "LLM 解释层 + compare 工具", "done": false },
         { "name": "DeepSeek 真实接通（需用户 key）", "done": false }
       ]
     },
@@ -94,5 +96,5 @@
     "interval": "每 60 分钟（平台最小间隔）",
     "mode": "目标模式：自动推进 → 自检 → 更新 STATUS → 本地 commit"
   },
-  "checks": { "typecheck": "pass", "tests": "8/8 pass", "pipeline": "91 shoes / 1116 evidence / 0 errors" }
+  "checks": { "typecheck": "pass", "tests": "19/19 pass", "pipeline": "91 shoes / 1116 evidence / 0 errors", "api": "/api/agent 冒烟通过" }
 }

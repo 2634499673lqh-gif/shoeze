@@ -26,15 +26,18 @@
 - [ ] bge 向量真实预计算（当前为 placeholder）
 - 验收：80–120 双鞋入库，每双 ≥10 条证据，质量报告可读 —— Mock 阶段已达标
 
-## M2 · 推荐引擎与 Agent 循环（已启动）
+## M2 · 推荐引擎与 Agent 循环（核心已通，DeepSeek 待接）
 
 - [x] 加权打分引擎（`src/config/weights.ts` + `src/lib/core/scoring.ts`，纯函数确定性）
-- [x] 单测 8/8 通过（确定性 / 范围 / 场地·体重·偏好修正 / 单调性 / 截断）
-- [ ] 硬约束过滤 + 混合召回（向量 + FTS5 trigram）
-- [ ] LangGraph.js 状态图：intake → clarify* → recommend → refine*
-- [ ] 工具实现：extract_profile / recall / score_fit / retrieve_evidence / compare / verify
-- [ ] DeepSeek Provider 接通，追问与解释真实生成
-- 验收：真实数据下 Top10 可解释，追问有效
+- [x] 硬约束过滤 + FTS5 trigram 召回（`src/lib/core/filter.ts` / `engine.ts` / `data/db.ts`）
+- [x] 证据聚合子分入库（`scripts/compute_subscores.py`，91 双 × 10 维）
+- [x] LangGraph.js 状态图：intake → clarify* → recommend → verify（`src/lib/agent/graph.ts`）
+- [x] 工具：extract_profile / recall+score_fit / retrieve_evidence / verify（compare 待做）
+- [x] `/api/agent` 路由 + 真实鞋库冒烟通过（追问/推荐/自检全链路）
+- [x] 单测 19/19 通过
+- [ ] DeepSeek Provider 接通，追问与解释真实生成（需用户 key）
+- [ ] LLM 解释层（grounded reason）+ compare 工具
+- 验收：真实数据下 Top10 可解释，追问有效 —— 确定性部分已达标，解释待 LLM
 
 ## M3 · UI 完整化
 
