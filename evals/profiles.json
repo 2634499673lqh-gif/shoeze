@@ -1,0 +1,41 @@
+{
+  "profiles": [
+    { "id": "t01", "kind": "typical", "text": "24岁后卫，室外水泥地，72公斤，预算800以内，缓震和耐磨优先", "expect": { "budgetMax": 800, "court": "室外", "position": "后卫" } },
+    { "id": "t02", "kind": "typical", "text": "室内木地板打锋线，80公斤，预算1200以内，包裹要好", "expect": { "budgetMax": 1200, "court": "室内", "position": "锋线" } },
+    { "id": "t03", "kind": "typical", "text": "中锋内线，100公斤，室外，预算600以内，缓震第一", "expect": { "budgetMax": 600, "court": "室外", "position": "内线" } },
+    { "id": "t04", "kind": "typical", "text": "学生党控卫，外场，预算500以内，想要轻量透气", "expect": { "budgetMax": 500, "court": "室外", "position": "后卫" } },
+    { "id": "t05", "kind": "typical", "text": "小前锋锋线，室内馆，预算1000以内，抓地和支撑优先", "expect": { "budgetMax": 1000, "court": "室内", "position": "锋线" } },
+    { "id": "t06", "kind": "typical", "text": "分卫后卫，水泥地外场，75公斤，预算900以内，耐磨缓震", "expect": { "budgetMax": 900, "court": "室外", "position": "后卫" } },
+    { "id": "t07", "kind": "typical", "text": "大前锋内线，95公斤，室内，预算1500以内，缓震包裹", "expect": { "budgetMax": 1500, "court": "室内", "position": "内线" } },
+    { "id": "t08", "kind": "typical", "text": "后卫突破多，室外，预算700以内，启动要快轻量", "expect": { "budgetMax": 700, "court": "室外", "position": "后卫" } },
+    { "id": "t09", "kind": "typical", "text": "锋线投射为主，室内木地板，预算1100以内，颜值也要", "expect": { "budgetMax": 1100, "court": "室内", "position": "锋线" } },
+    { "id": "t10", "kind": "typical", "text": "内线蓝领防守，外场水泥，110公斤，预算800以内，耐磨支撑", "expect": { "budgetMax": 800, "court": "室外", "position": "内线" } },
+    { "id": "e01", "kind": "extreme", "text": "预算300以内，室外后卫，最便宜能打的", "expect": { "budgetMax": 300, "court": "室外", "position": "后卫" } },
+    { "id": "e02", "kind": "extreme", "text": "预算2000以内，室内锋线，顶配随便推", "expect": { "budgetMax": 2000, "court": "室内", "position": "锋线" } },
+    { "id": "e03", "kind": "extreme", "text": "130公斤内线，室外，预算1000以内，缓震必须顶级", "expect": { "budgetMax": 1000, "court": "室外", "position": "内线", "weight": 130 } },
+    { "id": "e04", "kind": "extreme", "text": "50公斤后卫，室内，预算400以内，越轻越好", "expect": { "budgetMax": 400, "court": "室内", "position": "后卫", "weight": 50 } },
+    { "id": "e05", "kind": "extreme", "text": "90公斤整后卫，外场，预算850以内", "expect": { "budgetMax": 850, "court": "室外", "position": "后卫", "weight": 90 } },
+    { "id": "e06", "kind": "extreme", "text": "预算350以内，室内内线，120公斤", "expect": { "budgetMax": 350, "court": "室内", "position": "内线", "weight": 120 } },
+    { "id": "e07", "kind": "extreme", "text": "预算1999以内，室外锋线，99公斤，全都要", "expect": { "budgetMax": 1999, "court": "室外", "position": "锋线", "weight": 99 } },
+    { "id": "e08", "kind": "extreme", "text": "预算300以内，室内后卫，60公斤，透气轻量", "expect": { "budgetMax": 300, "court": "室内", "position": "后卫", "weight": 60 } },
+    { "id": "e09", "kind": "extreme", "text": "预算2000以内，室外内线，140公斤，耐磨缓震", "expect": { "budgetMax": 2000, "court": "室外", "position": "内线", "weight": 140 } },
+    { "id": "e10", "kind": "extreme", "text": "预算450以内，外场锋线，88公斤，抓地要好", "expect": { "budgetMax": 450, "court": "室外", "position": "锋线", "weight": 88 } },
+    { "id": "c01", "kind": "conflict", "text": "预算300以内想要顶级缓震，室内内线", "expect": { "budgetMax": 300, "court": "室内", "position": "内线" } },
+    { "id": "c02", "kind": "conflict", "text": "室内木地板打球但最看重耐磨，后卫，预算600以内", "expect": { "budgetMax": 600, "court": "室内", "position": "后卫" } },
+    { "id": "c03", "kind": "conflict", "text": "120公斤后卫要最轻量的鞋，室外，预算900以内", "expect": { "budgetMax": 900, "court": "室外", "position": "后卫", "weight": 120 } },
+    { "id": "c04", "kind": "conflict", "text": "50公斤内线要顶级缓震和支撑，室内，预算500以内", "expect": { "budgetMax": 500, "court": "室内", "position": "内线", "weight": 50 } },
+    { "id": "c05", "kind": "conflict", "text": "外场水泥地想要室内水晶底抓地，锋线，预算700以内", "expect": { "budgetMax": 700, "court": "室外", "position": "锋线" } },
+    { "id": "c06", "kind": "conflict", "text": "预算2000但只要最耐磨的，室内后卫", "expect": { "budgetMax": 2000, "court": "室内", "position": "后卫" } },
+    { "id": "c07", "kind": "conflict", "text": "90公斤锋线，室外，预算300以内，缓震包裹轻量全要", "expect": { "budgetMax": 300, "court": "室外", "position": "锋线", "weight": 90 } },
+    { "id": "c08", "kind": "conflict", "text": "后卫要内线鞋的缓震，室内，预算400以内", "expect": { "budgetMax": 400, "court": "室内", "position": "后卫" } },
+    { "id": "c09", "kind": "conflict", "text": "140公斤要轻量透气，室外内线，预算600以内", "expect": { "budgetMax": 600, "court": "室外", "position": "内线", "weight": 140 } },
+    { "id": "c10", "kind": "conflict", "text": "预算350以内，室内锋线，颜值第一性能无所谓", "expect": { "budgetMax": 350, "court": "室内", "position": "锋线" } }
+  ],
+  "clarifyCases": [
+    { "id": "q01", "text": "室外打后卫", "missing": "budgetMax", "answer": "预算800以内" },
+    { "id": "q02", "text": "预算500以内打内线", "missing": "court", "answer": "室外水泥地" },
+    { "id": "q03", "text": "室内打球预算900以内", "missing": "position", "answer": "后卫" },
+    { "id": "q04", "text": "帮我选双鞋", "missing": "budgetMax", "answer": "预算600以内" },
+    { "id": "q05", "text": "72公斤打锋线", "missing": "budgetMax", "answer": "预算1000以内" }
+  ]
+}

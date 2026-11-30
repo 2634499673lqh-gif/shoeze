@@ -5,7 +5,10 @@ import { evidenceFor } from '@/lib/data/db';
 /** 工具 1：extract_profile —— 确定性解析自然语言（LLM 层后续增强）。 */
 export function extractProfile(text: string): Partial<EngineProfile> {
   const p: Partial<EngineProfile> = {};
-  const budget = text.match(/(\d{3,4})\s*(?:元|块|以内|预算|左右)/) ?? text.match(/[¥￥]\s*(\d{3,4})/);
+  const budget =
+    text.match(/(\d{3,4})\s*(?:元|块|以内|预算|左右)/) ??
+    text.match(/[¥￥]\s*(\d{3,4})/) ??
+    text.match(/预算\s*(\d{3,4})/);
   if (budget) p.budgetMax = Number(budget[1]);
   if (/室外|水泥|外场/.test(text)) p.court = '室外';
   else if (/室内|木地板|内场/.test(text)) p.court = '室内';
