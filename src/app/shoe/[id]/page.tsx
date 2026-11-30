@@ -110,7 +110,13 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
-                <Chip>Mock 管线 · 待真实测评替换</Chip>
+                {evidence.some((e) => !e.mock) ? (
+                  <Chip>
+                    真实 {evidence.filter((e) => !e.mock).length} · Mock {evidence.filter((e) => e.mock).length}
+                  </Chip>
+                ) : (
+                  <Chip>Mock 管线 · 待真实测评替换</Chip>
+                )}
               </div>
             </div>
             <div className="flex items-center gap-4">

@@ -21,7 +21,7 @@
 extract_profile → recall(硬约束+FTS5) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（91 双 / 9 品牌 · 真实 B 站测评摘要 + Mock 自检证据 · FTS5 trigram）
+SQLite（91 双 / 9 品牌 · 195 条真实 B 站测评摘要 + Mock 自检证据 · FTS5 trigram）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
