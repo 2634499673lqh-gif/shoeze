@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
   "updated": "2026-11-30",
-  "current": "M5-deploy-blocked",
-  "overall_percent": 78,
+  "current": "M1-real-multisource-done",
+  "overall_percent": 80,
   "milestones": [
     {
       "id": "M0",
@@ -44,7 +44,7 @@
       "id": "M1",
       "name": "数据管线与鞋库",
       "status": "in_progress",
-      "percent": 67,
+      "percent": 80,
       "items": [
         {
           "name": "seed 鞋库 91 双 / 9 品牌",
@@ -68,6 +68,18 @@
         },
         {
           "name": "真实采集适配器（B站 195 条严格匹配/68 双）",
+          "done": true
+        },
+        {
+          "name": "评论区热评采集（194视频→486条）",
+          "done": true
+        },
+        {
+          "name": "博主专栏长文采集（29篇严格过滤）",
+          "done": true
+        },
+        {
+          "name": "多来源加权综合评判（专栏1.0/视频0.8/热评0.4）",
           "done": true
         },
         {
@@ -228,6 +240,6 @@
     "typecheck": "pass",
     "tests": "23/23 pass",
     "evals": "6 项确定性指标 100%",
-    "pipeline": "91 shoes / 1311 evidence (195 real strict) / 0 errors"
+    "pipeline": "91 shoes / 1826 evidence (710 real: 195视频+486热评+29专栏) / 0 errors"
   }
 }
