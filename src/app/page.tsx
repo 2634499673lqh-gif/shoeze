@@ -126,12 +126,52 @@ export default function HomePage() {
   const [step, setStep] = useState<Step>("form");
   const [form, setForm] = useState<FormState>(initialForm);
   const [text, setText] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [question, setQuestion] = useState("");
+  const [answer, setAnswer] = useState("");
+  const [agentPrev, setAgentPrev] = useState<{ profile?: object; clarifyCount?: number }>({});
 
   const set = <K extends keyof FormState>(key: K, value: FormState[K]) =>
     setForm((prev) => ({ ...prev, [key]: value }));
 
-  const goResults = (by: string) =>
-    router.push(`/results?via=${encodeURIComponent(by)}`);
+  async function callAgent(input: string, prev: { profile?: object; clarifyCount?: number }) {
+    setLoading(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/agent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ input, prev }),
+      });
+      if (!res.ok) throw new Error(`请求失败 ${res.status}`);
+      const data = await res.json();
+      if (data.phase === "clarify") {
+        setQuestion(data.question);
+        setAgentPrev({ profile: data.profile, clarifyCount: data.clarifyCount });
+        setAnswer("");
+        setStep("clarify");
+      } else {
+        sessionStorage.setItem("shooze_live", JSON.stringify(data));
+        router.push("/results?live=1");
+      }
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "未知错误");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  const submitForm = () => {
+    const profile = {
+      court: form.court === "都打" ? "混合" : form.court,
+      position: form.position,
+      weight: Number(form.weight) || undefined,
+      budgetMax: form.budgetMax,
+      prefs: form.prefs,
+    };
+    callAgent("表单画像已填写", { profile });
+  };
 
   return (
     <div className="relative min-h-screen overflow-hidden">
@@ -154,7 +194,7 @@ export default function HomePage() {
         </div>
         <div className="flex items-center gap-3">
           <span className="hidden rounded-full border border-line bg-panel2 px-3 py-1 text-[11px] text-fog sm:inline">
-            M0 · Mock 预览
+            M3 · 真实引擎预览
           </span>
           <span className="rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-[11px] text-accent">
             作品集项目
@@ -182,7 +222,7 @@ export default function HomePage() {
           <div className="mt-8 grid max-w-md grid-cols-3 divide-x divide-line">
             {[
               ["12", "维画像"],
-              ["120", "双现役鞋库"],
+              ["91", "双现役鞋库"],
               ["10", "条推荐 · 带证据"],
             ].map(([num, label]) => (
               <div key={label} className="px-4 first:pl-0 last:pr-0">
@@ -388,13 +428,15 @@ export default function HomePage() {
                     </div>
 
                     <button
-                      onClick={() => setStep("clarify")}
-                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110"
+                      onClick={submitForm}
+                      disabled={loading}
+                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110 disabled:opacity-50"
                     >
-                      生成我的 Top 10 →
+                      {loading ? "Agent 分析中…" : "生成我的 Top 10 →"}
                     </button>
+                    {error && <p className="text-center text-[11px] text-ember">{error}</p>}
                     <p className="text-center text-[10px] text-fog/70">
-                      M0 使用示意数据 · 不消耗任何 API
+                      真实引擎 · 91 双鞋库 · 证据为 Mock 标注
                     </p>
                   </div>
                 ) : (
@@ -422,13 +464,15 @@ export default function HomePage() {
                       </div>
                     </div>
                     <button
-                      onClick={() => setStep("clarify")}
-                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110"
+                      onClick={() => callAgent(text, {})}
+                      disabled={loading || !text.trim()}
+                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110 disabled:opacity-50"
                     >
-                      让 Agent 理解 →
+                      {loading ? "Agent 理解中…" : "让 Agent 理解 →"}
                     </button>
+                    {error && <p className="text-center text-[11px] text-ember">{error}</p>}
                     <p className="text-center text-[10px] text-fog/70">
-                      M0 使用示意数据 · 不消耗任何 API
+                      真实引擎 · 91 双鞋库 · 证据为 Mock 标注
                     </p>
                   </div>
                 )}
@@ -440,29 +484,34 @@ export default function HomePage() {
                     SZ
                   </div>
                   <div className="rounded-2xl rounded-tl-sm border border-line bg-panel2 p-4 text-sm leading-relaxed text-snow/90">
-                    收到。你的画像里还差一个关键信息：
-                    <span className="text-accent">进攻方式</span>
-                    ——它决定「启动响应」和「缓震保护」的权重怎么配。
+                    {question}
                     <span className="mt-2 block text-[11px] text-fog">
-                      Agent 追问 1/3 · 示意
+                      Agent 追问 {agentPrev.clarifyCount ?? 1}/2 · 回答后继续
                     </span>
                   </div>
                 </div>
 
                 <div className="space-y-2 pl-11">
-                  {["突破为主，第一步要快", "投射为主，落位接球", "五五开，都要平衡"].map(
-                    (o) => (
-                      <button
-                        key={o}
-                        onClick={() => goResults(o)}
-                        className="block w-full rounded-lg border border-line bg-panel2 px-4 py-3 text-left text-sm text-snow/85 transition hover:border-accent/50 hover:bg-accent/5 hover:text-snow"
-                      >
-                        {o}
-                      </button>
-                    ),
-                  )}
+                  <input
+                    value={answer}
+                    onChange={(e) => setAnswer(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" && answer.trim() && !loading) callAgent(answer, agentPrev);
+                    }}
+                    placeholder="输入回答，例如：预算 800 以内 / 室外 / 后卫"
+                    className={inputCls}
+                  />
                   <button
-                    onClick={() => goResults("skip")}
+                    onClick={() => callAgent(answer, agentPrev)}
+                    disabled={loading || !answer.trim()}
+                    className="h-11 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110 disabled:opacity-50"
+                  >
+                    {loading ? "Agent 分析中…" : "回答并继续 →"}
+                  </button>
+                  {error && <p className="text-[11px] text-ember">{error}</p>}
+                  <button
+                    onClick={() => callAgent("跳过追问", { ...agentPrev, clarifyCount: 2 })}
+                    disabled={loading}
                     className="text-[11px] text-fog underline underline-offset-4 hover:text-snow"
                   >
                     跳过追问，直接看 Top 10

@@ -1,16 +1,140 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Chip, Radar, ScoreRing } from "@/components/ui";
 import { mockProfile, mockShoes, mockTrace } from "@/lib/mock";
 import { PREF_LABELS, RADAR_KEYS, type Prefs } from "@/lib/types";
 
+interface LiveDim {
+  dim: string;
+  weight: number;
+  subscore: number;
+  contribution: number;
+}
+
+interface LiveShoe {
+  id: string;
+  brand: string;
+  model: string;
+  priceLow: number;
+  priceHigh: number;
+  score: number;
+  dims: LiveDim[];
+  recallHits: number;
+  evidenceCount: number;
+}
+
+interface LivePayload {
+  phase: string;
+  profile: {
+    court?: string;
+    position?: string;
+    weight?: number;
+    budgetMax?: number;
+    prefs?: Partial<Prefs>;
+    keywords?: string[];
+  };
+  clarifyCount: number;
+  issues: string[];
+  top: LiveShoe[];
+  rejectedCount: number;
+}
+
+interface ShoeView {
+  id: string;
+  name: string;
+  brand: string;
+  price: number;
+  score: number;
+  subscores: Record<keyof Prefs, number>;
+  reason: string;
+  tags: string[];
+  evidenceCount: number;
+  evidence: { platform: string; date: string; title: string }[];
+}
+
+const DIM_LABELS: Record<string, string> = {
+  cushion: "缓震",
+  containment: "包裹",
+  lightweight: "轻量",
+  durability: "耐磨",
+  breathability: "透气",
+  grip: "抓地",
+  support: "支撑",
+  stability: "稳定",
+  bounce: "回弹",
+  looks: "颜值",
+};
+
+function liveToView(s: LiveShoe): ShoeView {
+  const subscores = Object.fromEntries(
+    RADAR_KEYS.map((k) => [k, s.dims.find((d) => d.dim === k)?.subscore ?? 5]),
+  ) as Record<keyof Prefs, number>;
+  const sorted = [...s.dims].sort((a, b) => b.subscore - a.subscore);
+  const strong = sorted.slice(0, 2).map((d) => DIM_LABELS[d.dim] ?? d.dim);
+  const weak = sorted[sorted.length - 1];
+  return {
+    id: s.id,
+    name: s.model,
+    brand: s.brand,
+    price: s.priceLow,
+    score: s.score,
+    subscores,
+    reason: `适配度 ${s.score}。强项：${strong.join("、")}；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）。基于 ${s.evidenceCount} 条证据聚合（Mock 阶段，LLM 解释待接入）。`,
+    tags: strong.map((t) => `${t}突出`),
+    evidenceCount: s.evidenceCount,
+    evidence: [],
+  };
+}
+
 export default function ResultsPage() {
   const [selected, setSelected] = useState<string[]>([]);
+  const [live, setLive] = useState<LivePayload | null>(null);
 
-  const profileChips = useMemo(
-    () => [
+  useEffect(() => {
+    if (!new URLSearchParams(window.location.search).has("live")) return;
+    const raw = sessionStorage.getItem("shooze_live");
+    if (raw) {
+      try {
+        setLive(JSON.parse(raw) as LivePayload);
+      } catch {
+        // 损坏数据回退 Mock
+      }
+    }
+  }, []);
+
+  const shoes: ShoeView[] = useMemo(
+    () =>
+      live
+        ? live.top.map(liveToView)
+        : mockShoes.map((s) => ({
+            id: s.id,
+            name: s.name,
+            brand: s.brand,
+            price: s.price,
+            score: s.score,
+            subscores: s.subscores,
+            reason: s.reason,
+            tags: s.tags,
+            evidenceCount: s.evidence.length,
+            evidence: s.evidence,
+          })),
+    [live],
+  );
+
+  const profileChips = useMemo(() => {
+    if (live) {
+      const p = live.profile;
+      return [
+        p.court ? `${p.court}场` : null,
+        p.position ?? null,
+        p.weight ? `${p.weight} kg` : null,
+        p.budgetMax ? `预算 ≤ ¥${p.budgetMax}` : null,
+        ...(p.keywords ?? []),
+      ].filter(Boolean) as string[];
+    }
+    return [
       `${mockProfile.age} 岁`,
       mockProfile.gender,
       `${mockProfile.sizeEU} 码`,
@@ -21,28 +145,27 @@ export default function ResultsPage() {
       mockProfile.position,
       mockProfile.freq,
       `预算 ≤ ¥${mockProfile.budgetMax}`,
-    ],
-    [],
-  );
+    ];
+  }, [live]);
 
-  const prefChips = useMemo(
-    () =>
-      RADAR_KEYS.filter((k) => mockProfile.prefs[k] >= 3).map(
-        (k) => `${PREF_LABELS[k]} ${mockProfile.prefs[k]}/5`,
-      ),
-    [],
-  );
+  const prefChips = useMemo(() => {
+    const prefs = live ? (live.profile.prefs ?? {}) : mockProfile.prefs;
+    return RADAR_KEYS.filter((k) => (prefs[k] ?? 0) >= 3).map(
+      (k) => `${PREF_LABELS[k]} ${prefs[k]}/5`,
+    );
+  }, [live]);
 
   const toggle = (id: string) =>
     setSelected((prev) =>
       prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id].slice(0, 3),
     );
 
+  const candidates = live ? 91 - live.rejectedCount : mockTrace.afterHardFilter;
   const steps = [
-    { label: "全库", value: `${mockTrace.totalShoes} 双` },
-    { label: "硬约束后", value: `${mockTrace.afterHardFilter} 双` },
-    { label: "混合召回", value: `${mockTrace.recalled} 双` },
-    { label: "精排", value: "Top 10" },
+    { label: "全库", value: `${live ? 91 : mockTrace.totalShoes} 双` },
+    { label: "硬约束后", value: `${candidates} 双` },
+    { label: "打分排序", value: `${candidates} 双` },
+    { label: "精排", value: `Top ${shoes.length}` },
   ];
 
   return (
@@ -65,7 +188,7 @@ export default function ResultsPage() {
         </Link>
         <div className="flex items-center gap-3 text-[11px]">
           <span className="rounded-full border border-line bg-panel2 px-3 py-1 text-fog">
-            分析快照 2026-11 · 示意数据
+            {live ? "真实引擎 · 证据 Mock 标注" : "分析快照 2026-11 · 示意数据"}
           </span>
           <Link
             href="/"
@@ -80,18 +203,22 @@ export default function ResultsPage() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-[11px] uppercase tracking-[0.28em] text-accent">
-              Your Top 10
+              Your Top {shoes.length}
             </div>
             <h1 className="mt-2 text-3xl font-black tracking-tight sm:text-4xl">
-              为你筛出的 10 双
+              为你筛出的 {shoes.length} 双
             </h1>
             <p className="mt-2 text-sm text-fog">
-              基于 12 维画像与现役鞋库，按适配度从高到低排序；每一条结论都可回溯到证据。
+              基于画像与现役鞋库，按适配度从高到低排序；每一条结论都可回溯到证据。
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <Chip tone="accent">追问 {mockTrace.clarifyRounds} 轮</Chip>
-            <Chip tone="ghost">解释引用 27 条证据</Chip>
+            <Chip tone="accent">
+              追问 {live ? live.clarifyCount : mockTrace.clarifyRounds} 轮
+            </Chip>
+            <Chip tone="ghost">
+              {live ? `自检 ${live.issues.length === 0 ? "通过" : `${live.issues.length} 问题`}` : "解释引用 27 条证据"}
+            </Chip>
           </div>
         </div>
 
@@ -106,11 +233,12 @@ export default function ResultsPage() {
               {c}
             </Chip>
           ))}
-          {mockProfile.style.map((s) => (
-            <Chip key={s} tone="ember">
-              {s}
-            </Chip>
-          ))}
+          {!live &&
+            mockProfile.style.map((s) => (
+              <Chip key={s} tone="ember">
+                {s}
+              </Chip>
+            ))}
         </div>
 
         <div className="mt-8 flex flex-wrap items-center gap-3 rounded-xl border border-line bg-panel/70 px-4 py-3 text-xs">
@@ -124,12 +252,12 @@ export default function ResultsPage() {
             </div>
           ))}
           <span className="ml-auto hidden text-[10px] text-fog/70 sm:block">
-            单 Agent · 5 工具 · 全链路 trace
+            单 Agent · LangGraph · 全链路 trace
           </span>
         </div>
 
         <div className="mt-6 space-y-4">
-          {mockShoes.map((shoe, index) => {
+          {shoes.map((shoe, index) => {
             const radar = RADAR_KEYS.map((k: keyof Prefs) => shoe.subscores[k]);
             const isTop = index === 0;
             return (
@@ -186,18 +314,21 @@ export default function ResultsPage() {
 
                     <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[11px]">
                       <span className="text-fog/70">证据</span>
-                      {shoe.evidence.map((e) => (
-                        <span
-                          key={`${e.platform}-${e.date}-${e.title}`}
-                          title={e.title}
-                          className="rounded-full border border-line bg-panel2 px-2.5 py-1 text-fog transition hover:border-accent/40 hover:text-snow"
-                        >
-                          {e.platform} · {e.date}
+                      {shoe.evidence.length > 0 ? (
+                        shoe.evidence.map((e) => (
+                          <span
+                            key={`${e.platform}-${e.date}-${e.title}`}
+                            title={e.title}
+                            className="rounded-full border border-line bg-panel2 px-2.5 py-1 text-fog transition hover:border-accent/40 hover:text-snow"
+                          >
+                            {e.platform} · {e.date}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="rounded-full border border-line bg-panel2 px-2.5 py-1 text-fog">
+                          {shoe.evidenceCount} 条 · 详情页溯源待上线
                         </span>
-                      ))}
-                      <span className="text-fog/50">
-                        · 全部分布于 5 个维度标签
-                      </span>
+                      )}
                     </div>
                   </div>
 
@@ -213,9 +344,9 @@ export default function ResultsPage() {
                     </label>
                     <span
                       className="cursor-default text-[11px] text-fog/50"
-                      title="详情页将在 M1 上线"
+                      title="详情页将在 M3 后段上线"
                     >
-                      详情 · M1
+                      详情 · M3
                     </span>
                   </div>
                 </div>
@@ -263,9 +394,10 @@ export default function ResultsPage() {
         </div>
 
         <p className="mt-8 text-center text-[10px] leading-relaxed text-fog/50">
-          M0 预览 · 页面数据均为示意，不代表真实推荐结论。ShoeZe 2026 ·
-          作品集项目。
-          图片与评测证据将在 M1 以来源清单方式引入。
+          {live
+            ? "真实引擎输出 · 证据与子分为 Mock 管线产物，不代表真实测评结论。"
+            : "M0 预览 · 页面数据均为示意。"}
+          ShoeZe 2026 · 作品集项目。
         </p>
       </main>
 
@@ -274,7 +406,7 @@ export default function ResultsPage() {
           <div className="text-xs text-fog">
             已选 <span className="font-mono text-snow">{selected.length}</span> / 3
             <span className="ml-2 hidden sm:inline">
-              {mockShoes
+              {shoes
                 .filter((s) => selected.includes(s.id))
                 .map((s) => s.name)
                 .join(" · ")}
@@ -283,7 +415,7 @@ export default function ResultsPage() {
           <button
             disabled
             className="cursor-not-allowed rounded-lg bg-accent/20 px-4 py-2 text-xs font-semibold text-accent/70"
-            title="对比页将在 M3 上线"
+            title="对比页将在 M3 后段上线"
           >
             生成对比 · M3
           </button>
