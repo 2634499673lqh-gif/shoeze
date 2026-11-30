@@ -104,6 +104,7 @@ def real_collect(source: str, limit_per_shoe: int = 8, max_shoes: int = 0) -> No
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
     if max_shoes:
         shoes = shoes[:max_shoes]
+    all_keys = [s["model"].replace(" ", "") for s in load_json(DATA_DIR / "shoes.seed.json")["shoes"]]
     adapter = ADAPTERS[source]
     records: list[dict] = []
     ok = fail = 0
@@ -116,14 +117,19 @@ def real_collect(source: str, limit_per_shoe: int = 8, max_shoes: int = 0) -> No
             print(f"[{i+1}/{len(shoes)}] {shoe['id']} FAIL {e}")
             time.sleep(DELAY_S * 2)
             continue
-        # 相关性过滤：标题须含型号（去空格）或 品牌+测评词，避免串鞋
+        # 相关性过滤：标题须含本型号；品牌+测评词兜底仅当标题不含其他型号（防串鞋）
         key = shoe["model"].replace(" ", "")
         brand = shoe["brand"]
+        other_keys = [k for k in all_keys if k != key]
         videos = [
             v
             for v in videos
             if key in v["title"].replace(" ", "")
-            or (brand in v["title"] and any(w in v["title"] for w in ("测评", "实战", "开箱", "长测")))
+            or (
+                brand in v["title"]
+                and any(w in v["title"] for w in ("测评", "实战", "开箱", "长测"))
+                and not any(k in v["title"].replace(" ", "") for k in other_keys)
+            )
         ][:limit_per_shoe]
         if not videos:
             fail += 1

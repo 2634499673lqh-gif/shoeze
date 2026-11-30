@@ -232,7 +232,12 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-10 rounded-xl border border-line bg-panel/60 p-4 font-mono text-[11px] leading-6 text-fog">
+          <div className="mt-8 overflow-hidden rounded-xl border border-line">
+            {/* AI 插画主视觉（非实物图），见 data/assets.manifest.json */}
+            <img src="/images/hero.png" alt="ShoeZe 主视觉 · AI 插画" className="h-44 w-full object-cover opacity-90" />
+          </div>
+
+          <div className="mt-6 rounded-xl border border-line bg-panel/60 p-4 font-mono text-[11px] leading-6 text-fog">
             <div className="mb-2 text-[10px] uppercase tracking-[0.25em] text-fog/70">
               agent trace · 示意
             </div>
