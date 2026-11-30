@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T07:49:59Z",
+  "generated_at": "2026-11-30T08:00:13Z",
   "source": "seed (unverified)",
   "target_count": "80–120",
-  "count": 65,
+  "count": 91,
   "shoes": [
     {
       "id": "li-ning-01",
@@ -29,6 +29,17 @@
     {
       "id": "li-ning-03",
       "brand": "李宁",
+      "model": "韦德之道12",
+      "price_low": 899,
+      "price_high": 1199,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "li-ning-04",
+      "brand": "李宁",
       "model": "音速12",
       "price_low": 399,
       "price_high": 499,
@@ -38,7 +49,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-04",
+      "id": "li-ning-05",
       "brand": "李宁",
       "model": "音速11",
       "price_low": 299,
@@ -49,7 +60,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-05",
+      "id": "li-ning-06",
       "brand": "李宁",
       "model": "全城12",
       "price_low": 499,
@@ -60,7 +71,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-06",
+      "id": "li-ning-07",
       "brand": "李宁",
       "model": "全城11",
       "price_low": 399,
@@ -71,7 +82,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-07",
+      "id": "li-ning-08",
       "brand": "李宁",
       "model": "闪击11",
       "price_low": 459,
@@ -82,7 +93,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-08",
+      "id": "li-ning-09",
       "brand": "李宁",
       "model": "闪击10",
       "price_low": 359,
@@ -93,7 +104,18 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-09",
+      "id": "li-ning-10",
+      "brand": "李宁",
+      "model": "闪击9",
+      "price_low": 299,
+      "price_high": 399,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "li-ning-11",
       "brand": "李宁",
       "model": "驭帅18",
       "price_low": 599,
@@ -104,7 +126,7 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-10",
+      "id": "li-ning-12",
       "brand": "李宁",
       "model": "驭帅17",
       "price_low": 499,
@@ -115,7 +137,18 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-11",
+      "id": "li-ning-13",
+      "brand": "李宁",
+      "model": "驭帅16",
+      "price_low": 399,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "li-ning-14",
       "brand": "李宁",
       "model": "反伍5",
       "price_low": 399,
@@ -126,7 +159,18 @@
       "evidence_count": 0
     },
     {
-      "id": "li-ning-12",
+      "id": "li-ning-15",
+      "brand": "李宁",
+      "model": "反伍4",
+      "price_low": 329,
+      "price_high": 429,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "li-ning-16",
       "brand": "李宁",
       "model": "利刃5",
       "price_low": 599,
@@ -172,6 +216,17 @@
     {
       "id": "anta-04",
       "brand": "安踏",
+      "model": "狂潮4 Pro",
+      "price_low": 449,
+      "price_high": 549,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "anta-05",
+      "brand": "安踏",
       "model": "KT10",
       "price_low": 699,
       "price_high": 799,
@@ -181,7 +236,7 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-05",
+      "id": "anta-06",
       "brand": "安踏",
       "model": "KT9",
       "price_low": 599,
@@ -192,7 +247,18 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-06",
+      "id": "anta-07",
+      "brand": "安踏",
+      "model": "KT8",
+      "price_low": 499,
+      "price_high": 599,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "anta-08",
       "brand": "安踏",
       "model": "轻狂5",
       "price_low": 399,
@@ -203,7 +269,7 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-07",
+      "id": "anta-09",
       "brand": "安踏",
       "model": "轻狂4",
       "price_low": 299,
@@ -214,7 +280,18 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-08",
+      "id": "anta-10",
+      "brand": "安踏",
+      "model": "轻狂3",
+      "price_low": 259,
+      "price_high": 329,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "anta-11",
       "brand": "安踏",
       "model": "水泥泡泡5",
       "price_low": 299,
@@ -225,7 +302,7 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-09",
+      "id": "anta-12",
       "brand": "安踏",
       "model": "水泥泡泡4",
       "price_low": 259,
@@ -236,7 +313,7 @@
       "evidence_count": 0
     },
     {
-      "id": "anta-10",
+      "id": "anta-13",
       "brand": "安踏",
       "model": "水花6",
       "price_low": 349,
@@ -271,6 +348,17 @@
     {
       "id": "nike-03",
       "brand": "耐克",
+      "model": "LeBron 20",
+      "price_low": 799,
+      "price_high": 999,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-04",
+      "brand": "耐克",
       "model": "G.T. Cut 3",
       "price_low": 1099,
       "price_high": 1399,
@@ -280,7 +368,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-04",
+      "id": "nike-05",
       "brand": "耐克",
       "model": "G.T. Cut 2",
       "price_low": 899,
@@ -291,7 +379,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-05",
+      "id": "nike-06",
       "brand": "耐克",
       "model": "G.T. Hustle 2",
       "price_low": 799,
@@ -302,7 +390,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-06",
+      "id": "nike-07",
       "brand": "耐克",
       "model": "G.T. Jump 2",
       "price_low": 899,
@@ -313,7 +401,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-07",
+      "id": "nike-08",
       "brand": "耐克",
       "model": "Ja 2",
       "price_low": 749,
@@ -324,7 +412,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-08",
+      "id": "nike-09",
       "brand": "耐克",
       "model": "Ja 1",
       "price_low": 599,
@@ -335,7 +423,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-09",
+      "id": "nike-10",
       "brand": "耐克",
       "model": "KD 17",
       "price_low": 999,
@@ -346,7 +434,7 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-10",
+      "id": "nike-11",
       "brand": "耐克",
       "model": "KD 16",
       "price_low": 799,
@@ -357,20 +445,9 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-11",
-      "brand": "耐克",
-      "model": "Book 1",
-      "price_low": 899,
-      "price_high": 1099,
-      "status": "seed_unverified",
-      "release_window": "近 12 个月在售或仍在售",
-      "attributes": {},
-      "evidence_count": 0
-    },
-    {
       "id": "nike-12",
       "brand": "耐克",
-      "model": "Sabrina 2",
+      "model": "KD 15",
       "price_low": 699,
       "price_high": 899,
       "status": "seed_unverified",
@@ -381,6 +458,39 @@
     {
       "id": "nike-13",
       "brand": "耐克",
+      "model": "Book 1",
+      "price_low": 899,
+      "price_high": 1099,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-14",
+      "brand": "耐克",
+      "model": "Sabrina 2",
+      "price_low": 699,
+      "price_high": 899,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-15",
+      "brand": "耐克",
+      "model": "Sabrina 1",
+      "price_low": 599,
+      "price_high": 799,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-16",
+      "brand": "耐克",
       "model": "Freak 6",
       "price_low": 699,
       "price_high": 899,
@@ -390,11 +500,33 @@
       "evidence_count": 0
     },
     {
-      "id": "nike-14",
+      "id": "nike-17",
+      "brand": "耐克",
+      "model": "Freak 5",
+      "price_low": 599,
+      "price_high": 799,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-18",
       "brand": "耐克",
       "model": "Tatum 2",
       "price_low": 649,
       "price_high": 799,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "nike-19",
+      "brand": "耐克",
+      "model": "Tatum 1",
+      "price_low": 549,
+      "price_high": 699,
       "status": "seed_unverified",
       "release_window": "近 12 个月在售或仍在售",
       "attributes": {},
@@ -425,6 +557,17 @@
     {
       "id": "adidas-03",
       "brand": "adidas",
+      "model": "Harden Vol. 6",
+      "price_low": 499,
+      "price_high": 699,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "adidas-04",
+      "brand": "adidas",
       "model": "Dame 9",
       "price_low": 699,
       "price_high": 899,
@@ -434,7 +577,7 @@
       "evidence_count": 0
     },
     {
-      "id": "adidas-04",
+      "id": "adidas-05",
       "brand": "adidas",
       "model": "Dame 8",
       "price_low": 499,
@@ -445,7 +588,18 @@
       "evidence_count": 0
     },
     {
-      "id": "adidas-05",
+      "id": "adidas-06",
+      "brand": "adidas",
+      "model": "Dame 7",
+      "price_low": 399,
+      "price_high": 549,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "adidas-07",
       "brand": "adidas",
       "model": "Trae Young 3",
       "price_low": 549,
@@ -456,7 +610,7 @@
       "evidence_count": 0
     },
     {
-      "id": "adidas-06",
+      "id": "adidas-08",
       "brand": "adidas",
       "model": "Trae Young 2",
       "price_low": 449,
@@ -467,7 +621,18 @@
       "evidence_count": 0
     },
     {
-      "id": "adidas-07",
+      "id": "adidas-09",
+      "brand": "adidas",
+      "model": "Trae Young 1",
+      "price_low": 349,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "adidas-10",
       "brand": "adidas",
       "model": "AE 1",
       "price_low": 699,
@@ -478,7 +643,7 @@
       "evidence_count": 0
     },
     {
-      "id": "adidas-08",
+      "id": "adidas-11",
       "brand": "adidas",
       "model": "Exhibit Select 2.0",
       "price_low": 499,
@@ -513,6 +678,17 @@
     {
       "id": "ua-03",
       "brand": "UA",
+      "model": "Curry 9",
+      "price_low": 699,
+      "price_high": 899,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "ua-04",
+      "brand": "UA",
       "model": "HOVR Splash 4",
       "price_low": 449,
       "price_high": 599,
@@ -522,7 +698,18 @@
       "evidence_count": 0
     },
     {
-      "id": "ua-04",
+      "id": "ua-05",
+      "brand": "UA",
+      "model": "HOVR Splash 3",
+      "price_low": 349,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "ua-06",
       "brand": "UA",
       "model": "HOVR Havoc 5",
       "price_low": 549,
@@ -568,6 +755,17 @@
     {
       "id": "peak-04",
       "brand": "匹克",
+      "model": "态极大三角3",
+      "price_low": 349,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "peak-05",
+      "brand": "匹克",
       "model": "闪电9",
       "price_low": 299,
       "price_high": 399,
@@ -577,7 +775,18 @@
       "evidence_count": 0
     },
     {
-      "id": "peak-05",
+      "id": "peak-06",
+      "brand": "匹克",
+      "model": "闪电8",
+      "price_low": 259,
+      "price_high": 349,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "peak-07",
       "brand": "匹克",
       "model": "速鹰2",
       "price_low": 249,
@@ -612,6 +821,17 @@
     {
       "id": "361-03",
       "brand": "361°",
+      "model": "AG3",
+      "price_low": 259,
+      "price_high": 349,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "361-04",
+      "brand": "361°",
       "model": "BIG3 5.0 Pro",
       "price_low": 499,
       "price_high": 649,
@@ -621,7 +841,7 @@
       "evidence_count": 0
     },
     {
-      "id": "361-04",
+      "id": "361-05",
       "brand": "361°",
       "model": "BIG3 4.0 Pro",
       "price_low": 399,
@@ -632,11 +852,33 @@
       "evidence_count": 0
     },
     {
-      "id": "361-05",
+      "id": "361-06",
+      "brand": "361°",
+      "model": "BIG3 3.0 Pro",
+      "price_low": 349,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "361-07",
       "brand": "361°",
       "model": "禅5",
       "price_low": 299,
       "price_high": 399,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "361-08",
+      "brand": "361°",
+      "model": "禅4",
+      "price_low": 259,
+      "price_high": 349,
       "status": "seed_unverified",
       "release_window": "近 12 个月在售或仍在售",
       "attributes": {},
@@ -667,6 +909,17 @@
     {
       "id": "xtep-03",
       "brand": "特步",
+      "model": "游云4",
+      "price_low": 259,
+      "price_high": 349,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "xtep-04",
+      "brand": "特步",
       "model": "桀骜2",
       "price_low": 449,
       "price_high": 599,
@@ -676,7 +929,18 @@
       "evidence_count": 0
     },
     {
-      "id": "xtep-04",
+      "id": "xtep-05",
+      "brand": "特步",
+      "model": "桀骜1",
+      "price_low": 349,
+      "price_high": 499,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "xtep-06",
       "brand": "特步",
       "model": "轻袭4",
       "price_low": 299,
@@ -700,7 +964,7 @@
     {
       "id": "qiaodan-02",
       "brand": "中乔体育",
-      "model": "磨砺6",
+      "model": "锋刺7",
       "price_low": 299,
       "price_high": 399,
       "status": "seed_unverified",
@@ -710,6 +974,28 @@
     },
     {
       "id": "qiaodan-03",
+      "brand": "中乔体育",
+      "model": "磨砺6",
+      "price_low": 299,
+      "price_high": 399,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "qiaodan-04",
+      "brand": "中乔体育",
+      "model": "磨砺5",
+      "price_low": 259,
+      "price_high": 349,
+      "status": "seed_unverified",
+      "release_window": "近 12 个月在售或仍在售",
+      "attributes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "qiaodan-05",
       "brand": "中乔体育",
       "model": "战戟5",
       "price_low": 399,

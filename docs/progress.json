@@ -1,0 +1,98 @@
+{
+  "project": "ShoeZe",
+  "updated": "2026-11-30",
+  "current": "M2",
+  "overall_percent": 42,
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "骨架与可见 UI",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        { "name": "Next.js + Tailwind 工程 / 类型检查", "done": true },
+        { "name": "深色科技风设计令牌", "done": true },
+        { "name": "首页双入口（表单 / 自然语言）", "done": true },
+        { "name": "追问交互（Mock）", "done": true },
+        { "name": "结果页 Top10（分数环 / 雷达 / 对比）", "done": true },
+        { "name": "Provider 抽象（Mock / DeepSeek）", "done": true },
+        { "name": "截图验收包交付", "done": true }
+      ]
+    },
+    {
+      "id": "M1",
+      "name": "数据管线与鞋库",
+      "status": "in_progress",
+      "percent": 56,
+      "items": [
+        { "name": "seed 鞋库 91 双 / 9 品牌", "done": true },
+        { "name": "采集骨架 collect.py（--mock）", "done": true },
+        { "name": "Mock 证据 1116 条", "done": true },
+        { "name": "SQLite + FTS5 落库", "done": true },
+        { "name": "覆盖率校验 + 质量报告（0 缺口）", "done": true },
+        { "name": "真实采集适配器", "done": false },
+        { "name": "LLM 结构化抽取替换 Mock", "done": false },
+        { "name": "图片资产三级管线", "done": false },
+        { "name": "bge 真实向量", "done": false }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "推荐引擎与 Agent 循环",
+      "status": "in_progress",
+      "percent": 33,
+      "items": [
+        { "name": "加权打分引擎（纯函数）", "done": true },
+        { "name": "评分单测 8/8", "done": true },
+        { "name": "硬约束过滤 + 混合召回", "done": false },
+        { "name": "LangGraph.js 状态图", "done": false },
+        { "name": "6 个工具实现", "done": false },
+        { "name": "DeepSeek 真实接通（需用户 key）", "done": false }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "UI 完整化",
+      "status": "pending",
+      "percent": 0,
+      "items": [
+        { "name": "结果页接真实 API", "done": false },
+        { "name": "详情页证据溯源", "done": false },
+        { "name": "对比页 2–3 双横评", "done": false },
+        { "name": "反馈入库 / 限流提示", "done": false }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "评估",
+      "status": "pending",
+      "percent": 0,
+      "items": [
+        { "name": "30 条画像测试集", "done": false },
+        { "name": "5 项指标评测", "done": false },
+        { "name": "evals/report.md", "done": false }
+      ]
+    },
+    {
+      "id": "M5",
+      "name": "部署与发布",
+      "status": "pending",
+      "percent": 0,
+      "items": [
+        { "name": "公网部署", "done": false },
+        { "name": "限流 + 预算封顶 + 缓存降级", "done": false },
+        { "name": "README 架构图 / Demo / 评测", "done": false }
+      ]
+    }
+  ],
+  "blockers": [
+    { "item": "DeepSeek API Key", "needed_at": "M2 真实接通", "owner": "user" },
+    { "item": "GitHub 仓库 + token", "needed_at": "推送（今晚）", "owner": "user", "optional": true }
+  ],
+  "automation": {
+    "cron_job": "ca_WMW7FFFRBZO5RJQHCVQJVFZ2GV",
+    "interval": "每 60 分钟（平台最小间隔）",
+    "mode": "目标模式：自动推进 → 自检 → 更新 STATUS → 本地 commit"
+  },
+  "checks": { "typecheck": "pass", "tests": "8/8 pass", "pipeline": "91 shoes / 1116 evidence / 0 errors" }
+}

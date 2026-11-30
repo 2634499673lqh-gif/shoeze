@@ -13,19 +13,24 @@
 - [x] README 运行说明
 - 验收：本地 `npm run dev` 可走通"表单/一句话 → 追问 → Top10"，截图交付
 
-## M1 · 数据管线与鞋库
+## M1 · 数据管线与鞋库（Mock 管线已通，真实数据待接）
 
-- [ ] Python 采集骨架（低频、仅存摘要 + 链接）
-- [ ] LLM 结构化抽取（维度标签 / 情感 / 时间）
-- [ ] 规则校验 + 质量报告 `docs/quality-report.md`
-- [ ] 鞋库落库（SQLite）+ 资产 manifest（图片三级管线）
-- [ ] bge 向量预计算
-- 验收：80–120 双鞋入库，每双 ≥10 条证据，质量报告可读
+- [x] 鞋库 seed：91 双 / 9 品牌（`data/shoes.seed.json`，价格与在售待人工抽查）
+- [x] 采集骨架 `scripts/collect.py`（Hupu/Bilibili/Shihuo 适配器占位，`--mock` 可跑）
+- [x] Mock 证据管线：1116 条证据（`scripts/make_mock_evidence.py`，mock:// 溯源标记）
+- [x] SQLite 落库 + FTS5 trigram（`data/shooze.db`，`scripts/build_db.py`）
+- [x] 覆盖率校验 + 质量报告（`scripts/validate_pipeline.py` → `docs/quality-report.md`，low_coverage=0）
+- [ ] 真实采集适配器（低频、仅存摘要 + 链接）
+- [ ] LLM 结构化抽取（维度标签 / 情感 / 时间）替换 Mock
+- [ ] 资产 manifest（图片三级管线：官方图 → 缓存 → AI 插画兜底）
+- [ ] bge 向量真实预计算（当前为 placeholder）
+- 验收：80–120 双鞋入库，每双 ≥10 条证据，质量报告可读 —— Mock 阶段已达标
 
-## M2 · 推荐引擎与 Agent 循环
+## M2 · 推荐引擎与 Agent 循环（已启动）
 
+- [x] 加权打分引擎（`src/config/weights.ts` + `src/lib/core/scoring.ts`，纯函数确定性）
+- [x] 单测 8/8 通过（确定性 / 范围 / 场地·体重·偏好修正 / 单调性 / 截断）
 - [ ] 硬约束过滤 + 混合召回（向量 + FTS5 trigram）
-- [ ] 加权打分引擎（权重配置化）
 - [ ] LangGraph.js 状态图：intake → clarify* → recommend → refine*
 - [ ] 工具实现：extract_profile / recall / score_fit / retrieve_evidence / compare / verify
 - [ ] DeepSeek Provider 接通，追问与解释真实生成
