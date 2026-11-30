@@ -2,33 +2,89 @@
 
 面向篮球爱好者的选鞋 Agent（作品集项目）。
 
-输入 12 维画像或一段自然语言，输出带适配度评分与可溯源证据的 Top 10 篮球鞋。
+输入 12 维画像或一段自然语言，Agent 自主决定「追问还是直接推荐」，输出带适配度评分与可溯源证据的 Top 10 篮球鞋。
 
-## 状态
+## 架构
 
-M0 · 骨架与可见 UI（Mock 数据预览）
+```
+自然语言 / 12 维表单
+        │
+        ▼
+┌─ LangGraph.js 状态图（单 Agent）─────────────┐
+│ intake ──缺关键字段?──▸ clarify（≤2 轮）      │
+│   │                      │ 回答吸收           │
+│   ▼                      ▼                   │
+│ recommend ──▸ verify ──▸ done                │
+└──────┬───────────────────────────────────────┘
+       │ 工具（纯函数，可替换/可多 Agent 化）
+       ▼
+extract_profile → recall(硬约束+FTS5) → score_fit(加权) → retrieve_evidence → verify
+       │
+       ▼
+SQLite（91 双 / 9 品牌 · 真实 B 站测评摘要 + Mock 自检证据 · FTS5 trigram）
+```
+
+- **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
+- **LLM 决策层**（DeepSeek，OpenAI 兼容）：追问措辞、解释生成；开发期 MockProvider 零成本
+- **运行护栏**：IP 限流 30 次/分 · 每日 5000 请求封顶 · 10 分钟结果缓存降级
+
+## 功能
+
+- 首页双入口：12 维表单 / 一句话描述
+- Agent 追问：缺预算/场地/位置时定向追问（≤2 轮），回答后继续
+- 结果页：Top10 分数环 + 6 维雷达 + 维度条 + 自检状态
+- 详情页：10 维拆解、证据清单、按维度筛选、MOCK/真实来源标记
+- 对比页：2–3 双横评，逐维最优高亮
+- 反馈入库：`data/feedback.jsonl`，进入评估集
 
 ## 本地运行
 
 ```bash
 npm install
-npm run dev
-# http://localhost:3000
+python3 scripts/seed_shoes.py          # 鞋库 seed
+python3 scripts/collect.py --mock      # Mock 证据（管线自检）
+python3 scripts/collect.py --real      # 可选：真实 B 站测评采集（低频）
+python3 scripts/compute_subscores.py   # 证据 → 维度子分
+python3 scripts/build_db.py            # SQLite + FTS5
+python3 scripts/validate_pipeline.py   # 质量报告
+npm run dev                            # http://localhost:3000
 ```
 
-类型检查：
+自检与评估：
 
 ```bash
-npm run typecheck
+npm run typecheck   # tsc --noEmit
+npm test            # 23 单测（评分/引擎/Agent/护栏）
+npm run eval        # 30 画像评估 → evals/report.md
 ```
+
+接真实模型（可选）：`.env` 中设 `LLM_PROVIDER=deepseek` 与 `DEEPSEEK_API_KEY`（见 `.env.example`，密钥不进仓库）。
+
+## 评估（M4 · 确定性指标，Mock Provider）
+
+| 指标 | 结果 |
+| --- | --- |
+| 画像解析准确率 | 100%（102/102） |
+| 硬约束满足率 | 100%（30/30，含极端/冲突画像） |
+| 排序确定性 | 100% |
+| Top10 完整性 | 100% |
+| 追问有效性 | 100%（5/5） |
+| P95 单轮延迟 | ~9 ms（本地 SQLite） |
+
+详见 [evals/report.md](evals/report.md)。NDCG@10 与解释有据率待 LLM 接入后补测。
+
+## 数据与诚实性
+
+- 鞋库 91 双 / 9 品牌为编辑整理 seed，价格区间待人工抽查
+- 证据分两级：**真实**（B 站测评标题/简介摘要 + 原始链接，规则抽取维度/情感）与 **Mock**（`mock://` 占位，仅管线自检），页面与报告均明确标记
+- 子分 = 5 + 5×(好评−差评)/证据数（混合阶段聚合规则），真实证据 ≥5 条的鞋只信真实
+- 推荐仅供选购参考，不构成购买建议
 
 ## 文档
 
-- [产品与技术规格](docs/SPEC.md)
-- [里程碑](docs/ROADMAP.md)
-- [当前状态](docs/STATUS.md)
+- [产品与技术规格](docs/SPEC.md) · [里程碑](docs/ROADMAP.md) · [当前状态](docs/STATUS.md) · [进度表](docs/progress.json)
+- [数据质量报告](docs/quality-report.md)
 
-## 说明
+## 路线图
 
-M0 页面中的鞋款、评分与评测证据均为示意数据，不代表真实推荐结论。
-后续里程碑将接入离线数据管线与真实模型（DeepSeek），密钥仅从环境变量读取。
+M0 骨架 ✓ → M1 数据管线（真实采集进行中）→ M2 Agent 循环 ✓ → M3 UI ✓ → M4 评估（确定性 ✓）→ M5 部署（护栏 ✓，公网待账号）→ V2 多 Agent 演进

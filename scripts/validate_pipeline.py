@@ -12,13 +12,19 @@ MIN_EVIDENCE = 10
 MIN_DIMS = 5
 
 
+def load_evidence() -> list[dict]:
+    out: list[dict] = []
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl"):
+        path = DATA_DIR / name
+        if path.exists():
+            out += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    return out
+
+
 def main() -> int:
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
-    evidence = [
-        json.loads(line)
-        for line in (DATA_DIR / "evidence.mock.jsonl").read_text(encoding="utf-8").splitlines()
-        if line.strip()
-    ]
+    evidence = load_evidence()
+    n_real = sum(1 for e in evidence if not e.get("mock"))
 
     by_shoe: dict[str, list[dict]] = defaultdict(list)
     for e in evidence:
@@ -48,20 +54,21 @@ def main() -> int:
         warnings.append(f"{len(low_coverage)} 双未达覆盖标准（≥{MIN_EVIDENCE} 条 / ≥{MIN_DIMS} 维）")
 
     for e in evidence:
-        if not e.get("mock"):
-            errors.append(f"非 mock 证据出现在 Mock 阶段：{e['id']}")
-        if not e["url"].startswith("mock://"):
-            errors.append(f"Mock 证据 URL 异常：{e['id']}")
+        if e.get("mock"):
+            if not e["url"].startswith("mock://"):
+                errors.append(f"Mock 证据 URL 异常：{e['id']}")
+        elif not e["url"].startswith("https://"):
+            errors.append(f"真实证据 URL 异常：{e['id']}")
 
     platform_counts = Counter(e["platform"] for e in evidence)
     sentiment_counts = Counter(e["sentiment"] for e in evidence)
 
     lines: list[str] = []
-    lines.append("# 数据质量报告（M1 · Mock 管线阶段）")
+    lines.append("# 数据质量报告（M1 · Mock + 真实采集混合阶段）")
     lines.append("")
     lines.append(f"- 生成时间：{now_iso()}")
     lines.append(f"- 鞋库：{len(shoes)} 双 / {len({s['brand'] for s in shoes})} 品牌（目标 80–120）")
-    lines.append(f"- 证据：{len(evidence)} 条（**全部为 Mock 占位**，仅用于管线自检）")
+    lines.append(f"- 证据：{len(evidence)} 条 = 真实 {n_real}（B站测评摘要+链接）+ Mock {len(evidence) - n_real}（管线自检占位）")
     lines.append(f"- 每双证据数：min {min(ev_counts)} / max {max(ev_counts)} / 平均 {sum(ev_counts)/len(ev_counts):.1f}")
     lines.append(f"- 维度覆盖：min {min(dim_counts)} / max {max(dim_counts)} 维")
     lines.append(f"- 结论：{'通过' if not errors else '存在阻断问题'}")

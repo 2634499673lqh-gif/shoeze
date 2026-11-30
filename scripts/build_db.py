@@ -12,11 +12,11 @@ DB_PATH = DATA_DIR / "shooze.db"
 
 def main() -> None:
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
-    evidence = [
-        json.loads(line)
-        for line in (DATA_DIR / "evidence.mock.jsonl").read_text(encoding="utf-8").splitlines()
-        if line.strip()
-    ]
+    evidence = []
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl"):
+        path = DATA_DIR / name
+        if path.exists():
+            evidence += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
     if DB_PATH.exists():
         DB_PATH.unlink()
