@@ -1,0 +1,183 @@
+"use client";
+
+import Link from "next/link";
+import { use, useEffect, useState } from "react";
+import { Chip, Radar, ScoreRing } from "@/components/ui";
+import { RADAR_KEYS, type Prefs } from "@/lib/types";
+
+interface Evidence {
+  id: string;
+  platform: string;
+  url: string;
+  published_at: string;
+  snippet: string;
+  dimensions: string[];
+  sentiment: string;
+  mock: boolean;
+}
+
+interface Detail {
+  shoe: {
+    id: string;
+    brand: string;
+    model: string;
+    price_low: number;
+    price_high: number;
+    subscores: Record<string, number>;
+    evidence_count: number;
+  };
+  evidence: Evidence[];
+}
+
+const DIM_LABELS: Record<string, string> = {
+  cushion: "缓震",
+  containment: "包裹",
+  lightweight: "轻量",
+  durability: "耐磨",
+  breathability: "透气",
+  grip: "抓地",
+  support: "支撑",
+  stability: "稳定",
+  bounce: "回弹",
+  looks: "颜值",
+};
+
+const SENTIMENT: Record<string, { label: string; cls: string }> = {
+  positive: { label: "好评", cls: "border-accent/40 text-accent" },
+  neutral: { label: "中性", cls: "border-line text-fog" },
+  negative: { label: "差评", cls: "border-ember/40 text-ember" },
+};
+
+export default function ShoeDetailPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = use(params);
+  const [data, setData] = useState<Detail | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [dimFilter, setDimFilter] = useState<string | null>(null);
+
+  useEffect(() => {
+    fetch(`/api/evidence/${encodeURIComponent(id)}`)
+      .then(async (r) => {
+        if (!r.ok) throw new Error(`加载失败 ${r.status}`);
+        setData(await r.json());
+      })
+      .catch((e) => setError(e instanceof Error ? e.message : '未知错误'));
+  }, [id]);
+
+  if (error) {
+    return (
+      <div className="grid min-h-screen place-items-center text-sm text-ember">
+        {error} · <Link href="/" className="text-fog underline">返回首页</Link>
+      </div>
+    );
+  }
+  if (!data) {
+    return <div className="grid min-h-screen place-items-center text-sm text-fog">加载中…</div>;
+  }
+
+  const { shoe, evidence } = data;
+  const dims = Object.entries(shoe.subscores).sort((a, b) => b[1] - a[1]);
+  const radar = RADAR_KEYS.map((k: keyof Prefs) => shoe.subscores[k] ?? 5);
+  const shown = dimFilter
+    ? evidence.filter((e) => e.dimensions.includes(dimFilter))
+    : evidence;
+  const avg =
+    dims.length > 0
+      ? Math.round((dims.reduce((a, [, v]) => a + v, 0) / dims.length) * 10)
+      : 0;
+
+  return (
+    <div className="relative min-h-screen">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-accent/5 to-transparent" />
+      <header className="relative mx-auto flex max-w-5xl items-center justify-between px-6 py-6">
+        <Link href="/" className="flex items-center gap-3">
+          <div className="grid h-9 w-9 place-items-center rounded-lg bg-accent text-sm font-black text-ink">SZ</div>
+          <div className="text-sm font-semibold tracking-wide">
+            ShoeZe <span className="font-normal text-fog">· 证据溯源</span>
+          </div>
+        </Link>
+        <Link href="/results?live=1" className="rounded-full border border-line px-3 py-1 text-[11px] text-fog transition hover:border-fog/40 hover:text-snow">
+          ← 返回结果
+        </Link>
+      </header>
+
+      <main className="relative mx-auto max-w-5xl px-6 pb-24">
+        <div className="rounded-2xl border border-line bg-panel/80 p-6">
+          <div className="flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <h1 className="text-2xl font-black tracking-tight">{shoe.model}</h1>
+              <div className="mt-1 text-sm text-fog">
+                {shoe.brand} · <span className="font-mono text-snow/80">¥{shoe.price_low}–{shoe.price_high}</span>
+              </div>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
+                <Chip>Mock 管线 · 待真实测评替换</Chip>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <Radar values={radar} />
+              <ScoreRing value={avg} />
+            </div>
+          </div>
+
+          <div className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 border-t border-line/70 pt-4 sm:grid-cols-5">
+            {dims.map(([k, v]) => (
+              <button
+                key={k}
+                onClick={() => setDimFilter(dimFilter === DIM_LABELS[k] ? null : DIM_LABELS[k])}
+                className={`text-left transition ${dimFilter && dimFilter !== DIM_LABELS[k] ? 'opacity-40' : ''}`}
+              >
+                <div className="flex items-center justify-between text-[11px] text-fog">
+                  <span>{DIM_LABELS[k] ?? k}</span>
+                  <span className="font-mono text-snow/80">{v.toFixed(1)}</span>
+                </div>
+                <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-line">
+                  <div className="h-full rounded-full bg-accent/80" style={{ width: `${v * 10}%` }} />
+                </div>
+              </button>
+            ))}
+          </div>
+          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 子分 = 5 + 5×(好评−差评)/证据数（Mock 聚合规则）</p>
+        </div>
+
+        <div className="mt-8 flex items-center justify-between">
+          <h2 className="text-sm font-semibold">
+            证据清单 <span className="font-mono text-fog">{shown.length}</span>
+            {dimFilter && <span className="ml-2 text-accent">· {dimFilter}</span>}
+          </h2>
+          {dimFilter && (
+            <button onClick={() => setDimFilter(null)} className="text-[11px] text-fog underline underline-offset-4 hover:text-snow">
+              清除筛选
+            </button>
+          )}
+        </div>
+
+        <div className="mt-4 space-y-3">
+          {shown.map((e) => {
+            const s = SENTIMENT[e.sentiment] ?? SENTIMENT.neutral;
+            return (
+              <div key={e.id} className="rounded-xl border border-line bg-panel/70 p-4">
+                <div className="flex flex-wrap items-center gap-2 text-[11px]">
+                  <span className={`rounded-full border px-2.5 py-0.5 ${s.cls}`}>{s.label}</span>
+                  <span className="text-fog">{e.platform}</span>
+                  <span className="text-fog/60">· {e.published_at}</span>
+                  {e.dimensions.map((d) => (
+                    <Chip key={d}>{d}</Chip>
+                  ))}
+                  {e.mock && (
+                    <span className="ml-auto rounded-full border border-ember/30 px-2 py-0.5 text-[10px] text-ember/80">MOCK</span>
+                  )}
+                </div>
+                <p className="mt-2 text-sm leading-relaxed text-snow/80">{e.snippet}</p>
+                <div className="mt-1.5 font-mono text-[10px] text-fog/50">{e.url}</div>
+              </div>
+            );
+          })}
+        </div>
+
+        <p className="mt-8 text-center text-[10px] text-fog/50">
+          证据为管线自检占位（mock:// 链接不可访问）。真实测评摘要与来源链接将在 M1 真实化阶段替换。
+        </p>
+      </main>
+    </div>
+  );
+}

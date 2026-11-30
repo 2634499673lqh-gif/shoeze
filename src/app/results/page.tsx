@@ -91,6 +91,30 @@ function liveToView(s: LiveShoe): ShoeView {
 export default function ResultsPage() {
   const [selected, setSelected] = useState<string[]>([]);
   const [live, setLive] = useState<LivePayload | null>(null);
+  const [feedback, setFeedback] = useState<'up' | 'down' | null>(null);
+  const [feedbackNote, setFeedbackNote] = useState('');
+  const [feedbackSent, setFeedbackSent] = useState(false);
+
+  async function sendFeedback(verdict: 'up' | 'down') {
+    setFeedback(verdict);
+    if (verdict === 'up') {
+      await fetch('/api/feedback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ verdict, shoeIds: shoes.map((s) => s.id) }),
+      });
+      setFeedbackSent(true);
+    }
+  }
+
+  async function sendDown() {
+    await fetch('/api/feedback', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ verdict: 'down', reason: feedbackNote, shoeIds: shoes.map((s) => s.id) }),
+    });
+    setFeedbackSent(true);
+  }
 
   useEffect(() => {
     if (!new URLSearchParams(window.location.search).has("live")) return;
@@ -342,12 +366,12 @@ export default function ResultsPage() {
                       />
                       对比
                     </label>
-                    <span
-                      className="cursor-default text-[11px] text-fog/50"
-                      title="详情页将在 M3 后段上线"
+                    <Link
+                      href={`/shoe/${shoe.id}`}
+                      className="text-[11px] text-fog/70 underline-offset-4 transition hover:text-accent hover:underline"
                     >
-                      详情 · M3
-                    </span>
+                      详情 · 证据
+                    </Link>
                   </div>
                 </div>
 
@@ -379,18 +403,46 @@ export default function ResultsPage() {
             <div>
               <div className="text-sm font-semibold">这次推荐靠谱吗？</div>
               <div className="mt-1 text-xs text-fog">
-                反馈会进入评估集，帮助校准权重与追问策略（M3 接入入库）。
+                反馈会进入评估集，帮助校准权重与追问策略（已入库 data/feedback.jsonl）。
               </div>
             </div>
             <div className="flex gap-2">
-              <button className="rounded-lg border border-line px-4 py-2 text-xs text-fog transition hover:border-accent/40 hover:text-snow">
-                靠谱
-              </button>
-              <button className="rounded-lg border border-line px-4 py-2 text-xs text-fog transition hover:border-ember/40 hover:text-snow">
-                不靠谱，说说原因
-              </button>
+              {feedbackSent ? (
+                <span className="text-xs text-accent">已记录，感谢反馈 ✓</span>
+              ) : (
+                <>
+                  <button
+                    onClick={() => sendFeedback('up')}
+                    className="rounded-lg border border-line px-4 py-2 text-xs text-fog transition hover:border-accent/40 hover:text-snow"
+                  >
+                    靠谱
+                  </button>
+                  <button
+                    onClick={() => sendFeedback('down')}
+                    className={`rounded-lg border px-4 py-2 text-xs transition ${feedback === 'down' ? 'border-ember/60 text-ember' : 'border-line text-fog hover:border-ember/40 hover:text-snow'}`}
+                  >
+                    不靠谱，说说原因
+                  </button>
+                </>
+              )}
             </div>
           </div>
+          {feedback === 'down' && !feedbackSent && (
+            <div className="mt-4 flex gap-2">
+              <input
+                value={feedbackNote}
+                onChange={(e) => setFeedbackNote(e.target.value)}
+                placeholder="哪里不对？例如：推荐的鞋偏重 / 超预算 / 不符合打法"
+                className="flex-1 rounded-lg border border-line bg-panel2 px-3 py-2 text-xs text-snow placeholder:text-fog/50 focus:border-ember/50 focus:outline-none"
+              />
+              <button
+                onClick={sendDown}
+                className="rounded-lg bg-ember/20 px-4 py-2 text-xs font-semibold text-ember transition hover:bg-ember/30"
+              >
+                提交
+              </button>
+            </div>
+          )}
         </div>
 
         <p className="mt-8 text-center text-[10px] leading-relaxed text-fog/50">
@@ -413,11 +465,14 @@ export default function ResultsPage() {
             </span>
           </div>
           <button
-            disabled
-            className="cursor-not-allowed rounded-lg bg-accent/20 px-4 py-2 text-xs font-semibold text-accent/70"
-            title="对比页将在 M3 后段上线"
+            disabled={selected.length < 2}
+            onClick={() => {
+              window.location.href = `/compare?ids=${selected.join(',')}`;
+            }}
+            className={`rounded-lg px-4 py-2 text-xs font-semibold transition ${selected.length >= 2 ? 'bg-accent text-ink hover:brightness-110' : 'cursor-not-allowed bg-accent/20 text-accent/70'}`}
+            title={selected.length < 2 ? '至少勾选 2 双' : '生成横评对比'}
           >
-            生成对比 · M3
+            生成对比 →
           </button>
         </div>
       )}

@@ -40,6 +40,13 @@ export function ftsRecall(keywords: string[]): Record<string, number> {
   return hits;
 }
 
+export function getShoe(id: string): ShoeRow | null {
+  const r = getDb()
+    .prepare('SELECT id, brand, model, price_low, price_high, subscores, evidence_count FROM shoes WHERE id = ?')
+    .get(id) as (Omit<ShoeRow, 'subscores'> & { subscores: string }) | undefined;
+  return r ? { ...r, subscores: JSON.parse(r.subscores) as Subscores } : null;
+}
+
 export function evidenceFor(shoeId: string, limit = 30) {
   return getDb()
     .prepare(
