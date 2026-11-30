@@ -2,7 +2,7 @@
   "project": "ShoeZe",
   "updated": "2026-11-30",
   "current": "M3",
-  "overall_percent": 52,
+  "overall_percent": 56,
   "milestones": [
     {
       "id": "M0",
@@ -55,10 +55,11 @@
     {
       "id": "M3",
       "name": "UI 完整化",
-      "status": "pending",
-      "percent": 0,
+      "status": "in_progress",
+      "percent": 40,
       "items": [
-        { "name": "结果页接真实 API", "done": false },
+        { "name": "首页/追问/结果页接真实 API", "done": true },
+        { "name": "真实链路截图验收（05–08）", "done": true },
         { "name": "详情页证据溯源", "done": false },
         { "name": "对比页 2–3 双横评", "done": false },
         { "name": "反馈入库 / 限流提示", "done": false }
