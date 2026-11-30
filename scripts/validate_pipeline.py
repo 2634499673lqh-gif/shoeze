@@ -14,7 +14,7 @@ MIN_DIMS = 5
 
 def load_evidence() -> list[dict]:
     out: list[dict] = []
-    for name in ("evidence.mock.jsonl", "evidence.real.jsonl"):
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl"):
         path = DATA_DIR / name
         if path.exists():
             out += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -60,7 +60,9 @@ def main() -> int:
         elif not e["url"].startswith("https://"):
             errors.append(f"真实证据 URL 异常：{e['id']}")
 
-    platform_counts = Counter(e["platform"] for e in evidence)
+    platform_counts = Counter(
+        e["platform"] + ("（Mock）" if e.get("mock") else "") for e in evidence
+    )
     sentiment_counts = Counter(e["sentiment"] for e in evidence)
 
     lines: list[str] = []
@@ -84,19 +86,23 @@ def main() -> int:
     for b, n in sorted(brand_counts.items()):
         lines.append(f"| {b} | {n} | {brand_ev[b]} |")
     lines.append("")
-    lines.append("## 证据来源分布（Mock）")
+    lines.append("## 证据来源分布（含来源可信度权重）")
     lines.append("")
-    lines.append("| 平台 | 条数 |")
-    lines.append("|---|---|")
+    lines.append("| 平台 | 条数 | 综合评判权重 |")
+    lines.append("|---|---|---|")
+    weights = {"B站·专栏": "1.0", "B站": "0.8", "B站·评论": "0.4"}
     for p, n in platform_counts.most_common():
-        lines.append(f"| {p} | {n} |")
+        base = p.replace("（Mock）", "")
+        w = "1.0" if "（Mock）" in p else weights.get(base, "0.8")
+        lines.append(f"| {p} | {n} | {w} |")
     lines.append("")
-    lines.append("## 情感分布（Mock）")
+    lines.append("## 情感分布")
     lines.append("")
-    lines.append("| 情感 | 条数 |")
-    lines.append("|---|---|")
+    lines.append("| 情感 | 全部 | 仅真实 |")
+    lines.append("|---|---|---|")
+    real_sentiment = Counter(e["sentiment"] for e in evidence if not e.get("mock"))
     for sname, n in sentiment_counts.most_common():
-        lines.append(f"| {sname} | {n} |")
+        lines.append(f"| {sname} | {n} | {real_sentiment.get(sname, 0)} |")
     lines.append("")
     lines.append("## 校验")
     lines.append("")

@@ -111,9 +111,17 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               <div className="mt-3 flex flex-wrap gap-2">
                 <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
                 {evidence.some((e) => !e.mock) ? (
-                  <Chip>
-                    真实 {evidence.filter((e) => !e.mock).length} · Mock {evidence.filter((e) => e.mock).length}
-                  </Chip>
+                  <>
+                    {(['B站·专栏', 'B站', 'B站·评论'] as const).map((p) => {
+                      const n = evidence.filter((e) => !e.mock && e.platform === p).length;
+                      return n ? (
+                        <Chip key={p}>
+                          {p === 'B站·专栏' ? '博主专栏' : p === 'B站' ? '视频测评' : '评论热评'} {n}
+                        </Chip>
+                      ) : null;
+                    })}
+                    {evidence.some((e) => e.mock) && <Chip>Mock {evidence.filter((e) => e.mock).length}</Chip>}
+                  </>
                 ) : (
                   <Chip>Mock 管线 · 待真实测评替换</Chip>
                 )}
@@ -146,7 +154,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               </button>
             ))}
           </div>
-          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 子分 = 5 + 5×(好评−差评)/证据数（Mock 聚合规则）</p>
+          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 热评 0.4</p>
         </div>
 
         <div className="mt-8 flex items-center justify-between">
@@ -169,6 +177,11 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                 <div className="flex flex-wrap items-center gap-2 text-[11px]">
                   <span className={`rounded-full border px-2.5 py-0.5 ${s.cls}`}>{s.label}</span>
                   <span className="text-fog">{e.platform}</span>
+                  {!e.mock && (
+                    <span className="rounded-full border border-accent/25 px-1.5 py-0.5 font-mono text-[9px] text-accent/70">
+                      w={e.platform === 'B站·专栏' ? '1.0' : e.platform === 'B站·评论' ? '0.4' : '0.8'}
+                    </span>
+                  )}
                   <span className="text-fog/60">· {e.published_at}</span>
                   {e.dimensions.map((d) => (
                     <Chip key={d}>{d}</Chip>
@@ -185,7 +198,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
         </div>
 
         <p className="mt-8 text-center text-[10px] text-fog/50">
-          证据为管线自检占位（mock:// 链接不可访问）。真实测评摘要与来源链接将在 M1 真实化阶段替换。
+          真实证据来自 B 站公开视频/专栏/热评（规则抽取，链接可访问）；MOCK 条目为管线占位（mock:// 不可访问），真实证据 ≥5 条的鞋仅采信真实来源。
         </p>
       </main>
     </div>

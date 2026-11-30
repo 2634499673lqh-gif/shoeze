@@ -13,7 +13,7 @@ DB_PATH = DATA_DIR / "shooze.db"
 def main() -> None:
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
     evidence = []
-    for name in ("evidence.mock.jsonl", "evidence.real.jsonl"):
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl"):
         path = DATA_DIR / name
         if path.exists():
             evidence += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
