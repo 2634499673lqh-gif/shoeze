@@ -1,0 +1,59 @@
+# ROADMAP
+
+每个里程碑以"可视化验收包"结束：截图 / 内嵌预览 / 可运行包 + 自检结果。
+
+## M0 · 骨架与可见 UI（已完成）
+
+- [x] Next.js + Tailwind 工程初始化，类型检查通过
+- [x] 深色科技风设计令牌（颜色 / 字体 / 背景网格）
+- [x] 首页：12 维表单 + 自然语言输入双入口
+- [x] 追问交互：Mock 1 轮追问 → 跳转结果页
+- [x] 结果页：Top10 卡片（分数环 / 雷达图 / 标签 / 证据 chips / 对比选择）
+- [x] Provider 抽象：`LLMProvider` 接口 + `MockProvider` + `DeepSeekProvider` 占位
+- [x] README 运行说明
+- 验收：本地 `npm run dev` 可走通"表单/一句话 → 追问 → Top10"，截图交付
+
+## M1 · 数据管线与鞋库
+
+- [ ] Python 采集骨架（低频、仅存摘要 + 链接）
+- [ ] LLM 结构化抽取（维度标签 / 情感 / 时间）
+- [ ] 规则校验 + 质量报告 `docs/quality-report.md`
+- [ ] 鞋库落库（SQLite）+ 资产 manifest（图片三级管线）
+- [ ] bge 向量预计算
+- 验收：80–120 双鞋入库，每双 ≥10 条证据，质量报告可读
+
+## M2 · 推荐引擎与 Agent 循环
+
+- [ ] 硬约束过滤 + 混合召回（向量 + FTS5 trigram）
+- [ ] 加权打分引擎（权重配置化）
+- [ ] LangGraph.js 状态图：intake → clarify* → recommend → refine*
+- [ ] 工具实现：extract_profile / recall / score_fit / retrieve_evidence / compare / verify
+- [ ] DeepSeek Provider 接通，追问与解释真实生成
+- 验收：真实数据下 Top10 可解释，追问有效
+
+## M3 · UI 完整化
+
+- [ ] 结果页接真实 API
+- [ ] 详情页：证据溯源、维度拆解
+- [ ] 对比页：2–3 双横评
+- [ ] 反馈按钮入库；限流与预算封顶提示
+- 验收：三屏全链路可点，深色视觉一致
+
+## M4 · 评估
+
+- [ ] 30 条画像测试集（10 典型 / 10 极端 / 10 冲突）
+- [ ] 指标：硬约束满足率、NDCG@10、追问有效性、解释有据率、P95 延迟与成本
+- [ ] `evals/report.md` + 失败案例分析
+- 验收：评测报告进 README
+
+## M5 · 部署与发布
+
+- [ ] Vercel / Cloudflare 部署 + 自定义域名
+- [ ] IP 限流 + 每日预算封顶 + 缓存降级
+- [ ] README：架构图、Demo 链接、评测数据、安装说明
+- 验收：公网可访问，冷启动预算可控
+
+## V2（备选）· 多 Agent 演进
+
+- [ ] 澄清 / 复核子 Agent，与单 Agent 用同一评估集对比
+- [ ] 用数据说明拆分收益

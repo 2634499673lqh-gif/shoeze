@@ -1,0 +1,482 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { PREF_LABELS, type Prefs } from "@/lib/types";
+
+type Tab = "form" | "text";
+type Step = "form" | "clarify";
+
+interface FormState {
+  age: string;
+  gender: string;
+  height: string;
+  weight: string;
+  sizeEU: string;
+  width: string;
+  arch: string;
+  highInstep: boolean;
+  court: string;
+  freq: string;
+  position: string;
+  budgetMax: number;
+  style: string[];
+  prefs: Prefs;
+}
+
+const initialForm: FormState = {
+  age: "24",
+  gender: "男",
+  height: "178",
+  weight: "72",
+  sizeEU: "42",
+  width: "宽",
+  arch: "正常",
+  highInstep: true,
+  court: "室外",
+  freq: "每周 2–3 次",
+  position: "后卫",
+  budgetMax: 800,
+  style: ["突破", "投射"],
+  prefs: { cushion: 4, containment: 3, lightweight: 3, durability: 4, breathability: 2, looks: 3 },
+};
+
+const inputCls =
+  "w-full rounded-lg border border-line bg-panel2 px-3 py-2 text-sm text-snow placeholder:text-fog/50 focus:border-accent/60 focus:outline-none";
+
+function ChoiceRow({
+  options,
+  value,
+  onChange,
+  multi = false,
+}: {
+  options: string[];
+  value: string | string[];
+  onChange: (v: string | string[]) => void;
+  multi?: boolean;
+}) {
+  const active = (o: string) =>
+    Array.isArray(value) ? value.includes(o) : value === o;
+  return (
+    <div className="flex flex-wrap gap-2">
+      {options.map((o) => (
+        <button
+          key={o}
+          type="button"
+          onClick={() => {
+            if (multi) {
+              const arr = Array.isArray(value) ? value : [];
+              onChange(
+                arr.includes(o) ? arr.filter((x) => x !== o) : [...arr, o],
+              );
+            } else {
+              onChange(o);
+            }
+          }}
+          className={`rounded-full border px-3 py-1.5 text-xs transition ${
+            active(o)
+              ? "border-accent/60 bg-accent/15 text-accent"
+              : "border-line bg-panel2 text-fog hover:border-fog/40 hover:text-snow"
+          }`}
+        >
+          {o}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function SliderRow({
+  label,
+  value,
+  onChange,
+}: {
+  label: string;
+  value: number;
+  onChange: (v: number) => void;
+}) {
+  return (
+    <div>
+      <div className="flex items-center justify-between text-xs">
+        <span className="text-fog">{label}</span>
+        <span className="font-mono text-snow/80">{value}/5</span>
+      </div>
+      <input
+        type="range"
+        min={0}
+        max={5}
+        step={1}
+        value={value}
+        onChange={(e) => onChange(Number(e.target.value))}
+        className="mt-2"
+      />
+    </div>
+  );
+}
+
+const EXAMPLES = [
+  "24 岁，178/72，42 码宽脚，室外水泥地，后卫，突破多，预算 800 以内，缓震要够",
+  "大学生打内线，130 斤，想要轻一点、透气，预算 500 左右",
+  "窄脚射手，室内木地板，耐磨无所谓，包裹和缓震优先",
+];
+
+export default function HomePage() {
+  const router = useRouter();
+  const [tab, setTab] = useState<Tab>("form");
+  const [step, setStep] = useState<Step>("form");
+  const [form, setForm] = useState<FormState>(initialForm);
+  const [text, setText] = useState("");
+
+  const set = <K extends keyof FormState>(key: K, value: FormState[K]) =>
+    setForm((prev) => ({ ...prev, [key]: value }));
+
+  const goResults = (by: string) =>
+    router.push(`/results?via=${encodeURIComponent(by)}`);
+
+  return (
+    <div className="relative min-h-screen overflow-hidden">
+      <div className="pointer-events-none absolute inset-0 grid-bg" />
+      <div className="pointer-events-none absolute -top-48 left-1/2 h-[560px] w-[880px] -translate-x-1/2 rounded-full bg-accent/5 blur-3xl" />
+
+      <header className="relative mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+        <div className="flex items-center gap-3">
+          <div className="grid h-9 w-9 place-items-center rounded-lg bg-accent text-sm font-black text-ink">
+            SZ
+          </div>
+          <div>
+            <div className="text-sm font-semibold tracking-wide">
+              ShoeZe <span className="font-normal text-fog">· 鞋择</span>
+            </div>
+            <div className="text-[10px] uppercase tracking-[0.22em] text-fog">
+              Basketball Shoe Agent
+            </div>
+          </div>
+        </div>
+        <div className="flex items-center gap-3">
+          <span className="hidden rounded-full border border-line bg-panel2 px-3 py-1 text-[11px] text-fog sm:inline">
+            M0 · Mock 预览
+          </span>
+          <span className="rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-[11px] text-accent">
+            作品集项目
+          </span>
+        </div>
+      </header>
+
+      <main className="relative mx-auto grid max-w-6xl gap-10 px-6 pb-24 pt-6 lg:grid-cols-[1.02fr_1fr] lg:gap-14">
+        <section className="pt-4">
+          <div className="text-[11px] uppercase tracking-[0.3em] text-accent">
+            Stop guessing · 12 维画像
+          </div>
+          <h1 className="mt-4 text-4xl font-black leading-[1.15] tracking-tight sm:text-5xl">
+            球鞋不用猜，
+            <br />
+            让 Agent 说清
+            <span className="text-accent">为什么</span>。
+          </h1>
+          <p className="mt-5 max-w-md text-sm leading-relaxed text-fog">
+            填写 12 维画像或说一句话，ShoeZe 从现役鞋库里筛出 Top 10，
+            每一双都带适配度拆解与可溯源的评测证据——不是给你 100 篇测评，
+            而是帮你做决定。
+          </p>
+
+          <div className="mt-8 grid max-w-md grid-cols-3 divide-x divide-line">
+            {[
+              ["12", "维画像"],
+              ["120", "双现役鞋库"],
+              ["10", "条推荐 · 带证据"],
+            ].map(([num, label]) => (
+              <div key={label} className="px-4 first:pl-0 last:pr-0">
+                <div className="font-mono text-2xl font-bold text-snow">{num}</div>
+                <div className="mt-1 text-[11px] text-fog">{label}</div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 rounded-xl border border-line bg-panel/60 p-4 font-mono text-[11px] leading-6 text-fog">
+            <div className="mb-2 text-[10px] uppercase tracking-[0.25em] text-fog/70">
+              agent trace · 示意
+            </div>
+            <div>
+              <span className="text-accent">▸ extract_profile</span> 缺失 2
+              项 · 置信度 0.86
+            </div>
+            <div>
+              <span className="text-accent">▸ clarify</span> 进攻方式？
+              （高影响字段）
+            </div>
+            <div>
+              <span className="text-accent">▸ recall</span> 120 → 硬约束 37 →
+              召回 30
+            </div>
+            <div>
+              <span className="text-accent">▸ score + rerank</span> Top10 ·
+              解释引用 27 条证据
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div className="rounded-2xl border border-line bg-panel/80 p-6 shadow-2xl shadow-black/40 backdrop-blur">
+            {step === "form" ? (
+              <>
+                <div className="mb-5 flex rounded-lg border border-line bg-panel2 p-1 text-xs">
+                  {(
+                    [
+                      ["form", "表单模式"],
+                      ["text", "一句话描述"],
+                    ] as [Tab, string][]
+                  ).map(([key, label]) => (
+                    <button
+                      key={key}
+                      onClick={() => setTab(key)}
+                      className={`flex-1 rounded-md px-3 py-2 transition ${
+                        tab === key
+                          ? "bg-accent/15 font-semibold text-accent"
+                          : "text-fog hover:text-snow"
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+
+                {tab === "form" ? (
+                  <div className="space-y-5">
+                    <div className="grid grid-cols-2 gap-3">
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">年龄</label>
+                        <input
+                          className={inputCls}
+                          value={form.age}
+                          onChange={(e) => set("age", e.target.value)}
+                          inputMode="numeric"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">性别</label>
+                        <select
+                          className={inputCls}
+                          value={form.gender}
+                          onChange={(e) => set("gender", e.target.value)}
+                        >
+                          {["男", "女", "不限"].map((o) => (
+                            <option key={o}>{o}</option>
+                          ))}
+                        </select>
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">身高 / cm</label>
+                        <input
+                          className={inputCls}
+                          value={form.height}
+                          onChange={(e) => set("height", e.target.value)}
+                          inputMode="numeric"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">体重 / kg</label>
+                        <input
+                          className={inputCls}
+                          value={form.weight}
+                          onChange={(e) => set("weight", e.target.value)}
+                          inputMode="numeric"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">鞋码 / EU</label>
+                        <input
+                          className={inputCls}
+                          value={form.sizeEU}
+                          onChange={(e) => set("sizeEU", e.target.value)}
+                          inputMode="numeric"
+                        />
+                      </div>
+                      <div>
+                        <label className="mb-1 block text-[11px] text-fog">每周频次</label>
+                        <select
+                          className={inputCls}
+                          value={form.freq}
+                          onChange={(e) => set("freq", e.target.value)}
+                        >
+                          {["每周 1 次", "每周 2–3 次", "每周 4 次以上"].map((o) => (
+                            <option key={o}>{o}</option>
+                          ))}
+                        </select>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div className="mb-2 text-[11px] text-fog">脚型</div>
+                      <div className="space-y-2">
+                        <ChoiceRow
+                          options={["窄", "标准", "宽"]}
+                          value={form.width}
+                          onChange={(v) => set("width", v as string)}
+                        />
+                        <div className="flex items-center gap-2">
+                          <ChoiceRow
+                            options={["扁平", "正常", "高足弓"]}
+                            value={form.arch}
+                            onChange={(v) => set("arch", v as string)}
+                          />
+                          <button
+                            type="button"
+                            onClick={() => set("highInstep", !form.highInstep)}
+                            className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                              form.highInstep
+                                ? "border-accent/60 bg-accent/15 text-accent"
+                                : "border-line bg-panel2 text-fog hover:text-snow"
+                            }`}
+                          >
+                            高脚背
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div className="mb-2 text-[11px] text-fog">场地 / 打法</div>
+                      <div className="space-y-2">
+                        <ChoiceRow
+                          options={["室内", "室外", "都打"]}
+                          value={form.court}
+                          onChange={(v) => set("court", v as string)}
+                        />
+                        <ChoiceRow
+                          options={["后卫", "锋线", "内线"]}
+                          value={form.position}
+                          onChange={(v) => set("position", v as string)}
+                        />
+                        <ChoiceRow
+                          options={["突破", "投射", "背身", "防守蓝领"]}
+                          value={form.style}
+                          multi
+                          onChange={(v) => set("style", v as string[])}
+                        />
+                      </div>
+                    </div>
+
+                    <div>
+                      <div className="mb-2 flex items-center justify-between text-[11px] text-fog">
+                        <span>预算上限</span>
+                        <span className="font-mono text-snow">¥{form.budgetMax}</span>
+                      </div>
+                      <input
+                        type="range"
+                        min={300}
+                        max={2000}
+                        step={50}
+                        value={form.budgetMax}
+                        onChange={(e) => set("budgetMax", Number(e.target.value))}
+                      />
+                    </div>
+
+                    <div>
+                      <div className="mb-3 text-[11px] text-fog">偏好权重（0–5）</div>
+                      <div className="grid grid-cols-2 gap-x-5 gap-y-4">
+                        {(Object.keys(PREF_LABELS) as (keyof Prefs)[]).map((k) => (
+                          <SliderRow
+                            key={k}
+                            label={PREF_LABELS[k]}
+                            value={form.prefs[k]}
+                            onChange={(v) =>
+                              set("prefs", { ...form.prefs, [k]: v })
+                            }
+                          />
+                        ))}
+                      </div>
+                    </div>
+
+                    <button
+                      onClick={() => setStep("clarify")}
+                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110"
+                    >
+                      生成我的 Top 10 →
+                    </button>
+                    <p className="text-center text-[10px] text-fog/70">
+                      M0 使用示意数据 · 不消耗任何 API
+                    </p>
+                  </div>
+                ) : (
+                  <div className="space-y-4">
+                    <textarea
+                      value={text}
+                      onChange={(e) => setText(e.target.value)}
+                      placeholder="用一句话描述你的需求，例如：24 岁 178/72，42 码宽脚，室外打球，后卫突破多，预算 800 以内，缓震优先……"
+                      className={`${inputCls} h-40 resize-none leading-relaxed`}
+                    />
+                    <div>
+                      <div className="mb-2 text-[11px] text-fog">
+                        试试这些示例
+                      </div>
+                      <div className="space-y-2">
+                        {EXAMPLES.map((ex) => (
+                          <button
+                            key={ex}
+                            onClick={() => setText(ex)}
+                            className="block w-full rounded-lg border border-line bg-panel2 px-3 py-2 text-left text-[11px] leading-relaxed text-fog transition hover:border-accent/40 hover:text-snow"
+                          >
+                            {ex}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                    <button
+                      onClick={() => setStep("clarify")}
+                      className="h-12 w-full rounded-xl bg-accent text-sm font-bold text-ink transition hover:brightness-110"
+                    >
+                      让 Agent 理解 →
+                    </button>
+                    <p className="text-center text-[10px] text-fog/70">
+                      M0 使用示意数据 · 不消耗任何 API
+                    </p>
+                  </div>
+                )}
+              </>
+            ) : (
+              <div className="space-y-5">
+                <div className="flex items-start gap-3">
+                  <div className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-accent text-[10px] font-black text-ink">
+                    SZ
+                  </div>
+                  <div className="rounded-2xl rounded-tl-sm border border-line bg-panel2 p-4 text-sm leading-relaxed text-snow/90">
+                    收到。你的画像里还差一个关键信息：
+                    <span className="text-accent">进攻方式</span>
+                    ——它决定「启动响应」和「缓震保护」的权重怎么配。
+                    <span className="mt-2 block text-[11px] text-fog">
+                      Agent 追问 1/3 · 示意
+                    </span>
+                  </div>
+                </div>
+
+                <div className="space-y-2 pl-11">
+                  {["突破为主，第一步要快", "投射为主，落位接球", "五五开，都要平衡"].map(
+                    (o) => (
+                      <button
+                        key={o}
+                        onClick={() => goResults(o)}
+                        className="block w-full rounded-lg border border-line bg-panel2 px-4 py-3 text-left text-sm text-snow/85 transition hover:border-accent/50 hover:bg-accent/5 hover:text-snow"
+                      >
+                        {o}
+                      </button>
+                    ),
+                  )}
+                  <button
+                    onClick={() => goResults("skip")}
+                    className="text-[11px] text-fog underline underline-offset-4 hover:text-snow"
+                  >
+                    跳过追问，直接看 Top 10
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div className="mt-4 text-center text-[10px] text-fog/60">
+            ShoeZe 2026 · 作品集项目 · 推荐仅供选购参考
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
