@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
-  "updated": "2026-11-30",
-  "current": "local-demo-verified-ready-to-publish",
-  "overall_percent": 88,
+  "updated": "2026-12-01",
+  "current": "gaps-filled-ready-to-publish",
+  "overall_percent": 92,
   "milestones": [
     {
       "id": "M0",
@@ -194,6 +194,10 @@
           "name": "解释有据率 98% + NDCG@10 0.789（DeepSeek 实测）",
           "done": true
         }
+      ],
+      "progress": 95,
+      "notes": [
+        "NDCG@10 0.789（10 画像 LLM 评判）；证据补采 +160 真实；5 双价格抽查校准；9 品牌 AI 示意插画上线"
       ]
     },
     {
@@ -238,7 +242,7 @@
   "checks": {
     "typecheck": "pass",
     "tests": "27/27 pass",
-    "evals": "6 项确定性 100% + 解释有据率 98%（LLM）",
-    "pipeline": "91 shoes / 1852 evidence (736 real: 视频195+热评486+专栏29+虎扑26) / 0 errors"
+    "evals": "6 项确定性 100% + 解释有据率 98% + NDCG@10 0.789（LLM）",
+    "pipeline": "91 shoes / 2012 evidence (896 real: 视频334+热评486+专栏29+虎扑47), hupu 覆盖 26 双, real=0 仅 5 双"
   }
 }

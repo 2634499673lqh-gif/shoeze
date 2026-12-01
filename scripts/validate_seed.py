@@ -42,7 +42,7 @@ def main() -> int:
         low, high = s.get("price_low"), s.get("price_high")
         if not isinstance(low, int) or not isinstance(high, int):
             errors.append(f"{s.get('id')} 价格区间类型错误")
-        elif not (200 <= low <= high <= 3000):
+        elif not (150 <= low <= high <= 3000):  # 下限 150：2026-12 抽查后含清仓价（见 docs/price-check.md）
             errors.append(f"{s.get('id')} 价格区间异常：{low}–{high}")
 
     brand_counts = Counter(s.get("brand", "") for s in shoes)
