@@ -77,9 +77,10 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
 | 解释有据率（LLM） | 98%（49/50，DeepSeek 抽样） |
+| NDCG@10（LLM 评判） | 0.789（10 画像，6 典型 + 4 极端） |
 | P95 单轮延迟 | ~21 ms（本地 SQLite + 向量召回） |
 
-详见 [evals/report.md](evals/report.md) 与 [evals/llm-report.md](evals/llm-report.md)。NDCG@10 待人工/LLM 标注后补测。
+详见 [evals/report.md](evals/report.md)、[evals/llm-report.md](evals/llm-report.md) 与 [evals/ndcg-report.md](evals/ndcg-report.md)。LLM 指标运行：`npm run eval:llm` / `npm run eval:ndcg`（需 .env 中的 DeepSeek key）。
 
 ## 数据与诚实性
 

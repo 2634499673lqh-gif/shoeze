@@ -13,7 +13,7 @@
 | Top10 完整性 | 100.0% | 候选>0 时取满 min(10, 候选) |
 | 结果自检通过率 | 100.0% | verify 工具 0 问题 |
 | 追问有效性 | 100.0%（5/5） | 缺字段→问对问题→回答后解决 |
-| P95 单轮延迟 | 16.2 ms | 本地 SQLite，无网络 |
+| P95 单轮延迟 | 17.2 ms | 本地 SQLite，无网络 |
 
 ## 分组硬约束满足率
 
@@ -21,10 +21,10 @@
 - extreme: 100.0%（10/10）
 - conflict: 100.0%（10/10）
 
-## LLM 指标（需 key，单独运行 npm run eval:llm）
+## LLM 指标（需 key，单独运行 npm run eval:llm / eval:ndcg）
 
 - 解释有据率：见 evals/llm-report.md（DeepSeek 抽样实测 98%）
-- NDCG@10（需人工/LLM 标注相关性，待补）
+- NDCG@10：见 evals/ndcg-report.md（LLM 评判，10 画像实测平均 0.789）
 - 追问措辞自然度（待补）
 
 ## 失败案例

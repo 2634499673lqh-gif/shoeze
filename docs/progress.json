@@ -191,7 +191,7 @@
           "done": true
         },
         {
-          "name": "解释有据率 98%（DeepSeek 实测）；NDCG 待补",
+          "name": "解释有据率 98% + NDCG@10 0.789（DeepSeek 实测）",
           "done": true
         }
       ]

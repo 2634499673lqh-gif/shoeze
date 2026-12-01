@@ -54,7 +54,7 @@
 - [x] 30 条画像测试集（10 典型 / 10 极端 / 10 冲突）+ 5 追问链路
 - [x] 确定性指标全 100%：解析 / 硬约束 / 确定性 / 完整性 / 自检 / 追问；P95 ≈ 9ms
 - [x] `evals/report.md`（`npm run eval` 可复跑）
-- [ ] NDCG@10 / 解释有据率（需 LLM 或人工标注）
+- [x] NDCG@10 = 0.789 / 解释有据率 98%（DeepSeek 实测，evals/ndcg-report.md + llm-report.md）
 - 验收：评测报告进 README —— 已达标
 
 ## M5 · 部署与发布（护栏完成，公网待账号）

@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "test": "LLM_PROVIDER=mock tsx --test tests/*.test.ts",
     "eval": "LLM_PROVIDER=mock tsx evals/run.ts",
-    "eval:llm": "node --env-file=.env --import tsx evals/llm-eval.ts"
+    "eval:llm": "node --env-file=.env --import tsx evals/llm-eval.ts",
+    "eval:ndcg": "node --env-file=.env --import tsx evals/ndcg-eval.ts"
   },
   "dependencies": {
     "@langchain/core": "^1.5.1",

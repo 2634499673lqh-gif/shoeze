@@ -120,10 +120,10 @@ ${Object.entries(byKind)
   .map(([k, v]) => `- ${k}: ${pct(v.hard, v.n)}（${v.hard}/${v.n}）`)
   .join('\n')}
 
-## LLM 指标（需 key，单独运行 npm run eval:llm）
+## LLM 指标（需 key，单独运行 npm run eval:llm / eval:ndcg）
 
 - 解释有据率：见 evals/llm-report.md（DeepSeek 抽样实测 98%）
-- NDCG@10（需人工/LLM 标注相关性，待补）
+- NDCG@10：见 evals/ndcg-report.md（LLM 评判，10 画像实测平均 0.789）
 - 追问措辞自然度（待补）
 
 ## 失败案例
