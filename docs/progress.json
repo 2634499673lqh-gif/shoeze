@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
   "updated": "2026-11-30",
-  "current": "M1-vector-recall-live",
-  "overall_percent": 82,
+  "current": "M2-explain-ready-await-key",
+  "overall_percent": 85,
   "milestones": [
     {
       "id": "M0",
@@ -44,7 +44,7 @@
       "id": "M1",
       "name": "数据管线与鞋库",
       "status": "in_progress",
-      "percent": 89,
+      "percent": 92,
       "items": [
         {
           "name": "seed 鞋库 91 双 / 9 品牌",
@@ -83,6 +83,10 @@
           "done": true
         },
         {
+          "name": "虎扑长帖采集（26 帖/15 双，权重 0.7）",
+          "done": true
+        },
+        {
           "name": "LLM 结构化抽取替换 Mock",
           "done": false
         },
@@ -100,7 +104,7 @@
       "id": "M2",
       "name": "推荐引擎与 Agent 循环",
       "status": "in_progress",
-      "percent": 78,
+      "percent": 88,
       "items": [
         {
           "name": "加权打分引擎（纯函数）",
@@ -127,8 +131,8 @@
           "done": true
         },
         {
-          "name": "LLM 解释层 + compare 工具",
-          "done": false
+          "name": "LLM 有据解释层（批量+预算护栏，待 key 激活）",
+          "done": true
         },
         {
           "name": "DeepSeek 真实接通（需用户 key）",
@@ -216,7 +220,7 @@
   "blockers": [
     {
       "item": "DeepSeek API Key",
-      "needed_at": "LLM 解释层/NDCG 补测",
+      "needed_at": "LLM 解释层激活/NDCG（上传文件被亿赛通加密，需明文 key）",
       "owner": "user"
     },
     {
@@ -238,8 +242,8 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "23/23 pass",
+    "tests": "27/27 pass",
     "evals": "6 项确定性指标 100%",
-    "pipeline": "91 shoes / 1826 evidence (710 real: 195视频+486热评+29专栏) / 0 errors"
+    "pipeline": "91 shoes / 1852 evidence (736 real: 视频195+热评486+专栏29+虎扑26) / 0 errors"
   }
 }
