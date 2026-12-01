@@ -13,3 +13,4 @@ data/assets/*
 artifacts
 tsconfig.tsbuildinfo
 data/models
+data/feedback.jsonl

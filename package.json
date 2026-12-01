@@ -7,8 +7,9 @@
     "build": "next build",
     "start": "next start -p 3000",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts",
-    "eval": "tsx evals/run.ts"
+    "test": "LLM_PROVIDER=mock tsx --test tests/*.test.ts",
+    "eval": "LLM_PROVIDER=mock tsx evals/run.ts",
+    "eval:llm": "node --env-file=.env --import tsx evals/llm-eval.ts"
   },
   "dependencies": {
     "@langchain/core": "^1.5.1",

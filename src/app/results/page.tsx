@@ -214,7 +214,7 @@ export default function ResultsPage() {
         </Link>
         <div className="flex items-center gap-3 text-[11px]">
           <span className="rounded-full border border-line bg-panel2 px-3 py-1 text-fog">
-            {live ? "真实引擎 · 证据 Mock 标注" : "分析快照 2026-11 · 示意数据"}
+            {live ? "真实引擎 · 多源证据 + LLM 解释" : "分析快照 2026-11 · 示意数据"}
           </span>
           <Link
             href="/"
@@ -454,7 +454,7 @@ export default function ResultsPage() {
 
         <p className="mt-8 text-center text-[10px] leading-relaxed text-fog/50">
           {live
-            ? "真实引擎输出 · 证据与子分为 Mock 管线产物，不代表真实测评结论。"
+            ? "真实引擎输出 · 子分由 B 站/虎扑多源证据加权聚合，理由由 LLM 引用证据生成；含 Mock 占位的鞋款已标注，仅供参考。"
             : "M0 预览 · 页面数据均为示意。"}
           ShoeZe 2026 · 作品集项目。
         </p>

@@ -83,7 +83,7 @@ export default function ComparePage() {
 
       <main className="relative mx-auto max-w-5xl px-6 pb-24">
         <h1 className="text-2xl font-black tracking-tight">{shoes.length} 双横评</h1>
-        <p className="mt-1 text-sm text-fog">每行高亮为该维度最优 · 子分来自证据聚合（Mock 阶段）</p>
+        <p className="mt-1 text-sm text-fog">每行高亮为该维度最优 · 子分来自多源证据加权聚合</p>
 
         <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-panel/80">
           <table className="w-full min-w-[560px] text-sm">
@@ -144,7 +144,7 @@ export default function ComparePage() {
         </div>
 
         <p className="mt-6 text-center text-[10px] text-fog/50">
-          对比基于 Mock 证据聚合子分 · 真实测评接入后自动替换 · {PREF_LABELS.cushion}等 6 维雷达与结果页一致
+          对比基于 B 站/虎扑多源证据加权子分 · 含 Mock 占位的鞋款已标注 · {PREF_LABELS.cushion}等 6 维雷达与结果页一致
         </p>
       </main>
     </div>

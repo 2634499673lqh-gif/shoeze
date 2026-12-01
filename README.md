@@ -21,7 +21,7 @@
 extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（91 双 / 9 品牌 · 710 条真实证据：视频195+热评486+专栏29 · FTS5 + bge-small-zh 向量召回）
+SQLite（91 双 / 9 品牌 · 736 条真实证据：视频195+热评486+专栏29+虎扑26 · FTS5 + bge-small-zh 向量召回）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
@@ -43,23 +43,29 @@ SQLite（91 双 / 9 品牌 · 710 条真实证据：视频195+热评486+专栏29
 npm install
 python3 scripts/seed_shoes.py          # 鞋库 seed
 python3 scripts/collect.py --mock      # Mock 证据（管线自检）
-python3 scripts/collect.py --real      # 可选：真实 B 站测评采集（低频）
-python3 scripts/compute_subscores.py   # 证据 → 维度子分
+python3 scripts/collect.py --real      # 真实 B 站视频测评（低频）
+python3 scripts/collect_comments.py    # B 站测评视频热评
+python3 scripts/collect_articles.py    # B 站博主专栏长文
+python3 scripts/collect_hupu.py        # 虎扑运动装备区长帖
+python3 scripts/compute_subscores.py   # 多源证据 → 加权维度子分
 python3 scripts/build_db.py            # SQLite + FTS5
 node scripts/embed.mjs                 # bge 向量预计算（经 hf-mirror 下载模型）
 python3 scripts/validate_pipeline.py   # 质量报告
 npm run dev                            # http://localhost:3000
 ```
 
+> 仓库已附带构建好的 `data/shooze.db` 与证据 jsonl，**克隆后 `npm install && npm run dev` 即可直接跑**，无需重新采集。
+
 自检与评估：
 
 ```bash
 npm run typecheck   # tsc --noEmit
-npm test            # 23 单测（评分/引擎/Agent/护栏）
-npm run eval        # 30 画像评估 → evals/report.md
+npm test            # 27 单测（评分/引擎/Agent/护栏/解释层）
+npm run eval        # 30 画像确定性评估 → evals/report.md（Mock，零成本）
+npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/llm-report.md
 ```
 
-接真实模型（可选）：`.env` 中设 `LLM_PROVIDER=deepseek` 与 `DEEPSEEK_API_KEY`（见 `.env.example`，密钥不进仓库）。
+接真实模型：`.env` 中设 `LLM_PROVIDER=deepseek` 与 `DEEPSEEK_API_KEY`（见 `.env.example`，密钥不进仓库）。无 key 时自动回退确定性模板解释，demo 仍可完整跑通。
 
 ## 评估（M4 · 确定性指标，Mock Provider）
 
@@ -70,16 +76,28 @@ npm run eval        # 30 画像评估 → evals/report.md
 | 排序确定性 | 100% |
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
-| P95 单轮延迟 | ~9 ms（本地 SQLite） |
+| 解释有据率（LLM） | 98%（49/50，DeepSeek 抽样） |
+| P95 单轮延迟 | ~21 ms（本地 SQLite + 向量召回） |
 
-详见 [evals/report.md](evals/report.md)。NDCG@10 与解释有据率待 LLM 接入后补测。
+详见 [evals/report.md](evals/report.md) 与 [evals/llm-report.md](evals/llm-report.md)。NDCG@10 待人工/LLM 标注后补测。
 
 ## 数据与诚实性
 
 - 鞋库 91 双 / 9 品牌为编辑整理 seed，价格区间待人工抽查
-- 证据分两级：**真实**（B 站测评标题/简介摘要 + 原始链接，规则抽取维度/情感）与 **Mock**（`mock://` 占位，仅管线自检），页面与报告均明确标记
-- 子分 = 5 + 5×(好评−差评)/证据数（混合阶段聚合规则），真实证据 ≥5 条的鞋只信真实
+- 证据分两级：**真实**（B 站视频/专栏/热评 + 虎扑长帖，摘要 + 原始链接，规则抽取维度/情感）与 **Mock**（`mock://` 占位，仅管线自检），页面与报告均明确标记
+- 综合评判子分 = 5 + 5×Σ(来源权重×情感)/Σ权重，权重 专栏 1.0 > 视频 0.8 > 虎扑 0.7 > 热评 0.4；真实证据 ≥5 条的鞋只信真实
+- LLM 解释强制引用证据具体说法，无证据时客观描述维度，不编造（实测有据率 98%）
 - 推荐仅供选购参考，不构成购买建议
+
+## 发布
+
+**GitHub**：仓库已含构建好的数据库与证据，`.env` 已 gitignore（密钥不入库）。推送后他人克隆即可 `npm install && npm run dev` 运行；接自己的 DeepSeek key 可启用 LLM 解释。
+
+**公网（Vercel / Cloudflare）**：Next.js 15 App Router，`npm run build` 产物可直接部署。注意：
+- `better-sqlite3`、`@xenova/transformers` 为原生模块，需 Node runtime（非 Edge）；Vercel 默认 Node 函数可用
+- 向量模型缓存 `data/models` 不入库，首次请求经 hf-mirror 下载（或部署时预置）
+- 护栏已内置：IP 限流 30/分、每日 5000 请求封顶、结果缓存；LLM 另有日调用封顶（默认 300）控成本
+- 环境变量：`LLM_PROVIDER`、`DEEPSEEK_API_KEY`、`LLM_DAILY_CALL_CAP`（见 `.env.example`）
 
 ## 文档
 
