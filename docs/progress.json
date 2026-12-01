@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
   "updated": "2026-11-30",
-  "current": "M1-real-multisource-done",
-  "overall_percent": 80,
+  "current": "M1-vector-recall-live",
+  "overall_percent": 82,
   "milestones": [
     {
       "id": "M0",
@@ -44,7 +44,7 @@
       "id": "M1",
       "name": "数据管线与鞋库",
       "status": "in_progress",
-      "percent": 80,
+      "percent": 89,
       "items": [
         {
           "name": "seed 鞋库 91 双 / 9 品牌",
@@ -91,8 +91,8 @@
           "done": false
         },
         {
-          "name": "bge 真实向量",
-          "done": false
+          "name": "bge 真实向量召回（bge-small-zh-v1.5 离线+运行时）",
+          "done": true
         }
       ]
     },
@@ -234,7 +234,7 @@
   "automation": {
     "cron_job": "ca_WMW7FFFRBZO5RJQHCVQJVFZ2GV",
     "interval": "每 60 分钟（平台最小间隔）",
-    "mode": "目标模式：自动推进 → 自检 → 更新 STATUS → 本地 commit"
+    "mode": "已暂停（新沙箱无工作区）；推进改为主会话内进行，待 GitHub 后重建 clone→push 版任务"
   },
   "checks": {
     "typecheck": "pass",

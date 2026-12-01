@@ -12,3 +12,4 @@ data/assets/*
 !data/assets/manifest.json
 artifacts
 tsconfig.tsbuildinfo
+data/models

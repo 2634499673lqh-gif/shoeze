@@ -18,10 +18,10 @@
 └──────┬───────────────────────────────────────┘
        │ 工具（纯函数，可替换/可多 Agent 化）
        ▼
-extract_profile → recall(硬约束+FTS5) → score_fit(加权) → retrieve_evidence → verify
+extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（91 双 / 9 品牌 · 195 条真实 B 站测评摘要 + Mock 自检证据 · FTS5 trigram）
+SQLite（91 双 / 9 品牌 · 710 条真实证据：视频195+热评486+专栏29 · FTS5 + bge-small-zh 向量召回）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
@@ -46,6 +46,7 @@ python3 scripts/collect.py --mock      # Mock 证据（管线自检）
 python3 scripts/collect.py --real      # 可选：真实 B 站测评采集（低频）
 python3 scripts/compute_subscores.py   # 证据 → 维度子分
 python3 scripts/build_db.py            # SQLite + FTS5
+node scripts/embed.mjs                 # bge 向量预计算（经 hf-mirror 下载模型）
 python3 scripts/validate_pipeline.py   # 质量报告
 npm run dev                            # http://localhost:3000
 ```

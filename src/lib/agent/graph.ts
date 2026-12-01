@@ -56,7 +56,7 @@ async function clarify(state: AgentStateType) {
 }
 
 async function recommend(state: AgentStateType) {
-  const result = recallAndScore(state.profile as EngineProfile);
+  const result = await recallAndScore(state.profile as EngineProfile, state.input);
   return { result, phase: 'recommend' };
 }
 

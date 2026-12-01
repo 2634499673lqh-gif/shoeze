@@ -24,9 +24,9 @@ export function extractProfile(text: string): Partial<EngineProfile> {
   return p;
 }
 
-/** 工具 2+3：recall + score_fit —— 过滤/召回/打分一体（确定性）。 */
-export function recallAndScore(profile: EngineProfile): RecommendResult {
-  return recommendFromDb(profile);
+/** 工具 2+3：recall + score_fit —— 过滤/召回（FTS+向量）/打分一体（确定性）。 */
+export function recallAndScore(profile: EngineProfile, query?: string): Promise<RecommendResult> {
+  return recommendFromDb(profile, 10, query);
 }
 
 /** 工具 4：retrieve_evidence —— 证据溯源。 */

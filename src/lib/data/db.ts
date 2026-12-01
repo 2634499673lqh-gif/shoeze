@@ -40,6 +40,14 @@ export function ftsRecall(keywords: string[]): Record<string, number> {
   return hits;
 }
 
+/** 预计算鞋向量（bge-small-zh，归一化）。 */
+export function loadVectors(): { id: string; vec: number[] }[] {
+  const rows = getDb()
+    .prepare('SELECT shoe_id, vector FROM embeddings WHERE vector IS NOT NULL')
+    .all() as { shoe_id: string; vector: string }[];
+  return rows.map((r) => ({ id: r.shoe_id, vec: JSON.parse(r.vector) as number[] }));
+}
+
 export function getShoe(id: string): ShoeRow | null {
   const r = getDb()
     .prepare('SELECT id, brand, model, price_low, price_high, subscores, evidence_count FROM shoes WHERE id = ?')
