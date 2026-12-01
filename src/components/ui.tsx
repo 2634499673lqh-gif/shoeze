@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+import { SHOE_PHOTO_SOURCE } from "./shoe-photos";
+
 export function Chip({
   children,
   tone = "default",
@@ -94,4 +96,12 @@ export function Radar({ values, size = 96 }: { values: number[]; size?: number }
 /** 品牌示意插画（AI 生成 · 非实物图），按鞋 id 前缀映射，见 data/assets.manifest.json */
 export function brandArt(shoeId: string): string {
   return `/images/brands/${shoeId.replace(/-\d+$/, "")}.webp`;
+}
+
+/** 真实商品/社区图优先（来源见 shoe-photos.ts），无实物图的鞋款回退 AI 插画并标注 */
+export function shoeImage(shoeId: string): { src: string; caption: string; real: boolean } {
+  const source = SHOE_PHOTO_SOURCE[shoeId];
+  return source
+    ? { src: `/images/shoes/${shoeId}.webp`, caption: source, real: true }
+    : { src: brandArt(shoeId), caption: "AI 插画 · 非实物", real: false };
 }

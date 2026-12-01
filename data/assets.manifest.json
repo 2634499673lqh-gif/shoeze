@@ -1,5 +1,5 @@
 {
-  "policy": "三级管线：官方图（待接入）→ 本地缓存 → AI 插画兜底（明确标记，不伪造实物照片）",
+  "policy": "真实商品/社区图优先（淘宝/得物/识货/京东等，非商用本地 demo，逐鞋标注来源）→ AI 品牌插画兜底（明确标记，不伪造实物照片）",
   "assets": [
     {
       "id": "hero",
@@ -16,70 +16,951 @@
       "usage": "详情页占位（官方图接入前）"
     }
   ],
-  "per_shoe_official": [],
+  "per_shoe_official": [
+    {
+      "id": "361-01",
+      "path": "/images/shoes/361-01.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/2217517937309/O1CN01KbGlCy23rZupkJQ9q_!!4611686018427384477-0-item_pic.jpg",
+      "model": "AG5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-02",
+      "path": "/images/shoes/361-02.webp",
+      "tier": "real_photo",
+      "source": "B站专栏(官方预售图)",
+      "original_url": "http://i0.hdslb.com/bfs/article/af7e75ddfcf2484f67fcf119755cd386ae084a4c.jpg@1192w_1192h.webp",
+      "model": "AG4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-03",
+      "path": "/images/shoes/361-03.webp",
+      "tier": "real_photo",
+      "source": "京东商品图",
+      "original_url": "https://img14.360buyimg.com/pop/jfs/t1/222314/5/21481/80045/634149fcE1a888d7e/ee1c09f34192b972.jpg",
+      "model": "AG3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-04",
+      "path": "/images/shoes/361-04.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "http://img.alicdn.com/imgextra/i1/2201485294845/O1CN01BrLncY1lf43foDuQo_!!2201485294845.jpg",
+      "model": "BIG3 5.0 Pro",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-05",
+      "path": "/images/shoes/361-05.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/1976875476/O1CN014iwjXwuu04D1WPfQ_!!1976875476.jpg",
+      "model": "BIG3 4.0 Pro",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-06",
+      "path": "/images/shoes/361-06.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2023/community/193244_modelBRA-AL00model_byte265494byte_6358b792f16bf85089d9f249aaa03bdf_du_android_w1216_h914.webp",
+      "model": "BIG3 3.0 Pro",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-07",
+      "path": "/images/shoes/361-07.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2023/community/71651_modelTAS-AN00model_byte565038byte_073b2b22c1b33ddd3f175e30b4b5808a_du_android_w1080_h1080.webp",
+      "model": "禅5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "361-08",
+      "path": "/images/shoes/361-08.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i1/3038642483/O1CN01Ss57Jf3MB5H1fr2A_!!3038642483.jpg",
+      "model": "禅4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-01",
+      "path": "/images/shoes/adidas-01.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i3/78484421/O1CN01gGRtXl1iWs88K8bzA_!!78484421.jpg",
+      "model": "Harden Vol. 8",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-02",
+      "path": "/images/shoes/adidas-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/31022405/O1CN01pArpxY1TdXeRpg9cQ_!!31022405.jpg",
+      "model": "Harden Vol. 7",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-03",
+      "path": "/images/shoes/adidas-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i1/2210715771824/O1CN01INV3Nd1PLRPegAWno_!!0-item_pic.jpg",
+      "model": "Harden Vol. 6",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-04",
+      "path": "/images/shoes/adidas-04.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i3/2599103398/O1CN01fUuXxD1ayKpgakxui_!!2599103398.jpg",
+      "model": "Dame 9",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-05",
+      "path": "/images/shoes/adidas-05.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2210715771824/O1CN01bcLAxM1PLRPikD5tF_!!0-item_pic.jpg",
+      "model": "Dame 8",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-06",
+      "path": "/images/shoes/adidas-06.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i2/2210715771824/O1CN01Zv28iy1PLRZ4o8Puw-2210715771824.jpg",
+      "model": "Dame 7",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-07",
+      "path": "/images/shoes/adidas-07.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i4/1837376800/O1CN017DbEL3206SNSi875E_!!1837376800.jpg",
+      "model": "Trae Young 3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-08",
+      "path": "/images/shoes/adidas-08.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2505870697/O1CN01lm2Se01H1HCC85U9K~crop,7,0,1191,1191~_!!2505870697.jpg",
+      "model": "Trae Young 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-09",
+      "path": "/images/shoes/adidas-09.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/2210715771824/O1CN01P1ySDn1PLRPiprjrs_!!0-item_pic.jpg",
+      "model": "Trae Young 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-10",
+      "path": "/images/shoes/adidas-10.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i4/192169471/O1CN01OxCpFV2Jpm9I5riUU_!!192169471.jpg",
+      "model": "AE 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "adidas-11",
+      "path": "/images/shoes/adidas-11.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/61820225_model23113RKC6Cmodel_byte313934byte_466008a003128c5187a986d436859524_du_android_w1280_h854.webp",
+      "model": "Exhibit Select 2.0",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-01",
+      "path": "/images/shoes/anta-01.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1635202387_modelPJA110model_byte577056byte_93a9f71546ae1704fdb55a20dfa950c6_du_android_w3000_h3000.jpg",
+      "model": "狂潮5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-02",
+      "path": "/images/shoes/anta-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i3/2219568232606/O1CN01XWw5m2VeGCK43lmS_!!4611686018427386014-0-item_pic.jpg",
+      "model": "狂潮5 Pro",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-03",
+      "path": "/images/shoes/anta-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "http://img.alicdn.com/bao/uploaded/i1/3406214066/O1CN01szBsnD1fuHSWawN2A_!!3406214066.jpg",
+      "model": "狂潮4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-04",
+      "path": "/images/shoes/anta-04.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/2217893354484/O1CN015Z8HJRXvLQH2vH2e_!!2217893354484.jpg",
+      "model": "狂潮4 Pro",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-05",
+      "path": "/images/shoes/anta-05.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i3/2738331600/O1CN01ZHfNc1M1VpK43lmS_!!2738331600.jpg",
+      "model": "KT10",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-06",
+      "path": "/images/shoes/anta-06.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/27116637_modelDCO-AL00model_byte660864byte_f7ac9527bb9dd657c672adcabc2af356_du_android_w3000_h3000.jpg",
+      "model": "KT9",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-07",
+      "path": "/images/shoes/anta-07.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/2217893354484/O1CN01C4nnQoBw2qK2vH2e_!!2217893354484.jpg",
+      "model": "KT8",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-08",
+      "path": "/images/shoes/anta-08.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2026/community/143507838_byte1039486byte_7069466af2f6d352ec6d954fd92316ca_iOS_w1206h1184.jpg",
+      "model": "轻狂5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-09",
+      "path": "/images/shoes/anta-09.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/2217943391667/O1CN01fnhy79914iL2vH2e_!!2217943391667.jpg",
+      "model": "轻狂4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-10",
+      "path": "/images/shoes/anta-10.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i3/2880233003/O1CN01WSAU2U1Y3Q7uPIIjo_!!2880233003.jpg",
+      "model": "轻狂3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-11",
+      "path": "/images/shoes/anta-11.webp",
+      "tier": "real_photo",
+      "source": "淘宝买家实拍",
+      "original_url": "http://img.alicdn.com/imgextra/i4/O1CN015IpVGO222RwOC8Uxf_!!0-rate.jpg",
+      "model": "水泥泡泡5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-12",
+      "path": "/images/shoes/anta-12.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/2217893354484/O1CN01UuB6qUTzaeJ2vH2e_!!2217893354484.jpg",
+      "model": "水泥泡泡4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "anta-13",
+      "path": "/images/shoes/anta-13.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/12861320_byte2059583byte_2c65071aa587a5b2660f96fef519dbd6_iOS_w1440h1920.jpg",
+      "model": "水花6",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-01",
+      "path": "/images/shoes/li-ning-01.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/17163807_modelELS-AN10model_byte112234byte_65f7eb5dd1e6f84a62eda47b76b11b6d_du_android_w1200_h1198.webp",
+      "model": "韦德之道11",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-02",
+      "path": "/images/shoes/li-ning-02.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/196019951_modelV2171Amodel_byte381094byte_a7f72f6af9412e5b40ccfb97f9ec665f_1739576364207_du_android_w1080_h1440.webp",
+      "model": "韦德之道10",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-03",
+      "path": "/images/shoes/li-ning-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2219568232606/O1CN01DjhuNl8Z9VH43lmS_!!4611686018427386014-0-item_pic.jpg",
+      "model": "韦德之道12",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-04",
+      "path": "/images/shoes/li-ning-04.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/39027608_byte1084207byte_25c1406ca29ac2f02f3deca4cce579c5_iOS_w1638h1920.jpg",
+      "model": "音速12",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-05",
+      "path": "/images/shoes/li-ning-05.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/2073559_byte3328688byte_7fbc31ecfb88155d0ef4d86404c66226_iOS_w1920h1920.jpg",
+      "model": "音速11",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-06",
+      "path": "/images/shoes/li-ning-06.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1530360740_byte1558619byte_c51f47e56c3ede5b06adcad7a51ea1aa_iOS_w3537h4716.jpg",
+      "model": "全城12",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-07",
+      "path": "/images/shoes/li-ning-07.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1808367682_byte281680byte_c05ff16827eafe80988dfff5301defeb_iOS_w1280h1280.jpg",
+      "model": "全城11",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-08",
+      "path": "/images/shoes/li-ning-08.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/41026248_model25113PN0ECmodel_byte1809938byte_c13d3907077ee9bf1e04a401e0ae236e_1761501012591_du_android_w2048_h1536.jpg",
+      "model": "闪击11",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-09",
+      "path": "/images/shoes/li-ning-09.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/196019951_modelV2171Amodel_byte391174byte_876bbfe2eafa738e3ef277a5063b2e88_1739257588723_du_android_w1080_h1440.webp",
+      "model": "闪击10",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-10",
+      "path": "/images/shoes/li-ning-10.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/2085735183_modelBVL-AN00model_byte698062byte_477803dfce8a68d5041b39d969c2cf6e_du_android_w4500_h4500.jpg",
+      "model": "闪击9",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-11",
+      "path": "/images/shoes/li-ning-11.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/603624452/O1CN01pBGF391il4HzpgdSj_!!603624452.jpg",
+      "model": "驭帅18",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-12",
+      "path": "/images/shoes/li-ning-12.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i3/2211290182052/O1CN01X6tXMm1R1rkJpKVrw_!!2211290182052.jpg",
+      "model": "驭帅17",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-13",
+      "path": "/images/shoes/li-ning-13.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i4/2211290182052/O1CN01u76YvM1R1rkJGqxJ3_!!2211290182052.jpg",
+      "model": "驭帅16",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-14",
+      "path": "/images/shoes/li-ning-14.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2026/community/36125386_byte1834790byte_ae4dcf7904b43a4ca770ee6b356670c1_iOS_w1440h1920.jpg",
+      "model": "反伍5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-15",
+      "path": "/images/shoes/li-ning-15.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/724044891/O1CN01rxt4qk1m087cZrHwH_!!724044891.jpg",
+      "model": "反伍4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "li-ning-16",
+      "path": "/images/shoes/li-ning-16.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/3160259_modelV2405Amodel_byte1513582byte_5bc3654e6ccdfe1e9ba0ecbbeb7eddc3_1757272876828_du_android_w1536_h2040.jpg",
+      "model": "利刃5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-01",
+      "path": "/images/shoes/nike-01.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i1/682422002/O1CN019eCrUS1QexzENgU3o_!!682422002.jpg",
+      "model": "LeBron 21",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-02",
+      "path": "/images/shoes/nike-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "http://img.alicdn.com/bao/uploaded/i3/79783227/O1CN01pgjXOe1Zi1CAYBmmm-79783227.jpg",
+      "model": "LeBron 22",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-03",
+      "path": "/images/shoes/nike-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/3409610362/O1CN01nnXpf91EXqPzfeZ2X_!!3409610362.jpg",
+      "model": "LeBron 20",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-04",
+      "path": "/images/shoes/nike-04.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/126020548_byte1744409byte_417274cb63b52a13bcf3bf51685ace62_iOS_w1440h1920.jpg",
+      "model": "G.T. Cut 3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-05",
+      "path": "/images/shoes/nike-05.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/105319_byte840347byte_f7782f43ea22bf98a464a4dd57caa80b_iOS_w1280h1280.jpg",
+      "model": "G.T. Cut 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-06",
+      "path": "/images/shoes/nike-06.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/324667537/O1CN01VCNNab25Y0DcvMR0V_!!324667537.jpg",
+      "model": "G.T. Hustle 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-07",
+      "path": "/images/shoes/nike-07.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/12364_byte2064050byte_af5f7510dc58cf5fbcf6a70ee2dd493b_iOS_w1920h1440.jpg",
+      "model": "G.T. Jump 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-08",
+      "path": "/images/shoes/nike-08.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/1709775986/O1CN01GS0zAt1u5dwYbFbum_!!1709775986.jpg",
+      "model": "Ja 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-09",
+      "path": "/images/shoes/nike-09.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2214720760778/O1CN01PBk0VHPUuEK2RogZ_!!2214720760778.jpg",
+      "model": "Ja 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-10",
+      "path": "/images/shoes/nike-10.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i3/324667537/O1CN01HdiCoW25Y0DeDdKkz_!!324667537.jpg",
+      "model": "KD 17",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-11",
+      "path": "/images/shoes/nike-11.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/1975436528/O1CN01QY4fvn1y5sTPA3MGh_!!1975436528.jpg",
+      "model": "KD 16",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-12",
+      "path": "/images/shoes/nike-12.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/182554833/O1CN01hdgkdS1lZZH78uNbo_!!182554833.jpg",
+      "model": "KD 15",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-13",
+      "path": "/images/shoes/nike-13.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/205234901/O1CN01wBCDE9upMBGA9QS8_!!205234901.jpg",
+      "model": "Book 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-14",
+      "path": "/images/shoes/nike-14.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2025/community/1098332835_modelSM-S9080model_byte766250byte_ed33b7d484e61ff60ef7c881834aa347_du_android_w1441_h1921.webp",
+      "model": "Sabrina 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-15",
+      "path": "/images/shoes/nike-15.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2012479591/O1CN01Ua5oeQ2KijkY8NqtC_!!2012479591.jpg",
+      "model": "Sabrina 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-16",
+      "path": "/images/shoes/nike-16.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/79783227/O1CN01YeKb3v1Zi1DgxBlxG_!!79783227.jpg",
+      "model": "Freak 6",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-17",
+      "path": "/images/shoes/nike-17.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/2356514812/O1CN01PoeSLLHmjrD2vH2e_!!2356514812.jpg",
+      "model": "Freak 5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-18",
+      "path": "/images/shoes/nike-18.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i2/11745443/O1CN01wMI6xI1q4wqZaaJGY_!!11745443.jpg",
+      "model": "Tatum 2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "nike-19",
+      "path": "/images/shoes/nike-19.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i2/1057386993/O1CN01nfkhC221WqdYLKMpy_!!0-item_pic.jpg",
+      "model": "Tatum 1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-01",
+      "path": "/images/shoes/peak-01.webp",
+      "tier": "real_photo",
+      "source": "京东商品图",
+      "original_url": "https://img14.360buyimg.com/pop/jfs/t1/253052/37/21926/45041/67b45cf4F96ee7af1/503740720601cf6b.jpg",
+      "model": "态极闪现5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-02",
+      "path": "/images/shoes/peak-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i4/2071995718/O1CN01Yb54ED1s6tV49n8vb_!!0-item_pic.jpg",
+      "model": "态极闪现4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-03",
+      "path": "/images/shoes/peak-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i4/43810411/O1CN01U8hVxf1EuHvPcrh8P_!!43810411.jpg",
+      "model": "态极大三角4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-04",
+      "path": "/images/shoes/peak-04.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i3/2357274126/O1CN01lxsM9i1gLl8vEQHjC_!!2357274126.jpg",
+      "model": "态极大三角3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-05",
+      "path": "/images/shoes/peak-05.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i2/2071995718/O1CN01wjK90c1s6tTJlW6WN_!!0-item_pic.jpg",
+      "model": "闪电9",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "peak-07",
+      "path": "/images/shoes/peak-07.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1033671_byte365300byte_35ba2b9d8cf19ceb6466b1fc1df9bbe1_iOS_w1290h1720.jpg",
+      "model": "速鹰2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "qiaodan-01",
+      "path": "/images/shoes/qiaodan-01.webp",
+      "tier": "real_photo",
+      "source": "什么值得买开箱",
+      "original_url": "http://a.zdmimg.com/202412/13/675b952c91a497117.jpg_e680.jpg",
+      "model": "锋刺8",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "qiaodan-02",
+      "path": "/images/shoes/qiaodan-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "http://img.alicdn.com/i4/458694874/O1CN011rpUaA1lsLSTfLM1T_!!458694874.jpg",
+      "model": "锋刺7",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "qiaodan-03",
+      "path": "/images/shoes/qiaodan-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i3/407919504/O1CN01lelh3m56GBJ1WPfQ_!!407919504.jpg",
+      "model": "磨砺6",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "qiaodan-05",
+      "path": "/images/shoes/qiaodan-05.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1407965992_modelM2012K11ACmodel_byte310574byte_32b3498762d352e6c1dc0ecae96cba74_du_android_w1080_h1440.webp",
+      "model": "战戟5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "ua-01",
+      "path": "/images/shoes/ua-01.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i3/2536379567/O1CN012ocQSL2KXkIrq4fLX_!!2536379567.jpg",
+      "model": "Curry 11",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "ua-02",
+      "path": "/images/shoes/ua-02.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i4/307052971/O1CN01rOoL4T1Xoleg1vpps_!!307052971.jpg",
+      "model": "Curry 10",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "ua-03",
+      "path": "/images/shoes/ua-03.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i1/43810411/O1CN01lTN8AU1EuHkr6J49k_!!43810411.jpg",
+      "model": "Curry 9",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "ua-05",
+      "path": "/images/shoes/ua-05.webp",
+      "tier": "real_photo",
+      "source": "京东商品图",
+      "original_url": "https://img14.360buyimg.com/pop/jfs/t1/439680/21/13250/81199/6a169b41F47c778b0/0083320320c87555.jpg",
+      "model": "HOVR Splash 3",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "ua-06",
+      "path": "/images/shoes/ua-06.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/bao/uploaded/i1/182554833/O1CN01lnRkyf1lZZGby8VTy_!!182554833.jpg",
+      "model": "HOVR Havoc 5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "xtep-01",
+      "path": "/images/shoes/xtep-01.webp",
+      "tier": "real_photo",
+      "source": "淘宝商品图",
+      "original_url": "https://img.alicdn.com/imgextra/i1/O1CN01kodm3Cb5lxH2vH2e_!!4611686018427387778-0-tbzkpic.jpg",
+      "model": "游云6",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "xtep-02",
+      "path": "/images/shoes/xtep-02.webp",
+      "tier": "real_photo",
+      "source": "腾讯新闻(发售图)",
+      "original_url": "http://inews.gtimg.com/newsapp_bt/0/13377065837/641",
+      "model": "游云5",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "xtep-03",
+      "path": "/images/shoes/xtep-03.webp",
+      "tier": "real_photo",
+      "source": "识货开箱图",
+      "original_url": "http://static.shihuocdn.cn/def/20200118/abcd522ddbd0f554158580723bb0a8491579344093.jpg?imageMogr2/format/jpg",
+      "model": "游云4",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "xtep-04",
+      "path": "/images/shoes/xtep-04.webp",
+      "tier": "real_photo",
+      "source": "什么值得买评测",
+      "original_url": "http://am.zdmimg.com/202509/02/68b6cd46036644350.jpg_e1080.jpg",
+      "model": "桀骜2",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    },
+    {
+      "id": "xtep-05",
+      "path": "/images/shoes/xtep-05.webp",
+      "tier": "real_photo",
+      "source": "得物社区",
+      "original_url": "http://image-cdn.poizon.com/app/2024/community/1392869596_modelV2068Amodel_byte283006byte_5d21b26d6d7c44b32e9dcd631879b266_du_android_w1280_h1280.webp",
+      "model": "桀骜1",
+      "usage": "结果卡/详情页/对比页",
+      "note": "非商用 demo 引用，版权归原商家/拍摄者，如有异议即删"
+    }
+  ],
   "brand_illustrations": [
     {
       "brand": "李宁",
       "path": "/images/brands/li-ning.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "安踏",
       "path": "/images/brands/anta.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "耐克",
       "path": "/images/brands/nike.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "adidas",
       "path": "/images/brands/adidas.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "361°",
       "path": "/images/brands/361.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "匹克",
       "path": "/images/brands/peak.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "中乔体育",
       "path": "/images/brands/qiaodan.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "特步",
       "path": "/images/brands/xtep.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     },
     {
       "brand": "UA",
       "path": "/images/brands/ua.webp",
       "tier": "ai_illustration",
       "label": "AI 插画 · 非实物图",
-      "usage": "结果卡/详情页/对比页品牌示意"
+      "usage": "无实物图鞋款的兜底示意（已标注 AI 插画）"
     }
-  ]
+  ],
+  "no_real_photo": {
+    "ids": [
+      "ua-04",
+      "peak-06",
+      "xtep-06",
+      "qiaodan-04"
+    ],
+    "reason": "未找到型号完全匹配的实物图（搜索结果均为相邻代际/衍生款），按诚实策略回退 AI 插画并标注",
+    "fallback": "AI 品牌插画"
+  }
 }

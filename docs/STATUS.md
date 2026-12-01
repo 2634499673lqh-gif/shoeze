@@ -28,6 +28,14 @@
 - **价格抽查校准 5 双**（韦德之道11 / 狂潮5 Pro / AG4 / G.T. Cut 3 / LeBron 21）：2026 市场价普遍低于发售价，已按识货/得物/官方商城活动价校准，来源见 docs/price-check.md；其余 86 双仍为编辑估计（README 已声明）
 - 自检：typecheck ✓ · 27/27 单测 ✓ · build ✓ · 确定性评估 100% ✓ · DB 2012 条证据
 
+## 2026-12-01 真实鞋图上线（替代 AI 插画）
+
+- **87/91 双真实商品/社区图**：图搜 → 下载（淘宝/得物/识货/京东/B站/什么值得买 CDN）→ 拼图逐张人工核验型号 → 480×480 webp 落地 `public/images/shoes/`，管线 `scripts/fetch_shoe_images.py`（fetch/sheet/publish）
+- **逐鞋来源标注**：卡片/详情/对比页缩略图下方显示来源（如「淘宝商品图」「得物社区」）；原始 URL 与出处存 `data/shoe-images.json` + `data/assets.manifest.json`（per_shoe_official 87 条）
+- **4 双回退 AI 插画并标注**：HOVR Splash 4 / 闪电8 / 轻袭4 / 磨砺5 —— 搜索结果均为相邻代际或衍生款（Splash 24、闪电8plus、轻袭2026、磨砺5 Pro），按诚实策略不冒充
+- **版权申明**：仅限非商用本地 demo，版权归原作者，如有异议即删（README「数据与诚实性」）
+- 自检：typecheck ✓ · 27/27 ✓ · build ✓ · 截图核验（gap-results / gap-detail）真实图+来源已渲染
+
 ## 阻塞项（需要用户提供才能继续）
 
 1. ~~DeepSeek API Key~~ ✅ 已接入（.env，gitignore），解释层激活，解释有据率 98%
