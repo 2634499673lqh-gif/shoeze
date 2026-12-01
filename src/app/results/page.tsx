@@ -23,6 +23,7 @@ interface LiveShoe {
   dims: LiveDim[];
   recallHits: number;
   evidenceCount: number;
+  reason?: string;
 }
 
 interface LivePayload {
@@ -37,6 +38,7 @@ interface LivePayload {
   };
   clarifyCount: number;
   issues: string[];
+  reasonSource?: 'llm' | 'template';
   top: LiveShoe[];
   rejectedCount: number;
 }
@@ -81,7 +83,7 @@ function liveToView(s: LiveShoe): ShoeView {
     price: s.priceLow,
     score: s.score,
     subscores,
-    reason: `适配度 ${s.score}。强项：${strong.join("、")}；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）。基于 ${s.evidenceCount} 条证据聚合（Mock 阶段，LLM 解释待接入）。`,
+    reason: s.reason ?? `适配度 ${s.score}。强项：${strong.join("、")}；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）。基于 ${s.evidenceCount} 条证据聚合。`,
     tags: strong.map((t) => `${t}突出`),
     evidenceCount: s.evidenceCount,
     evidence: [],
@@ -243,6 +245,11 @@ export default function ResultsPage() {
             <Chip tone="ghost">
               {live ? `自检 ${live.issues.length === 0 ? "通过" : `${live.issues.length} 问题`}` : "解释引用 27 条证据"}
             </Chip>
+            {live && (
+              <Chip tone={live.reasonSource === 'llm' ? 'accent' : 'ghost'}>
+                {live.reasonSource === 'llm' ? 'LLM 有据解释' : '确定性模板解释'}
+              </Chip>
+            )}
           </div>
         </div>
 

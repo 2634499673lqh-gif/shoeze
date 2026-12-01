@@ -1,7 +1,7 @@
 """从证据聚合每双鞋的维度子分（0–10，确定性）。
 
 综合评判：多来源加权投票 subscore = 5 + 5 * Σ(w·val) / Σw。
-来源可信度权重：博主专栏长文 1.0 > 视频测评 0.8 > 评论区热评 0.4。
+来源可信度权重：博主专栏长文 1.0 > 视频测评 0.8 > 虎扑长帖 0.7 > 评论区热评 0.4。
 Mock 阶段同权重 1.0；真实证据 ≥5 条的鞋只信真实来源。
 """
 
@@ -26,7 +26,7 @@ ENGINE_DIMS = [
     "cushion", "containment", "lightweight", "durability", "breathability",
     "grip", "support", "stability", "bounce", "looks",
 ]
-SOURCE_WEIGHTS = {"B站·专栏": 1.0, "B站": 0.8, "B站·评论": 0.4}
+SOURCE_WEIGHTS = {"B站·专栏": 1.0, "B站": 0.8, "虎扑": 0.7, "B站·评论": 0.4}
 
 
 def source_weight(e: dict) -> float:
@@ -42,6 +42,7 @@ def main() -> None:
         ("evidence.real.jsonl", real_ev),
         ("evidence.comments.jsonl", real_ev),
         ("evidence.articles.jsonl", real_ev),
+        ("evidence.hupu.jsonl", real_ev),
     ):
         path = DATA_DIR / name
         if path.exists():

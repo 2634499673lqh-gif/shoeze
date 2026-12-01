@@ -26,7 +26,7 @@ function shoeDoc(shoe, evidence) {
   const evs = evidence.filter((e) => e.shoe_id === shoe.id);
   const real = evs.filter((e) => !e.mock);
   const pool = real.length >= 5 ? real : evs;
-  const rank = { 'B站·专栏': 0, 'B站': 1, 'B站·评论': 2 };
+  const rank = { 'B站·专栏': 0, 'B站': 1, '虎扑': 2, 'B站·评论': 3 };
   pool.sort((a, b) => (rank[a.platform] ?? 3) - (rank[b.platform] ?? 3));
   const snippets = pool.slice(0, 6).map((e) => e.snippet).join(' ');
   return `${shoe.brand} ${shoe.model} 篮球鞋 ${snippets}`.slice(0, 1200);
@@ -34,7 +34,7 @@ function shoeDoc(shoe, evidence) {
 
 const db = new Database(path.join(ROOT, 'data', 'shooze.db'));
 const shoes = db.prepare('SELECT id, brand, model FROM shoes').all();
-const evidence = ['evidence.real.jsonl', 'evidence.articles.jsonl', 'evidence.comments.jsonl', 'evidence.mock.jsonl']
+const evidence = ['evidence.real.jsonl', 'evidence.articles.jsonl', 'evidence.hupu.jsonl', 'evidence.comments.jsonl', 'evidence.mock.jsonl']
   .flatMap((f) => readJsonl(path.join(ROOT, 'data', f)));
 
 console.log(`loading ${MODEL} via ${env.remoteHost} …`);

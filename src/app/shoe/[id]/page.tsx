@@ -112,11 +112,11 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                 <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
                 {evidence.some((e) => !e.mock) ? (
                   <>
-                    {(['B站·专栏', 'B站', 'B站·评论'] as const).map((p) => {
+                    {(['B站·专栏', 'B站', '虎扑', 'B站·评论'] as const).map((p) => {
                       const n = evidence.filter((e) => !e.mock && e.platform === p).length;
                       return n ? (
                         <Chip key={p}>
-                          {p === 'B站·专栏' ? '博主专栏' : p === 'B站' ? '视频测评' : '评论热评'} {n}
+                          {p === 'B站·专栏' ? '博主专栏' : p === 'B站' ? '视频测评' : p === '虎扑' ? '虎扑长帖' : '评论热评'} {n}
                         </Chip>
                       ) : null;
                     })}
@@ -154,7 +154,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               </button>
             ))}
           </div>
-          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 热评 0.4</p>
+          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7 / 热评 0.4</p>
         </div>
 
         <div className="mt-8 flex items-center justify-between">
@@ -179,7 +179,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                   <span className="text-fog">{e.platform}</span>
                   {!e.mock && (
                     <span className="rounded-full border border-accent/25 px-1.5 py-0.5 font-mono text-[9px] text-accent/70">
-                      w={e.platform === 'B站·专栏' ? '1.0' : e.platform === 'B站·评论' ? '0.4' : '0.8'}
+                      w={e.platform === 'B站·专栏' ? '1.0' : e.platform === 'B站·评论' ? '0.4' : e.platform === '虎扑' ? '0.7' : '0.8'}
                     </span>
                   )}
                   <span className="text-fog/60">· {e.published_at}</span>
@@ -198,7 +198,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
         </div>
 
         <p className="mt-8 text-center text-[10px] text-fog/50">
-          真实证据来自 B 站公开视频/专栏/热评（规则抽取，链接可访问）；MOCK 条目为管线占位（mock:// 不可访问），真实证据 ≥5 条的鞋仅采信真实来源。
+          真实证据来自 B 站视频/专栏/热评与虎扑公开帖子（规则抽取，链接可访问）；MOCK 条目为管线占位（mock:// 不可访问），真实证据 ≥5 条的鞋仅采信真实来源。
         </p>
       </main>
     </div>

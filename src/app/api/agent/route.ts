@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { runAgent } from '@/lib/agent/graph';
+import { explainTop } from '@/lib/agent/explain';
 import { guard, putCache } from '@/lib/server/guard';
 
 export const runtime = 'nodejs';
@@ -19,13 +20,19 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(g.cached, { headers: { 'x-cache': 'HIT' } });
   }
   const state = await runAgent(body.input, body.prev);
+  const top = state.result?.top ?? [];
+  const explain =
+    state.phase === 'done' && top.length
+      ? await explainTop(state.profile as Parameters<typeof explainTop>[0], top)
+      : { reasons: {} as Record<string, string>, source: 'template' as const };
   const payload = {
     phase: state.phase,
     question: state.question,
     profile: state.profile,
     clarifyCount: state.clarifyCount,
     issues: state.issues,
-    top: state.result?.top.map((s) => ({
+    reasonSource: explain.source,
+    top: top.map((s) => ({
       id: s.id,
       brand: s.brand,
       model: s.model,
@@ -35,7 +42,8 @@ export async function POST(req: NextRequest) {
       dims: s.fit.dims,
       recallHits: s.recallHits,
       evidenceCount: s.evidence_count,
-    })) ?? [],
+      reason: explain.reasons[s.id],
+    })),
     rejectedCount: state.result?.rejected.length ?? 0,
   };
   putCache(cacheKey, payload);

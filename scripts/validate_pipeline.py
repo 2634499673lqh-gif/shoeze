@@ -14,7 +14,7 @@ MIN_DIMS = 5
 
 def load_evidence() -> list[dict]:
     out: list[dict] = []
-    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl"):
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl"):
         path = DATA_DIR / name
         if path.exists():
             out += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -90,7 +90,7 @@ def main() -> int:
     lines.append("")
     lines.append("| 平台 | 条数 | 综合评判权重 |")
     lines.append("|---|---|---|")
-    weights = {"B站·专栏": "1.0", "B站": "0.8", "B站·评论": "0.4"}
+    weights = {"B站·专栏": "1.0", "B站": "0.8", "虎扑": "0.7", "B站·评论": "0.4"}
     for p, n in platform_counts.most_common():
         base = p.replace("（Mock）", "")
         w = "1.0" if "（Mock）" in p else weights.get(base, "0.8")

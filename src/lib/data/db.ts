@@ -59,7 +59,7 @@ export function evidenceFor(shoeId: string, limit = 30) {
   return getDb()
     .prepare(
       `SELECT id, platform, url, published_at, snippet, dimensions, sentiment, mock FROM evidence WHERE shoe_id = ?
-       ORDER BY mock ASC, CASE platform WHEN 'B站·专栏' THEN 0 WHEN 'B站' THEN 1 WHEN 'B站·评论' THEN 2 ELSE 3 END, id LIMIT ?`
+       ORDER BY mock ASC, CASE platform WHEN 'B站·专栏' THEN 0 WHEN 'B站' THEN 1 WHEN '虎扑' THEN 2 WHEN 'B站·评论' THEN 3 ELSE 4 END, id LIMIT ?`
     )
     .all(shoeId, limit) as {
     id: string;
