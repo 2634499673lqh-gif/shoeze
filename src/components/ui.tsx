@@ -90,3 +90,8 @@ export function Radar({ values, size = 96 }: { values: number[]; size?: number }
     </svg>
   );
 }
+
+/** 品牌示意插画（AI 生成 · 非实物图），按鞋 id 前缀映射，见 data/assets.manifest.json */
+export function brandArt(shoeId: string): string {
+  return `/images/brands/${shoeId.replace(/-\d+$/, "")}.webp`;
+}

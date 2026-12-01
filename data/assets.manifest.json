@@ -16,5 +16,70 @@
       "usage": "详情页占位（官方图接入前）"
     }
   ],
-  "per_shoe_official": []
+  "per_shoe_official": [],
+  "brand_illustrations": [
+    {
+      "brand": "李宁",
+      "path": "/images/brands/li-ning.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "安踏",
+      "path": "/images/brands/anta.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "耐克",
+      "path": "/images/brands/nike.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "adidas",
+      "path": "/images/brands/adidas.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "361°",
+      "path": "/images/brands/361.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "匹克",
+      "path": "/images/brands/peak.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "中乔体育",
+      "path": "/images/brands/qiaodan.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "特步",
+      "path": "/images/brands/xtep.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    },
+    {
+      "brand": "UA",
+      "path": "/images/brands/ua.webp",
+      "tier": "ai_illustration",
+      "label": "AI 插画 · 非实物图",
+      "usage": "结果卡/详情页/对比页品牌示意"
+    }
+  ]
 }

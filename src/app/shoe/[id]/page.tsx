@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { use, useEffect, useState } from "react";
-import { Chip, Radar, ScoreRing } from "@/components/ui";
+import { brandArt, Chip, Radar, ScoreRing } from "@/components/ui";
 import { RADAR_KEYS, type Prefs } from "@/lib/types";
 
 interface Evidence {
@@ -129,7 +129,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
             </div>
             <div className="flex items-center gap-4">
               <div className="hidden md:block">
-                <img src="/images/shoe-placeholder.png" alt="AI 插画占位 · 非实物图" className="h-24 w-32 rounded-lg border border-line object-cover" />
+                <img src={brandArt(shoe.id)} alt={`${shoe.brand} 示意插画 · 非实物图`} className="h-24 w-32 rounded-lg border border-line object-cover" />
                 <div className="mt-1 text-center text-[9px] text-fog/60">AI 插画 · 非实物图</div>
               </div>
               <Radar values={radar} />

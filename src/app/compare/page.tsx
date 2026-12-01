@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Radar } from "@/components/ui";
+import { brandArt, Radar } from "@/components/ui";
 import { RADAR_KEYS, PREF_LABELS, type Prefs } from "@/lib/types";
 
 interface Shoe {
@@ -92,6 +92,12 @@ export default function ComparePage() {
                 <th className="px-4 py-4 text-left text-[11px] font-normal text-fog">维度</th>
                 {shoes.map((s) => (
                   <th key={s.id} className="px-4 py-4 text-left">
+                    <img
+                      src={brandArt(s.id)}
+                      alt={`${s.brand} 示意插画 · 非实物图`}
+                      className="mb-2 h-14 w-20 rounded-lg border border-line object-cover"
+                      loading="lazy"
+                    />
                     <Link href={`/shoe/${s.id}`} className="font-semibold text-snow hover:text-accent">
                       {s.model}
                     </Link>
@@ -144,7 +150,7 @@ export default function ComparePage() {
         </div>
 
         <p className="mt-6 text-center text-[10px] text-fog/50">
-          对比基于 B 站/虎扑多源证据加权子分 · 含 Mock 占位的鞋款已标注 · {PREF_LABELS.cushion}等 6 维雷达与结果页一致
+          对比基于 B 站/虎扑多源证据加权聚合 · 含 Mock 占位的鞋款已标注 · 鞋图为 AI 示意插画（非实物） · {PREF_LABELS.cushion}等 6 维雷达与结果页一致
         </p>
       </main>
     </div>

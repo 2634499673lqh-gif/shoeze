@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { Chip, Radar, ScoreRing } from "@/components/ui";
+import { brandArt, Chip, Radar, ScoreRing } from "@/components/ui";
 import { mockProfile, mockShoes, mockTrace } from "@/lib/mock";
 import { PREF_LABELS, RADAR_KEYS, type Prefs } from "@/lib/types";
 
@@ -310,6 +310,16 @@ export default function ResultsPage() {
                     <div className="font-mono text-2xl font-black text-fog/40">
                       {String(index + 1).padStart(2, "0")}
                     </div>
+                  </div>
+
+                  <div className="hidden shrink-0 md:block">
+                    <img
+                      src={brandArt(shoe.id)}
+                      alt={`${shoe.brand} 示意插画 · 非实物图`}
+                      className="h-[72px] w-24 rounded-lg border border-line object-cover"
+                      loading="lazy"
+                    />
+                    <div className="mt-0.5 text-center text-[9px] text-fog/60">AI 插画 · 非实物</div>
                   </div>
 
                   <div className="min-w-0 flex-1">

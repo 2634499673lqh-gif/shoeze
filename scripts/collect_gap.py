@@ -1,0 +1,178 @@
+"""补采：针对真实证据 <5 条的鞋，用多别名变体补 B 站视频 + 虎扑长帖。
+
+别名归一化：去空格/点/横线后小写比对（G.T. Jump 2 → gtjump2）。
+去重：跳过已采集 URL；结果追加进 evidence.real.jsonl / evidence.hupu.jsonl。
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sqlite3
+import time
+
+from collect import BilibiliAdapter, rule_extract, strip_tags
+from collect_hupu import TITLE_WORDS, post_body, search_posts
+from models import DATA_DIR, load_json
+
+REVIEW_WORDS = ("测评", "实战", "脚感", "上脚", "长测", "拆解", "开箱", "体验", "评测", "感受", "口碑", "对比")
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[\s.\-·—]", "", s or "").lower()
+
+
+# 手工别名：常见中文昵称 / 去品牌前缀写法
+EXTRA = {
+    "Trae Young 2": ["特雷杨2", "吹杨2"],
+    "Trae Young 1": ["特雷杨1", "吹杨1"],
+    "G.T. Jump 2": ["gt jump2"],
+    "G.T. Cut 3": ["gt cut3"],
+    "G.T. Hustle 2": ["gt hustle2"],
+    "态极闪现5": ["闪现5"],
+    "态极闪现4": ["闪现4"],
+    "态极大三角4": ["大三角4"],
+    "水泥泡泡5": ["泡泡5"],
+    "HOVR Splash 4": ["splash4"],
+    "HOVR Splash 3": ["splash3"],
+    "HOVR Havoc 5": ["havoc5"],
+    "BIG3 5.0 Pro": ["big3五代pro", "big3 5.0pro"],
+    "BIG3 4.0 Pro": ["big3四代pro", "big3 4.0pro"],
+    "BIG3 3.0 Pro": ["big3三代pro", "big3 3.0pro"],
+    "Exhibit Select 2.0": ["exhibit select2"],
+    "桀骜2": ["桀骜二代"],
+    "桀骜1": ["桀骜一代"],
+}
+
+
+def aliases(model: str) -> list[str]:
+    out = [norm(model)] + [norm(a) for a in EXTRA.get(model, [])]
+    return list(dict.fromkeys(out))
+
+
+def low_shoes() -> list[dict]:
+    db = sqlite3.connect(DATA_DIR / "shooze.db")
+    counts = dict(
+        db.execute("SELECT shoe_id, SUM(CASE WHEN mock=0 THEN 1 ELSE 0 END) FROM evidence GROUP BY shoe_id")
+    )
+    shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
+    return [s for s in shoes if counts.get(s["id"], 0) < 5]
+
+
+def existing_urls() -> set[str]:
+    urls: set[str] = set()
+    for name in ("evidence.real.jsonl", "evidence.hupu.jsonl", "evidence.articles.jsonl", "evidence.comments.jsonl"):
+        p = DATA_DIR / name
+        if p.exists():
+            for line in p.read_text(encoding="utf-8").splitlines():
+                urls.add(json.loads(line)["url"])
+    return urls
+
+
+def main() -> None:
+    shoes = low_shoes()
+    seen = existing_urls()
+    bili_out: list[dict] = []
+    hupu_out: list[dict] = []
+    bili = BilibiliAdapter()
+    print(f"targets: {len(shoes)} shoes with real<5")
+
+    for i, shoe in enumerate(shoes):
+        keys = aliases(shoe["model"])
+        queries = [f"{shoe['brand']} {shoe['model']} 测评", f"{shoe['model']} 实战"]
+        got = 0
+        for q in queries:
+            try:
+                videos = bili.fetch(q, limit=16)
+            except Exception as e:
+                print(f"  {shoe['id']} bili FAIL {e}")
+                time.sleep(2)
+                continue
+            for v in videos:
+                if v["url"] in seen or got >= 4:
+                    continue
+                title_n = norm(v["title"])
+                if not any(k in title_n for k in keys):
+                    continue
+                text = f"{v['title']} {v['snippet']}"
+                if not any(w in text for w in REVIEW_WORDS):
+                    continue
+                seen.add(v["url"])
+                dims, sentiment = rule_extract(text)
+                bili_out.append(
+                    {
+                        "id": f"{shoe['id']}-gap{len(bili_out):02d}",
+                        "shoe_id": shoe["id"],
+                        "platform": "B站",
+                        "url": v["url"],
+                        "published_at": v["published_at"],
+                        "snippet": f"{v['title']}｜{v['snippet']}"[:240],
+                        "dimensions": dims,
+                        "sentiment": sentiment,
+                        "mock": False,
+                    }
+                )
+                got += 1
+            time.sleep(1.5)
+
+        # 虎扑：别名 + 实战/测评
+        hgot = 0
+        for q in (f"{shoe['model']} 实战", f"{shoe['model']} 测评"):
+            if hgot >= 2:
+                break
+            try:
+                results = search_posts(q)
+            except Exception:
+                time.sleep(1.0)
+                continue
+            for it in results:
+                if hgot >= 2:
+                    break
+                tid = str(it.get("id", ""))
+                title = strip_tags(it.get("title") or "")
+                url = f"https://m.hupu.com/bbs-share/{tid}.html"
+                if url in seen or not any(k in norm(title) for k in keys):
+                    continue
+                if not any(w in title for w in TITLE_WORDS):
+                    continue
+                try:
+                    body = post_body(tid)
+                except Exception:
+                    body = strip_tags(it.get("content") or "")
+                if len(body) < 40:
+                    body = strip_tags(it.get("content") or "")
+                if not any(k in norm(body) for k in keys) or not any(
+                    w in title or w in body[:800] for w in REVIEW_WORDS
+                ):
+                    continue
+                seen.add(url)
+                dims, sentiment = rule_extract(body[:2000])
+                ts = int(it.get("addtime") or 0)
+                hupu_out.append(
+                    {
+                        "id": f"{shoe['id']}-hupu{tid[-6:]}",
+                        "shoe_id": shoe["id"],
+                        "platform": "虎扑",
+                        "url": url,
+                        "published_at": time.strftime("%Y-%m", time.gmtime(ts)) if ts else "",
+                        "snippet": f"{title}｜{body}"[:600],
+                        "dimensions": dims,
+                        "sentiment": sentiment,
+                        "mock": False,
+                    }
+                )
+                hgot += 1
+                time.sleep(1.0)
+            time.sleep(1.0)
+        print(f"[{i+1}/{len(shoes)}] {shoe['id']} bili+{got} hupu+{hgot}")
+
+    for name, rows in (("evidence.real.jsonl", bili_out), ("evidence.hupu.jsonl", hupu_out)):
+        if rows:
+            with (DATA_DIR / name).open("a", encoding="utf-8") as f:
+                for r in rows:
+                    f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"appended: bilibili {len(bili_out)}, hupu {len(hupu_out)}")
+
+
+if __name__ == "__main__":
+    main()
