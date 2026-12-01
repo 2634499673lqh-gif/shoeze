@@ -37,8 +37,8 @@ def main() -> int:
     ids = [s["id"] for s in shoes]
     if len(ids) != len(set(ids)):
         errors.append("鞋 id 存在重复")
-    if len(shoes) < 80:
-        warnings.append(f"鞋库 {len(shoes)} 双，低于目标 80–120")
+    if len(shoes) < 150:
+        warnings.append(f"鞋库 {len(shoes)} 双，低于目标 150")
 
     dim_counts: list[int] = []
     ev_counts: list[int] = []
@@ -69,7 +69,7 @@ def main() -> int:
     lines.append("# 数据质量报告（M1 · Mock + 真实采集混合阶段）")
     lines.append("")
     lines.append(f"- 生成时间：{now_iso()}")
-    lines.append(f"- 鞋库：{len(shoes)} 双 / {len({s['brand'] for s in shoes})} 品牌（目标 80–120）")
+    lines.append(f"- 鞋库：{len(shoes)} 双 / {len({s['brand'] for s in shoes})} 品牌（目标 150）")
     lines.append(f"- 证据：{len(evidence)} 条 = 真实 {n_real}（B站测评摘要+链接）+ Mock {len(evidence) - n_real}（管线自检占位）")
     lines.append(f"- 每双证据数：min {min(ev_counts)} / max {max(ev_counts)} / 平均 {sum(ev_counts)/len(ev_counts):.1f}")
     lines.append(f"- 维度覆盖：min {min(dim_counts)} / max {max(dim_counts)} 维")

@@ -66,6 +66,13 @@
 - **UI**：首页 hero 与页脚 107→150；结果页全库数走 API 动态。
 - 自检：validate_seed errors=0 · validate_pipeline errors=0/warnings=0 · 27/27 单测 ✓ · 确定性评估 ✓ · typecheck+build ✓ · 截图核验（首页150/真实结果页/毒牙3.0/Kobe 4 详情页）真实图+来源+LLM 徽章已渲染。
 
+## 2026-12-01 价格校准第四轮：旧款补校准 15 款（当前最新）
+
+- **校准累计 109/150 款**：本轮选取仍可购、原估计明显偏高的旧款 15 款（韦德之道10、音速12、全城11、驭帅16/17、KT9、LeBron 20、G.T. Cut 2、Ja 1、Book 1、Harden Vol.8、Curry 10、闪电9、AG3、游云6），WebSearch 核对识货/smzdm/京东/天猫/拼多多/唯品会快照，逐款记录见 docs/price-check.md 第四轮表格。
+- **区间更新**（示例）：韦德之道10 699–899 → 600–850；音速12 399–499 → 240–399；KT9 599–699 → 241–459；Ja 1 599–749 → 459–699；闪电9 299–399 → 99–229；游云6 399–499 → 141–319。
+- **状态同步**：对应 seed status=price_calibrated，详情页徽标改为「价格已校准」；剩余 41 款仍为编辑估计并在详情页标注。
+- 自检：validate_seed ✓ · validate_pipeline ✓ · 30/30 单测 ✓ · typecheck ✓ · build ✓ · DB 重建 150 双/3183 条不变。
+
 ## 阻塞项（需要用户提供才能继续）
 
 1. ~~DeepSeek API Key~~ ✅ 已接入（.env，gitignore），解释层激活，解释有据率 98%

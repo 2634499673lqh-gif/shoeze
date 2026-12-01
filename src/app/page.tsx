@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { PREF_LABELS, type Prefs } from "@/lib/types";
+import demoSnapshot from "@/lib/demo-snapshot.json";
 
 type Tab = "form" | "text";
 type Step = "form" | "clarify";
@@ -250,8 +251,8 @@ export default function HomePage() {
               （高影响字段）
             </div>
             <div>
-              <span className="text-accent">▸ recall</span> 150 → 硬约束 141 →
-              精排 Top 10
+              <span className="text-accent">▸ recall</span> {demoSnapshot.totalShoes} → 硬约束{" "}
+              {demoSnapshot.candidateCount} → 精排 Top 10
             </div>
             <div>
               <span className="text-accent">▸ score + rerank</span> 示例画像离线快照 ·

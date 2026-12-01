@@ -27,8 +27,8 @@
       "id": "li-ning-13",
       "brand": "李宁",
       "model": "驭帅16",
-      "priceLow": 399,
-      "priceHigh": 499,
+      "priceLow": 198,
+      "priceHigh": 449,
       "score": 69.8,
       "dims": [
         {
@@ -100,8 +100,8 @@
       "id": "peak-05",
       "brand": "匹克",
       "model": "闪电9",
-      "priceLow": 299,
-      "priceHigh": 399,
+      "priceLow": 99,
+      "priceHigh": 229,
       "score": 65.8,
       "dims": [
         {
@@ -611,8 +611,8 @@
       "id": "361-03",
       "brand": "361°",
       "model": "AG3",
-      "priceLow": 259,
-      "priceHigh": 349,
+      "priceLow": 199,
+      "priceHigh": 269,
       "score": 62.1,
       "dims": [
         {
@@ -684,8 +684,8 @@
       "id": "li-ning-02",
       "brand": "李宁",
       "model": "韦德之道10",
-      "priceLow": 699,
-      "priceHigh": 899,
+      "priceLow": 600,
+      "priceHigh": 850,
       "score": 61.9,
       "dims": [
         {
@@ -754,7 +754,7 @@
       "reason": "适配度 61.9。强项：缓震、抓地；相对短板：回弹（5.0）。基于 36 条证据聚合。"
     }
   ],
-  "rejectedCount": 9,
-  "candidateCount": 141,
+  "rejectedCount": 7,
+  "candidateCount": 143,
   "totalShoes": 150
 }

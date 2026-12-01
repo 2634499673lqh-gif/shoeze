@@ -241,8 +241,8 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "27/27 pass",
+    "tests": "30/30 pass",
     "evals": "6 项确定性 100% + 解释有据率 98% + NDCG@10 0.789（LLM）",
-    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 150/150 真实鞋图, 93 条价格校准记录, LLM 逐维评分 150/150 双(本轮≈¥0.40), offtopic 剔除149条, low_coverage=0"
+    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 150/150 真实鞋图, 109 条价格校准记录, LLM 逐维评分 150/150 双(本轮≈¥0.40), offtopic 剔除149条, low_coverage=0"
   }
 }
