@@ -41,6 +41,8 @@ interface LivePayload {
   reasonSource?: 'llm' | 'template';
   top: LiveShoe[];
   rejectedCount: number;
+  candidateCount: number;
+  totalShoes: number;
 }
 
 interface ShoeView {
@@ -186,9 +188,9 @@ export default function ResultsPage() {
       prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id].slice(0, 3),
     );
 
-  const candidates = live ? 91 - live.rejectedCount : mockTrace.afterHardFilter;
+  const candidates = live ? live.candidateCount : mockTrace.afterHardFilter;
   const steps = [
-    { label: "全库", value: `${live ? 91 : mockTrace.totalShoes} 双` },
+    { label: "全库", value: `${live ? live.totalShoes : mockTrace.totalShoes} 双` },
     { label: "硬约束后", value: `${candidates} 双` },
     { label: "打分排序", value: `${candidates} 双` },
     { label: "精排", value: `Top ${shoes.length}` },

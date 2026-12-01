@@ -33,6 +33,38 @@ DIM_KEYWORDS = {
 POS_WORDS = ["真香", "神鞋", "顶级", "推荐", "惊喜", "天花板", "值得", "好评", "强", "稳"]
 NEG_WORDS = ["踩雷", "别买", "失望", "翻车", "劝退", "槽点", "差评", "拉胯", "不行"]
 
+# 型号别名（标题匹配用）与搜索词改写（中文昵称搜索命中率更高）
+ALIASES = {
+    "KAI 1": ["欧文1", "kai1"],
+    "KAI 2": ["欧文2", "kai2"],
+    "Harden Vol. 9": ["哈登9", "harden9"],
+    "Dame X": ["利拉德10", "damex"],
+    "Book 2": ["布克2", "book2"],
+    "G.T. Cut 4": ["cut4", "gtcut4"],
+    "AE 2": ["ae2", "爱德华兹2"],
+    "Curry 13": ["库里13", "curry13"],
+    "Fox 1": ["fox1", "福克斯1"],
+    "808 4": ["8084", "808四代"],
+    "BIG3 6.0": ["big36", "big3六代"],
+    "锋刺RISE 3.0": ["锋刺rise3", "rise3.0"],
+    "态极闪现6": ["闪现6"],
+    "维金斯1": ["维金斯一代", "aw1"],
+}
+QUERY_OVERRIDE = {
+    "KAI 1": "安踏 欧文1 测评",
+    "KAI 2": "安踏 欧文2 测评",
+    "Harden Vol. 9": "adidas 哈登9 测评",
+    "Dame X": "adidas 利拉德10 测评",
+    "Book 2": "耐克 布克2 测评",
+    "G.T. Cut 4": "耐克 cut4 测评",
+    "AE 2": "adidas AE2 测评",
+    "锋刺RISE 3.0": "中乔 锋刺rise3 测评",
+}
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[\s.\-·—]", "", s or "").lower()
+
 
 def strip_tags(s: str) -> str:
     return re.sub(r"<[^>]+>", "", s or "").strip()
@@ -108,7 +140,7 @@ def real_collect(source: str, limit_per_shoe: int = 8, max_shoes: int = 0) -> No
     records: list[dict] = []
     ok = fail = 0
     for i, shoe in enumerate(shoes):
-        query = f"{shoe['brand']} {shoe['model']} 测评"
+        query = QUERY_OVERRIDE.get(shoe["model"], f"{shoe['brand']} {shoe['model']} 测评")
         try:
             videos = adapter.fetch(query, limit=limit_per_shoe * 2)
         except Exception as e:  # 风控/网络：跳过该鞋，保留 Mock
@@ -117,8 +149,8 @@ def real_collect(source: str, limit_per_shoe: int = 8, max_shoes: int = 0) -> No
             time.sleep(DELAY_S * 2)
             continue
         # 相关性过滤：标题必须含本型号（去空格），宁可少采不可串鞋
-        key = shoe["model"].replace(" ", "")
-        videos = [v for v in videos if key in v["title"].replace(" ", "")][:limit_per_shoe]
+        keys = [norm(shoe["model"])] + [norm(a) for a in ALIASES.get(shoe["model"], [])]
+        videos = [v for v in videos if any(k in norm(v["title"]) for k in keys)][:limit_per_shoe]
         if not videos:
             fail += 1
             print(f"[{i+1}/{len(shoes)}] {shoe['id']} NO_MATCH")

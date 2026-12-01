@@ -36,6 +36,15 @@
 - **版权申明**：仅限非商用本地 demo，版权归原作者，如有异议即删（README「数据与诚实性」）
 - 自检：typecheck ✓ · 27/27 ✓ · build ✓ · 截图核验（gap-results / gap-detail）真实图+来源已渲染
 
+## 2026-12-01 目录热度重构 + 批量价格校准（当前最新）
+
+- **目录 91 → 107 双**：删 11 款冷门（搜不到实物图/测评稀少：adidas-09/11、anta-11、peak-06、ua-04/05/06、xtep-05/06、361-06、qiaodan-04），增 27 款近两年热门（全城13/音速13/闪击12/驭帅19/利刃6/808 4 Ultra、KAI 1/2、狂潮6、KT11、KD 18、Ja 3、Sabrina 3、LeBron 23、Book 2、G.T. Cut 4、AE 2、Harden 9、Dame X、Curry 13、Fox 1、闪现6、维金斯1、BIG3 6.0、桀骜3、游云7、锋刺RISE 3.0）；品牌分布向李宁24/耐克25/安踏16 倾斜（按热度，不追求均衡）
+- **批量价格校准 47 款**：WebSearch 逐款核对识货/ smzdm /官网/电商快照（沙箱 IP 被搜狗/360/百度验证码拦截，本地比价脚本弃用）；记录 `artifacts/price-calib.jsonl` + docs/price-check.md 第二轮表格；seed status=price_calibrated
+- **数据修正**：桀骜2/3 品牌特步→李宁（id 不变）；808 4 明确为 Ultra 版（普通版无干净报价/商品图）；qiaodan-06 证据过滤混代际后重采 4 条 RISE3 测评
+- **证据补采**：27 新鞋 + 低样本鞋 gap 补采 B站 107 条/虎扑 4 条；DB 2293 条（真实 989：视频425+热评486+专栏29+虎扑49），low_coverage=0
+- **107/107 双真实鞋图**：27 新鞋图搜→下载→拼图人工核验→发布；shoe-photos.ts / assets.manifest.json 同步重建，no_real_photo 清零
+- 自检：validate_seed errors=0（价格下限阈值 150→80，适配百亿补贴清仓价）· validate_pipeline errors=0 · 27/27 单测 ✓ · 确定性评估 6/6 ✓
+
 ## 阻塞项（需要用户提供才能继续）
 
 1. ~~DeepSeek API Key~~ ✅ 已接入（.env，gitignore），解释层激活，解释有据率 98%

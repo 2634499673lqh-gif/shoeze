@@ -1,4 +1,8 @@
-"""生成 seed 鞋库（待核验），M1 采集阶段再校准价格与在售状态。"""
+"""[LEGACY] 初版 seed 生成器，仅在项目初始化时运行过一次。
+
+警告：id 按位置编号（{code}-{index:02d}），重跑会打乱既有 id 与证据/图片映射。
+目录调整请直接编辑 data/shoes.seed.json（保留旧 id，新增鞋款追加新 id）。
+"""
 
 from models import BRAND_CODE, DATA_DIR, Shoe, now_iso, save_json, shoes_as_dicts
 

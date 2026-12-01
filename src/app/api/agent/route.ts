@@ -45,6 +45,8 @@ export async function POST(req: NextRequest) {
       reason: explain.reasons[s.id],
     })),
     rejectedCount: state.result?.rejected.length ?? 0,
+    candidateCount: state.result?.candidates ?? 0,
+    totalShoes: (state.result?.candidates ?? 0) + (state.result?.rejected.length ?? 0),
   };
   putCache(cacheKey, payload);
   return NextResponse.json(payload);

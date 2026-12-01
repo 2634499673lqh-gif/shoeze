@@ -11,7 +11,7 @@ import re
 import sqlite3
 import time
 
-from collect import BilibiliAdapter, rule_extract, strip_tags
+from collect import QUERY_OVERRIDE, BilibiliAdapter, rule_extract, strip_tags
 from collect_hupu import TITLE_WORDS, post_body, search_posts
 from models import DATA_DIR, load_json
 
@@ -42,6 +42,26 @@ EXTRA = {
     "Exhibit Select 2.0": ["exhibit select2"],
     "桀骜2": ["桀骜二代"],
     "桀骜1": ["桀骜一代"],
+    "桀骜3": ["桀骜三代"],
+    "KAI 1": ["欧文1", "kai1"],
+    "KAI 2": ["欧文2", "kai2"],
+    "Harden Vol. 9": ["哈登9", "harden9"],
+    "Dame X": ["利拉德10", "damex"],
+    "Book 2": ["布克2", "book2"],
+    "G.T. Cut 4": ["cut4", "gt cut4"],
+    "AE 2": ["ae2", "爱德华兹2"],
+    "Curry 13": ["库里13", "curry13"],
+    "Fox 1": ["fox1", "福克斯1"],
+    "808 4": ["8084", "808四代"],
+    "BIG3 6.0": ["big36", "big3六代"],
+    "锋刺RISE 3.0": ["锋刺rise3", "rise3.0"],
+    "态极闪现6": ["闪现6"],
+    "维金斯1": ["维金斯一代", "aw1"],
+    "KD 18": ["kd18", "杜兰特18"],
+    "Ja 3": ["ja3", "莫兰特3"],
+    "Sabrina 3": ["sabrina3", "萨布丽娜3"],
+    "LeBron 23": ["lebron23", "詹姆斯23"],
+    "利刃6": ["利刃六"],
 }
 
 
@@ -79,7 +99,10 @@ def main() -> None:
 
     for i, shoe in enumerate(shoes):
         keys = aliases(shoe["model"])
-        queries = [f"{shoe['brand']} {shoe['model']} 测评", f"{shoe['model']} 实战"]
+        queries = [QUERY_OVERRIDE.get(shoe["model"], f"{shoe['brand']} {shoe['model']} 测评"), f"{shoe['model']} 实战"]
+        extra = EXTRA.get(shoe["model"], [])
+        if extra:
+            queries.append(f"{extra[0]} 实战")
         got = 0
         for q in queries:
             try:
@@ -117,7 +140,8 @@ def main() -> None:
 
         # 虎扑：别名 + 实战/测评
         hgot = 0
-        for q in (f"{shoe['model']} 实战", f"{shoe['model']} 测评"):
+        hq = extra[0] if extra else shoe["model"]
+        for q in (f"{hq} 实战", f"{hq} 测评"):
             if hgot >= 2:
                 break
             try:
