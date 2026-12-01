@@ -1,0 +1,760 @@
+{
+  "phase": "done",
+  "profile": {
+    "court": "室外",
+    "position": "后卫",
+    "weight": 72,
+    "budgetMax": 800,
+    "prefs": {
+      "cushion": 4,
+      "containment": 3,
+      "lightweight": 3,
+      "durability": 4,
+      "breathability": 2,
+      "looks": 3
+    },
+    "keywords": [
+      "缓震",
+      "耐磨",
+      "包裹"
+    ]
+  },
+  "clarifyCount": 1,
+  "issues": [],
+  "reasonSource": "template",
+  "top": [
+    {
+      "id": "li-ning-13",
+      "brand": "李宁",
+      "model": "驭帅16",
+      "priceLow": 399,
+      "priceHigh": 499,
+      "score": 69.8,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 7.2,
+          "contribution": 8.424000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 8.2,
+          "contribution": 9.922
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 6.6,
+          "contribution": 8.06949
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 8.2,
+          "contribution": 12.792000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 8.2,
+          "contribution": 8.2
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 5,
+          "contribution": 4.5
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 8.2,
+          "contribution": 7.38
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 6.6,
+          "contribution": 5.28
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 3.4,
+          "contribution": 2.244
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 30,
+      "reason": "适配度 69.8。强项：包裹、耐磨；相对短板：颜值（3.4）。基于 30 条证据聚合。"
+    },
+    {
+      "id": "peak-05",
+      "brand": "匹克",
+      "model": "闪电9",
+      "priceLow": 299,
+      "priceHigh": 399,
+      "score": 65.8,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 6,
+          "contribution": 7.020000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7.1,
+          "contribution": 8.591000000000001
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 5.4,
+          "contribution": 6.60231
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 6,
+          "contribution": 9.360000000000001
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 8.5,
+          "contribution": 4.55175
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7.3,
+          "contribution": 7.3
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 7.3,
+          "contribution": 6.57
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 7.3,
+          "contribution": 6.57
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 7.1,
+          "contribution": 5.68
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 5,
+          "contribution": 3.3000000000000003
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 38,
+      "reason": "适配度 65.8。强项：透气、抓地；相对短板：颜值（5.0）。基于 38 条证据聚合。"
+    },
+    {
+      "id": "li-ning-18",
+      "brand": "李宁",
+      "model": "音速13",
+      "priceLow": 190,
+      "priceHigh": 300,
+      "score": 64.8,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 6.4,
+          "contribution": 7.488000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 6.6,
+          "contribution": 7.986000000000001
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 7.1,
+          "contribution": 8.680814999999999
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 5,
+          "contribution": 7.800000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7,
+          "contribution": 7
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 7,
+          "contribution": 6.3
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 5.9,
+          "contribution": 5.3100000000000005
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 8.2,
+          "contribution": 6.56
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 7.1,
+          "contribution": 4.686
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 16,
+      "reason": "适配度 64.8。强项：回弹、轻量；相对短板：透气（5.0）。基于 16 条证据聚合。"
+    },
+    {
+      "id": "anta-20",
+      "brand": "安踏",
+      "model": "狂潮3",
+      "priceLow": 200,
+      "priceHigh": 400,
+      "score": 64.6,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 6.5,
+          "contribution": 7.605000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7.3,
+          "contribution": 8.833000000000002
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 6,
+          "contribution": 7.3359000000000005
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 7.6,
+          "contribution": 11.856000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7.5,
+          "contribution": 7.5
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 5.7,
+          "contribution": 5.13
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 6,
+          "contribution": 5.4
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 5.9,
+          "contribution": 4.720000000000001
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 5,
+          "contribution": 3.3000000000000003
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 17,
+      "reason": "适配度 64.6。强项：耐磨、抓地；相对短板：颜值（5.0）。基于 17 条证据聚合。"
+    },
+    {
+      "id": "li-ning-09",
+      "brand": "李宁",
+      "model": "闪击10",
+      "priceLow": 240,
+      "priceHigh": 340,
+      "score": 64.3,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 7,
+          "contribution": 8.190000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7,
+          "contribution": 8.47
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 7.7,
+          "contribution": 9.414405
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 4,
+          "contribution": 6.240000000000001
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7,
+          "contribution": 7
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 7,
+          "contribution": 6.3
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 7,
+          "contribution": 6.3
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 7.7,
+          "contribution": 6.16
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 5,
+          "contribution": 3.3000000000000003
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 23,
+      "reason": "适配度 64.3。强项：轻量、回弹；相对短板：耐磨（4.0）。基于 23 条证据聚合。"
+    },
+    {
+      "id": "nike-32",
+      "brand": "耐克",
+      "model": "KD 14",
+      "priceLow": 400,
+      "priceHigh": 900,
+      "score": 63.8,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 7.7,
+          "contribution": 9.009000000000002
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 6.3,
+          "contribution": 7.623000000000001
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 7.1,
+          "contribution": 8.680814999999999
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 5,
+          "contribution": 7.800000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7.1,
+          "contribution": 7.1
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 6.5,
+          "contribution": 5.8500000000000005
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 6.5,
+          "contribution": 5.8500000000000005
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 7.1,
+          "contribution": 5.68
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 5,
+          "contribution": 3.3000000000000003
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 22,
+      "reason": "适配度 63.8。强项：缓震、轻量；相对短板：颜值（5.0）。基于 22 条证据聚合。"
+    },
+    {
+      "id": "nike-33",
+      "brand": "耐克",
+      "model": "Kyrie 7",
+      "priceLow": 500,
+      "priceHigh": 800,
+      "score": 63,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 5.6,
+          "contribution": 6.5520000000000005
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7.8,
+          "contribution": 9.438
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 7.8,
+          "contribution": 9.536669999999999
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 7,
+          "contribution": 10.920000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 8.3,
+          "contribution": 8.3
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 3.9,
+          "contribution": 3.51
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 2.3,
+          "contribution": 2.07
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 6.4,
+          "contribution": 5.120000000000001
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 7,
+          "contribution": 4.62
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 25,
+      "reason": "适配度 63。强项：抓地、包裹；相对短板：稳定（2.3）。基于 25 条证据聚合。"
+    },
+    {
+      "id": "nike-25",
+      "brand": "耐克",
+      "model": "G.T. Cut 4",
+      "priceLow": 410,
+      "priceHigh": 1399,
+      "score": 62.7,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 8.6,
+          "contribution": 10.062000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 6.6,
+          "contribution": 7.986000000000001
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 6,
+          "contribution": 7.3359000000000005
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 5,
+          "contribution": 7.800000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7.1,
+          "contribution": 7.1
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 5.3,
+          "contribution": 4.77
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 4,
+          "contribution": 3.6
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 8.1,
+          "contribution": 6.48
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 7,
+          "contribution": 4.62
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 18,
+      "reason": "适配度 62.7。强项：缓震、回弹；相对短板：稳定（4.0）。基于 18 条证据聚合。"
+    },
+    {
+      "id": "361-03",
+      "brand": "361°",
+      "model": "AG3",
+      "priceLow": 259,
+      "priceHigh": 349,
+      "score": 62.1,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 6.2,
+          "contribution": 7.254000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7.4,
+          "contribution": 8.954000000000002
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 5,
+          "contribution": 6.11325
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 5,
+          "contribution": 7.800000000000002
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 6.2,
+          "contribution": 3.3201
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 5,
+          "contribution": 5
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 7.4,
+          "contribution": 6.66
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 7.4,
+          "contribution": 6.66
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 6.2,
+          "contribution": 4.960000000000001
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 7.7,
+          "contribution": 5.082000000000001
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 15,
+      "reason": "适配度 62.1。强项：颜值、包裹；相对短板：抓地（5.0）。基于 15 条证据聚合。"
+    },
+    {
+      "id": "li-ning-02",
+      "brand": "李宁",
+      "model": "韦德之道10",
+      "priceLow": 699,
+      "priceHigh": 899,
+      "score": 61.9,
+      "dims": [
+        {
+          "dim": "cushion",
+          "weight": 1.1700000000000002,
+          "subscore": 7.4,
+          "contribution": 8.658000000000001
+        },
+        {
+          "dim": "containment",
+          "weight": 1.2100000000000002,
+          "subscore": 7,
+          "contribution": 8.47
+        },
+        {
+          "dim": "lightweight",
+          "weight": 1.22265,
+          "subscore": 5,
+          "contribution": 6.11325
+        },
+        {
+          "dim": "durability",
+          "weight": 1.5600000000000003,
+          "subscore": 5.3,
+          "contribution": 8.268
+        },
+        {
+          "dim": "breathability",
+          "weight": 0.5355,
+          "subscore": 5,
+          "contribution": 2.6774999999999998
+        },
+        {
+          "dim": "grip",
+          "weight": 1,
+          "subscore": 7.4,
+          "contribution": 7.4
+        },
+        {
+          "dim": "support",
+          "weight": 0.9,
+          "subscore": 6.5,
+          "contribution": 5.8500000000000005
+        },
+        {
+          "dim": "stability",
+          "weight": 0.9,
+          "subscore": 7.4,
+          "contribution": 6.66
+        },
+        {
+          "dim": "bounce",
+          "weight": 0.8,
+          "subscore": 5,
+          "contribution": 4
+        },
+        {
+          "dim": "looks",
+          "weight": 0.66,
+          "subscore": 5.3,
+          "contribution": 3.498
+        }
+      ],
+      "recallHits": 0,
+      "evidenceCount": 36,
+      "reason": "适配度 61.9。强项：缓震、抓地；相对短板：回弹（5.0）。基于 36 条证据聚合。"
+    }
+  ],
+  "rejectedCount": 9,
+  "candidateCount": 141,
+  "totalShoes": 150
+}

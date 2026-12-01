@@ -250,12 +250,12 @@ export default function HomePage() {
               （高影响字段）
             </div>
             <div>
-              <span className="text-accent">▸ recall</span> 120 → 硬约束 37 →
-              召回 30
+              <span className="text-accent">▸ recall</span> 150 → 硬约束 141 →
+              精排 Top 10
             </div>
             <div>
-              <span className="text-accent">▸ score + rerank</span> Top10 ·
-              解释引用 27 条证据
+              <span className="text-accent">▸ score + rerank</span> 示例画像离线快照 ·
+              模板解释
             </div>
           </div>
         </section>

@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Chip, Radar, ScoreRing, shoeImage } from "@/components/ui";
-import { mockProfile, mockShoes, mockTrace } from "@/lib/mock";
+import demoSnapshot from "@/lib/demo-snapshot.json";
+import { mockProfile } from "@/lib/mock";
 import { PREF_LABELS, RADAR_KEYS, type Prefs } from "@/lib/types";
 
 interface LiveDim {
@@ -133,23 +134,11 @@ export default function ResultsPage() {
   }, []);
 
   const shoes: ShoeView[] = useMemo(
-    () =>
-      live
-        ? live.top.map(liveToView)
-        : mockShoes.map((s) => ({
-            id: s.id,
-            name: s.name,
-            brand: s.brand,
-            price: s.price,
-            score: s.score,
-            subscores: s.subscores,
-            reason: s.reason,
-            tags: s.tags,
-            evidenceCount: s.evidence.length,
-            evidence: s.evidence,
-          })),
+    () => (live ? live.top : (demoSnapshot as unknown as LivePayload).top).map(liveToView),
     [live],
   );
+  /** 无会话时的离线快照：真实引擎 + 示例画像 + 模板解释（npm run snapshot 生成） */
+  const view = (live ?? demoSnapshot) as unknown as LivePayload;
 
   const profileChips = useMemo(() => {
     if (live) {
@@ -177,20 +166,20 @@ export default function ResultsPage() {
   }, [live]);
 
   const prefChips = useMemo(() => {
-    const prefs = live ? (live.profile.prefs ?? {}) : mockProfile.prefs;
+    const prefs = view.profile.prefs ?? {};
     return RADAR_KEYS.filter((k) => (prefs[k] ?? 0) >= 3).map(
       (k) => `${PREF_LABELS[k]} ${prefs[k]}/5`,
     );
-  }, [live]);
+  }, [view]);
 
   const toggle = (id: string) =>
     setSelected((prev) =>
       prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id].slice(0, 3),
     );
 
-  const candidates = live ? live.candidateCount : mockTrace.afterHardFilter;
+  const candidates = view.candidateCount;
   const steps = [
-    { label: "全库", value: `${live ? live.totalShoes : mockTrace.totalShoes} 双` },
+    { label: "全库", value: `${view.totalShoes} 双` },
     { label: "硬约束后", value: `${candidates} 双` },
     { label: "打分排序", value: `${candidates} 双` },
     { label: "精排", value: `Top ${shoes.length}` },
@@ -216,7 +205,7 @@ export default function ResultsPage() {
         </Link>
         <div className="flex items-center gap-3 text-[11px]">
           <span className="rounded-full border border-line bg-panel2 px-3 py-1 text-fog">
-            {live ? "真实引擎 · 多源证据 + LLM 解释" : "分析快照 2026-11 · 示意数据"}
+            {live ? "真实引擎 · 多源证据 + LLM 解释" : "示例画像 · 离线快照 2026-12 · 真实引擎"}
           </span>
           <Link
             href="/"
@@ -242,16 +231,16 @@ export default function ResultsPage() {
           </div>
           <div className="flex items-center gap-2">
             <Chip tone="accent">
-              追问 {live ? live.clarifyCount : mockTrace.clarifyRounds} 轮
+              追问 {view.clarifyCount} 轮
             </Chip>
             <Chip tone="ghost">
-              {live ? `自检 ${live.issues.length === 0 ? "通过" : `${live.issues.length} 问题`}` : "解释引用 27 条证据"}
+              {live
+                ? `自检 ${live.issues.length === 0 ? "通过" : `${live.issues.length} 问题`}`
+                : `离线快照 · 模板解释`}
             </Chip>
-            {live && (
-              <Chip tone={live.reasonSource === 'llm' ? 'accent' : 'ghost'}>
-                {live.reasonSource === 'llm' ? 'LLM 有据解释' : '确定性模板解释'}
-              </Chip>
-            )}
+            <Chip tone={view.reasonSource === 'llm' ? 'accent' : 'ghost'}>
+              {view.reasonSource === 'llm' ? 'LLM 有据解释' : '确定性模板解释'}
+            </Chip>
           </div>
         </div>
 
@@ -369,7 +358,7 @@ export default function ResultsPage() {
                         ))
                       ) : (
                         <span className="rounded-full border border-line bg-panel2 px-2.5 py-1 text-fog">
-                          {shoe.evidenceCount} 条 · 详情页溯源待上线
+                          {shoe.evidenceCount} 条 · 详情页查看
                         </span>
                       )}
                     </div>
@@ -467,7 +456,7 @@ export default function ResultsPage() {
         <p className="mt-8 text-center text-[10px] leading-relaxed text-fog/50">
           {live
             ? "真实引擎输出 · 子分由 B 站/虎扑多源证据加权聚合，理由由 LLM 引用证据生成；含 Mock 占位的鞋款已标注，仅供参考。"
-            : "M0 预览 · 页面数据均为示意。"}
+            : "离线快照 · 由真实引擎基于示例画像生成（模板解释、未调用 LLM）；点击首页重新填写可获得实时推荐。"}
           ShoeZe 2026 · 作品集项目。
         </p>
       </main>
