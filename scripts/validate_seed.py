@@ -42,7 +42,7 @@ def main() -> int:
         low, high = s.get("price_low"), s.get("price_high")
         if not isinstance(low, int) or not isinstance(high, int):
             errors.append(f"{s.get('id')} 价格区间类型错误")
-        elif not (80 <= low <= high <= 3000):  # 下限 80：2026-12 批量校准含百亿补贴清仓价（见 artifacts/price-calib.jsonl）
+        elif not (80 <= low <= high <= 3000):  # 下限 80：2026-12 批量校准含百亿补贴清仓价（记录见 docs/price-check.md）
             errors.append(f"{s.get('id')} 价格区间异常：{low}–{high}")
 
     brand_counts = Counter(s.get("brand", "") for s in shoes)
@@ -52,6 +52,14 @@ def main() -> int:
         warnings.append(f"当前 {len(shoes)} 双，低于目标区间 80–120，需在采集阶段扩充")
 
     evidence_total = sum(int(s.get("evidence_count", 0)) for s in shoes)
+    if evidence_total == 0:
+        # seed 不含证据数时，以证据 jsonl 为准（管线产物），避免误报“证据为 0”
+        evidence_total = sum(
+            1
+            for f in DATA_DIR.glob("evidence.*.jsonl")
+            for line in f.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        )
     if evidence_total == 0:
         warnings.append("证据数全部为 0：M1 下一步进入采集与抽取")
 
@@ -65,7 +73,7 @@ def main() -> int:
     lines.append("")
     lines.append(f"- 生成时间：{now_iso()}")
     lines.append(f"- 数据源：`data/shoes.seed.json`（seed · 未核验）")
-    lines.append(f"- 规模：{len(shoes)} 双 / {len(brand_counts)} 品牌（目标 80–120 双）")
+    lines.append(f"- 规模：{len(shoes)} 双 / {len(brand_counts)} 品牌（目标 150 双：近 5 年热门 + 复刻旗舰）")
     lines.append(f"- 证据总数：{evidence_total}")
     lines.append(f"- 结论：{'通过' if not errors else '存在阻断问题'}" + ("" if not warnings else "（含待办项）"))
     lines.append("")
@@ -105,9 +113,9 @@ def main() -> int:
     lines.append("")
     lines.append("## 下一步")
     lines.append("")
-    lines.append("1. 扩充型号至 80–120 双（现役在售为准）")
-    lines.append("2. 采集骨架：低频、仅存摘要与链接")
-    lines.append("3. LLM 结构化抽取（Mock 起步），规则校验后刷新本报告")
+    lines.append("1. 维持 150 双现役/复刻鞋库，新增款需价格校准 + 真实鞋图 + 证据补采")
+    lines.append("2. 低样本鞋（真实证据 ≤4 条）按需定向补采，UI 如实显示真实条数")
+    lines.append("3. 评分/证据管线更新后重跑 validate_pipeline.py 刷新本报告")
 
     out = DOCS_DIR / "quality-report.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

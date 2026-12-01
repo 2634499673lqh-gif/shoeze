@@ -39,7 +39,7 @@
 ## 2026-12-01 目录热度重构 + 批量价格校准
 
 - **目录 91 → 107 双**：删 11 款冷门（搜不到实物图/测评稀少：adidas-09/11、anta-11、peak-06、ua-04/05/06、xtep-05/06、361-06、qiaodan-04），增 27 款近两年热门（全城13/音速13/闪击12/驭帅19/利刃6/808 4 Ultra、KAI 1/2、狂潮6、KT11、KD 18、Ja 3、Sabrina 3、LeBron 23、Book 2、G.T. Cut 4、AE 2、Harden 9、Dame X、Curry 13、Fox 1、闪现6、维金斯1、BIG3 6.0、桀骜3、游云7、锋刺RISE 3.0）；品牌分布向李宁24/耐克25/安踏16 倾斜（按热度，不追求均衡）
-- **批量价格校准 47 款**：WebSearch 逐款核对识货/ smzdm /官网/电商快照（沙箱 IP 被搜狗/360/百度验证码拦截，本地比价脚本弃用）；记录 `artifacts/price-calib.jsonl` + docs/price-check.md 第二轮表格；seed status=price_calibrated
+- **批量价格校准 47 款**：WebSearch 逐款核对识货/ smzdm /官网/电商快照（沙箱 IP 被搜狗/360/百度验证码拦截，本地比价脚本弃用）；记录 docs/price-check.md 第二轮表格（原始 jsonl 本地留存，不入库）；seed status=price_calibrated
 - **数据修正**：桀骜2/3 品牌特步→李宁（id 不变）；808 4 明确为 Ultra 版（普通版无干净报价/商品图）；qiaodan-06 证据过滤混代际后重采 4 条 RISE3 测评
 - **证据补采**：27 新鞋 + 低样本鞋 gap 补采 B站 107 条/虎扑 4 条；DB 2293 条（真实 989：视频425+热评486+专栏29+虎扑49），low_coverage=0
 - **107/107 双真实鞋图**：27 新鞋图搜→下载→拼图人工核验→发布；shoe-photos.ts / assets.manifest.json 同步重建，no_real_photo 清零
@@ -59,7 +59,7 @@
 
 - **+43 双热门鞋**（5 年内在售/复刻均可）：Kobe 3 Low/4/5/6/8/9 Protro、KD 14、Kyrie 7/8、AJ38、驭帅14/13䨻、音速10、闪击8、全城10、利刃4、反伍3、WOW9、KT7/KT6、狂潮3、水花4、轻狂2、海沃德3、Harden 5、Dame 6、Trae 1、DON 3/4、Curry 8/7/4 Flotro、Embiid 1、大三角2、闪现3、维金斯2、BIG3 3.0、AG2、禅3、林书豪3、逆天2、锋刺6 Pro、毒牙3.0 等。品牌分布：李宁32 耐克35 安踏22 adidas17 UA9 匹克11 361°11 特步6 中乔7。
 - **冷门剔除**：初选 游云3/鏖战2/战戟4 经三轮 B站补采仍 0–1 条真实测评 → 按热度优先替换为 林书豪3/逆天2/毒牙3.0（id 新增 xtep-11/12、qiaodan-9，旧 id 废弃不复用）。锋刺6 全网热度集中在 Pro 版 → 更名「锋刺6 Pro」（id 不变）。
-- **价格校准 +43 款**（含 6 Kobe，新增款全覆盖）：WebSearch 逐款核对官方/京东/天猫/拼多多/唯品会/识货快照，累计 93 条记录入 `artifacts/price-calib.jsonl`；其余为编辑估计（README 已声明）。
+- **价格校准 +43 款**（含 6 Kobe，新增款全覆盖）：WebSearch 逐款核对官方/京东/天猫/拼多多/唯品会/识货快照，累计 93 条记录入 docs/price-check.md（原始 jsonl 本地留存，不入库）；其余为编辑估计（README 已声明）。
 - **150/150 双真实鞋图**：43 新鞋图搜→下载→拼图逐张人工核验→发布；禅3 首图仅鞋底→换什么值得买侧面实拍；assets.manifest.json per_shoe_official 重建 150 条，no_real_photo 清零。
 - **证据管线**：collect_gap 别名修复（合并 collect.ALIASES）+ 三轮补采 + 手工定向补采；enrich 940 源（ok 930）；LLM 逐维抽取 82 次调用 ≈¥0.40；**offtopic 证据剔除 149 条**（混代际/电竞/足球鞋误匹配，LLM 判定后从证据库删除，不再展示）；跨轮 gap id 冲突修复 8 条。
 - **最终数据**：DB 3183 条证据（**真实 1360**：视频817+热评445+专栏24+虎扑74；Mock 1823 全标注）；**150/150 双 LLM 逐维评分**（0 规则回退）；low_coverage=0；19 双真实证据 3–4 条（少样本收缩 + Mock 标注兜底，其中 AG2/锋刺7/游云5 各 1–2 条，B站文字测评确属稀疏，UI 如实显示真实条数）。
