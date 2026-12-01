@@ -6,6 +6,7 @@ export interface ShoeRow {
   model: string;
   price_low: number;
   price_high: number;
+  status?: string;
   subscores: Subscores;
   score_method?: string;
   evidence_count: number;

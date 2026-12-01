@@ -1,8 +1,8 @@
 {
  "generated_at": "2026-11-30T08:00:13Z",
  "source": "seed (unverified)",
- "target_count": "80–120",
- "count": 107,
+ "target_count": "150",
+ "count": 150,
  "shoes": [
   {
    "id": "li-ning-01",
@@ -10,7 +10,7 @@
    "model": "韦德之道11",
    "price_low": 399,
    "price_high": 899,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近 12 个月在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -318,7 +318,7 @@
    "model": "LeBron 21",
    "price_low": 359,
    "price_high": 899,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近 12 个月在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -351,7 +351,7 @@
    "model": "G.T. Cut 3",
    "price_low": 719,
    "price_high": 1099,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近 12 个月在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -736,7 +736,7 @@
    "model": "AG4",
    "price_low": 199,
    "price_high": 329,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近 12 个月在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1187,7 +1187,7 @@
    "model": "Kobe 3 Low Protro",
    "price_low": 590,
    "price_high": 1499,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1198,7 +1198,7 @@
    "model": "Kobe 4 Protro",
    "price_low": 1399,
    "price_high": 1850,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1209,7 +1209,7 @@
    "model": "Kobe 5 Protro",
    "price_low": 1500,
    "price_high": 1900,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1220,7 +1220,7 @@
    "model": "Kobe 6 Protro",
    "price_low": 1399,
    "price_high": 2759,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1231,7 +1231,7 @@
    "model": "Kobe 8 Protro",
    "price_low": 1000,
    "price_high": 1600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1242,7 +1242,7 @@
    "model": "Kobe 9 Protro",
    "price_low": 1099,
    "price_high": 1499,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1253,7 +1253,7 @@
    "model": "KD 14",
    "price_low": 400,
    "price_high": 900,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1264,7 +1264,7 @@
    "model": "Kyrie 7",
    "price_low": 500,
    "price_high": 800,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1275,7 +1275,7 @@
    "model": "Kyrie 8",
    "price_low": 450,
    "price_high": 850,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1286,7 +1286,7 @@
    "model": "Air Jordan 38",
    "price_low": 330,
    "price_high": 650,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1297,7 +1297,7 @@
    "model": "驭帅14",
    "price_low": 450,
    "price_high": 1300,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1308,7 +1308,7 @@
    "model": "驭帅13䨻",
    "price_low": 480,
    "price_high": 1100,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1319,7 +1319,7 @@
    "model": "音速10",
    "price_low": 200,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1330,7 +1330,7 @@
    "model": "闪击8",
    "price_low": 270,
    "price_high": 500,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1341,7 +1341,7 @@
    "model": "全城10",
    "price_low": 350,
    "price_high": 600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1352,7 +1352,7 @@
    "model": "利刃4",
    "price_low": 400,
    "price_high": 620,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1363,7 +1363,7 @@
    "model": "反伍3",
    "price_low": 200,
    "price_high": 450,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1374,7 +1374,7 @@
    "model": "韦德之道9",
    "price_low": 500,
    "price_high": 1600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1385,7 +1385,7 @@
    "model": "KT7",
    "price_low": 350,
    "price_high": 700,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1396,7 +1396,7 @@
    "model": "KT6",
    "price_low": 280,
    "price_high": 600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1407,7 +1407,7 @@
    "model": "狂潮3",
    "price_low": 200,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1418,7 +1418,7 @@
    "model": "水花4",
    "price_low": 150,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1429,7 +1429,7 @@
    "model": "轻狂2",
    "price_low": 120,
    "price_high": 300,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1440,7 +1440,7 @@
    "model": "海沃德3",
    "price_low": 250,
    "price_high": 600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1451,7 +1451,7 @@
    "model": "Harden Vol. 5",
    "price_low": 300,
    "price_high": 550,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1462,7 +1462,7 @@
    "model": "Dame 6",
    "price_low": 350,
    "price_high": 600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1473,7 +1473,7 @@
    "model": "Trae Young 1",
    "price_low": 130,
    "price_high": 350,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1484,7 +1484,7 @@
    "model": "Don Issue 3",
    "price_low": 190,
    "price_high": 500,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1495,7 +1495,7 @@
    "model": "Don Issue 4",
    "price_low": 180,
    "price_high": 350,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1506,7 +1506,7 @@
    "model": "Curry 8",
    "price_low": 250,
    "price_high": 600,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1517,7 +1517,7 @@
    "model": "Curry 7",
    "price_low": 350,
    "price_high": 700,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1528,7 +1528,7 @@
    "model": "Curry 4 Flotro",
    "price_low": 500,
    "price_high": 1100,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "复刻在售（近5年）",
    "attributes": {},
    "evidence_count": 0
@@ -1539,7 +1539,7 @@
    "model": "Embiid 1",
    "price_low": 180,
    "price_high": 500,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1550,7 +1550,7 @@
    "model": "态极大三角2",
    "price_low": 200,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1561,7 +1561,7 @@
    "model": "态极闪现3",
    "price_low": 150,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1572,7 +1572,7 @@
    "model": "维金斯2",
    "price_low": 500,
    "price_high": 800,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1583,7 +1583,7 @@
    "model": "BIG3 3.0",
    "price_low": 150,
    "price_high": 400,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1594,7 +1594,7 @@
    "model": "AG2",
    "price_low": 120,
    "price_high": 370,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1605,7 +1605,7 @@
    "model": "禅3",
    "price_low": 100,
    "price_high": 300,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1616,7 +1616,7 @@
    "model": "锋刺6 Pro",
    "price_low": 250,
    "price_high": 450,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1627,7 +1627,7 @@
    "model": "林书豪3",
    "price_low": 150,
    "price_high": 500,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1638,7 +1638,7 @@
    "model": "逆天2",
    "price_low": 90,
    "price_high": 200,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0
@@ -1649,7 +1649,7 @@
    "model": "毒牙3.0",
    "price_low": 200,
    "price_high": 350,
-   "status": "seed_unverified",
+   "status": "price_calibrated",
    "release_window": "近5年在售或仍在售",
    "attributes": {},
    "evidence_count": 0

@@ -23,6 +23,7 @@ interface Detail {
     model: string;
     price_low: number;
     price_high: number;
+    status?: string;
     subscores: Record<string, number>;
     score_method?: string;
     evidence_count: number;
@@ -109,8 +110,18 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               <div className="mt-1 text-sm text-fog">
                 {shoe.brand} · <span className="font-mono text-snow/80">¥{shoe.price_low}–{shoe.price_high}</span>
               </div>
+              <div className="mt-1 text-[10px] text-fog/60">
+                {shoe.status === 'price_calibrated'
+                  ? '价格已按 2026-12 电商/识货快照校准（逐款依据见 docs/price-check.md）'
+                  : '价格为编辑估计（未逐款校准），可能高于当前市场价，仅供选购参考'}
+              </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
+                {shoe.status === 'price_calibrated' ? (
+                  <Chip tone="ghost">价格已校准</Chip>
+                ) : (
+                  <Chip tone="ghost">价格编辑估计</Chip>
+                )}
                 {shoe.score_method === 'llm' ? (
                   <Chip tone="accent">LLM 逐维评分</Chip>
                 ) : (

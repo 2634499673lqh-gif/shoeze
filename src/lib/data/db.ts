@@ -50,7 +50,7 @@ export function loadVectors(): { id: string; vec: number[] }[] {
 
 export function getShoe(id: string): ShoeRow | null {
   const r = getDb()
-    .prepare('SELECT id, brand, model, price_low, price_high, subscores, score_method, evidence_count FROM shoes WHERE id = ?')
+    .prepare('SELECT id, brand, model, price_low, price_high, status, subscores, score_method, evidence_count FROM shoes WHERE id = ?')
     .get(id) as (Omit<ShoeRow, 'subscores'> & { subscores: string }) | undefined;
   return r ? { ...r, subscores: JSON.parse(r.subscores) as Subscores } : null;
 }
