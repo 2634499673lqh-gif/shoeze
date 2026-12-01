@@ -7,6 +7,7 @@ export interface ShoeRow {
   price_low: number;
   price_high: number;
   subscores: Subscores;
+  score_method?: string;
   evidence_count: number;
 }
 

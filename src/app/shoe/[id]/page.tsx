@@ -24,6 +24,7 @@ interface Detail {
     price_low: number;
     price_high: number;
     subscores: Record<string, number>;
+    score_method?: string;
     evidence_count: number;
   };
   evidence: Evidence[];
@@ -110,6 +111,11 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
+                {shoe.score_method === 'llm' ? (
+                  <Chip tone="accent">LLM 逐维评分</Chip>
+                ) : (
+                  <Chip>规则评分</Chip>
+                )}
                 {evidence.some((e) => !e.mock) ? (
                   <>
                     {(['B站·专栏', 'B站', '虎扑', 'B站·评论'] as const).map((p) => {
@@ -154,7 +160,12 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
               </button>
             ))}
           </div>
-          <p className="mt-3 text-[10px] text-fog/60">点击维度可筛选下方证据 · 综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7 / 热评 0.4</p>
+          <p className="mt-3 text-[10px] text-fog/60">
+            点击维度可筛选下方证据 ·{' '}
+            {shoe.score_method === 'llm'
+              ? 'LLM 逐条逐维抽取（-2~2）× 来源置信度 × 作者去重，按样本量向 5 收缩 · 专栏 1.0 / 视频 0.8'
+              : '综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7 / 热评 0.4'}
+          </p>
         </div>
 
         <div className="mt-8 flex items-center justify-between">

@@ -33,6 +33,7 @@ def main() -> None:
             release_window TEXT NOT NULL,
             attributes TEXT NOT NULL DEFAULT '{}',
             subscores TEXT NOT NULL DEFAULT '{}',
+            score_method TEXT NOT NULL DEFAULT 'rule',
             evidence_count INTEGER NOT NULL DEFAULT 0
         );
         CREATE TABLE evidence (
@@ -59,18 +60,22 @@ def main() -> None:
     )
 
     subscores = {}
+    methods = {}
     subs_path = DATA_DIR / "subscores.json"
     if subs_path.exists():
-        subscores = load_json(subs_path)["subscores"]
+        _subs = load_json(subs_path)
+        subscores = _subs["subscores"]
+        methods = _subs.get("methods", {})
 
     conn.executemany(
-        "INSERT INTO shoes (id, brand, model, price_low, price_high, status, release_window, attributes, subscores) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO shoes (id, brand, model, price_low, price_high, status, release_window, attributes, subscores, score_method) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         [
             (
                 s["id"], s["brand"], s["model"], s["price_low"], s["price_high"],
                 s["status"], s["release_window"], json.dumps(s.get("attributes", {}), ensure_ascii=False),
                 json.dumps(subscores.get(s["id"], {}), ensure_ascii=False),
+                methods.get(s["id"], "rule"),
             )
             for s in shoes
         ],
