@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-01",
-  "current": "real-photos-live-ready-to-publish",
+  "current": "catalog-150-ready-to-publish",
   "overall_percent": 96,
   "milestones": [
     {
@@ -44,10 +44,10 @@
       "id": "M1",
       "name": "数据管线与鞋库",
       "status": "in_progress",
-      "percent": 92,
+      "percent": 96,
       "items": [
         {
-          "name": "seed 鞋库 91 双 / 9 品牌",
+          "name": "seed 鞋库 150 双 / 9 品牌（5年热门+复刻）",
           "done": true
         },
         {
@@ -88,11 +88,11 @@
         },
         {
           "name": "LLM 结构化抽取替换 Mock",
-          "done": false
+          "done": true
         },
         {
-          "name": "图片资产（AI 兜底已上线，官方图待接）",
-          "done": false
+          "name": "图片资产（150/150 真实鞋图，AI 插画仅兜底）",
+          "done": true
         },
         {
           "name": "bge 真实向量召回（bge-small-zh-v1.5 离线+运行时）",
@@ -243,6 +243,6 @@
     "typecheck": "pass",
     "tests": "27/27 pass",
     "evals": "6 项确定性 100% + 解释有据率 98% + NDCG@10 0.789（LLM）",
-    "pipeline": "107 shoes / 2293 evidence (989 real: 视频425+热评486+专栏29+虎扑49), 107/107 真实鞋图, 47 款价格批量校准, LLM 逐维评分 106/107 双(≈¥0.34), low_coverage=0"
+    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 150/150 真实鞋图, 93 条价格校准记录, LLM 逐维评分 150/150 双(本轮≈¥0.40), offtopic 剔除149条, low_coverage=0"
   }
 }

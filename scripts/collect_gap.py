@@ -11,7 +11,7 @@ import re
 import sqlite3
 import time
 
-from collect import QUERY_OVERRIDE, BilibiliAdapter, rule_extract, strip_tags
+from collect import ALIASES, QUERY_OVERRIDE, BilibiliAdapter, rule_extract, strip_tags
 from collect_hupu import TITLE_WORDS, post_body, search_posts
 from models import DATA_DIR, load_json
 
@@ -66,7 +66,8 @@ EXTRA = {
 
 
 def aliases(model: str) -> list[str]:
-    out = [norm(model)] + [norm(a) for a in EXTRA.get(model, [])]
+    extra = EXTRA.get(model, []) + ALIASES.get(model, [])
+    out = [norm(model)] + [norm(a) for a in extra]
     return list(dict.fromkeys(out))
 
 
@@ -100,7 +101,7 @@ def main() -> None:
     for i, shoe in enumerate(shoes):
         keys = aliases(shoe["model"])
         queries = [QUERY_OVERRIDE.get(shoe["model"], f"{shoe['brand']} {shoe['model']} 测评"), f"{shoe['model']} 实战"]
-        extra = EXTRA.get(shoe["model"], [])
+        extra = EXTRA.get(shoe["model"], []) + ALIASES.get(shoe["model"], [])
         if extra:
             queries.append(f"{extra[0]} 实战")
         got = 0

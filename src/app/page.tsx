@@ -222,7 +222,7 @@ export default function HomePage() {
           <div className="mt-8 grid max-w-md grid-cols-3 divide-x divide-line">
             {[
               ["12", "维画像"],
-              ["107", "双现役鞋库"],
+              ["150", "双现役鞋库"],
               ["10", "条推荐 · 带证据"],
             ].map(([num, label]) => (
               <div key={label} className="px-4 first:pl-0 last:pr-0">
@@ -441,7 +441,7 @@ export default function HomePage() {
                     </button>
                     {error && <p className="text-center text-[11px] text-ember">{error}</p>}
                     <p className="text-center text-[10px] text-fog/70">
-                      真实引擎 · 107 双鞋库 · 真实证据 + Mock 均标注
+                      真实引擎 · 150 双鞋库 · 真实证据 + Mock 均标注
                     </p>
                   </div>
                 ) : (
@@ -477,7 +477,7 @@ export default function HomePage() {
                     </button>
                     {error && <p className="text-center text-[11px] text-ember">{error}</p>}
                     <p className="text-center text-[10px] text-fog/70">
-                      真实引擎 · 107 双鞋库 · 真实证据 + Mock 均标注
+                      真实引擎 · 150 双鞋库 · 真实证据 + Mock 均标注
                     </p>
                   </div>
                 )}

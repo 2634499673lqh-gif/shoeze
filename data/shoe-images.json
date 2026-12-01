@@ -640,5 +640,263 @@
     "source": "搜狐开箱资讯图",
     "model": "锋刺RISE 3.0",
     "verified": true
+  },
+  "nike-26": {
+    "url": "http://q4.itc.cn/q_70/images03/20260323/6c00d66e1b284f5baa5cd6bd5dc4e334.png",
+    "source": "搜狐球鞋资讯图",
+    "model": "Kobe 3 Low Protro",
+    "verified": true
+  },
+  "nike-27": {
+    "url": "https://img.alicdn.com/bao/uploaded/i2/2564079176/O1CN01jwmBuC2HefNpQ2IO1_!!2564079176.jpg",
+    "source": "淘宝商品图",
+    "model": "Kobe 4 Protro",
+    "verified": true
+  },
+  "nike-28": {
+    "url": "https://img.alicdn.com/bao/uploaded/i3/2564079176/O1CN01X5TiuJ2HefQX0eaWl_!!2564079176.jpg",
+    "source": "淘宝商品图",
+    "model": "Kobe 5 Protro",
+    "verified": true
+  },
+  "nike-29": {
+    "url": "http://image-cdn.poizon.com/app/2025/community/2596009160_byte1361215byte_3f76abe4531335ae44c48f283b1ab8f7_iOS_w1131h1697.jpg",
+    "source": "得物社区",
+    "model": "Kobe 6 Protro",
+    "verified": true
+  },
+  "nike-30": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/1118823_byte678038byte_dd440ce1ce7fcb200f91a99408c6a0cf_iOS_w1920h1920.jpg",
+    "source": "得物社区",
+    "model": "Kobe 8 Protro",
+    "verified": true
+  },
+  "nike-31": {
+    "url": "http://image-cdn.poizon.com/app/2025/community/1720403085_byte968375byte_4534281018a3d2b0decd02512765869b_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "Kobe 9 Protro",
+    "verified": true
+  },
+  "nike-32": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/1517037571_modelV2148Amodel_byte832697byte_d1799b7b0cf3b6ce513c5fe76f1c67aa_du_android_w4500_h4500.jpg",
+    "source": "得物社区",
+    "model": "KD 14",
+    "verified": true
+  },
+  "nike-33": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/12202229_modelREP-AN00model_byte968609byte_74b2c98302dcc54bf54068cec6e242b2_du_android_w4500_h4500.jpg",
+    "source": "得物社区",
+    "model": "Kyrie 7",
+    "verified": true
+  },
+  "nike-34": {
+    "url": "https://img.alicdn.com/bao/uploaded/i3/2780812298/O1CN01DOia6e9074F2R3rs_!!4611686018427384842-0-item_pic.jpg",
+    "source": "淘宝商品图",
+    "model": "Kyrie 8",
+    "verified": true
+  },
+  "nike-35": {
+    "url": "https://img.alicdn.com/bao/uploaded/i1/1730473343/O1CN01lIgQvpogJpE2BpTa_!!1730473343.jpg",
+    "source": "淘宝商品图",
+    "model": "Air Jordan 38",
+    "verified": true
+  },
+  "li-ning-23": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/2022842389_model23046PNC9Cmodel_byte574153byte_837536bf3a0de5d9099875a230030685_du_android_w3000_h3000.jpg",
+    "source": "得物社区(驭帅14 䨻 Low)",
+    "model": "驭帅14",
+    "verified": true
+  },
+  "li-ning-25": {
+    "url": "https://img.alicdn.com/bao/uploaded/i4/1932891541/O1CN01nABivG1NFpL4CYhTL_!!1932891541.jpg",
+    "source": "淘宝商品图",
+    "model": "音速10",
+    "verified": true
+  },
+  "li-ning-26": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/1456421690_byte190445byte_8a0b5dbdf8137a90a1133d2936d4b217_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "闪击8",
+    "verified": true
+  },
+  "li-ning-24": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/1871246_modelSM-F9360model_byte755002byte_3f1e41cbc8151c3dc3b62ca28440568c_du_android_w3000_h3000.jpg",
+    "source": "得物社区",
+    "model": "驭帅13䨻",
+    "verified": true
+  },
+  "li-ning-27": {
+    "url": "http://image-cdn.poizon.com/app/2023/community/1412579814_byte402836byte_95ee4451d8a210be6f2174320cd628c1_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "全城10",
+    "verified": true
+  },
+  "li-ning-28": {
+    "url": "http://image-cdn.poizon.com/app/2026/community/1546904881_byte2075206byte_a18096b287f0a33957d24ad0cee51051_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "利刃4",
+    "verified": true
+  },
+  "li-ning-29": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/57881136_byte245770byte_a30a3435f167d5f51830c2705e9af769_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "反伍3",
+    "verified": true
+  },
+  "li-ning-30": {
+    "url": "https://img.alicdn.com/imgextra/i3/3409610362/O1CN01342ivH1EXqLXTRtWI_!!3409610362.jpg",
+    "source": "淘宝",
+    "model": "韦德之道9",
+    "verified": true
+  },
+  "anta-18": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/19540713_modelV2178Amodel_byte788401byte_873c5afa374ddc67a1d460d346a8b90b_du_android_w4500_h4500.jpg",
+    "source": "得物社区",
+    "model": "KT7",
+    "verified": true
+  },
+  "anta-19": {
+    "url": "https://img.alicdn.com/bao/uploaded/i2/2217893354484/O1CN01fXVLkG8DdWD2vH2e_!!2217893354484.jpg",
+    "source": "淘宝",
+    "model": "KT6",
+    "verified": true
+  },
+  "anta-20": {
+    "url": "https://img.alicdn.com/bao/uploaded/i2/2217893354484/O1CN010GDMVkuk7fE2vH2e_!!2217893354484.jpg",
+    "source": "淘宝",
+    "model": "狂潮3",
+    "verified": true
+  },
+  "anta-21": {
+    "url": "http://image-cdn.poizon.com/app/2023/community/27394229_byte3506404byte_e0c523d6cbc55b343bd247db97b41795_iOS_w4500h4500.jpg",
+    "source": "得物社区",
+    "model": "水花4",
+    "verified": true
+  },
+  "anta-22": {
+    "url": "https://img.alicdn.com/bao/uploaded/i4/2217893354484/O1CN01NwLXmjodRfI2vH2e_!!2217893354484.jpg",
+    "source": "淘宝",
+    "model": "轻狂2",
+    "verified": true
+  },
+  "anta-23": {
+    "url": "https://img.alicdn.com/bao/uploaded/i2/2217893354484/O1CN0151hFrjPvaFK2vH2e_!!2217893354484.jpg",
+    "source": "淘宝",
+    "model": "海沃德3",
+    "verified": true
+  },
+  "adidas-15": {
+    "url": "https://img.alicdn.com/bao/uploaded/i1/817462628/O1CN01kTyKze1VHfcZQu8dX_!!817462628.jpg",
+    "source": "淘宝",
+    "model": "Harden Vol. 5",
+    "verified": true
+  },
+  "adidas-16": {
+    "url": "https://img.alicdn.com/bao/uploaded/i1/1672119733/O1CN01LWtZbW2LllVehlzb4_!!1672119733-0-lubanu-s.jpg",
+    "source": "淘宝",
+    "model": "Dame 6",
+    "verified": true
+  },
+  "adidas-17": {
+    "url": "https://img.alicdn.com/bao/uploaded/i4/2210715771824/O1CN01P1ySDn1PLRPiprjrs_!!0-item_pic.jpg",
+    "source": "淘宝",
+    "model": "Trae Young 1",
+    "verified": true
+  },
+  "adidas-18": {
+    "url": "http://img.alicdn.com/bao/uploaded/i1/2776866684/O1CN01YJxobe1zFK33VQr1r_!!2776866684.jpg",
+    "source": "淘宝",
+    "model": "Don Issue 3",
+    "verified": true
+  },
+  "adidas-19": {
+    "url": "http://image-cdn.poizon.com/app/2022/community/158118_byte277188byte_15250af22def9ab479d70bc300bbf09b_iOS_w1280h1920.jpg",
+    "source": "得物社区",
+    "model": "Don Issue 4",
+    "verified": true
+  },
+  "ua-9": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/14045519_byte305401byte_b8426a3bbfd87cc30d681ddc8b660b5f_iOS_w1080h1620.jpg",
+    "source": "得物社区",
+    "model": "Curry 8",
+    "verified": true
+  },
+  "ua-10": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/13897662_modelPHK110model_byte594267byte_390b4846a62ba5ce01a7065dd24aa912_du_android_w3000_h3000.jpg",
+    "source": "得物社区",
+    "model": "Curry 7",
+    "verified": true
+  },
+  "ua-11": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/1534866532_byte496596byte_46ca88f0165af4215832c9f846894f5b_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "Curry 4 Flotro",
+    "verified": true
+  },
+  "ua-12": {
+    "url": "https://img.alicdn.com/bao/uploaded/i3/1876173218/O1CN01IIMVBT1Zdtg9uXCwA_!!1876173218.jpg",
+    "source": "淘宝",
+    "model": "Embiid 1",
+    "verified": true
+  },
+  "peak-10": {
+    "url": "https://img.alicdn.com/bao/uploaded/i1/2071995718/O1CN01FOaYmk1s6tYRxWXTe_!!0-item_pic.jpg",
+    "source": "淘宝",
+    "model": "态极大三角2",
+    "verified": true
+  },
+  "peak-11": {
+    "url": "http://image-cdn.poizon.com/app/2025/community/2002358048_byte1343267byte_af76093a421cf5d27e7ca40a3dc34d13_iOS_w1170h1560.jpg",
+    "source": "得物社区",
+    "model": "态极闪现3",
+    "verified": true
+  },
+  "peak-12": {
+    "url": "http://image-cdn.poizon.com/app/2023/community/137374_byte222793byte_f1dbc888bae661381299e2214566718b_iOS_w1440h1920.jpg",
+    "source": "得物社区",
+    "model": "维金斯2",
+    "verified": true
+  },
+  "361-10": {
+    "url": "https://img.alicdn.com/imgextra/i3/2212557260142/O1CN01oPfCh2j6pSB1WPfQ_!!2212557260142.jpg",
+    "source": "淘宝",
+    "model": "BIG3 3.0",
+    "verified": true
+  },
+  "361-11": {
+    "url": "http://image-cdn.poizon.com/app/2023/community/1368067328_byte190723byte_3a555c34aa81d28e3e65527cfea7dc2f_iOS_w1280h1280.jpg",
+    "source": "得物社区",
+    "model": "AG2",
+    "verified": true
+  },
+  "361-12": {
+    "url": "http://am.zdmimg.com/202407/23/669efaf20eb0f4489.jpg_e1080.jpg",
+    "source": "什么值得买",
+    "model": "禅3",
+    "verified": true
+  },
+  "qiaodan-7": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/13337606_modelSM-F9360model_byte809950byte_72980e492801fea0129bfc1d7b6c45ca_du_android_w4500_h4500.jpg",
+    "source": "得物社区",
+    "model": "锋刺6 Pro",
+    "verified": true
+  },
+  "xtep-11": {
+    "url": "https://img.alicdn.com/bao/uploaded/i2/899379702/O1CN016N3TgR2LXZgnXDutn_!!899379702.jpg",
+    "source": "淘宝商品图",
+    "model": "林书豪3",
+    "verified": true
+  },
+  "xtep-12": {
+    "url": "https://img.alicdn.com/bao/uploaded/i4/2214437982445/O1CN01QD43jSlyNQF49oPo_!!4611686018427384045-0-item_pic.jpg",
+    "source": "淘宝商品图",
+    "model": "逆天2",
+    "verified": true
+  },
+  "qiaodan-9": {
+    "url": "http://image-cdn.poizon.com/app/2024/community/2225714547_model21121210Cmodel_byte614946byte_c9761ef2214eb7d1b62f42e16666d7fe_du_android_w1921_h1442.webp",
+    "source": "得物社区实拍",
+    "model": "毒牙3.0",
+    "verified": true
   }
 }
