@@ -162,7 +162,7 @@ export default function ResultsPage() {
   const view = (live ?? demoSnapshot) as unknown as LivePayload;
 
   /** 带着调整后的画像重跑同一条 Agent 链路（确定性骨架 + LLM 解释），原地刷新结果。 */
-  async function rerun(profile: LivePayload["profile"], note: string) {
+  async function rerun(profile: LivePayload["profile"], note: string, logAdjust = false) {
     setRerunning(true);
     try {
       const res = await fetch("/api/agent", {
@@ -185,6 +185,17 @@ export default function ResultsPage() {
       setAdjustOpen(false);
       setWrongOpen(null);
       setAdjustNote(`${note}；Top1 ${before ?? "—"} → ${data.top[0].model}，已重新排序。`);
+      if (logAdjust) {
+        void fetch("/api/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            verdict: "adjust",
+            reason: note,
+            adjustment: { type: "profile", profilePatch: profile },
+          }),
+        });
+      }
     } catch (e) {
       setAdjustNote(e instanceof Error ? e.message : "调整失败，请重试");
     } finally {
@@ -209,7 +220,8 @@ export default function ResultsPage() {
         budgetMax: Math.max(300, Math.min(2000, draft.budgetMax ?? 800)),
         prefs: { ...(draft.prefs ?? {}) },
       },
-      "已按调整后的需求重新排序"
+      "已按调整后的需求重新排序",
+      true
     );
   }
 

@@ -11,8 +11,8 @@ export async function POST(req: NextRequest) {
     shoeIds?: string[];
     adjustment?: { type?: unknown; shoeId?: unknown; profilePatch?: unknown };
   };
-  if (body.verdict !== 'up' && body.verdict !== 'down') {
-    return NextResponse.json({ error: 'verdict 必须为 up/down' }, { status: 400 });
+  if (body.verdict !== 'up' && body.verdict !== 'down' && body.verdict !== 'adjust') {
+    return NextResponse.json({ error: 'verdict 必须为 up/down/adjust' }, { status: 400 });
   }
   const record = {
     at: new Date().toISOString(),

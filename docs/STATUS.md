@@ -79,6 +79,7 @@
 - **自然语言偏好生效修复**：此前「缓震/耐磨」等关键词只参与召回 tie-break、不影响打分；现在 `extractProfile` 同时映射为 prefs=5，输入「缓震耐磨」真的会加权。
 - **结果页原地再调整**：「调整需求 · 重新推荐」面板可改预算（300–2000）/场地/位置/偏好，携带 `prev.profile` 重跑同一条 LangGraph Agent（确定性骨架 + LLM 解释），原地刷新 Top10，并展示调整前后 Top1 对比。
 - **单双纠错闭环**：每张卡「不推荐这双？说个原因」→ 太贵（降预算 + 排除）/太重/不够缓震/包裹不好/颜值不喜欢（对应维度设为重点 + 排除）/换一双（仅排除）；`excludeIds` 作为新增硬约束，被排除鞋不再出现；调整写入 `data/feedback.jsonl` 的 `adjustment.profilePatch` 供后续挖掘。
+- **调整落盘**：顶部「调整需求」面板的整卡调整以 `verdict=adjust` 写入 feedback.jsonl（完整画像 patch），单双纠错为 `verdict=down + adjustment`；用户侧无需登录，日志在服务端 `data/feedback.jsonl`。
 - 自检：typecheck ✓ · 33/33 单测（新增 excludeIds、关键词→prefs、prev 重排）✓ · build ✓ · Playwright 实测（首页开关→实时推荐→改预算/场地重排→单双「太重」排除并出现「重点 · 轻量」）。
 
 ## 阻塞项（需要用户提供才能继续）
