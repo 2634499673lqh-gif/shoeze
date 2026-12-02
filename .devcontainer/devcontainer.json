@@ -2,7 +2,8 @@
   "name": "ShoeZe",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
   "postCreateCommand": "npm ci",
-  "postStartCommand": "pkill -f 'next dev' || true; nohup npm run dev -- -H 0.0.0.0 > /tmp/shooze-dev.log 2>&1 &",
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "postAttachCommand": "bash .devcontainer/start.sh",
   "forwardPorts": [3000],
   "portsAttributes": {
     "3000": {
