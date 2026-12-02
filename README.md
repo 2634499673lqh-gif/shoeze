@@ -67,7 +67,7 @@ npm run dev                            # http://localhost:3000
 
 1. 点上方按钮（或仓库 **Code → Codespaces → Create codespace on master**）
 2. 首次创建自动执行 `npm ci`（2–5 分钟，含原生模块），随后 `.devcontainer/start.sh` 在后台启动 `npm run dev`
-3. 在左下 **Ports** 面板打开 3000 的预览地址（默认私有，需登录 GitHub；右键端口可改为 Public 分享）
+3. 在左下 **Ports** 面板打开 3000 的预览地址（仓库默认设为 Public，任何人凭链接可访问；如需收回，右键端口 → Port Visibility → Private）
 4. 仓库已配置 Codespaces secret `DEEPSEEK_API_KEY`，创建后自动启用 LLM 解释；fork 或自建仓库需在 **Settings → Codespaces** 自配，未配置时回退确定性模板
 
 > Codespaces 个人免费额度约 120 核时/月（2 核机器 ≈ 60 小时）；停止 Codespace 后预览链接失效，重新启动即可。数据库与证据已入库，无需重新采集。
