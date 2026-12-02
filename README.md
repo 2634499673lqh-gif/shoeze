@@ -58,6 +58,15 @@ npm run dev                            # http://localhost:3000
 
 > 仓库已附带构建好的 `data/shooze.db` 与证据 jsonl，**克隆后 `npm install && npm run dev` 即可直接跑**，无需重新采集。
 
+### GitHub Codespaces 在线预览（无需本地环境）
+
+1. 打开仓库 → **Code → Codespaces → Create codespace on master**
+2. 首次创建会自动执行 `npm ci`，随后在后台启动 `npm run dev`（端口 3000）
+3. 在左下 **Ports** 面板打开 3000 的预览地址（端口默认私有，需登录 GitHub）
+4. 想启用真实 LLM：GitHub **Settings → Codespaces → Secrets** 添加 `DEEPSEEK_API_KEY` 并授权本仓库，然后重启 Codespace；未配置 key 时解释层自动回退确定性模板
+
+> Codespaces 免费额度按账号计；停止 Codespace 后预览链接失效。数据库与证据已入库，无需重新采集。
+
 自检与评估：
 
 ```bash
