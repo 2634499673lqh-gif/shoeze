@@ -55,6 +55,8 @@ python3 scripts/llm_extract.py --all     # DeepSeek 逐条逐维情感抽取（-
 python3 scripts/compute_subscores.py   # 多源证据 → 加权维度子分（LLM 优先，规则回退）
 python3 scripts/build_db.py            # SQLite + FTS5
 node scripts/embed.mjs                 # bge 向量预计算（经 hf-mirror 下载模型）
+# 或一步完成并自检：
+npm run db:build && npm run db:check   # 建库 + 向量 + seed/管线校验
 python3 scripts/validate_pipeline.py   # 质量报告
 npm run dev                            # http://localhost:3000
 ```
@@ -77,7 +79,7 @@ npm run dev                            # http://localhost:3000
 ```bash
 npm run typecheck   # tsc --noEmit
 npm test            # 27 单测（评分/引擎/Agent/护栏/解释层）
-npm run eval        # 30 画像确定性评估 → evals/report.md（Mock，零成本）
+npm run eval        # 40 画像确定性评估（含 held-out）→ evals/report.md（Mock，零成本）
 npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/llm-report.md
 ```
 
@@ -87,14 +89,15 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 
 | 指标 | 结果 |
 | --- | --- |
-| 画像解析准确率 | 100%（102/102） |
-| 硬约束满足率 | 100%（30/30，含极端/冲突画像） |
+| 画像解析准确率 | 100%（137/137） |
+| 硬约束满足率 | 100%（40/40，含极端/冲突/held-out 画像） |
 | 排序确定性 | 100% |
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
-| 解释有据率（LLM） | 98%（49/50，DeepSeek 抽样） |
-| NDCG@10（LLM 评判） | 0.789（10 画像，6 典型 + 4 极端；107 双鞋库时期测得，150 双后待复测） |
-| P95 单轮延迟 | ~21 ms（本地 SQLite + 向量召回） |
+| 解释有据率（LLM） | 100%（100/100，DeepSeek；无证据时客观声明，引用不足则回退证据摘录） |
+| NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
+| Top10 覆盖 / 品牌多样性 | 40/150 双 · 平均 5.5 个品牌/画像（9 品牌库） |
+| P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |
 
 详见 [evals/report.md](evals/report.md)、[evals/llm-report.md](evals/llm-report.md) 与 [evals/ndcg-report.md](evals/ndcg-report.md)。LLM 指标运行：`npm run eval:llm` / `npm run eval:ndcg`（需 .env 中的 DeepSeek key）。
 
@@ -103,7 +106,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 - 鞋库 150 双 / 9 品牌（2026-12 扩编：5 年内热门在售 + Kobe Protro 等复刻；三轮补采后仍无测评的冷门款已剔除替换）；价格已校准 109 款（逐款记录见 docs/price-check.md），其余 41 款为编辑估计、可能高于当前市场价，详情页逐款标注
 - 证据分两级：**真实**（B 站视频/专栏/热评 + 虎扑长帖，摘要 + 原始链接）与 **Mock**（`mock://` 占位，仅管线自检），页面与报告均明确标记
 - 维度子分两条路径（详情页逐鞋标注）：① **LLM 逐维评分**——抓取测评原文（视频简介+热评、专栏全文），DeepSeek 逐条逐维抽取 -2~2 分 + 来源置信度，按 种类权重×置信度×作者去重 加权，再按样本量向 5 收缩（避免少量好评打满）；② **规则评分**（回退）= 5 + 5×Σ(来源权重×情感)/Σ权重，权重 专栏 1.0 > 视频 0.8 > 虎扑 0.7 > 热评 0.4。真实证据 ≥5 条的鞋只信真实
-- LLM 解释强制引用证据具体说法，无证据时客观描述维度，不编造（实测有据率 98%）
+- LLM 解释强制引用证据具体说法，无证据时客观描述维度，不编造（实测有据率 100%；引用不足时回退为证据原文摘录）
 - **鞋图**：150/150 双全部为真实商品/社区图（淘宝/得物/识货/京东/B站/什么值得买/拼多多/搜狐资讯），逐鞋标注来源与原始链接（`data/shoe-images.json`、`data/assets.manifest.json`）；AI 品牌插画仅作兜底保留并标注「AI 插画 · 非实物」。**图片仅限非商用本地 demo 引用，版权归原商家/拍摄者所有，如权利人有异议即删除**
 - 推荐仅供选购参考，不构成购买建议
 
@@ -114,8 +117,10 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 **公网（Vercel / Cloudflare）**：Next.js 15 App Router，`npm run build` 产物可直接部署。注意：
 - `better-sqlite3`、`@xenova/transformers` 为原生模块，需 Node runtime（非 Edge）；Vercel 默认 Node 函数可用
 - 向量模型缓存 `data/models` 不入库，首次请求经 hf-mirror 下载（或部署时预置）
-- 护栏已内置：IP 限流 30/分、每日 5000 请求封顶、结果缓存；LLM 另有日调用封顶（默认 300）控成本
-- 环境变量：`LLM_PROVIDER`、`DEEPSEEK_API_KEY`、`LLM_DAILY_CALL_CAP`（见 `.env.example`）
+- 护栏已内置：IP 限流 30/分、每日 5000 请求封顶、结果缓存；LLM 另有日调用封顶（默认 300）控成本与 30s 请求超时（失败自动回退模板）
+- 护栏为**单实例内存实现**（按进程计数、重启清零）：本地 demo / 单实例够用；多实例部署需换 Redis/Upstash 共享限流与缓存
+- API 入参有界：`/api/agent` 请求体 ≤20KB、`prev` ≤4KB；`/api/feedback` ≤16KB、`profilePatch` ≤1.2KB，畸形 JSON 返回 400 而非 500
+- 环境变量：`LLM_PROVIDER`、`DEEPSEEK_API_KEY`、`LLM_DAILY_CALL_CAP`、`LLM_TIMEOUT_MS`（见 `.env.example`）
 
 ## 文档
 

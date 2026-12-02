@@ -31,7 +31,7 @@ async function main() {
     console.error('需 LLM_PROVIDER=deepseek（node --env-file=.env）');
     process.exit(1);
   }
-  const sample = profiles.filter((p) => p.kind === 'typical').slice(0, 5);
+  const sample = profiles.filter((p) => p.kind === 'typical');
   let grounded = 0;
   let total = 0;
   let honestNoEv = 0;
@@ -65,7 +65,7 @@ async function main() {
   const pct = ((grounded / total) * 100).toFixed(1);
   const report = `# ShoeZe LLM 评估报告（M4 · 解释有据率）
 
-- 日期：2026-12-01 · Provider：DeepSeek-chat · 抽样 ${sample.length} 典型画像
+- 日期：${new Date().toISOString().slice(0, 10)} · Provider：DeepSeek-chat · 抽样 ${sample.length} 典型画像
 - 成本：${sample.length} 次批量解释调用（Top10 合并单次请求）
 
 ## 指标

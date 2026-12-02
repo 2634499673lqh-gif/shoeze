@@ -53,6 +53,10 @@ export const PREF_DIMS = [
   'lightweight',
   'durability',
   'breathability',
+  'grip',
+  'support',
+  'stability',
+  'bounce',
   'looks',
 ] as const;
 

@@ -1,8 +1,8 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-02",
-  "current": "catalog-150-ready-to-publish",
-  "overall_percent": 96,
+  "current": "audit-fixes-done-price-deferred",
+  "overall_percent": 99,
   "milestones": [
     {
       "id": "M0",
@@ -180,14 +180,14 @@
       "id": "M4",
       "name": "评估",
       "status": "in_progress",
-      "percent": 88,
+      "percent": 98,
       "items": [
         {
-          "name": "30 画像测试集 + 5 追问链路",
+          "name": "40 画像测试集（30 开发 + 10 held-out）+ 5 追问链路",
           "done": true
         },
         {
-          "name": "确定性指标全 100% / P95 9ms",
+          "name": "确定性指标全 100% / P95 31ms",
           "done": true
         },
         {
@@ -195,13 +195,13 @@
           "done": true
         },
         {
-          "name": "解释有据率 98% + NDCG@10 0.789（DeepSeek 实测）",
+          "name": "解释有据率 100%（100/100）+ NDCG@10 0.928（40 画像，含 10 held-out）",
           "done": true
         }
       ],
-      "progress": 95,
+      "progress": 98,
       "notes": [
-        "NDCG@10 0.789（10 画像 LLM 评判）；证据补采 +160 真实；5 双价格抽查校准；9 品牌 AI 示意插画上线"
+        "NDCG@10 0.928（平均相关性 1.69/3，40 画像）；Top10 覆盖 40/150、平均 5.5 品牌/画像；预算上沿超限率 27.5% 留待价格专项"
       ]
     },
     {
@@ -245,8 +245,8 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "33/33 pass",
-    "evals": "6 项确定性 100% + 解释有据率 98% + NDCG@10 0.789（LLM）",
-    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 150/150 真实鞋图, 109 条价格校准记录, LLM 逐维评分 150/150 双(本轮≈¥0.40), offtopic 剔除149条, low_coverage=0"
+    "tests": "45/45 pass",
+    "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
+    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 位置标签 150/150, 真实鞋图 150/150, 109 条价格校准记录, LLM 逐维评分 150/150 双, 真实覆盖达标 115/150（35 双证据较薄）, offtopic 剔除149条"
   }
 }

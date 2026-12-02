@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { recommend } from '../src/lib/core/engine';
+import { recommend, positionBoost } from '../src/lib/core/engine';
 import { hardRejectReason, type ShoeRow } from '../src/lib/core/filter';
 import { DIMS } from '../src/config/weights';
 
@@ -64,4 +64,45 @@ test('全被过滤时返回空 Top 与完整拒绝清单', () => {
   const r = recommend({ budgetMax: 100 }, pool);
   assert.equal(r.top.length, 0);
   assert.equal(r.rejected.length, pool.length);
+});
+
+test('位置标签：命中/相关/不匹配/无标签', () => {
+  assert.deepEqual(positionBoost({ position: '后卫' }, { position_tags: ['后卫', '锋线'] }), {
+    boost: 2,
+    match: 'match',
+  });
+  assert.deepEqual(positionBoost({ position: '后卫' }, { position_tags: ['全位置'] }), {
+    boost: 1,
+    match: 'related',
+  });
+  const miss = positionBoost({ position: '后卫' }, { position_tags: ['内线'] });
+  assert.equal(miss.match, 'mismatch');
+  assert.ok(miss.boost < 0);
+  assert.deepEqual(positionBoost({ position: '后卫' }, {}), { boost: 0, match: 'unknown' });
+});
+
+test('位置分组：同位置候选足够时不混入异位置鞋款', () => {
+  const guards = Array.from({ length: 12 }, (_, i) => ({
+    ...shoe(`g${i}`, 500, 7),
+    position_tags: ['后卫'],
+  }));
+  const center = { ...shoe('c', 500, 9.5), position_tags: ['内线'] };
+  const r = recommend({ position: '后卫' }, [...guards, center]);
+  assert.equal(r.top.length, 10);
+  assert.ok(!r.top.some((s) => s.id === 'c'));
+});
+
+test('同品牌过多时 Top10 仍保持品牌多样', () => {
+  const liNing = Array.from({ length: 12 }, (_, i) => ({
+    ...shoe(`l${i}`, 500, 8),
+    position_tags: ['后卫'],
+  }));
+  const nike = Array.from({ length: 12 }, (_, i) => ({
+    ...shoe(`n${i}`, 500, 7.5, '耐克'),
+    position_tags: ['后卫'],
+  }));
+  const r = recommend({ position: '后卫' }, [...liNing, ...nike]);
+  const brands = new Set(r.top.map((s) => s.brand));
+  assert.ok(brands.size >= 2, `expected >=2 brands, got ${[...brands].join(',')}`);
+  assert.ok(r.top.some((s) => s.brand === '耐克'));
 });

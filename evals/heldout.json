@@ -1,0 +1,15 @@
+{
+  "description": "Held-out 画像：不参与日常调参，仅用于评估泛化；文本与期望字段独立于 evals/profiles.json。",
+  "profiles": [
+    { "id": "h01", "kind": "heldout", "text": "178cm 75kg 后卫，室内外都打，预算900，想要抓地好、启动快", "expect": { "budgetMax": 900, "court": "混合", "position": "后卫", "weight": 75, "height": 178 } },
+    { "id": "h02", "kind": "heldout", "text": "大学生，室外水泥地，预算400，耐磨最重要，缓震别太差，锋线", "expect": { "budgetMax": 400, "court": "室外", "position": "锋线" } },
+    { "id": "h03", "kind": "heldout", "text": "女篮后卫，室内木地板，预算700，轻量透气", "expect": { "budgetMax": 700, "court": "室内", "position": "后卫" } },
+    { "id": "h04", "kind": "heldout", "text": "中锋 115kg，室内，预算1200，缓震支撑包裹", "expect": { "budgetMax": 1200, "court": "室内", "position": "内线", "weight": 115 } },
+    { "id": "h05", "kind": "heldout", "text": "45岁养生局，室外，预算300，脚感软一点，不要花里胡哨", "expect": { "budgetMax": 300, "court": "室外", "age": 45 } },
+    { "id": "h06", "kind": "heldout", "text": "校队小前锋，室内，预算1000，抓地防侧翻", "expect": { "budgetMax": 1000, "court": "室内", "position": "锋线" } },
+    { "id": "h07", "kind": "heldout", "text": "扁平足宽脚，室外，预算600，支撑和稳定优先，后卫", "expect": { "budgetMax": 600, "court": "室外", "position": "后卫", "arch": "扁平", "width": "宽" } },
+    { "id": "h08", "kind": "heldout", "text": "预算1500，室内，大前锋，想要回弹好、包裹紧", "expect": { "budgetMax": 1500, "court": "室内", "position": "内线" } },
+    { "id": "h09", "kind": "heldout", "text": "预算500，室外，后卫，耐磨和抓地，轻一点", "expect": { "budgetMax": 500, "court": "室外", "position": "后卫" } },
+    { "id": "h10", "kind": "heldout", "text": "预算800，室内外都打，锋线，缓震耐磨均衡", "expect": { "budgetMax": 800, "court": "混合", "position": "锋线" } }
+  ]
+}

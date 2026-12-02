@@ -11,7 +11,9 @@
     "eval": "LLM_PROVIDER=mock tsx evals/run.ts",
     "snapshot": "LLM_PROVIDER=mock tsx scripts/gen_demo_snapshot.ts",
     "eval:llm": "node --env-file=.env --import tsx evals/llm-eval.ts",
-    "eval:ndcg": "node --env-file=.env --import tsx evals/ndcg-eval.ts"
+    "eval:ndcg": "node --env-file=.env --import tsx evals/ndcg-eval.ts",
+    "db:build": "python3 scripts/build_db.py && node scripts/embed.mjs",
+    "db:check": "python3 scripts/validate_seed.py && python3 scripts/validate_pipeline.py"
   },
   "dependencies": {
     "@langchain/core": "^1.5.1",

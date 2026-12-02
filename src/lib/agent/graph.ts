@@ -1,6 +1,8 @@
 import { Annotation, END, START, StateGraph } from '@langchain/langgraph';
 import type { EngineProfile, RecommendResult } from '@/lib/core/engine';
+import { isProfileOnlyInput, profileToQuery } from '@/lib/core/query';
 import { getProvider } from '@/lib/providers/llm';
+import { budgetAllow, budgetRecord } from '@/lib/server/llm-budget';
 import { extractProfile, recallAndScore, verifyResult } from './tools';
 
 /** Agent 状态（SPEC §4.3）：intake → clarify* → recommend → verify → done */
@@ -45,18 +47,29 @@ async function clarify(state: AgentStateType) {
   const missing = missingField(state.profile)!;
   const provider = getProvider();
   let question = missing.ask;
-  if (provider.name !== 'mock') {
+  if (provider.name !== 'mock' && budgetAllow()) {
     // LLM 职责：结合已知画像改写追问措辞（决策仍由确定性骨架给出）
-    question = await provider.chat([
-      { role: 'system', content: '你是选鞋助手。把下面的追问改写得自然简短，只输出问题本身。' },
-      { role: 'user', content: `已知画像：${JSON.stringify(state.profile)}。追问：${missing.ask}` },
-    ]);
+    try {
+      budgetRecord();
+      question = await provider.chat([
+        { role: 'system', content: '你是选鞋助手。把下面的追问改写得自然简短，只输出问题本身。' },
+        { role: 'user', content: `已知画像：${JSON.stringify(state.profile)}。追问：${missing.ask}` },
+      ], { temperature: 0.3, maxTokens: 80 });
+    } catch {
+      question = missing.ask; // LLM 不可用时保留确定性追问
+    }
   }
   return { question, clarifyCount: state.clarifyCount + 1, phase: 'clarify' };
 }
 
 async function recommend(state: AgentStateType) {
-  const result = await recallAndScore(state.profile as EngineProfile, state.input);
+  const profileQuery = profileToQuery(state.profile);
+  // 表单/重排占位输入直接用画像查询；追问回答等短输入再拼上完整画像，
+  // 避免最后一轮只说「预算 800」时丢掉前面已解析的场地/位置/偏好。
+  const query = isProfileOnlyInput(state.input)
+    ? profileQuery
+    : `${state.input} ${profileQuery}`;
+  const result = await recallAndScore(state.profile as EngineProfile, query);
   return { result, phase: 'recommend' };
 }
 

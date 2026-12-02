@@ -25,6 +25,13 @@ interface LiveShoe {
   dims: LiveDim[];
   recallHits: number;
   evidenceCount: number;
+  realEvidenceCount?: number;
+  realSourceCount?: number;
+  signalDimCount?: number;
+  dimSignals?: Record<string, number>;
+  positionTags?: string[];
+  positionMatch?: 'match' | 'related' | 'mismatch' | 'unknown';
+  positionBoost?: number;
   reason?: string;
 }
 
@@ -34,6 +41,11 @@ interface LivePayload {
     court?: string;
     position?: string;
     weight?: number;
+    height?: number;
+    width?: string;
+    arch?: string;
+    highInstep?: boolean;
+    style?: string[];
     budgetMax?: number;
     prefs?: Partial<Prefs>;
     keywords?: string[];
@@ -60,6 +72,10 @@ interface ShoeView {
   reason: string;
   tags: string[];
   evidenceCount: number;
+  realEvidenceCount: number;
+  realSourceCount: number;
+  /** null = 旧快照没有逐维信号信息，按「有数据」展示，避免误标暂无。 */
+  dimSignals: Record<string, number> | null;
   evidence: { platform: string; date: string; title: string }[];
 }
 
@@ -91,9 +107,34 @@ function liveToView(s: LiveShoe): ShoeView {
   const subscores = Object.fromEntries(
     RADAR_KEYS.map((k) => [k, s.dims.find((d) => d.dim === k)?.subscore ?? 5]),
   ) as Record<keyof Prefs, number>;
-  const sorted = [...s.dims].sort((a, b) => b.subscore - a.subscore);
-  const strong = sorted.slice(0, 2).map((d) => DIM_LABELS[d.dim] ?? d.dim);
+  const dimSignals = s.dimSignals ?? null;
+  const withData = dimSignals ? s.dims.filter((d) => (dimSignals[d.dim] ?? 0) > 0) : s.dims;
+  const sorted = [...withData].sort((a, b) => b.subscore - a.subscore);
+  const strong = sorted.filter((d) => d.subscore >= 5.5).slice(0, 2).map((d) => DIM_LABELS[d.dim] ?? d.dim);
   const weak = sorted[sorted.length - 1];
+  const real = s.realEvidenceCount ?? s.evidenceCount;
+  const sources = s.realSourceCount ?? real;
+  const positionTags = s.positionTags ?? [];
+  const positionLabel =
+    s.positionMatch === 'match'
+      ? '位置匹配'
+      : s.positionMatch === 'related'
+        ? '全位置'
+        : s.positionMatch === 'mismatch'
+          ? '非同位置'
+          : '';
+  const positionChip =
+    positionTags.length > 0
+      ? `定位 ${positionTags.join('/')}${positionLabel ? ` · ${positionLabel}` : ''}`
+      : '';
+  const fallbackReason =
+    withData.length === 0
+      ? `适配度 ${s.score}。当前没有可用的维度级真实信号（真实来源 ${sources} 个 / 证据 ${real} 条，含 Mock 共 ${s.evidenceCount} 条），维度按中性 5.0 处理，排序主要由位置/场地通用权重决定。`
+      : `适配度 ${s.score}。${strong.length ? `强项：${strong.join("、")}` : "有据维度均接近中性"}${
+          weak && weak.subscore <= 4.5
+            ? `；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）`
+            : ""
+        }。基于 ${sources} 个真实来源 / ${real} 条证据（含 Mock 共 ${s.evidenceCount} 条，覆盖 ${withData.length}/10 维）。`;
   return {
     id: s.id,
     name: s.model,
@@ -102,9 +143,15 @@ function liveToView(s: LiveShoe): ShoeView {
     priceHigh: s.priceHigh,
     score: s.score,
     subscores,
-    reason: s.reason ?? `适配度 ${s.score}。强项：${strong.join("、")}；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）。基于 ${s.evidenceCount} 条证据聚合。`,
-    tags: strong.map((t) => `${t}突出`),
+    reason: s.reason ?? fallbackReason,
+    tags: [
+      ...(strong.length ? strong.map((t) => `${t}突出`) : ["通用权重排序"]),
+      ...(positionChip ? [positionChip] : []),
+    ],
     evidenceCount: s.evidenceCount,
+    realEvidenceCount: real,
+    realSourceCount: sources,
+    dimSignals,
     evidence: [],
   };
 }
@@ -262,7 +309,12 @@ export default function ResultsPage() {
       return [
         p.court === "混合" ? "室内外都打" : p.court ? `${p.court}场` : null,
         p.position ?? null,
+        p.height ? `${p.height} cm` : null,
         p.weight ? `${p.weight} kg` : null,
+        p.width && p.width !== "标准" ? `${p.width}脚` : null,
+        p.arch && p.arch !== "正常" ? (p.arch === "扁平" ? "扁平足" : "高足弓") : null,
+        p.highInstep ? "高脚背" : null,
+        ...(p.style ?? []),
         p.budgetMax ? `预算 ≤ ¥${p.budgetMax}` : null,
         ...(p.keywords ?? []),
       ].filter(Boolean) as string[];
@@ -599,7 +651,7 @@ export default function ResultsPage() {
                         ))
                       ) : (
                         <span className="rounded-full border border-line bg-panel2 px-2.5 py-1 text-fog">
-                          {shoe.evidenceCount} 条 · 详情页查看
+                          真实来源 {shoe.realSourceCount} 个 · 证据 {shoe.realEvidenceCount} 条 · 含 Mock 共 {shoe.evidenceCount} 条 · 详情页查看
                         </span>
                       )}
                     </div>
@@ -624,23 +676,26 @@ export default function ResultsPage() {
                   </div>
                 </div>
 
-                <div className="mt-4 grid grid-cols-3 gap-2 border-t border-line/70 pt-3 sm:grid-cols-6">
-                  {RADAR_KEYS.map((k: keyof Prefs) => (
-                    <div key={k}>
-                      <div className="flex items-center justify-between text-[10px] text-fog">
-                        <span>{PREF_LABELS[k]}</span>
-                        <span className="font-mono text-snow/70">
-                          {shoe.subscores[k].toFixed(1)}
-                        </span>
+                <div className="mt-4 grid grid-cols-3 gap-2 border-t border-line/70 pt-3 sm:grid-cols-5">
+                  {RADAR_KEYS.map((k: keyof Prefs) => {
+                    const hasData = shoe.dimSignals === null || (shoe.dimSignals[k] ?? 0) > 0;
+                    return (
+                      <div key={k} title={hasData ? undefined : "该维度暂无真实证据，按中性 5.0 处理"}>
+                        <div className="flex items-center justify-between text-[10px] text-fog">
+                          <span>{PREF_LABELS[k]}</span>
+                          <span className={`font-mono ${hasData ? "text-snow/70" : "text-fog/40"}`}>
+                            {hasData ? shoe.subscores[k].toFixed(1) : "暂无"}
+                          </span>
+                        </div>
+                        <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-line">
+                          <div
+                            className={`h-full rounded-full ${hasData ? "bg-accent/80" : "bg-line"}`}
+                            style={{ width: `${hasData ? shoe.subscores[k] * 10 : 0}%` }}
+                          />
+                        </div>
                       </div>
-                      <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-line">
-                        <div
-                          className="h-full rounded-full bg-accent/80"
-                          style={{ width: `${shoe.subscores[k] * 10}%` }}
-                        />
-                      </div>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
 
                 <div className="mt-3">

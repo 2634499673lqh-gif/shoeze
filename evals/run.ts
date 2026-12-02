@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { runAgent } from '../src/lib/agent/graph';
+import { loadShoes } from '../src/lib/data/db';
 
 interface Case {
   id: string;
@@ -21,6 +22,10 @@ const data = JSON.parse(readFileSync(path.join(root, 'evals/profiles.json'), 'ut
   profiles: Case[];
   clarifyCases: ClarifyCase[];
 };
+const heldout = JSON.parse(readFileSync(path.join(root, 'evals/heldout.json'), 'utf-8')) as {
+  profiles: Case[];
+};
+const allProfiles = [...data.profiles, ...heldout.profiles];
 
 const QUESTION_HINT: Record<string, string> = {
   budgetMax: '预算',
@@ -29,6 +34,10 @@ const QUESTION_HINT: Record<string, string> = {
 };
 
 async function main() {
+  const shoes = loadShoes();
+  const catalogSize = shoes.length;
+  const brandTotal = new Set(shoes.map((s) => s.brand)).size;
+  const realEvidenceTotal = shoes.reduce((n, s) => n + (s.real_evidence_count ?? 0), 0);
   const latencies: number[] = [];
   let parseOk = 0;
   let parseTotal = 0;
@@ -39,8 +48,14 @@ async function main() {
   let verifyOk = 0;
   const failures: string[] = [];
   const byKind: Record<string, { n: number; hard: number }> = {};
+  const top10Seen = new Set<string>();
+  const top1Wins = new Map<string, number>();
+  let top10Slots = 0;
+  let top10BrandSum = 0;
+  let positionSlots = 0;
+  let positionMatched = 0;
 
-  for (const c of data.profiles) {
+  for (const c of allProfiles) {
     const t0 = performance.now();
     const s1 = await runAgent(c.text);
     latencies.push(performance.now() - t0);
@@ -55,6 +70,19 @@ async function main() {
     // 2. 硬约束满足率
     const budget = c.expect.budgetMax as number | undefined;
     const top = s1.result?.top ?? [];
+    if (top.length > 0) {
+      const first = top[0].id;
+      top1Wins.set(first, (top1Wins.get(first) ?? 0) + 1);
+    }
+    for (const s of top) {
+      top10Seen.add(s.id);
+      top10Slots++;
+      if (s.positionMatch === 'match' || s.positionMatch === 'related' || s.positionMatch === 'unknown') {
+        positionMatched++;
+      }
+      positionSlots++;
+    }
+    top10BrandSum += new Set(top.map((s) => s.brand)).size;
     if (budget !== undefined) {
       byKind[c.kind] ??= { n: 0, hard: 0 };
       byKind[c.kind].n++;
@@ -94,13 +122,17 @@ async function main() {
 
   latencies.sort((a, b) => a - b);
   const p95 = latencies[Math.floor(latencies.length * 0.95)] ?? 0;
-  const n = data.profiles.length;
+  const n = allProfiles.length;
   const pct = (a: number, b: number) => `${((a / b) * 100).toFixed(1)}%`;
+  const top1Max = Math.max(0, ...top1Wins.values());
+  const top1Distinct = top1Wins.size;
+  const avgBrands = top10Slots > 0 ? top10BrandSum / n : 0;
+  const date = new Date().toISOString().slice(0, 10);
 
   const report = `# ShoeZe 评估报告（M4 · 确定性指标）
 
-- 日期：2026-11-30 · 数据：91 双 Mock 鞋库 · Provider：Mock（零成本）
-- 测试集：${n} 画像（10 典型 / 10 极端 / 10 冲突）+ ${data.clarifyCases.length} 追问链路
+- 日期：${date} · 数据：${catalogSize} 双 / ${brandTotal} 品牌 · 真实证据 ${realEvidenceTotal} 条 · Provider：Mock（零成本）
+- 测试集：${n} 画像（10 典型 / 10 极端 / 10 冲突 / 10 held-out）+ ${data.clarifyCases.length} 追问链路
 
 ## 指标
 
@@ -113,6 +145,10 @@ async function main() {
 | 结果自检通过率 | ${pct(verifyOk, n)} | verify 工具 0 问题 |
 | 追问有效性 | ${pct(clarifyOk, data.clarifyCases.length)}（${clarifyOk}/${data.clarifyCases.length}） | 缺字段→问对问题→回答后解决 |
 | P95 单轮延迟 | ${p95.toFixed(1)} ms | 本地 SQLite，无网络 |
+| Top10 覆盖鞋款 | ${top10Seen.size}/${catalogSize}（${pct(top10Seen.size, catalogSize)}） | ${n} 个画像去重后进过 Top10 的鞋 |
+| Top1 集中度 | 最高 ${top1Max}/${n}（${pct(top1Max, n)}）· ${top1Distinct} 双不同第一 | 越低越多样 |
+| Top10 品牌多样性 | 平均 ${avgBrands.toFixed(1)} 个品牌/画像 | 同画像 Top10 内品牌数 |
+| 位置匹配率 | ${pct(positionMatched, positionSlots)}（${positionMatched}/${positionSlots}） | Top10 条目位置标签为 match/related/unknown |
 
 ## 分组硬约束满足率
 
@@ -122,8 +158,8 @@ ${Object.entries(byKind)
 
 ## LLM 指标（需 key，单独运行 npm run eval:llm / eval:ndcg）
 
-- 解释有据率：见 evals/llm-report.md（DeepSeek 抽样实测 98%）
-- NDCG@10：见 evals/ndcg-report.md（LLM 评判，10 画像实测平均 0.789）
+- 解释有据率：见 evals/llm-report.md（每次运行更新，日期以报告头部为准）
+- NDCG@10：见 evals/ndcg-report.md（LLM 评判，日期与样本量以报告头部为准）
 - 追问措辞自然度（待补）
 
 ## 失败案例

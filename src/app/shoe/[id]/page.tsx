@@ -27,6 +27,11 @@ interface Detail {
     subscores: Record<string, number>;
     score_method?: string;
     evidence_count: number;
+    real_evidence_count?: number;
+    real_source_count?: number;
+    dim_signals?: Record<string, number>;
+    signal_dim_count?: number;
+    position_tags?: string[];
   };
   evidence: Evidence[];
 }
@@ -78,6 +83,8 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
 
   const { shoe, evidence } = data;
   const dims = Object.entries(shoe.subscores).sort((a, b) => b[1] - a[1]);
+  const dimSignals = shoe.dim_signals ?? {};
+  const signalDimCount = shoe.signal_dim_count ?? Object.values(dimSignals).filter((n) => n > 0).length;
   const radar = RADAR_KEYS.map((k: keyof Prefs) => shoe.subscores[k] ?? 5);
   const shown = dimFilter
     ? evidence.filter((e) => e.dimensions.includes(dimFilter))
@@ -116,14 +123,26 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                   : '价格为编辑估计（未逐款校准），可能高于当前市场价，仅供选购参考'}
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
-                <Chip tone="accent">{shoe.evidence_count} 条证据</Chip>
+                <Chip tone="accent">
+                  {shoe.real_source_count ?? 0} 个真实来源 / {shoe.real_evidence_count ?? 0} 条证据
+                  {evidence.some((e) => e.mock)
+                    ? ` · 含 Mock 共 ${shoe.evidence_count} 条`
+                    : ""}
+                </Chip>
                 {shoe.status === 'price_calibrated' ? (
                   <Chip tone="ghost">价格已校准</Chip>
                 ) : (
                   <Chip tone="ghost">价格编辑估计</Chip>
                 )}
+                {shoe.position_tags && shoe.position_tags.length > 0 && (
+                  <Chip>系列定位 · {shoe.position_tags.join('/')}</Chip>
+                )}
                 {shoe.score_method === 'llm' ? (
-                  <Chip tone="accent">LLM 逐维评分</Chip>
+                  signalDimCount > 0 ? (
+                    <Chip tone="accent">LLM 逐维评分 · {signalDimCount}/10 维有据</Chip>
+                  ) : (
+                    <Chip>证据不足 · 通用权重分</Chip>
+                  )
                 ) : (
                   <Chip>规则评分</Chip>
                 )}
@@ -155,27 +174,48 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
           </div>
 
           <div className="mt-6 grid grid-cols-2 gap-x-6 gap-y-3 border-t border-line/70 pt-4 sm:grid-cols-5">
-            {dims.map(([k, v]) => (
-              <button
-                key={k}
-                onClick={() => setDimFilter(dimFilter === DIM_LABELS[k] ? null : DIM_LABELS[k])}
-                className={`text-left transition ${dimFilter && dimFilter !== DIM_LABELS[k] ? 'opacity-40' : ''}`}
-              >
-                <div className="flex items-center justify-between text-[11px] text-fog">
-                  <span>{DIM_LABELS[k] ?? k}</span>
-                  <span className="font-mono text-snow/80">{v.toFixed(1)}</span>
-                </div>
-                <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-line">
-                  <div className="h-full rounded-full bg-accent/80" style={{ width: `${v * 10}%` }} />
-                </div>
-              </button>
-            ))}
+            {dims.map(([k, v]) => {
+              const sources = dimSignals[k] ?? 0;
+              const noData = sources === 0 && Math.abs(v - 5) < 0.05;
+              return (
+                <button
+                  key={k}
+                  onClick={() => setDimFilter(dimFilter === DIM_LABELS[k] ? null : DIM_LABELS[k])}
+                  title={
+                    sources > 0
+                      ? `${sources} 条真实证据提及该维度`
+                      : noData
+                        ? "暂无该维度真实证据，按中性 5.0 处理"
+                        : "该维度分缺少真实维度证据（可能来自 Mock/规则）"
+                  }
+                  className={`text-left transition ${dimFilter && dimFilter !== DIM_LABELS[k] ? 'opacity-40' : ''}`}
+                >
+                  <div className="flex items-center justify-between text-[11px] text-fog">
+                    <span>
+                      {DIM_LABELS[k] ?? k}
+                      <span className="ml-1 text-[9px] text-fog/50">
+                        {sources > 0 ? `${sources} 源` : noData ? "暂无" : "无维源"}
+                      </span>
+                    </span>
+                    <span className={`font-mono ${noData ? 'text-fog/40' : 'text-snow/80'}`}>
+                      {noData ? "—" : v.toFixed(1)}
+                    </span>
+                  </div>
+                  <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-line">
+                    <div
+                      className={`h-full rounded-full ${noData ? 'bg-line' : 'bg-accent/80'}`}
+                      style={{ width: `${noData ? 0 : v * 10}%` }}
+                    />
+                  </div>
+                </button>
+              );
+            })}
           </div>
           <p className="mt-3 text-[10px] text-fog/60">
             点击维度可筛选下方证据 ·{' '}
             {shoe.score_method === 'llm'
-              ? 'LLM 逐条逐维抽取（-2~2）× 来源置信度 × 作者去重，按样本量向 5 收缩 · 专栏 1.0 / 视频 0.8'
-              : '综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7 / 热评 0.4'}
+              ? 'LLM 逐条逐维抽取（-2~2）× 来源置信度 × 作者去重，按样本量向 5 收缩 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7；没有任何真实来源的维度按中性 5.0 并标注「暂无」，不代表实测。'
+              : '综合评判 = 5 + 5×Σ(来源权重×情感)/Σ权重 · 专栏 1.0 / 视频 0.8 / 虎扑 0.7 / 热评 0.4；无来源维度标注「暂无」。'}
           </p>
         </div>
 
@@ -220,7 +260,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
         </div>
 
         <p className="mt-8 text-center text-[10px] text-fog/50">
-          真实证据来自 B 站视频/专栏/热评与虎扑公开帖子（规则抽取，链接可访问）；MOCK 条目为管线占位（mock:// 不可访问），真实证据 ≥5 条的鞋仅采信真实来源。
+          真实证据来自 B 站视频/专栏/热评与虎扑公开帖子（链接可访问）；MOCK 条目为管线占位（mock:// 不可访问）。维度标注「暂无」表示没有真实来源提及该维度，按中性 5.0 处理，不是实测得分。
         </p>
       </main>
     </div>

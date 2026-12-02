@@ -1,7 +1,7 @@
 """从证据聚合每双鞋的维度子分（0–10，确定性）。
 
 优先路径（LLM 逐维抽取，data/llm-extracts.jsonl）：
-  每条来源 vote = 种类权重(专栏1.0/视频0.8) × conf × 作者去重因子；val = 分值/2 ∈ [-1,1]
+  每条来源 vote = 种类权重(专栏1.0/视频0.8/虎扑0.7) × conf × 作者去重因子；val = 分值/2 ∈ [-1,1]
   raw = 5 + 5·Σ(vote·val)/Σvote；再按样本量收缩 final = 5 + (raw-5)·W/(W+1)，
   避免 2 条好评就打满 10 分。offtopic 来源剔除。
 回退路径（关键词规则）：subscore = 5 + 5·Σ(w·val)/Σw，情感三值 ±1/0。
@@ -70,7 +70,7 @@ def llm_subscores() -> dict[str, dict[str, float]]:
         tally: dict[str, list[tuple[float, float]]] = defaultdict(list)
         for s in srcs:
             m = meta[s["url"]]
-            kind_w = 1.0 if m["kind"] == "article" else 0.8
+            kind_w = {"article": 1.0, "hupu": 0.7}.get(m["kind"], 0.8)
             author_f = min(1.0, 2.0 / author_n[m.get("up_mid")])
             w = kind_w * s["conf"] * author_f
             for zh, val in s["dims"].items():

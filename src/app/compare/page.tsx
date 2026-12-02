@@ -13,6 +13,7 @@ interface Shoe {
   price_high: number;
   subscores: Record<string, number>;
   evidence_count: number;
+  position_tags?: string[];
 }
 
 const DIM_LABELS: Record<string, string> = {
@@ -104,6 +105,11 @@ export default function ComparePage() {
                     <div className="mt-0.5 text-[11px] font-normal text-fog">
                       {s.brand} · ¥{s.price_low}–{s.price_high}
                     </div>
+                    {s.position_tags && s.position_tags.length > 0 && (
+                      <div className="mt-1 text-[10px] font-normal text-fog/80">
+                        系列定位 · {s.position_tags.join("/")}
+                      </div>
+                    )}
                     <div className="mt-2"><Radar values={RADAR_KEYS.map((k: keyof Prefs) => s.subscores[k] ?? 5)} /></div>
                   </th>
                 ))}
@@ -150,7 +156,7 @@ export default function ComparePage() {
         </div>
 
         <p className="mt-6 text-center text-[10px] text-fog/50">
-          对比基于 B 站/虎扑多源证据加权聚合 · 含 Mock 占位的鞋款已标注 · 鞋图为真实商品/社区图（来源见详情页，非商用），无实物图鞋款用 AI 插画并标注 · {PREF_LABELS.cushion}等 6 维雷达与结果页一致
+          对比基于 B 站/虎扑多源证据加权聚合 · 含 Mock 占位的鞋款已标注 · 鞋图为真实商品/社区图（来源见详情页，非商用），无实物图鞋款用 AI 插画并标注 · {PREF_LABELS.cushion}等 10 维雷达与结果页一致
         </p>
       </main>
     </div>

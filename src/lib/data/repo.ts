@@ -1,4 +1,5 @@
 import { recommend, type EngineProfile, type RecommendResult } from '@/lib/core/engine';
+import { profileToQuery } from '@/lib/core/query';
 import { ftsRecall, loadShoes } from '@/lib/data/db';
 import { vectorRecall } from '@/lib/data/vector';
 
@@ -10,7 +11,8 @@ export async function recommendFromDb(
 ): Promise<RecommendResult> {
   const shoes = loadShoes();
   const hits = profile.keywords?.length ? ftsRecall(profile.keywords) : {};
-  const semantic = await vectorRecall(query ?? profile.keywords?.join(' ') ?? '');
+  const semanticQuery = query?.trim() || profileToQuery(profile);
+  const semantic = await vectorRecall(semanticQuery);
   for (const [id, n] of Object.entries(semantic)) hits[id] = (hits[id] ?? 0) + n;
   return recommend(profile, shoes, hits, limit);
 }

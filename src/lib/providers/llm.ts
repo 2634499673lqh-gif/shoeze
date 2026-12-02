@@ -40,26 +40,35 @@ export class DeepSeekProvider implements LLMProvider {
     if (!this.apiKey) {
       throw new Error("DEEPSEEK_API_KEY 未配置");
     }
-    const res = await fetch(`${this.baseUrl}/chat/completions`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${this.apiKey}`,
-      },
-      body: JSON.stringify({
-        model: this.model,
-        messages,
-        temperature: options?.temperature ?? 0.2,
-        max_tokens: options?.maxTokens ?? 1024,
-      }),
-    });
-    if (!res.ok) {
-      throw new Error(`DeepSeek 请求失败：${res.status} ${await res.text()}`);
+    // 超时保护：请求挂起时中止，调用方回退确定性模板，避免路由长时间占用。
+    const timeoutMs = Number(process.env.LLM_TIMEOUT_MS ?? 30_000);
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), Number.isFinite(timeoutMs) ? timeoutMs : 30_000);
+    try {
+      const res = await fetch(`${this.baseUrl}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${this.apiKey}`,
+        },
+        body: JSON.stringify({
+          model: this.model,
+          messages,
+          temperature: options?.temperature ?? 0.2,
+          max_tokens: options?.maxTokens ?? 1024,
+        }),
+        signal: ctrl.signal,
+      });
+      if (!res.ok) {
+        throw new Error(`DeepSeek 请求失败：${res.status} ${await res.text()}`);
+      }
+      const data = (await res.json()) as {
+        choices: { message: { content: string } }[];
+      };
+      return data.choices[0]?.message?.content ?? "";
+    } finally {
+      clearTimeout(timer);
     }
-    const data = (await res.json()) as {
-      choices: { message: { content: string } }[];
-    };
-    return data.choices[0]?.message?.content ?? "";
   }
 }
 

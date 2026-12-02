@@ -40,7 +40,18 @@ const initialForm: FormState = {
   position: "后卫",
   budgetMax: 800,
   style: ["突破", "投射"],
-  prefs: { cushion: 5, containment: 0, lightweight: 0, durability: 5, breathability: 0, looks: 0 },
+  prefs: {
+    cushion: 5,
+    containment: 0,
+    lightweight: 0,
+    durability: 5,
+    breathability: 0,
+    grip: 0,
+    support: 0,
+    stability: 0,
+    bounce: 0,
+    looks: 0,
+  },
 };
 
 const inputCls =
@@ -138,9 +149,18 @@ export default function HomePage() {
 
   const submitForm = () => {
     const profile = {
-      court: form.court === "都打" ? "混合" : form.court,
-      position: form.position,
+      age: Number(form.age) || undefined,
+      gender: form.gender,
+      height: Number(form.height) || undefined,
       weight: Number(form.weight) || undefined,
+      sizeEU: Number(form.sizeEU) || undefined,
+      width: form.width,
+      arch: form.arch,
+      highInstep: form.highInstep,
+      court: form.court === "都打" ? "混合" : form.court,
+      freq: form.freq,
+      position: form.position,
+      style: form.style,
       budgetMax: form.budgetMax,
       prefs: form.prefs,
     };
@@ -208,7 +228,12 @@ export default function HomePage() {
 
           <div className="mt-8 overflow-hidden rounded-xl border border-line">
             {/* AI 插画主视觉（非实物图），见 data/assets.manifest.json */}
-            <img src="/images/hero.png" alt="ShoeZe 主视觉 · AI 插画" className="h-44 w-full object-cover opacity-90" />
+            <div className="relative">
+              <img src="/images/hero.png" alt="ShoeZe 主视觉 · AI 插画" className="h-44 w-full object-cover opacity-90" />
+              <span className="absolute bottom-2 right-2 rounded-full border border-white/20 bg-black/55 px-2 py-0.5 text-[9px] tracking-wide text-white/80">
+                AI 插画 · 非实物
+              </span>
+            </div>
           </div>
 
           <div className="mt-6 rounded-xl border border-line bg-panel/60 p-4 font-mono text-[11px] leading-6 text-fog">

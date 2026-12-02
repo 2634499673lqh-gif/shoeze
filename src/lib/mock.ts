@@ -22,6 +22,10 @@ export const mockProfile: Profile = {
     lightweight: 0,
     durability: 5,
     breathability: 0,
+    grip: 0,
+    support: 0,
+    stability: 0,
+    bounce: 0,
     looks: 0,
   },
 };

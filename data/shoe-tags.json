@@ -1,0 +1,826 @@
+{
+  "source": "系列级位置标签（编辑整理，非官方尺码数据）",
+  "generated_at": "2026-12-02",
+  "tags": {
+    "li-ning-01": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-02": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-03": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-04": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-05": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-06": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-07": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "li-ning-09": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "li-ning-10": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "li-ning-11": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-12": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-13": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-14": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-15": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-16": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-01": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-02": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-03": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-04": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-05": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-06": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-07": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "anta-09": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "anta-10": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "anta-12": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-13": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-01": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "nike-02": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "nike-03": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "nike-04": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-05": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-06": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-07": {
+      "position": [
+        "内线"
+      ]
+    },
+    "nike-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-09": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-10": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-11": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-12": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-13": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-14": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-15": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-16": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-17": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-18": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-19": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "adidas-01": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-02": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-03": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-04": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-05": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-06": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-07": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-10": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "ua-01": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-02": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-03": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-01": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-02": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-03": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "peak-04": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "peak-05": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-07": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "361-01": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "361-02": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "361-03": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "361-04": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "361-05": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "361-07": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "361-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "xtep-01": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "xtep-02": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "xtep-03": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "xtep-04": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "qiaodan-01": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "qiaodan-02": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "qiaodan-03": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "qiaodan-05": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-17": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-18": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-19": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "li-ning-20": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-21": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-22": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-14": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-15": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-16": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-17": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-20": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-21": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-22": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-23": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "nike-24": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-25": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-12": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-13": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-14": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-07": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-08": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-09": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "361-09": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "xtep-07": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "xtep-08": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "qiaodan-06": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-26": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-27": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-28": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-29": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-30": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-31": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "nike-32": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "nike-33": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-34": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "nike-35": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-23": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-24": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-25": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-26": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "li-ning-27": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "li-ning-28": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "li-ning-29": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "li-ning-30": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-18": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-19": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "anta-20": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "anta-21": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "anta-22": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "anta-23": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "adidas-15": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "adidas-16": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-17": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-18": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "adidas-19": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-9": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-10": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-11": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "ua-12": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "peak-10": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "peak-11": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-12": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "361-10": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "361-11": {
+      "position": [
+        "锋线",
+        "内线"
+      ]
+    },
+    "361-12": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "qiaodan-7": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "xtep-11": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "xtep-12": {
+      "position": [
+        "锋线"
+      ]
+    },
+    "qiaodan-9": {
+      "position": [
+        "后卫"
+      ]
+    }
+  }
+}

@@ -10,6 +10,10 @@ export interface Prefs {
   lightweight: number;
   durability: number;
   breathability: number;
+  grip: number;
+  support: number;
+  stability: number;
+  bounce: number;
   looks: number;
 }
 
@@ -19,6 +23,10 @@ export const PREF_LABELS: Record<keyof Prefs, string> = {
   lightweight: "轻量",
   durability: "耐磨",
   breathability: "透气",
+  grip: "抓地",
+  support: "支撑",
+  stability: "稳定",
+  bounce: "回弹",
   looks: "颜值",
 };
 
@@ -28,6 +36,10 @@ export const RADAR_KEYS: (keyof Prefs)[] = [
   "lightweight",
   "durability",
   "breathability",
+  "grip",
+  "support",
+  "stability",
+  "bounce",
   "looks",
 ];
 
