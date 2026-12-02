@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { PREF_LABELS, type Prefs } from "@/lib/types";
+import { type Prefs } from "@/lib/types";
+import { PrefToggles } from "@/components/pref-toggles";
 import demoSnapshot from "@/lib/demo-snapshot.json";
 
 type Tab = "form" | "text";
@@ -39,7 +40,7 @@ const initialForm: FormState = {
   position: "后卫",
   budgetMax: 800,
   style: ["突破", "投射"],
-  prefs: { cushion: 4, containment: 3, lightweight: 3, durability: 4, breathability: 2, looks: 3 },
+  prefs: { cushion: 5, containment: 0, lightweight: 0, durability: 5, breathability: 0, looks: 0 },
 };
 
 const inputCls =
@@ -83,34 +84,6 @@ function ChoiceRow({
           {o}
         </button>
       ))}
-    </div>
-  );
-}
-
-function SliderRow({
-  label,
-  value,
-  onChange,
-}: {
-  label: string;
-  value: number;
-  onChange: (v: number) => void;
-}) {
-  return (
-    <div>
-      <div className="flex items-center justify-between text-xs">
-        <span className="text-fog">{label}</span>
-        <span className="font-mono text-snow/80">{value}/5</span>
-      </div>
-      <input
-        type="range"
-        min={0}
-        max={5}
-        step={1}
-        value={value}
-        onChange={(e) => onChange(Number(e.target.value))}
-        className="mt-2"
-      />
     </div>
   );
 }
@@ -418,19 +391,17 @@ export default function HomePage() {
                     </div>
 
                     <div>
-                      <div className="mb-3 text-[11px] text-fog">偏好权重（0–5）</div>
-                      <div className="grid grid-cols-2 gap-x-5 gap-y-4">
-                        {(Object.keys(PREF_LABELS) as (keyof Prefs)[]).map((k) => (
-                          <SliderRow
-                            key={k}
-                            label={PREF_LABELS[k]}
-                            value={form.prefs[k]}
-                            onChange={(v) =>
-                              set("prefs", { ...form.prefs, [k]: v })
-                            }
-                          />
-                        ))}
+                      <div className="mb-2 flex items-center justify-between text-[11px] text-fog">
+                        <span>特别在意的方面（可多选）</span>
+                        <span className="text-fog/60">不勾选 = 通用权重</span>
                       </div>
+                      <PrefToggles
+                        value={form.prefs}
+                        onChange={(next) => set("prefs", { ...form.prefs, ...next })}
+                      />
+                      <p className="mt-2 text-[10px] leading-relaxed text-fog/60">
+                        勾选后该维度权重 ×1.5；建议选 1–3 项，选太多会互相稀释。
+                      </p>
                     </div>
 
                     <button

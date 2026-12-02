@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runAgent } from '../src/lib/agent/graph';
+import { extractProfile } from '../src/lib/agent/tools';
 
 test('完整输入 → 直接推荐并自检通过', async () => {
   const s = await runAgent('我打后卫，室外水泥地，72公斤，预算800以内，想要耐磨和缓震');
@@ -42,5 +43,26 @@ test('推荐结果全部满足预算硬约束', async () => {
   const s = await runAgent('后卫 室内 预算500以内');
   for (const shoe of s.result!.top) {
     assert.ok(shoe.price_low <= 500);
+  }
+});
+
+test('自然语言偏好 → prefs 开关（真的参与打分权重）', () => {
+  const p = extractProfile('想要缓震和耐磨，预算800以内');
+  assert.equal(p.prefs?.cushion, 5);
+  assert.equal(p.prefs?.durability, 5);
+  assert.equal(p.budgetMax, 800);
+});
+
+test('再调整：prev 画像排除的鞋不会出现在重排结果里', async () => {
+  const s1 = await runAgent('后卫 室外 预算800以内');
+  const banned = s1.result!.top.slice(0, 2).map((x) => x.id);
+  const s2 = await runAgent('按调整后的画像重新推荐', {
+    profile: { ...s1.profile, excludeIds: banned },
+    clarifyCount: 0,
+  });
+  assert.equal(s2.phase, 'done');
+  assert.ok(s2.result!.top.length > 0);
+  for (const id of banned) {
+    assert.ok(!s2.result!.top.some((x) => x.id === id));
   }
 });

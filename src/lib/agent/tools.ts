@@ -1,4 +1,5 @@
 import type { EngineProfile, RecommendResult } from '@/lib/core/engine';
+import { PREF_LABELS } from '@/lib/types';
 import { recommendFromDb } from '@/lib/data/repo';
 import { evidenceFor } from '@/lib/data/db';
 
@@ -21,6 +22,16 @@ export function extractProfile(text: string): Partial<EngineProfile> {
     text.includes(k)
   );
   if (keywords.length) p.keywords = keywords;
+  // 自然语言里的「缓震/耐磨…」直接映射为偏好开关（选中 = 5），否则只进召回、不参与打分权重
+  const prefByLabel = Object.fromEntries(
+    Object.entries(PREF_LABELS).map(([k, label]) => [label, k])
+  ) as Record<string, keyof typeof PREF_LABELS>;
+  const prefs: Partial<Record<keyof typeof PREF_LABELS, number>> = {};
+  for (const k of keywords) {
+    const dim = prefByLabel[k];
+    if (dim) prefs[dim] = 5;
+  }
+  if (Object.keys(prefs).length) p.prefs = prefs;
   return p;
 }
 

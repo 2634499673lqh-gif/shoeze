@@ -29,6 +29,13 @@ test('硬约束：品牌排除', () => {
   assert.equal(hardRejectReason({}, pool[0]), null);
 });
 
+test('硬约束：单双排除（excludeIds）', () => {
+  assert.equal(hardRejectReason({ excludeIds: ['a'] }, pool[0]), '已被你标记为不合适');
+  const r = recommend({ excludeIds: ['a'] }, pool);
+  assert.ok(!r.top.some((x) => x.id === 'a'));
+  assert.ok(r.rejected.some((x) => x.id === 'a' && x.reason.includes('不合适')));
+});
+
 test('Top10 按适配度降序且截断', () => {
   const many = Array.from({ length: 15 }, (_, i) => shoe(`s${i}`, 500, (i % 10) + 1));
   const r = recommend({}, many);

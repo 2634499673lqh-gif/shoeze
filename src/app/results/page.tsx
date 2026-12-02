@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Chip, Radar, ScoreRing, shoeImage } from "@/components/ui";
+import { PrefToggles } from "@/components/pref-toggles";
 import demoSnapshot from "@/lib/demo-snapshot.json";
 import { mockProfile } from "@/lib/mock";
 import { PREF_LABELS, RADAR_KEYS, type Prefs } from "@/lib/types";
@@ -36,6 +37,8 @@ interface LivePayload {
     budgetMax?: number;
     prefs?: Partial<Prefs>;
     keywords?: string[];
+    excludeBrands?: string[];
+    excludeIds?: string[];
   };
   clarifyCount: number;
   issues: string[];
@@ -51,6 +54,7 @@ interface ShoeView {
   name: string;
   brand: string;
   price: number;
+  priceHigh: number;
   score: number;
   subscores: Record<keyof Prefs, number>;
   reason: string;
@@ -72,6 +76,17 @@ const DIM_LABELS: Record<string, string> = {
   looks: "颜值",
 };
 
+type ShoeFix = { key: string; label: string; dim?: keyof Prefs };
+
+const SHOE_FIXES: ShoeFix[] = [
+  { key: "expensive", label: "太贵" },
+  { key: "heavy", label: "太重", dim: "lightweight" },
+  { key: "cushion", label: "不够缓震", dim: "cushion" },
+  { key: "containment", label: "包裹不好", dim: "containment" },
+  { key: "looks", label: "颜值不喜欢", dim: "looks" },
+  { key: "exclude", label: "换一双" },
+];
+
 function liveToView(s: LiveShoe): ShoeView {
   const subscores = Object.fromEntries(
     RADAR_KEYS.map((k) => [k, s.dims.find((d) => d.dim === k)?.subscore ?? 5]),
@@ -84,6 +99,7 @@ function liveToView(s: LiveShoe): ShoeView {
     name: s.model,
     brand: s.brand,
     price: s.priceLow,
+    priceHigh: s.priceHigh,
     score: s.score,
     subscores,
     reason: s.reason ?? `适配度 ${s.score}。强项：${strong.join("、")}；相对短板：${DIM_LABELS[weak.dim] ?? weak.dim}（${weak.subscore.toFixed(1)}）。基于 ${s.evidenceCount} 条证据聚合。`,
@@ -99,6 +115,11 @@ export default function ResultsPage() {
   const [feedback, setFeedback] = useState<'up' | 'down' | null>(null);
   const [feedbackNote, setFeedbackNote] = useState('');
   const [feedbackSent, setFeedbackSent] = useState(false);
+  const [adjustOpen, setAdjustOpen] = useState(false);
+  const [draft, setDraft] = useState<LivePayload["profile"] | null>(null);
+  const [rerunning, setRerunning] = useState(false);
+  const [adjustNote, setAdjustNote] = useState<string | null>(null);
+  const [wrongOpen, setWrongOpen] = useState<string | null>(null);
 
   async function sendFeedback(verdict: 'up' | 'down') {
     setFeedback(verdict);
@@ -140,11 +161,94 @@ export default function ResultsPage() {
   /** 无会话时的离线快照：真实引擎 + 示例画像 + 模板解释（npm run snapshot 生成） */
   const view = (live ?? demoSnapshot) as unknown as LivePayload;
 
+  /** 带着调整后的画像重跑同一条 Agent 链路（确定性骨架 + LLM 解释），原地刷新结果。 */
+  async function rerun(profile: LivePayload["profile"], note: string) {
+    setRerunning(true);
+    try {
+      const res = await fetch("/api/agent", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          input: "按调整后的画像重新推荐",
+          prev: { profile, clarifyCount: 0 },
+        }),
+      });
+      const data = (await res.json()) as LivePayload & { error?: string };
+      if (!res.ok) throw new Error(data.error ?? `重排失败 ${res.status}`);
+      if (data.phase !== "done" || !data.top?.length) {
+        throw new Error("没有匹配结果，试着放宽预算或减少勾选");
+      }
+      const before = shoes[0]?.name;
+      sessionStorage.setItem("shooze_live", JSON.stringify(data));
+      setLive(data);
+      setSelected([]);
+      setAdjustOpen(false);
+      setWrongOpen(null);
+      setAdjustNote(`${note}；Top1 ${before ?? "—"} → ${data.top[0].model}，已重新排序。`);
+    } catch (e) {
+      setAdjustNote(e instanceof Error ? e.message : "调整失败，请重试");
+    } finally {
+      setRerunning(false);
+    }
+  }
+
+  function openAdjust() {
+    setDraft({
+      ...view.profile,
+      prefs: { ...(view.profile.prefs ?? {}) },
+      excludeIds: [...(view.profile.excludeIds ?? [])],
+    });
+    setAdjustOpen(true);
+  }
+
+  function applyDraft() {
+    if (!draft) return;
+    rerun(
+      {
+        ...draft,
+        budgetMax: Math.max(300, Math.min(2000, draft.budgetMax ?? 800)),
+        prefs: { ...(draft.prefs ?? {}) },
+      },
+      "已按调整后的需求重新排序"
+    );
+  }
+
+  /** 单双「不合适」→ 修改画像（加权重/降预算/排除）并立刻重排。 */
+  function fixShoe(shoe: ShoeView, fix: ShoeFix) {
+    const p = view.profile;
+    const prefs = { ...(p.prefs ?? {}) };
+    if (fix.dim) prefs[fix.dim] = 5;
+    let budgetMax = p.budgetMax;
+    if (fix.key === "expensive") {
+      const target = Math.max(300, Math.floor((shoe.priceHigh - 50) / 50) * 50);
+      budgetMax = Math.min(p.budgetMax ?? target, target);
+    }
+    const excludeIds = Array.from(new Set([...(p.excludeIds ?? []), shoe.id]));
+    const patch = { budgetMax, prefs, excludeIds };
+    void fetch("/api/feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        verdict: "down",
+        reason: `单双反馈：${fix.label}（${shoe.name}）`,
+        shoeIds: [shoe.id],
+        adjustment: { type: fix.key, shoeId: shoe.id, profilePatch: patch },
+      }),
+    });
+    const note =
+      fix.key === "expensive"
+        ? `已排除「${shoe.name}」，预算上限降至 ¥${budgetMax}`
+        : fix.dim
+          ? `已排除「${shoe.name}」，并把「${PREF_LABELS[fix.dim]}」设为重点`
+          : `已排除「${shoe.name}」`;
+    rerun({ ...p, ...patch }, note);
+  }
+
   const profileChips = useMemo(() => {
     if (live) {
       const p = live.profile;
       return [
-        p.court ? `${p.court}场` : null,
+        p.court === "混合" ? "室内外都打" : p.court ? `${p.court}场` : null,
         p.position ?? null,
         p.weight ? `${p.weight} kg` : null,
         p.budgetMax ? `预算 ≤ ¥${p.budgetMax}` : null,
@@ -168,7 +272,7 @@ export default function ResultsPage() {
   const prefChips = useMemo(() => {
     const prefs = view.profile.prefs ?? {};
     return RADAR_KEYS.filter((k) => (prefs[k] ?? 0) >= 3).map(
-      (k) => `${PREF_LABELS[k]} ${prefs[k]}/5`,
+      (k) => `重点 · ${PREF_LABELS[k]}`,
     );
   }, [view]);
 
@@ -262,6 +366,131 @@ export default function ResultsPage() {
               </Chip>
             ))}
         </div>
+
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <button
+            onClick={() => (adjustOpen ? setAdjustOpen(false) : openAdjust())}
+            className="rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 text-xs font-semibold text-accent transition hover:bg-accent/20"
+          >
+            {adjustOpen ? "收起调整" : "✎ 调整需求 · 重新推荐"}
+          </button>
+          {!!view.profile.excludeIds?.length && (
+            <span className="text-[11px] text-fog">
+              已排除 {view.profile.excludeIds.length} 双
+            </span>
+          )}
+          <span className="text-[11px] text-fog/60">
+            觉得哪双不合适，可在卡片底部直接说原因
+          </span>
+        </div>
+
+        {adjustNote && (
+          <div className="mt-3 rounded-lg border border-accent/30 bg-accent/5 px-4 py-2.5 text-xs text-snow/85">
+            {adjustNote}
+          </div>
+        )}
+
+        {adjustOpen && draft && (
+          <div className="mt-3 rounded-2xl border border-line bg-panel/90 p-5">
+            <div className="grid gap-5 sm:grid-cols-2">
+              <div>
+                <div className="mb-2 flex items-center justify-between text-[11px] text-fog">
+                  <span>预算上限</span>
+                  <span className="font-mono text-snow">¥{draft.budgetMax ?? 800}</span>
+                </div>
+                <input
+                  type="range"
+                  min={300}
+                  max={2000}
+                  step={50}
+                  value={draft.budgetMax ?? 800}
+                  onChange={(e) => setDraft({ ...draft, budgetMax: Number(e.target.value) })}
+                  className="w-full accent-[#C8F04B]"
+                />
+              </div>
+              <div>
+                <div className="mb-2 text-[11px] text-fog">场地</div>
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    { value: "室内", label: "室内场" },
+                    { value: "室外", label: "室外场" },
+                    { value: "混合", label: "室内外都打" },
+                  ].map(({ value, label }) => (
+                    <button
+                      key={value}
+                      type="button"
+                      onClick={() => setDraft({ ...draft, court: value })}
+                      className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                        (draft.court ?? "混合") === value
+                          ? "border-accent/60 bg-accent/15 text-accent"
+                          : "border-line bg-panel2 text-fog hover:border-fog/40 hover:text-snow"
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <div className="mb-2 text-[11px] text-fog">位置</div>
+                <div className="flex flex-wrap gap-2">
+                  {["后卫", "锋线", "内线"].map((pos) => (
+                    <button
+                      key={pos}
+                      type="button"
+                      onClick={() => setDraft({ ...draft, position: pos })}
+                      className={`rounded-full border px-3 py-1.5 text-xs transition ${
+                        draft.position === pos
+                          ? "border-accent/60 bg-accent/15 text-accent"
+                          : "border-line bg-panel2 text-fog hover:border-fog/40 hover:text-snow"
+                      }`}
+                    >
+                      {pos}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div>
+                <div className="mb-2 text-[11px] text-fog">特别在意的方面（可多选）</div>
+                <PrefToggles
+                  value={draft.prefs ?? {}}
+                  onChange={(next) =>
+                    setDraft({ ...draft, prefs: { ...(draft.prefs ?? {}), ...next } })
+                  }
+                  disabled={rerunning}
+                />
+              </div>
+            </div>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <button
+                onClick={applyDraft}
+                disabled={rerunning}
+                className="rounded-lg bg-accent px-5 py-2 text-xs font-semibold text-ink transition hover:brightness-110 disabled:opacity-60"
+              >
+                {rerunning ? "重排中…" : "按新需求重新推荐"}
+              </button>
+              <button
+                onClick={() => setAdjustOpen(false)}
+                disabled={rerunning}
+                className="rounded-lg border border-line px-4 py-2 text-xs text-fog transition hover:border-fog/40 hover:text-snow"
+              >
+                取消
+              </button>
+              {!!draft.excludeIds?.length && (
+                <button
+                  onClick={() => setDraft({ ...draft, excludeIds: [] })}
+                  disabled={rerunning}
+                  className="text-xs text-fog/70 underline-offset-4 transition hover:text-snow hover:underline"
+                >
+                  恢复已排除的 {draft.excludeIds.length} 双
+                </button>
+              )}
+              <span className="text-[11px] text-fog/60">
+                调整会重跑同一条 Agent 链路，并记录到反馈集
+              </span>
+            </div>
+          </div>
+        )}
 
         <div className="mt-8 flex flex-wrap items-center gap-3 rounded-xl border border-line bg-panel/70 px-4 py-3 text-xs">
           {steps.map((s, i) => (
@@ -401,6 +630,34 @@ export default function ResultsPage() {
                     </div>
                   ))}
                 </div>
+
+                <div className="mt-3">
+                  <button
+                    onClick={() => setWrongOpen(wrongOpen === shoe.id ? null : shoe.id)}
+                    className="text-[11px] text-fog/70 underline-offset-4 transition hover:text-ember hover:underline"
+                  >
+                    {wrongOpen === shoe.id ? "收起反馈" : "不推荐这双？说个原因"}
+                  </button>
+                  {wrongOpen === shoe.id && (
+                    <div className="mt-2 flex flex-wrap items-center gap-2 rounded-lg border border-line/70 bg-panel2/60 px-3 py-2">
+                      <span className="text-[11px] text-fog/70">哪里不合适：</span>
+                      {SHOE_FIXES.map((f) => (
+                        <button
+                          key={f.key}
+                          type="button"
+                          disabled={rerunning}
+                          onClick={() => fixShoe(shoe, f)}
+                          className="rounded-full border border-line bg-panel px-2.5 py-1 text-[11px] text-fog transition hover:border-ember/50 hover:text-snow disabled:opacity-50"
+                        >
+                          {f.label}
+                        </button>
+                      ))}
+                      <span className="w-full text-[10px] text-fog/50 sm:w-auto">
+                        点选后自动调整画像并重新排序
+                      </span>
+                    </div>
+                  )}
+                </div>
               </article>
             );
           })}
@@ -411,7 +668,7 @@ export default function ResultsPage() {
             <div>
               <div className="text-sm font-semibold">这次推荐靠谱吗？</div>
               <div className="mt-1 text-xs text-fog">
-                反馈会进入评估集，帮助校准权重与追问策略（已入库 data/feedback.jsonl）。
+                整体反馈会进入评估集；如果只是某一双不合适，用卡片下方的「不推荐这双？」即可让系统调整画像并重排。
               </div>
             </div>
             <div className="flex gap-2">

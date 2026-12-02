@@ -17,11 +17,11 @@ export const mockProfile: Profile = {
   position: "后卫",
   style: ["突破", "投射"],
   prefs: {
-    cushion: 4,
-    containment: 3,
-    lightweight: 3,
-    durability: 4,
-    breathability: 2,
-    looks: 3,
+    cushion: 5,
+    containment: 0,
+    lightweight: 0,
+    durability: 5,
+    breathability: 0,
+    looks: 0,
   },
 };

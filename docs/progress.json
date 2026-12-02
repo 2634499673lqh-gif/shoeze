@@ -1,6 +1,6 @@
 {
   "project": "ShoeZe",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "current": "catalog-150-ready-to-publish",
   "overall_percent": 96,
   "milestones": [
@@ -144,7 +144,7 @@
       "id": "M3",
       "name": "UI 完整化",
       "status": "in_progress",
-      "percent": 80,
+      "percent": 88,
       "items": [
         {
           "name": "首页/追问/结果页接真实 API",
@@ -160,6 +160,10 @@
         },
         {
           "name": "反馈入库（feedback.jsonl）",
+          "done": true
+        },
+        {
+          "name": "偏好开关化 + 结果页再调整（画像 patch → 原地重排）",
           "done": true
         },
         {
@@ -241,7 +245,7 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "30/30 pass",
+    "tests": "33/33 pass",
     "evals": "6 项确定性 100% + 解释有据率 98% + NDCG@10 0.789（LLM）",
     "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 150/150 真实鞋图, 109 条价格校准记录, LLM 逐维评分 150/150 双(本轮≈¥0.40), offtopic 剔除149条, low_coverage=0"
   }
