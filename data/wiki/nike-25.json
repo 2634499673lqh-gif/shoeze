@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "nike-25",
   "brand": "耐克",
   "model": "G.T. Cut 4",
@@ -29,7 +29,7 @@
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
@@ -38,28 +38,34 @@
           "quote": "后跟太软 前掌世界级",
           "source_id": "S4",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "软弹脚感，有滚动感",
           "quote": "上脚真的非常舒服，软弹，甚至还有滚动感",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "zoomx鞋垫加全掌气垫脚感炸",
           "quote": "zoomx内嵌式鞋垫+全掌zoom strobel气垫，脚感💥",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -68,14 +74,18 @@
           "quote": "内侧褶皱压脚背的问题",
           "source_id": "S1",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -84,9 +94,13 @@
           "quote": "穿这双我不觉得重",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -94,7 +108,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -102,7 +119,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -116,14 +136,18 @@
           "quote": "外地防滑除了地板上有水外，没滑过",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "mixed",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
@@ -132,21 +156,26 @@
           "quote": "力线正打完膝盖脚踝没有不适",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "非常容易崴脚，慢跑差点崴",
           "quote": "这鞋最大的问题在于真的非常容易崴脚",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源说法不一（1 正 / 2 负）",
       "evidence_sources": 1,
       "claims": [
@@ -155,28 +184,34 @@
           "quote": "在防守的时候重心偏高比较吃亏",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "外侧橡胶僵硬变向侧登生硬",
           "quote": "外侧橡胶有点僵硬变向侧登有点生硬",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "步态引导超级炸爽",
           "quote": "超级炸爽的步态引导",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "mixed",
-      "confidence": 0.5,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -185,21 +220,35 @@
           "quote": "跑动舒适度很高 有一定的运动加成",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "滚动引导走起来拉扯小腿",
           "quote": "鞋头上翘太狠了，根据它的滚动引导，走起来都感觉小腿被拉扯",
           "source_id": "S5",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "更简单的做法就是里面单纯加慢回弹泡棉来避免较硬",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -208,9 +257,13 @@
           "quote": "鞋很漂亮",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [
@@ -480,6 +533,25 @@
           "reason": "漂亮质感正面"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 9,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "支撑",
+    "颜值"
+  ]
 }

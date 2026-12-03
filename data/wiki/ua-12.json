@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "ua-12",
   "brand": "UA",
   "model": "Embiid 1",
@@ -39,24 +39,41 @@
           "quote": "中底后掌经过Micro-G以及HOVR的双重科技加持后，呈现出的脚感绝非单薄，卓越的吸震体验",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "前掌场地感明显，后掌缓震够用",
           "quote": "前掌场地感明显，后掌虽不至于软弹，但是缓震绝对够用",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "在系紧第二与第三个鞋带孔后，鞋面内外的侧翼向里收紧，将双足牢牢锁定。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -64,7 +81,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -78,16 +98,21 @@
           "quote": "大底拥有极为深厚的纹路，足以为你提供无忧的耐磨性",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "纹路沟壑深，耐磨防滑有保证",
           "quote": "纹路沟壑相当深，耐磨防滑程度不出意外应该是有充足保证",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -95,20 +120,35 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "可以看出纹路沟壑相当深，耐磨防滑程度不出意外应该是有充足保证，后续实战之后将为大家揭晓答案。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -117,14 +157,18 @@
           "quote": "通过鞋面硕大的TPU侧翼为整双鞋提供了强大的支撑与稳定性",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -133,17 +177,33 @@
           "quote": "通过鞋面硕大的TPU侧翼为整双鞋提供了强大的支撑与稳定性",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "由于采用 HOVR 与 Micro G 双重科技加持，前掌场地感明显，后掌虽不至于软弹，但是缓震绝对够用。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -151,7 +211,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -284,6 +347,22 @@
           "reason": "TPU侧翼提供支撑稳定"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 3
+    },
+    "unknown_dims": 3,
+    "perf_claims": 6
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "透气",
+    "颜值"
+  ]
 }

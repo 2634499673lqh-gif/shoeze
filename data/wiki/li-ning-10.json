@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-10",
   "brand": "李宁",
   "model": "闪击9",
@@ -26,16 +26,28 @@
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "支撑：内侧的TPU和外侧李宁LOGO贯穿中底的设计起到了很大的支撑作用，鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -44,23 +56,29 @@
           "quote": "鞋脚一体性很强，几乎没有什么存在感",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "鞋楦适配宽脚，鞋带孔锁死脚面",
           "quote": "完美适配我的宽脚，非常贴合脚面，8组鞋带孔可以牢牢的锁死脚面",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         },
         {
           "text": "超低帮但无掉跟",
           "quote": "虽然说是超低帮，但是个人穿着下来并没有掉跟的情况",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -74,16 +92,21 @@
           "quote": "44码单只375克的重量，是我穿过最轻的篮球鞋",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "43.5码单只365克，超级轻",
           "quote": "43.5码的闪击9单只重量365克，真的超级轻",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -91,7 +114,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -99,20 +125,35 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "后跟的猫舌布也起到了很好的防滑作用，虽然说是超低帮，但是个人穿着下来并没有掉跟的情况。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -121,21 +162,26 @@
           "quote": "内侧的TPU和外侧李宁LOGO贯穿中底的设计起到了很大的支撑作用",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "后跟硬质海绵加强稳定性",
           "quote": "鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -144,9 +190,13 @@
           "quote": "结合防侧翻角的加宽，鞋子整体实战中的支撑稳定性还是非常强的，不太容易出现侧翻的情况",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -154,12 +204,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -168,16 +221,21 @@
           "quote": "第一眼看到就爱了，颜值非常的高",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "外观速度感极强",
           "quote": "整双鞋速度感极强",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [],
@@ -340,6 +398,23 @@
           "reason": "明确闪击9，直接支持"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 2
+    },
+    "unknown_dims": 4,
+    "perf_claims": 5
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "回弹"
+  ]
 }

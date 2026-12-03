@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-21",
   "brand": "李宁",
   "model": "利刃6",
@@ -31,12 +31,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -45,9 +48,13 @@
           "quote": "静态上脚挺好，就是宽脚穿脱太费劲了",
           "source_id": "S17",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -55,7 +62,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -63,7 +73,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -71,7 +84,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -79,12 +95,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "mixed",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
@@ -93,21 +112,26 @@
           "quote": "利刃6配合护踝才是完全体",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "系紧最上鞋带孔勒脚腕",
           "quote": "最上面鞋带孔系紧之后勒脚腕",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -116,14 +140,18 @@
           "quote": "篮球鞋不就应该内扣吗？又不是通勤穿的",
           "source_id": "S5",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "positive",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -132,9 +160,13 @@
           "quote": "更快更弹的加强版利刃4",
           "source_id": "S11",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "comment"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -148,16 +180,21 @@
           "quote": "既然叫齐天那必然和齐天大圣有关，小细节还是蛮多的",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "简洁外观藏华丽细节",
           "quote": "全新配色的利刃六简洁的外观，藏着华丽的细节",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [
@@ -461,6 +498,28 @@
           "reason": "简洁外观华丽细节"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 1,
+      "off_dim": 4,
+      "raw": 0
+    },
+    "unknown_dims": 9,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
 }

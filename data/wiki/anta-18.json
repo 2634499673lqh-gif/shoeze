@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "anta-18",
   "brand": "安踏",
   "model": "KT7",
@@ -36,23 +36,29 @@
           "quote": "这个中底的新科技是在别的鞋子上从没有过的新体验，对于脚力足够的人来说会很香",
           "source_id": "S9",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "缓震材料是这一代最突出亮点之一",
           "quote": "这次全新升级的缓震材料是这一代最突出的亮点之一",
           "source_id": "S10",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "后跟smart sam科技缓震封顶，大体重无压力",
           "quote": "再加上后跟处smart sam科技，缓震直接宣判封顶，180斤以上大体重完全没有压力",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -66,28 +72,34 @@
           "quote": "初上脚时给我的第一感觉就是包裹非常到位",
           "source_id": "S10",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "包裹性很棒但略感生硬",
           "quote": "球鞋的包裹性很棒，不过略感生硬",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "脚踝锁定太牢固毫无灵活性",
           "quote": "脚踝锁定的太牢固毫无灵活性",
           "source_id": "S12",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "negative",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
@@ -96,24 +108,41 @@
           "quote": "鞋子还是偏重、场地感一般和耐用性不容忽略",
           "source_id": "S9",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "43码450g重量可以接受",
           "quote": "43码450g的重量算是可以接受",
           "source_id": "S13",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "静态感觉很好，包裹缓震都非常出色，今天第一次外场测试下感觉有点失望。",
+          "source_id": "S12",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -121,7 +150,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -135,14 +167,18 @@
           "quote": "鞋底感觉防滑有点差",
           "source_id": "S12",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -151,21 +187,26 @@
           "quote": "球鞋整体的支撑性直接拉满，外底做了加宽，防侧翻也OK",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "绝佳的保护性也带有一定灵活性",
           "quote": "绝佳的保护性也带有一定的灵活性",
           "source_id": "S9",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -174,9 +215,13 @@
           "quote": "KT7稳得就像是一台装甲车，稳的不行",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -190,16 +235,21 @@
           "quote": "中底充氮，脚感当真很软弹",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "超临界发泡材料更回弹更有韧劲",
           "quote": "脂肪族EPTU超临界发泡材料明显感觉更回弹，更有韧劲",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -213,23 +263,29 @@
           "quote": "KT7这一代的颜值我觉得极其炸裂",
           "source_id": "S9",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "行云流水简洁大方，质感满满",
           "quote": "整体给人一种行云流水的视觉体验并且质感满满",
           "source_id": "S10",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "颜值在线，实战不输千元档",
           "quote": "安踏kt7，不仅颜值在线，并且实战不输其他品牌千元档球鞋",
           "source_id": "S8",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     }
   },
   "controversies": [
@@ -587,6 +643,21 @@
           "reason": "原文称颜值在线实战不输"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 12,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 1
+    },
+    "unknown_dims": 2,
+    "perf_claims": 12
+  },
+  "unknown_dimensions": [
+    "透气",
+    "稳定"
+  ]
 }

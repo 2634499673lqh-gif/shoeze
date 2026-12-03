@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "361-02",
   "brand": "361°",
   "model": "AG4",
@@ -37,27 +37,33 @@
           "quote": "缓震也给力，我一百八十多斤，踩上去完全没问题，回弹杠杠的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "超临界中底软弹反馈好",
           "quote": "361自主研发的超临界中底，按起来软软的，反馈特别棒",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "大体重或在意缓震极限需考虑",
           "quote": "如果你是个大体重选手，或者特别在意缓震极限，那可能得再考虑考虑",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "advice"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "neutral",
+      "level": "negative",
       "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
@@ -67,7 +73,20 @@
           "quote": "后段稍微有点掉跟，但绝对不会掉跟",
           "source_id": "S2",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "包裹性方面，后段稍微有点掉跟，但绝对不会掉跟，防侧翻和稳定性都挺好的。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
@@ -83,16 +102,21 @@
           "quote": "重量也控制得不错",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "相比前代重量减轻",
           "quote": "重量减轻，重心降低，更有速度感",
           "source_id": "S9",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -106,16 +130,21 @@
           "quote": "我打的都是室内木地板，目前来看磨损真的不大",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "不建议打外场，纹路浅材质软",
           "quote": "不建议用它打外场，纹路比较浅，鞋底材质也偏软",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -123,7 +152,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -137,21 +169,26 @@
           "quote": "抓地力真心不错，外场打球灰多也不怕，稳稳当当的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "复杂纹路实战从未打滑",
           "quote": "复杂且层次分明的纹路设计，让我在实战过程中从来没出现过打滑的情况",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -160,13 +197,17 @@
           "quote": "防侧翻和稳定性都挺好的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
@@ -176,14 +217,27 @@
           "quote": "防侧翻和稳定性都挺好的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "包裹性方面，后段稍微有点掉跟，但绝对不会掉跟，防侧翻和稳定性都挺好的。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -192,16 +246,21 @@
           "quote": "回弹杠杠的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "中底反馈特别棒，跑动流畅",
           "quote": "反馈特别棒。跑动起来一点也不拖沓，感觉超级流畅",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -209,7 +268,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [
@@ -486,6 +548,22 @@
           "reason": "反馈好跑动流畅"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 1,
+      "advice": 1,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 2
+    },
+    "unknown_dims": 3,
+    "perf_claims": 10
+  },
+  "unknown_dimensions": [
+    "透气",
+    "支撑",
+    "颜值"
+  ]
 }

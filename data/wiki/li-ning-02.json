@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-02",
   "brand": "李宁",
   "model": "韦德之道10",
@@ -37,21 +37,27 @@
           "text": "轻体重也能踩开䨻，缓震脚感好",
           "quote": "虽然我的体重较轻，但是依然可以踩开䨻，可以明显感受到中底缓震",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "缓震完全够用，中底配置顶级",
           "quote": "两双鞋的缓震对我来说都是完全够用的，没有出现任何震脚或者其他不舒适的情况",
           "source_id": "S8",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "䨻科技踩开后反馈爽，跑跳稳",
           "quote": "䨻科技踩开后反馈贼爽，跑跳都稳",
           "source_id": "S15",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -64,21 +70,27 @@
           "text": "鞋面厚实有支撑，包裹好不易变形",
           "quote": "鞋面的材料比较厚实有支撑，可以很好的包裹，不易变形",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "包裹可给10分，前中后段贴合",
           "quote": "包裹：鞋如其名，韦德之道10，可以给到10分！整个鞋楦的前中后段包裹都相当贴合",
           "source_id": "S9",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "fit"
         },
         {
           "text": "包裹完胜AJ37",
           "quote": "包裹方面，wow10完胜",
           "source_id": "S8",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -86,7 +98,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -99,26 +114,32 @@
           "text": "外底相当耐磨，半年磨损不高",
           "quote": "这一代的外底不仅抓地表现优秀，还相当耐磨",
           "source_id": "S9",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "使用半年后鞋底磨损不高",
           "quote": "并且也挺耐磨，使用半年后鞋底磨损不高",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "鞋底贴纸处纹路崩掉，少打外场",
           "quote": "这些地方的鞋底纹路不见了，可以看到不是被磨掉的，而是崩掉了",
           "source_id": "S7",
-          "polarity": "con"
+          "polarity": "con",
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "neutral",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源提及，态度中性",
       "evidence_sources": 2,
       "claims": [
@@ -126,15 +147,20 @@
           "text": "透气性一般，鞋面材料厚实",
           "quote": "透气：如上面所说，鞋面材料比较厚实，透气性一般",
           "source_id": "S7",
-          "polarity": "neutral"
+          "polarity": "neutral",
+          "kind": "config"
         },
         {
           "text": "透气及格不捂脚，但距优秀有距离",
           "quote": "透气性方面，可以给到及格水平，不捂脚，但距离优秀方面，还有一段路要走",
           "source_id": "S9",
-          "polarity": "neutral"
+          "polarity": "neutral",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -147,21 +173,27 @@
           "text": "鞋底纹路密集，防滑效果不错",
           "quote": "看图6️⃣的鞋底纹路，比较密集，防滑效果不错",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "抓地比9代优秀太多，外底合格",
           "quote": "抓地表现： 比9代优秀太多了，这才是合格的篮球鞋外底",
           "source_id": "S9",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "抓地力优秀",
           "quote": "以及优秀的抓地力",
           "source_id": "S12",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -174,26 +206,32 @@
           "text": "高帮极好保护脚踝，防侧翻突出",
           "quote": "高帮可以极好的保护脚踝",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "off_dim"
         },
         {
           "text": "前侧外突防侧翻，鞋面支撑好",
           "quote": "可以很好的防止侧翻。鞋面的材料比较厚实有支撑",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "鞋面支撑不错",
           "quote": "不错的鞋面支撑",
           "source_id": "S12",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.6,
+      "confidence": 0.4,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -201,15 +239,20 @@
           "text": "重心贴地，抗扭与防侧翻优秀",
           "quote": "整双鞋的抗扭与防侧翻都是相当优秀的水平",
           "source_id": "S9",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "球形后跟落地容易不稳，需脚踝力量",
           "quote": "其后跟的球形结构虽然带来灵活的触地，但是也带来了落地容易不稳，需要球员有一定的脚踝力量",
           "source_id": "S12",
-          "polarity": "con"
+          "polarity": "con",
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -222,15 +265,20 @@
           "text": "动态脚感回弹明显，受益异形碳板",
           "quote": "动态脚感也是回弹很明显的，可能是受益于异形碳板",
           "source_id": "S8",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "跑跳反馈优异，前掌启动响应迅速",
           "quote": "跑跳反馈非常优异，迅速的前掌启动响应",
           "source_id": "S12",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -243,21 +291,27 @@
           "text": "阳光之州配色好看，颜值不错",
           "quote": "我买的是阳光之州配色，看图3️⃣图4️⃣图5️⃣，是好看的，颜值不错",
           "source_id": "S7",
-          "polarity": "pro"
+          "polarity": "pro",
+          "kind": "perf"
         },
         {
           "text": "配色见仁见智，部分人觉得丑",
           "quote": "不过现在韦德10的配色有点太见仁见智了",
           "source_id": "S4",
-          "polarity": "neutral"
+          "polarity": "neutral",
+          "kind": "off_dim"
         },
         {
           "text": "大部分配色丑，因颜值下不去手",
           "quote": "自信点，大部分都丑，不懂怎么想的。这么好的鞋想买看颜值下不去手",
           "source_id": "S4",
-          "polarity": "con"
+          "polarity": "con",
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     }
   },
   "controversies": [
@@ -481,6 +535,20 @@
       "ok": false,
       "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 1924 (char 1923)",
       "claims_checked": 24
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 18,
+      "config": 2,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 1,
+    "perf_claims": 18
+  },
+  "unknown_dimensions": [
+    "轻量"
+  ]
 }

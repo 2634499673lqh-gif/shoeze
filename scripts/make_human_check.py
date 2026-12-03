@@ -95,14 +95,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--claims", type=int, default=30)
     ap.add_argument("--reasons", type=int, default=20)
+    ap.add_argument("--tag", default="", help="对应 ab-results[-tag].json，并输出 human-check[-tag].md/.csv")
     args = ap.parse_args()
+    suffix = f"-{args.tag}" if args.tag else ""
 
     pages = load_pages()
     claims = collect_claims(pages)
     random.Random(42).shuffle(claims)
     claims = claims[: args.claims]
 
-    ab = json.loads((WIKI / "ab-results.json").read_text(encoding="utf-8"))
+    ab = json.loads((WIKI / f"ab-results{suffix}.json").read_text(encoding="utf-8"))
 
     def esc(s: str) -> str:
         return (s or "").replace("|", "／").replace("\n", " ")
@@ -151,9 +153,9 @@ def main() -> None:
         "- 理由层：查询期「引文落地」守卫会拒绝任何未在页面 claim 中找到的「」引文，自动回退到确定性理由。",
         "- 只要 B 段「是否编造」出现「是」，该条理由即视为失败，不因人工无法判断而豁免。",
     ]
-    (WIKI / "human-check.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (WIKI / f"human-check{suffix}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    with (WIKI / "human-check.csv").open("w", encoding="utf-8", newline="") as f:
+    with (WIKI / f"human-check{suffix}.csv").open("w", encoding="utf-8", newline="") as f:
         wr = csv.writer(f)
         wr.writerow(["part", "shoe", "dim_or_profile", "claim_or_reason", "quote_or_source", "auto_quote_ok", "human_verdict", "comment"])
         for c in claims:
@@ -163,7 +165,7 @@ def main() -> None:
             prof = profiles.get(r["profile_id"], {})
             wr.writerow(["reason", f"{shoe.get('brand','')} {shoe.get('model','')}", prof.get("label", ""), r.get("reason", ""), "", "", "", ""])
 
-    print(f"wrote human-check.md / .csv: claims={len(claims)} reasons={args.reasons}")
+    print(f"wrote human-check{suffix}.md / .csv: claims={len(claims)} reasons={args.reasons}")
 
 
 if __name__ == "__main__":

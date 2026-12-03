@@ -6,11 +6,15 @@
 import { readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 
+export type WikiClaimKind = 'perf' | 'config' | 'advice' | 'fit' | 'comment' | 'off_dim' | 'raw';
+export type WikiCoverage = 'known' | 'weak' | 'unknown' | 'conflict';
+
 export interface WikiClaim {
   text: string;
   quote: string;
   source_id: string;
   polarity: 'pro' | 'con' | 'neutral';
+  kind?: WikiClaimKind;
   verified?: boolean;
 }
 
@@ -21,6 +25,10 @@ export interface WikiDimension {
   consensus: string;
   evidence_sources: number;
   claims: WikiClaim[];
+  coverage?: WikiCoverage;
+  source_count?: number;
+  single_source?: boolean;
+  raw_evidence?: WikiClaim[];
 }
 
 export interface WikiControversy {
@@ -44,6 +52,7 @@ export interface WikiPage {
   status: 'ok' | 'thin';
   summary: string;
   dimensions: Record<string, WikiDimension>;
+  unknown_dimensions?: string[];
   controversies: WikiControversy[];
   fit_notes: { text: string; quote: string; source_id: string }[];
   best_for: string[];

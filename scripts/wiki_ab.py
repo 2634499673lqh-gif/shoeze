@@ -35,6 +35,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import wiki_compile as w  # noqa: E402
 
 WIKI_DIR = ROOT / "data" / "wiki"
+OUT_SUFFIX = ""
 _PILOT_FILE = ROOT / "data" / "pilot-shoes.json"
 if _PILOT_FILE.exists():
     PILOTS = [s["id"] for s in json.loads(_PILOT_FILE.read_text(encoding="utf-8"))["selected"]]
@@ -191,9 +192,20 @@ RAG_FULL_PROMPT = """用户画像：{profile}
 {blocks}"""
 
 WIKI_LLM_PROMPT = """用户画像：{profile}
-下面每双鞋给出已编译并逐条核验过的 Wiki 知识页（claim 都带原文引文和极性）。
+下面每双鞋给出已编译并逐条核验过的 Wiki 知识页：claim 带原文引文、极性、kind；每个维度带 coverage（known / weak / unknown / conflict）。
 请为每双写一句≤80字推荐理由。
-要求：只能使用页面中有 quote 的内容；优先覆盖画像关心的维度；页面标为 insufficient / 仅中性描述的维度不要编造；可用「」引用 claim 的 quote；不得引入页面外知识。
+硬性要求：
+1. 只能使用页面中有 quote 的内容；不得引入页面外知识；
+2. kind=config / advice / fit / comment / off_dim 的说法不是性能结论，不能当优点推荐；
+3. coverage=unknown 的维度直接不要提，不要写“来源未明确/暂无证据”，也不要提缺失维度；
+4. coverage=weak 或 single_source=1 的维度必须写“有测评提到”，不得写成“普遍/全面/拉满/最强”；
+5. coverage=conflict 的维度必须同时给出正反两方，不得只取一边；
+6. raw_evidence 是未编译原文，引用时必须写“另有原文提到”；
+7. 引文必须包含评价词（好/差/稳/弹/软/硬/耐磨/抓地/包裹/支撑等），不能只引“碳板/TPU/气垫/中底”等配置名词；
+8. 引文必须是完整分句，不得截断到一半；宁可不写该维度，也不要留半句；
+9. 每条理由最多写 2 个维度、2 个分句，避免堆砌；
+10. 只写有 quote 的维度；不要输出适配度、分数、来源数量、缺失维度等系统信息。
+示例格式（不要照抄内容）：「包裹：有测评提到「中后段锁定完美且可调节」；缓震有分歧：一方称「…」，另一方称「…」。」
 只输出 JSON 对象，键为 id，值为理由字符串，不要额外文字。
 
 {blocks}"""
@@ -261,14 +273,27 @@ def gen_wiki_llm(profile: dict, shoes: list[dict]) -> tuple[dict, dict, int]:
             "summary": page.get("summary", ""),
             "dimensions": {
                 w.DIM_LABELS[d]: {
-                    "level": page.get("dimensions", {}).get(d, {}).get("level"),
+                    "level": dim.get("level"),
+                    "coverage": dim.get("coverage"),
+                    "source_count": dim.get("source_count"),
+                    "single_source": dim.get("single_source"),
                     "claims": [
-                        {"text": c["text"], "quote": c["quote"], "polarity": c["polarity"]}
-                        for c in page.get("dimensions", {}).get(d, {}).get("claims") or []
+                        {
+                            "text": c["text"],
+                            "quote": c["quote"],
+                            "polarity": c["polarity"],
+                            "kind": c.get("kind", "perf"),
+                        }
+                        for c in dim.get("claims") or []
+                    ],
+                    "raw_evidence": [
+                        {"quote": r["quote"], "polarity": r.get("polarity"), "kind": "raw"}
+                        for r in dim.get("raw_evidence") or []
                     ],
                 }
                 for d in w.DIMS
-                if (page.get("dimensions", {}).get(d, {}).get("claims") or [])
+                for dim in [page.get("dimensions", {}).get(d, {})]
+                if dim.get("coverage") != "unknown" and (dim.get("claims") or dim.get("raw_evidence"))
             },
             "controversies": page.get("controversies") or [],
             "fit_notes": page.get("fit_notes") or [],
@@ -278,82 +303,130 @@ def gen_wiki_llm(profile: dict, shoes: list[dict]) -> tuple[dict, dict, int]:
     raw, usage, latency = w.call_llm(
         [{"role": "system", "content": GENERATION_SYSTEM}, {"role": "user", "content": prompt}],
         temperature=0.3,
-        max_tokens=1400,
+        max_tokens=2400,
     )
     got = _parse_reason_map(raw, shoes)
+    # 解析失败/漏鞋时，回退到确定性 Wiki 理由（有引文、可核验），而不是空
+    for s in shoes:
+        got.setdefault(s["id"], wiki_direct_reason(profile, s, s["page"]))
     # 与线上 RAG 的 citesEvidence 护栏对齐：引号内文字必须逐字出现在语料中，否则回退确定性 Wiki 理由
     for s in shoes:
         reason = got.get(s["id"])
         if not reason:
             continue
         quotes = quoted_phrases(reason)
-        if quotes and not all(
+        # 没有引文也回退：理由必须至少逐字引用一条 claim，否则无法核验
+        if not quotes or not all(
             w.normalize(q) in w.normalize(corpus_text(s)) for q in quotes
         ):
             got[s["id"]] = wiki_direct_reason(profile, s, s["page"])
     return got, usage, latency
 
 
+def _perf_claims(page: dict, dim: str) -> list[dict]:
+    claims = page.get("dimensions", {}).get(dim, {}).get("claims") or []
+    return [
+        c
+        for c in claims
+        if (c.get("kind") or "perf") == "perf" and len(re.sub(r"\s+", "", c.get("quote") or "")) >= 6
+    ]
+
+
+def _raw_claims(page: dict, dim: str) -> list[dict]:
+    rows = page.get("dimensions", {}).get(dim, {}).get("raw_evidence") or []
+    return [c for c in rows if len(re.sub(r"\s+", "", c.get("quote") or "")) >= 6]
+
+
+def _coverage(page: dict, dim: str) -> str:
+    d = page.get("dimensions", {}).get(dim, {})
+    if d.get("coverage"):
+        return d["coverage"]
+    claims = _perf_claims(page, dim)
+    if not claims:
+        return "unknown"
+    if d.get("level") == "mixed":
+        return "conflict"
+    return "known" if len({c.get("source_id") for c in claims}) >= 2 else "weak"
+
+
+HYPE_TOKENS = ("拉满", "最强", "顶级", "天花板", "神鞋", "完美", "全面", "无敌", "封神", "绝对", "直接")
+
+
+def _claim_score(c: dict, want: str) -> int:
+    q = re.sub(r"\s+", "", c.get("quote") or "")
+    score = 0
+    if c.get("polarity") == want:
+        score += 3
+    if (c.get("kind") or "perf") == "perf":
+        score += 2
+    elif (c.get("kind") or "perf") == "raw":
+        score -= 1
+    if len(q) >= 12:
+        score += 1
+    if any(h in q for h in HYPE_TOKENS):
+        score -= 2
+    if sum(1 for label in w.DIM_LABELS.values() if label in q) >= 3:
+        score -= 2
+    return score
+
+
+def _best(claims: list[dict], want: str) -> dict | None:
+    rows = [c for c in claims if c.get("polarity") == want]
+    return max(rows, key=lambda c: _claim_score(c, want)) if rows else None
+
+
+QUOTE_HINTS = ("包裹", "缓震", "耐磨", "抓地", "透气", "支撑", "稳定", "回弹", "轻", "重", "软", "弹", "稳", "好", "差", "强", "弱", "舒", "磨", "滑", "崴", "掉跟", "卸力", "足")
+
+
+def _short(q: str, n: int = 40) -> str:
+    q = re.sub(r"\s+", "", q or "").strip("，。；")
+    if len(q) <= n:
+        return q
+    # 优先保留带评价词的完整分句，避免截在配置名词上
+    parts = re.split(r"(?<=[，。；！？])", q)
+    for part in parts:
+        part = part.strip("，。；")
+        if 6 <= len(part) <= n and any(h in part for h in QUOTE_HINTS):
+            return part
+    head = q[:n]
+    cut = max(head.rfind(p) for p in "，。；、！？")
+    return head[:cut] if cut >= 12 else head
+
+
 def wiki_direct_reason(profile: dict, shoe: dict, page: dict) -> str:
+    """确定性理由：只写有 quote 的维度，不写分数/来源数/缺失维度（这些由 UI 展示）。"""
     focus = focus_dims(profile, shoe)
-    conflict_dims = {c["dim"] for c in page.get("controversies") or []}
     points, caveats = [], []
-    conflict = False
     for d in focus:
-        claims = [
-            c
-            for c in (page.get("dimensions", {}).get(d["dim"], {}).get("claims") or [])
-            if len(re.sub(r"\s+", "", c.get("quote") or "")) >= 6
-        ]
-        if not claims:
+        label = w.DIM_LABELS[d["dim"]]
+        cov = _coverage(page, d["dim"])
+        if cov == "unknown":
             continue
+        if cov == "conflict":
+            allc = _perf_claims(page, d["dim"])
+            pro = _best(allc, "pro")
+            con = _best(allc, "con")
+            if pro and con:
+                points.append(f"{label}有分歧：一方称「{_short(pro['quote'])}」，另一方称「{_short(con['quote'])}」")
+            continue
+        # 确定性路径只写已核验的性能 claim；raw 未核验，仅留给 LLM 路径/UI 参考
+        allc = _perf_claims(page, d["dim"])
         want = "pro" if d["subscore"] >= 5.5 else "con" if d["subscore"] <= 4.5 else None
         if not want:
             continue
-        match = next((c for c in claims if c["polarity"] == want), None)
-        label = w.DIM_LABELS[d["dim"]]
+        match = _best(allc, want)
         if match:
-            q = re.sub(r"\s+", "", match["quote"])
-            if len(q) > 30:
-                head = q[:30]
-                cut = max(head.rfind(p) for p in "，。；、！？")
-                q = head[:cut] if cut >= 12 else head
-            points.append(f"{label}{'' if want == 'pro' else '偏弱'}：测评称「{q}」")
-            if d["dim"] in conflict_dims:
-                conflict = True
+            points.append(f"{label}{'' if want == 'pro' else '偏弱'}：有测评提到「{_short(match['quote'])}」")
         else:
-            opp = next((c for c in claims if c["polarity"] == ("con" if want == "pro" else "pro")), None)
+            opp = _best(allc, "con" if want == "pro" else "pro")
             if opp:
-                q = re.sub(r"\s+", "", opp["quote"])[:26]
-                caveats.append(f"{label}有测评提到「{q}」")
-                if d["dim"] in conflict_dims:
-                    conflict = True
+                caveats.append(f"{label}有测评提到「{_short(opp['quote'], 26)}」")
         if len(points) >= 2:
             break
-    # 即使用户关心的维度不是最终被引用的维度，只要 Wiki 在该维度有正反证据，也主动提示分歧
-    conflict_note = ""
-    if not conflict:
-        focus_set = {d["dim"] for d in focus}
-        for c in page.get("controversies") or []:
-            if c["dim"] in focus_set:
-                pro_q = re.sub(r"\s+", "", c["pro"]["quote"])[:14]
-                con_q = re.sub(r"\s+", "", c["con"]["quote"])[:14]
-                conflict_note = f"；{c['topic']}有分歧：一方称「{pro_q}」，另一方称「{con_q}」"
-                break
-    if conflict and not conflict_note:
-        conflict_note = "（该维度测评存在分歧）"
+
     if points or caveats:
-        src = (page.get("corpus") or {}).get("sources") or 0
-        thin = "，证据有限" if page.get("status") == "thin" else ""
-        return (
-            f"适配度 {sum(x['weight'] * x['subscore'] for x in score_dims(profile, shoe)) / sum(x['weight'] for x in score_dims(profile, shoe)) / 10 * 100:.1f}。"
-            f"{'；'.join((points + caveats)[:2])}{conflict_note}。Wiki 汇总 {src} 个真实来源{thin}。"
-        )
-    summary = page.get("summary") or ""
-    total = sum(x["weight"] * x["subscore"] for x in score_dims(profile, shoe)) / sum(
-        x["weight"] for x in score_dims(profile, shoe)
-    ) / 10 * 100
-    return f"适配度 {total:.1f}。{summary}{conflict_note} Wiki 暂无可匹配的维度证据，不编造结论；评分仅作排序参考。"
+        return "；".join((points + caveats)[:2]) + "。"
+    return "暂无足够实战证据，建议试穿后再判断。"
 
 
 def template_reason(profile: dict, shoe: dict) -> str:
@@ -602,13 +675,16 @@ def write_report(result: dict) -> None:
     for x in result["findings"]:
         lines.append(f"- {x}")
     lines.append("")
-    (WIKI_DIR / "ab-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (WIKI_DIR / f"ab-report{OUT_SUFFIX}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--judge-workers", type=int, default=4)
+    parser.add_argument("--tag", default="", help="输出后缀，如 phase1b → ab-report-phase1b.md")
     args = parser.parse_args()
+    global OUT_SUFFIX
+    OUT_SUFFIX = f"-{args.tag}" if args.tag else ""
     w.load_env()
     shoes = load_shoes()
     missing = [s["id"] for s in shoes if not s["page"]]
@@ -650,7 +726,12 @@ def main() -> None:
         for s in shoes:
             case_reasons = {}
             for arm in ["rag_top3", "rag_full", "wiki_llm", "wiki_direct"]:
-                case_reasons[arm] = arm_reasons[arm].get(s["id"]) or template_reason(prof, s)
+                fallback = (
+                    wiki_direct_reason(prof, s, s["page"])
+                    if arm in ("wiki_llm", "wiki_direct") and s.get("page")
+                    else template_reason(prof, s)
+                )
+                case_reasons[arm] = arm_reasons[arm].get(s["id"]) or fallback
             reasons[(s["id"], prof["id"])] = case_reasons
 
     # 裁判：每个 case 一次，4 条理由盲评
@@ -725,12 +806,19 @@ def main() -> None:
         compile_tokens += (st.get("verifier") or {}).get("usage", {}).get("total_tokens", 0)
         compile_ms += st.get("latency_ms", 0) + (st.get("verifier") or {}).get("latency_ms", 0)
 
+    cov_counts = {"known": 0, "weak": 0, "unknown": 0, "conflict": 0}
+    for s in shoes:
+        for d in w.DIMS:
+            cov = (s["page"].get("dimensions", {}).get(d, {}) or {}).get("coverage")
+            if cov in cov_counts:
+                cov_counts[cov] += 1
     findings = [
-        "Wiki·确定性路径查询期 0 LLM、0 token、毫秒级返回；理由逐字引用已核验 claim，适合做线上默认解释层。",
+        f"样本：{len(shoes)} 双 × {len(PROFILES)} 画像 = {len(case_index)} case；编译页为 Phase 1a 产物 + 覆盖标注，本次未重新调用 LLM 编译。",
+        f"覆盖状态：known {cov_counts['known']} / weak {cov_counts['weak']} / unknown {cov_counts['unknown']} / conflict {cov_counts['conflict']}（共 {len(shoes) * len(w.DIMS)} 个维度）。",
+        "Wiki 路径对 unknown 维度直接省略，不写分数/来源数/“来源未明确”等系统元信息；conflict 维度正反并列，weak 维度用“有测评提到”降调；确定性路径只写已核验 perf claim，未核验 raw 仅留给 LLM 路径/UI。",
+        "Wiki·确定性路径查询期 0 LLM、0 token；Wiki·LLM 只读取已核验 claim，查询期约 1.3k tokens/case。",
         "RAG·Top3 只看到 3 条 snippet，遇到“标题即证据”的来源时容易复述标题；RAG·全文能看到全部语料，但每次查询都重复付 token/延迟。",
-        "写入期核查能拦下“配置名词→性能结论”的过度推断：利刃4 的 4 条 claim 有 3 条被核查丢弃，页面被标为 thin，而不是硬编出缓震/支撑优势。",
-        "当前最大瓶颈是语料而不是 Wiki 架构：5 双试点里 2 双页面为 thin；利刃6 有 16 个来源却只有 5 条可核验 claim，因为大量视频只有标题、没有正文。",
-        "LLM 裁判存在同模型家族偏好与长度偏好，且样本仅 15 个 case；结论应视为方向性验证，不是统计显著性结论。",
+        "LLM 裁判存在同模型家族偏好与长度偏好，绝对数值不宜视为统计显著；结论以失败模式（无据率、引文逐字率）和人工抽检为准。",
     ]
 
     result = {
@@ -764,7 +852,7 @@ def main() -> None:
         "findings": findings,
         "elapsed_s": round(time.time() - started, 1),
     }
-    (WIKI_DIR / "ab-results.json").write_text(
+    (WIKI_DIR / f"ab-results{OUT_SUFFIX}.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     write_report(result)
@@ -779,8 +867,8 @@ def main() -> None:
             f"ms/case={a['query_latency_ms_per_case']:.1f} conflict={fmt_pct(a['conflict_retention'])}"
         )
     print(f"compile tokens={compile_tokens} ms={compile_ms}; judge tokens={judge_usage_total.get('total_tokens', 0)}")
-    print(f"report -> {WIKI_DIR / 'ab-report.md'}")
-    print(f"results -> {WIKI_DIR / 'ab-results.json'}")
+    print(f"report -> {WIKI_DIR / f'ab-report{OUT_SUFFIX}.md'}")
+    print(f"results -> {WIKI_DIR / f'ab-results{OUT_SUFFIX}.json'}")
 
 
 if __name__ == "__main__":

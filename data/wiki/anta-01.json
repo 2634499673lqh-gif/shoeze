@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "anta-01",
   "brand": "安踏",
   "model": "狂潮5",
@@ -26,8 +26,8 @@
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "mixed",
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -36,14 +36,28 @@
           "quote": "全掌氮气+氮气鞋垫+碳板+TPU抗扭片+前掌弹射片",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "氮科技能量回归率82.6%，脚感不错",
           "quote": "能量回归率达到了82.6%，在实战中的脚感还是相当不错的",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "缺点：1. 缓震局限性：氮科技偏硬，对大体重球员不够友好；",
+          "source_id": "S9",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
@@ -59,14 +73,18 @@
           "quote": "极大地提升球鞋整体的包裹性能",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "neutral",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -75,9 +93,13 @@
           "quote": "44.5码441g",
           "source_id": "S1",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -91,9 +113,13 @@
           "quote": "采用了安踏经典的水泥克星大底科技，从而赋予了这双球鞋在外场进行实战的可能性",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -107,9 +133,13 @@
           "quote": "不仅可以保证球鞋的基础透气表现",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -117,12 +147,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -131,9 +164,13 @@
           "quote": "采用了三种硬度一体成型的特殊设计",
           "source_id": "S5",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
@@ -147,9 +184,13 @@
           "quote": "后跟部位以85A邵氏硬度为主，适中的硬度在不影响缓震性能的基础上，进一步提升了球鞋落地后的稳定性",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -157,7 +198,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -171,16 +215,21 @@
           "quote": "每一次带来的颜值颜值表现都相当不错",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "不喜欢狂潮系列外观",
           "quote": "虽然我依旧不喜欢狂潮系列的外观",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     }
   },
   "controversies": [
@@ -414,6 +463,23 @@
           "reason": "明确不喜欢外观"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 7,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 4,
+    "perf_claims": 7
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "抓地",
+    "支撑",
+    "回弹"
+  ]
 }

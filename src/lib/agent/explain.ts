@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import type { RankedShoe } from '@/lib/core/engine';
 import type { EngineProfile } from '@/lib/core/engine';
 import { evidenceFor } from '@/lib/data/db';
-import { loadWiki, type WikiClaim, type WikiPage } from '@/lib/data/wiki';
+import { loadWiki, type WikiClaim, type WikiCoverage, type WikiPage } from '@/lib/data/wiki';
 import { getProvider } from '@/lib/providers/llm';
 import { budgetAllow, budgetRecord, cacheGet, cachePut } from '@/lib/server/llm-budget';
 
@@ -116,8 +116,19 @@ async function explainRag(
   });
 
   const prompt = `用户画像：${profileBrief(profile)}。
-下面是候选鞋及其真实测评证据。请为每双写一句≤55字的推荐理由。
-硬性要求：有真实证据时，理由必须包含证据原文中至少一个连续 3 字片段（如「一代神鞋」「外场之王」「鞋楦改回宽脚」），并以「测评称/证据提到」开头；不得编造证据未提及的内容。无证据时只写「无真实证据」并客观描述有据维度，不要评价没有证据的维度。
+下面是候选鞋的已核验 Wiki 知识页：每条说法都已通过逐字引文校验，并标注正/负/中性；coverage 表示该维度的证据状态。
+请为每双写一句≤55字的推荐理由，像导购向用户解释「为什么这双适合你」。
+硬性要求：
+1. 只能使用给定说法，不得补充页面未出现的信息；
+2. 必须用「」原样引用 1-2 条说法（可截取但必须连续），并点明它对应画像中的哪个需求（如包裹、缓震、耐磨）；
+3. 配置名词（中底材料、碳板、TPU、气垫）不等于性能好，不能当优点推荐；标为「中」的说法只是中性描述；
+4. coverage=unknown 的维度直接不要提，不要写“来源未明确/暂无证据”，也不要提缺失维度；
+5. coverage=weak 或 single_source=1 的维度，必须写“有测评提到”，不得写成“普遍/全面/拉满/最强”；
+6. coverage=conflict 的维度必须同时给出正反两方，不得只取一边；
+7. 标注“原文补充(未核验)”的句子只能写“另有原文提到”，不能当作已核验结论；
+8. 不要下「适合某位置/场地」的整体结论，只说明引文对应的维度；
+9. 不要输出适配度、分数、来源数量等系统元数据，也不要罗列页面缺什么；
+10. 引文必须包含评价词（好/差/稳/弹/软/硬/耐磨/抓地/包裹/支撑等），不能只引“碳板/TPU/气垫/中底”等配置名词。
 只输出 JSON 对象，键为 id，值为理由字符串，不要额外文字。
 
 ${blocks.join('\n')}`;
@@ -165,13 +176,58 @@ function profileBrief(profile: EngineProfile): string {
   return `预算${profile.budgetMax ?? '不限'}元，${profile.court ?? ''}场，${profile.position ?? ''}${profile.weight ? `，${profile.weight}kg` : ''}${profile.width ? `，${profile.width}脚` : ''}${profile.arch && profile.arch !== '正常' ? `，${profile.arch}足弓` : ''}${profile.style?.length ? `，打法${profile.style.join('/')}` : ''}`;
 }
 
-function usableClaims(page: WikiPage, dim: string): WikiClaim[] {
+function isUsable(c: WikiClaim): boolean {
+  return c.quote.replace(/\s+/g, '').length >= 6;
+}
+
+/** 只取“性能评价”类 claim；配置、购买建议、脚型适配不能当性能优点。 */
+function perfClaims(page: WikiPage, dim: string): WikiClaim[] {
   const claims = page.dimensions[dim]?.claims ?? [];
-  return claims.filter((c) => c.quote.replace(/\s+/g, '').length >= 6);
+  return claims.filter((c) => (c.kind ?? 'perf') === 'perf' && isUsable(c));
+}
+
+/** 编译期从原文补进来的未核验句子；只在缺证据时使用，并明确标注“原文提到”。 */
+function rawClaims(page: WikiPage, dim: string): WikiClaim[] {
+  return (page.dimensions[dim]?.raw_evidence ?? []).filter(isUsable);
+}
+
+function claimCoverage(page: WikiPage, dim: string): WikiCoverage {
+  const d = page.dimensions[dim];
+  if (!d) return 'unknown';
+  if (d.coverage) return d.coverage;
+  const claims = perfClaims(page, dim);
+  if (claims.length === 0) return 'unknown';
+  if (d.level === 'mixed') return 'conflict';
+  const sources = new Set(claims.map((c) => c.source_id));
+  return sources.size >= 2 ? 'known' : 'weak';
+}
+
+const HYPE_WORDS = ['拉满', '最强', '顶级', '天花板', '神鞋', '完美', '全面', '无敌', '封神', '绝对', '直接'];
+
+function claimScore(c: WikiClaim): number {
+  const q = c.quote.replace(/\s+/g, '');
+  let score = 0;
+  if ((c.kind ?? 'perf') === 'perf') score += 2;
+  if (c.kind === 'raw') score -= 1;
+  if (q.length >= 12) score += 1;
+  if (HYPE_WORDS.some((h) => q.includes(h))) score -= 2;
+  const dimHits = Object.values(DIM_LABELS).filter((label) => q.includes(label)).length;
+  if (dimHits >= 3) score -= 2;
+  return score;
 }
 
 function pickClaim(claims: WikiClaim[], want: 'pro' | 'con'): WikiClaim | null {
-  return claims.find((c) => c.polarity === want) ?? null;
+  const rows = claims.filter((c) => c.polarity === want);
+  if (rows.length === 0) return null;
+  return rows.slice().sort((a, b) => claimScore(b) - claimScore(a))[0];
+}
+
+/** 冲突维度：正反各取一条，避免只留一边。 */
+function conflictPair(page: WikiPage, dim: string): [WikiClaim, WikiClaim] | null {
+  const all = [...perfClaims(page, dim), ...rawClaims(page, dim)];
+  const pro = pickClaim(all, 'pro');
+  const con = pickClaim(all, 'con');
+  return pro && con ? [pro, con] : null;
 }
 
 /** 按画像相关性排序的有据维度。 */
@@ -183,10 +239,18 @@ function focusDims(s: RankedShoe): RankedShoe['fit']['dims'] {
 }
 
 /** 截到 30 字以内，并尽量停在标点处，避免把句子拦腰截断。 */
+const QUOTE_HINTS = ['包裹', '缓震', '耐磨', '抓地', '透气', '支撑', '稳定', '回弹', '轻', '重', '软', '弹', '稳', '好', '差', '强', '弱', '舒', '磨', '滑', '崴', '掉跟', '卸力', '足'];
+
 function shortQuote(q: string): string {
-  const clean = q.replace(/\s+/g, '');
-  if (clean.length <= 30) return clean;
-  const head = clean.slice(0, 30);
+  const clean = q.replace(/\s+/g, '').replace(/[，。；]$/g, '');
+  if (clean.length <= 40) return clean;
+  // 优先保留带评价词的完整分句，避免截在配置名词上
+  const parts = clean.split(/(?<=[，。；！？])/);
+  for (const part of parts) {
+    const p = part.replace(/[，。；]$/g, '');
+    if (p.length >= 6 && p.length <= 40 && QUOTE_HINTS.some((h) => p.includes(h))) return p;
+  }
+  const head = clean.slice(0, 40);
   const cut = Math.max(
     head.lastIndexOf('，'),
     head.lastIndexOf('。'),
@@ -203,50 +267,60 @@ function wikiReason(s: RankedShoe, page: WikiPage): string | null {
   const focus = focusDims(s);
   if (focus.length === 0) return null; // 没有维度级真实信号，交给确定性模板
 
-  const conflictDims = new Set((page.controversies ?? []).map((c) => c.dim));
   const points: string[] = [];
   const caveats: string[] = [];
+  const unknowns: string[] = [];
   let conflict = false;
 
   for (const d of focus) {
-    const claims = usableClaims(page, d.dim);
-    if (claims.length === 0) continue;
     const label = DIM_LABELS[d.dim] ?? d.dim;
+    const coverage = claimCoverage(page, d.dim);
+
+    if (coverage === 'unknown') {
+      continue;
+    }
+
+    if (coverage === 'conflict') {
+      const pair = conflictPair(page, d.dim);
+      if (pair) {
+        points.push(
+          `${label}有分歧：一方称「${shortQuote(pair[0].quote)}」，另一方称「${shortQuote(pair[1].quote)}」`
+        );
+        conflict = true;
+      }
+      continue;
+    }
+
+    const claims = perfClaims(page, d.dim);
+    const raws = rawClaims(page, d.dim);
+    const all = [...claims, ...raws];
     const want: 'pro' | 'con' | null =
       d.subscore >= 5.5 ? 'pro' : d.subscore <= 4.5 ? 'con' : null;
     if (!want) continue;
-    const match = pickClaim(claims, want);
+
+    const match = pickClaim(all, want);
+    const hedge = '有测评提到';
     if (match) {
-      points.push(`${label}${want === 'pro' ? '' : '偏弱'}：测评称「${shortQuote(match.quote)}」`);
-      if (conflictDims.has(d.dim)) conflict = true;
+      const rawNote = (match.kind ?? 'perf') === 'raw' ? '另有原文提到' : hedge;
+      points.push(`${label}${want === 'pro' ? '' : '偏弱'}：${rawNote}「${shortQuote(match.quote)}」`);
     } else {
       // 分数方向与 Wiki 证据相反时，不硬拗，明确给出反向证据作为提醒
-      const opposite = pickClaim(claims, want === 'pro' ? 'con' : 'pro');
+      const opposite = pickClaim(all, want === 'pro' ? 'con' : 'pro');
       if (opposite) {
-        caveats.push(`${label}有测评提到「${shortQuote(opposite.quote)}」`);
-        if (conflictDims.has(d.dim)) conflict = true;
+        const rawNote = (opposite.kind ?? 'perf') === 'raw' ? '另有原文提到' : hedge;
+        caveats.push(`${label}${rawNote}「${shortQuote(opposite.quote)}」`);
       }
     }
     if (points.length >= 2) break;
   }
-  if (points.length === 0 && caveats.length === 0) return null;
 
-  const src = page.corpus?.sources ?? 0;
-  const thin = page.status === 'thin' ? '，证据有限' : '';
-  let conflictNote = '';
-  if (conflict) {
-    conflictNote = '（该维度测评存在分歧）';
-  } else {
-    const focusSet = new Set<string>(focus.map((d) => d.dim));
-    const c = (page.controversies ?? []).find((x) => focusSet.has(x.dim));
-    if (c) conflictNote = `；${c.topic}测评存在分歧`;
-  }
-  return `适配度 ${s.fit.total}。${[...points, ...caveats].slice(0, 2).join('；')}${conflictNote}。Wiki 汇总 ${src} 个真实来源${thin}。`;
+  if (points.length === 0 && caveats.length === 0) return null;
+  return `${[...points, ...caveats].slice(0, 2).join('；')}。`;
 }
 
 /** 有 Wiki 页但没有与画像匹配的可用 claim：明确说证据不足，而不是回到模板硬夸维度分。 */
-function wikiFallbackReason(s: RankedShoe, page: WikiPage): string {
-  return `适配度 ${s.fit.total}。${page.summary} Wiki 暂无可匹配的维度证据，不编造结论；评分仅作排序参考。`;
+function wikiFallbackReason(_s: RankedShoe, _page: WikiPage): string {
+  return '暂无足够实战证据，建议试穿后再判断。';
 }
 
 function normalizeText(s: string): string {
@@ -268,26 +342,38 @@ function quotesGrounded(reason: string, claims: WikiClaim[]): boolean {
 }
 
 function hasUsableClaims(s: RankedShoe, page: WikiPage): boolean {
-  return focusDims(s).some((d) => usableClaims(page, d.dim).length > 0);
+  return focusDims(s).some(
+    (d) => perfClaims(page, d.dim).length > 0 || rawClaims(page, d.dim).length > 0
+  );
 }
 
-/** 把 Wiki 页压缩成查询期 LLM 的输入块：只给画像相关维度 + 已核验引文。 */
+/** 把 Wiki 页压缩成查询期 LLM 的输入块：画像相关维度 + 覆盖状态 + 已核验引文。 */
 function wikiBlock(s: RankedShoe, page: WikiPage, index: number): string {
   const lines = [
     `${index + 1}. id=${s.id} ${s.brand}${s.model} 页面:${page.status} 真实来源:${page.corpus?.sources ?? 0}个`,
   ];
   for (const d of focusDims(s).slice(0, 3)) {
     const dim = page.dimensions[d.dim];
-    const claims = usableClaims(page, d.dim);
-    if (!dim || claims.length === 0) continue;
     const label = DIM_LABELS[d.dim] ?? d.dim;
-    const items = claims
-      .slice(0, 3)
-      .map(
+    const coverage = claimCoverage(page, d.dim);
+    if (!dim || coverage === 'unknown') continue;
+    const claims = perfClaims(page, d.dim);
+    const raws = rawClaims(page, d.dim);
+    const items = [
+      ...claims.slice(0, 3).map(
         (c) =>
           `${c.polarity === 'pro' ? '正' : c.polarity === 'con' ? '负' : '中'}：「${shortQuote(c.quote)}」`
-      );
-    lines.push(`   ${label}（评分${d.subscore.toFixed(1)}，Wiki结论${dim.level}）：${items.join('；')}`);
+      ),
+      ...raws.slice(0, 1).map((c) => `原文补充(未核验·${c.polarity})：「${shortQuote(c.quote)}」`),
+    ];
+    const flags = [
+      `coverage=${coverage}`,
+      claims.length === 1 || dim.single_source ? 'single_source=1，必须写“有测评提到”' : '',
+      coverage === 'conflict' ? '有分歧，必须写双方' : '',
+    ]
+      .filter(Boolean)
+      .join('，');
+    lines.push(`   ${label}（评分${d.subscore.toFixed(1)}，${flags}）：${items.join('；')}`);
   }
   return lines.join('\n');
 }
@@ -349,7 +435,10 @@ ${blocks.join('\n')}`;
     for (const { s, page } of usable) {
       const v = parsed[s.id];
       const text = typeof v === 'string' && v.trim() ? v.trim().slice(0, 90) : '';
-      const claims = Object.values(page.dimensions).flatMap((d) => d.claims);
+      const claims = Object.values(page.dimensions).flatMap((d) => [
+        ...d.claims,
+        ...(d.raw_evidence ?? []),
+      ]);
       // 引文不落地就回退确定性 Wiki 理由，保证线上不会出现“看起来像引文”的编造
       reasons[s.id] =
         text && quotesGrounded(text, claims)

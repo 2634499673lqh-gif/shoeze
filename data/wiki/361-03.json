@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "361-03",
   "brand": "361°",
   "model": "AG3",
@@ -28,7 +28,7 @@
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -37,14 +37,18 @@
           "quote": "中底特性主打是韧，回弹效果好于前代的Q超弹",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -53,13 +57,17 @@
           "quote": "整体支撑与强度都是非常不错的包裹，配合上新的鞋楦也更为舒适",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "neutral",
+      "level": "mixed",
       "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
@@ -69,7 +77,20 @@
           "quote": "42码444g，整体重量中规中矩",
           "source_id": "S2",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "361度实战篮球鞋戈登系列最新一代AG4，跟前代AG3相比整体做出了颠覆式的改变，重量减轻，重心降低，更有速度感，中底也变成了发泡材质，适应人群也有变化。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
@@ -79,12 +100,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -93,9 +117,13 @@
           "quote": "能兼顾透气和鞋面支撑",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -103,12 +131,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -117,14 +148,18 @@
           "quote": "在各个方向的都可提供充足的支撑性",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -133,13 +168,17 @@
           "quote": "在保持鞋身稳定的同时，对力的传导能力也较为不错",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "neutral",
+      "level": "mixed",
       "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
@@ -149,14 +188,27 @@
           "quote": "上层全掌的ENRG-X PLUS0是68%回弹",
           "source_id": "S4",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "中底采用了双科技中底相嵌，上层全掌的ENRG-X PLUS0是68%回弹，下层ENRG-X回弹在65%，中底特性主打是韧，回弹效果好于前代的Q超弹。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -165,16 +217,21 @@
           "quote": "AG3是一双上脚比摆拍更好看的鞋",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "颜值不肿，质感提升多",
           "quote": "可以说是终于不肿了哈哈哈哈哈，质感也提升了非常非常的多",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [],
@@ -369,6 +426,22 @@
           "reason": "引文直接肯定颜值质感提升"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 7,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 3,
+    "perf_claims": 7
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "抓地"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "361-01",
   "brand": "361°",
   "model": "AG5",
@@ -37,35 +37,53 @@
           "quote": "全掌双密度ENRG-X科技作为基础结构，并在后掌使用填腹式粗胚超临界发泡科技",
           "source_id": "S2",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "大体重突破流脚感带劲",
           "quote": "对于我们这种大体重突破流球手可以说是十分带劲的脚感",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "缓震优秀，200+大前锋穿着舒适",
           "quote": "AG5缓震非常优秀，我这样的200+大前锋穿着都非常舒适",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "实战测评部分会从缓震、抓地耐磨、防侧翻、包裹、实战感受五个方面进行评测。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
-      "level": "neutral",
+      "level": "mixed",
       "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
@@ -75,7 +93,20 @@
           "quote": "AG5代42码单只重量为408.9g,在目前市面主流的锋线鞋款中属于一个较为中等的数据",
           "source_id": "S3",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "据说是阿隆·戈登“参与程度极高”的一代签名鞋，AG5似乎没有继续跟随当下的球鞋趋势，向着“更轻、更快、更长碳板”的方向演化。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
@@ -91,16 +122,21 @@
           "quote": "（耐磨）很给力！基本上类似前掌以及后跟外侧这几个主要的着力点纹路还都很清晰",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "打外场请谨慎",
           "quote": "阿隆戈登AG5打外场请谨慎",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -108,12 +144,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -122,14 +161,18 @@
           "quote": "AG5的抓地和耐磨都很适合高强度比赛",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -138,14 +181,18 @@
           "quote": "搭载在AG5上的SOAR PLATE是一条X形贯穿",
           "source_id": "S2",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -154,9 +201,13 @@
           "quote": "前、后掌特异性材料又内嵌在中底框架中，确保了整双鞋的稳定性",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -170,21 +221,26 @@
           "quote": "相比起AG4以及其他采用全掌超临界的锋线鞋有着更为直接迅速的启动回馈",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "突破前掌有弹感助力",
           "quote": "突破时前掌有“duang”的弹感，突破启动一刹那会感到脚底有助力",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -193,16 +249,21 @@
           "quote": "从整体外观看，更加霸道张扬，有一种踩碎地板的感觉",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "鞋头漆皮提升质感",
           "quote": "鞋头一圈漆皮的材质给整双鞋平添了几分质感",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [
@@ -427,6 +488,21 @@
           "reason": "引文直接支持漆皮提升质感"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 2,
+    "perf_claims": 10
+  },
+  "unknown_dimensions": [
+    "透气",
+    "支撑"
+  ]
 }

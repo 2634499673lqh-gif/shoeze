@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "anta-20",
   "brand": "安踏",
   "model": "狂潮3",
@@ -36,30 +36,37 @@
           "quote": "缓震舒适但略有卸力",
           "source_id": "S3",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "中底较韧不会软得卸力",
           "quote": "中底较韧不会软得卸力",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "中底太厚踩不到底",
           "quote": "确实是太厚了82公斤感觉还踩不到底",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "前掌太软影响启动",
           "quote": "前掌太软了，影响启动",
           "source_id": "S9",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -73,20 +80,25 @@
           "quote": "抓地包裹满分",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "前掌鞋面包裹不好脚滑动",
           "quote": "前掌但鞋面包裹做的不好，在做急停或者侧向蹬地时明显感觉到脚在里面滑动",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.5,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
@@ -96,14 +108,27 @@
           "quote": "重量相比上一代减轻",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "缓震舒适但略有卸力，重量相比上一代减轻，透气一般。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -112,9 +137,13 @@
           "quote": "支撑、耐久9分",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -128,9 +157,13 @@
           "quote": "透气一般",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -144,28 +177,34 @@
           "quote": "强悍抓地",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "抓地一流",
           "quote": "抓地一流",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "抓地包裹满分",
           "quote": "抓地包裹满分",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "negative",
-      "confidence": 0.5,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
@@ -174,21 +213,35 @@
           "quote": "中底碳板抗扭",
           "source_id": "S1",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "内侧足弓支撑有但较弱",
           "quote": "内侧足弓支撑有但较弱",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "抓地一流，是我穿过抓地力最棒的鞋子之一了，前掌但鞋面包裹做的不好，在做急停或者侧向蹬地时明显感觉到脚在里面滑动，十分影响鞋脚一体性。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
@@ -197,20 +250,25 @@
           "quote": "后跟中底重心过高",
           "source_id": "S4",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "过渡设计好不影响场地感",
           "quote": "从后到前的过渡设计的比较好，没有特别影响场地感",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "neutral",
+      "level": "mixed",
       "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
@@ -220,9 +278,13 @@
           "quote": "狂潮3前掌回弹率59，后掌62",
           "source_id": "S3",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -236,9 +298,13 @@
           "quote": "狂潮三真的是又帅又能打",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [
@@ -557,6 +623,20 @@
           "reason": "评论称又帅又能打"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 12,
+      "config": 2,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 2
+    },
+    "unknown_dims": 1,
+    "perf_claims": 12
+  },
+  "unknown_dimensions": [
+    "耐磨"
+  ]
 }

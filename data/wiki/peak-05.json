@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "peak-05",
   "brand": "匹克",
   "model": "闪电9",
@@ -26,8 +26,8 @@
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
-      "confidence": 0.6,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
       "evidence_sources": 2,
       "claims": [
@@ -36,28 +36,34 @@
           "quote": "中低配置：全掌超级魔弹",
           "source_id": "S1",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "后跟态极整体还算稳定",
           "quote": "后跟的态极没有像以前一样没有那么不稳，但是整体还算稳定",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "中底tpu有异物感，发力过度有问题",
           "quote": "中底有两块tpu，倒是对运动的力量引导，但是还是有异物感，发力过度还是有点问题",
           "source_id": "S7",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -66,21 +72,35 @@
           "quote": "鞋楦再次调整，贴合性好，鞋面磨合时间短",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         },
         {
           "text": "鞋舌厚，不怕拉进鞋带",
           "quote": "鞋舌厚，不怕拉进鞋带",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "幸运的是，得益于取消了中足的导管设计，包裹对于宽脚的人来说更加宽容和舒适。",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "lightweight": {
       "label": "轻量",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -89,24 +109,41 @@
           "quote": "一双轻量化，透气的夏季后卫鞋",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "太厚太重不适合打羽毛球",
           "quote": "性价比好，但太厚太重不适合打羽毛球",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "外底纹路和橡胶应该是和Premium版本相同的，所以能提供强劲的抓地力和耐久表现。",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -120,21 +157,26 @@
           "quote": "透气性还是不错的",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "透气夏季后卫鞋",
           "quote": "透气的夏季后卫鞋",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -143,14 +185,18 @@
           "quote": "抓地力还算不错",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -159,14 +205,18 @@
           "quote": "有动态支撑片，足弓支撑好且不磨脚",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -175,9 +225,13 @@
           "quote": "外侧tpu对前掌稳定性还算不错",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -185,15 +239,30 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "感觉唐哥涨粉挺快的，我关注的时候才5000粉，不过有一说一唐哥的衣服好好看[星星眼]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -443,6 +512,22 @@
           "reason": "前掌稳定性不错"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 2,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 3
+    },
+    "unknown_dims": 3,
+    "perf_claims": 5
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "支撑",
+    "回弹"
+  ]
 }

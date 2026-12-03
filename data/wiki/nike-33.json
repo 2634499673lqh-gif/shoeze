@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "nike-33",
   "brand": "耐克",
   "model": "Kyrie 7",
@@ -39,23 +39,29 @@
           "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
           "source_id": "S1",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "前后掌差变小，脚感更好",
           "quote": "脚感体验更好，前后掌差变小",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "投手鞋的缓震",
           "quote": "投手鞋的缓震",
           "source_id": "S7",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -69,9 +75,13 @@
           "quote": "包裹到位",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -85,9 +95,13 @@
           "quote": "但是轻了",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -95,7 +109,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -103,7 +120,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -117,23 +137,29 @@
           "quote": "抓地力很好",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "抓地很好",
           "quote": "抓地很好",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "变态的抓地性能",
           "quote": "变态的抓地性能",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -147,28 +173,43 @@
           "quote": "鞋面支撑优秀",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "足弓缺乏支撑",
           "quote": "足弓缺乏支撑",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         },
         {
           "text": "没有足弓支撑",
           "quote": "没有足弓支撑",
           "source_id": "S7",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这鞋每次缺点都一样——抗扭不行，前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死。",
+          "source_id": "S1",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -177,9 +218,13 @@
           "quote": "有明显的防侧翻设计",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -187,12 +232,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -201,9 +249,13 @@
           "quote": "设计符合大部分人的审美",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [
@@ -463,6 +515,24 @@
           "reason": "明确肯定设计审美"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 8,
+      "config": 2,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 5,
+    "perf_claims": 8
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-18",
   "brand": "李宁",
   "model": "音速13",
@@ -36,23 +36,29 @@
           "quote": "全掌䨻轻弹科技搭配后掌李宁云PLUS，脚感韧弹平衡，落地缓震与启动回弹兼顾",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "薄底属性但有一定缓震基础",
           "quote": "既保证了滚动感又是一个薄底的属性，还带有一定的缓震基础",
           "source_id": "S10",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "缓震还好",
           "quote": "缓震还好",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -66,21 +72,26 @@
           "quote": "总体包裹的舒适度还是锁定感！非常不错的球鞋",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "后段单薄但鞋垫上翻，包裹还可以",
           "quote": "后段较为单薄，但是鞋垫部分有段上翻，包裹性还可以",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -89,9 +100,13 @@
           "quote": "单只约365g轻量化设计，告别累赘感",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -105,23 +120,29 @@
           "quote": "TUFF RB耐磨橡胶搭配多向纹路，室内外场地皆能牢牢抓地",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "TUFF RB橡胶抓地耐磨",
           "quote": "TUFF RB橡胶抓地耐磨",
           "source_id": "S11",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "耐磨性还需再打打看",
           "quote": "耐磨还要再打打",
           "source_id": "S3",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -135,16 +156,21 @@
           "quote": "MONO纱透气网面+立体冲孔设计，双倍循环气流贯穿鞋舱",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "弹性莱卡加透气MONO纱，锁脚不闷脚",
           "quote": "弹性莱卡材质结合透气MONO纱，锁脚不闷脚",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -158,23 +184,29 @@
           "quote": "360°环状纹路大底+高弹橡胶配方，急停急启稳如磁吸",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "防滑性好",
           "quote": "防滑性好",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "多向纹路，室内外牢牢抓地",
           "quote": "TUFF RB耐磨橡胶搭配多向纹路，室内外场地皆能牢牢抓地",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -188,28 +220,34 @@
           "quote": "中底立体抗扭TPU+动态锁定系统，高强度对抗不惧侧翻",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "全掌异构飞翼式T400碳板与PROBAR LOC抗扭",
           "quote": "搭载全掌异构飞翼式T400碳板与PROBAR LOC中足抗扭装置",
           "source_id": "S6",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "抗扭有强度，tpu推进片给力",
           "quote": "抗扭有强度的，tpu推进片也很给力",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -218,16 +256,21 @@
           "quote": "急停变向稳如磐石，杜绝侧翻隐患",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "变向急停稳得很",
           "quote": "变相急停稳得很",
           "source_id": "S11",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -241,21 +284,26 @@
           "quote": "全掌䨻轻弹科技+智能缓震结构，落地瞬间化解冲击，起跳时化身弹簧助推器",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "前掌自然滚动感流畅，突破弹射感强",
           "quote": "前掌自然滚动感流畅，突破第一步弹射感强劲",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
@@ -264,16 +312,21 @@
           "quote": "流线型机甲风拼接霓虹渐变配色",
           "source_id": "S4",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "颜值是真能打",
           "quote": "颜值是真能打",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [],
@@ -588,6 +641,18 @@
           "reason": "标题明确音速13颜值能打"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 20,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 0,
+    "perf_claims": 20
+  },
+  "unknown_dimensions": []
 }

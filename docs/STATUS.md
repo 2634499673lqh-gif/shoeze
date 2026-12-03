@@ -113,6 +113,19 @@
 - **调整落盘**：顶部「调整需求」面板的整卡调整以 `verdict=adjust` 写入 feedback.jsonl（完整画像 patch），单双纠错为 `verdict=down + adjustment`；用户侧无需登录，日志在服务端 `data/feedback.jsonl`。
 - 自检：typecheck ✓ · 33/33 单测（新增 excludeIds、关键词→prefs、prev 重排）✓ · build ✓ · Playwright 实测（首页开关→实时推荐→改预算/场地重排→单双「太重」排除并出现「重点 · 轻量」）。
 
+## 2026-12-03 LLM Wiki Phase 1b：覆盖感知（当前最新）
+
+- **问题定位**：Phase 1a Wiki·LLM 有据率 74%，但 0% 无据；差距来自「过度推断」而非编造——单来源写成普适结论、配置名词当性能、缺失维度被补全、分歧只写一边。
+- **覆盖标注（写入期、零 LLM）**：`scripts/wiki_coverage.py` 把 20 页 200 个维度分为 known 46 / weak 67 / unknown 66 / conflict 21；claim 分型 perf 186 / config 24 / advice 6 / fit 13 / comment 1 / off_dim 49；单来源维度 73 个；保留 29 条 raw 原文仅给 LLM/UI。20 页升级 schema v2，index 重建。
+- **查询期两路径**：确定性路径只读已核验 perf claim，unknown 直接省略，weak 用「有测评提到」降调，conflict 正反并列，0 token；LLM 路径读覆盖标注，引文必须完整且含评价词，引文不落地自动回退确定性理由。
+- **A/B（20 双 × 4 画像 = 80 case，DeepSeek 盲评）**：Wiki·LLM 有据 **96%** / 无据 **0%** / 引文逐字 **100%** / 1276 tokens/case；Wiki·确定性有据 **99%** / 无据 **0%** / 引文 **100%** / **0 token**；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（裁判方差存在，上一轮 84%）。
+- **对比 Phase 1a**：LLM 74% → 96%（+22pp），确定性 22% → 99%（+77pp）；无据率保持 0%。
+- **修掉的模式**：配置名词、评论串味、跨维度 off_dim、条件建议误判分歧、引文截断丢评价词、系统元信息（适配度/来源数）被裁判计为无据、确定性路径引用未核验 raw。
+- **代价**：确定性路径分歧保留率 27%（LLM 65%），正反双方仍在 Wiki 页；weak 证据仍有被单条强观点带偏的可能。
+- **花费**：本轮 80-case A/B 约 54 万 tokens（≈¥1–2 粗估），Phase 1b 累计约 ¥6–8，控制在预算内。
+- 产物：`data/wiki/ab-report-phase1b3.md` / `ab-results-phase1b3.json` / `human-check-phase1b3.md/.csv`；`docs/quality-report.md` Phase 1b 章节。
+- 自检：typecheck ✓ · 45/45 单测 ✓ · Wiki 引文离线核对 80/80 逐字命中 · 确定性理由 80/80 有引文、无超长。
+
 ## 阻塞项（需要用户提供才能继续）
 
 1. ~~DeepSeek API Key~~ ✅ 已接入（.env，gitignore），解释层激活，解释有据率 100%（100/100）

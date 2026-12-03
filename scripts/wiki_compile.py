@@ -62,7 +62,7 @@ DIM_LABELS = {
 }
 DEFAULT_SHOES = ["anta-02", "anta-14", "li-ning-28", "li-ning-21", "li-ning-02"]
 PROMPT_VERSION = "wiki-v0"
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 MAX_SOURCE_CHARS = 1800
 MAX_TOTAL_CHARS = 16_000
 
@@ -883,12 +883,19 @@ def compile_shoe(
         try:
             old = json.loads(path.read_text(encoding="utf-8"))
             if old.get("evidence_hash") == ev_hash and not no_llm:
+                if old.get("schema_version", 1) < 2:
+                    from wiki_coverage import SCHEMA_VERSION, annotate_page
+
+                    old = annotate_page(old, sources)
+                    path.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 return old, "cached"
         except json.JSONDecodeError:
             pass
 
     if no_llm or not os.environ.get("DEEPSEEK_API_KEY"):
-        page = deterministic_page(shoe, sources, "no-key" if not no_llm else "no-llm")
+        from wiki_coverage import annotate_page
+
+        page = annotate_page(deterministic_page(shoe, sources, "no-key" if not no_llm else "no-llm"), sources)
         path.write_text(json.dumps(page, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         return page, "deterministic"
 
@@ -938,6 +945,9 @@ def compile_shoe(
     page["stats"]["usage"] = usage
     if "latency_ms" not in page["stats"]:
         page["stats"]["latency_ms"] = int((time.time() - started) * 1000)
+    from wiki_coverage import annotate_page
+
+    page = annotate_page(page, sources)
     path.write_text(json.dumps(page, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return page, page["compiler"]["mode"]
 

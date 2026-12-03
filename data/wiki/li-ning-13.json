@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-13",
   "brand": "李宁",
   "model": "驭帅16",
@@ -36,23 +36,29 @@
           "quote": "我就很喜欢这种中底的澎湃感",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "全掌beng，脚感适合压马路",
           "quote": "全掌beng 但不确定是哪一种类型的就是了，脚感很适合压马路",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "脚感偏软，缓震够用，适合大体重内线",
           "quote": "鞋子的脚感整体来说偏软，缓震也够用，很适合大体重内线穿着",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -66,23 +72,29 @@
           "quote": "鞋面 包裹与强度都不错",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "包裹性鞋脚一体性很不错",
           "quote": "包裹性鞋脚一体性很不错",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "系紧鞋带后包裹很到位",
           "quote": "鞋子实战过程中，在鞋带系紧之后，包裹很到位，很贴合双脚",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -96,16 +108,21 @@
           "quote": "重量 43码421g，中等水平，但这个位置的话，这个重量还是蛮合理的就是了",
           "source_id": "S4",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "43.5码430克，体感比实际更轻",
           "quote": "驭帅16穿在脚上时给我的重量体感比实际测出来的430克更轻",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -119,16 +136,21 @@
           "quote": "但抓地和耐磨都有提升",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "外场半个月无明显磨损",
           "quote": "半个月实战(几乎每天都打)，外底并未出现明显磨损",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -136,7 +158,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -150,28 +175,34 @@
           "quote": "抓地表现相当的棒！在木地板上全程都抓的特别特",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "偏滑外场也未打滑",
           "quote": "驭帅16目前没有发生过，也可能是由于我个人打法原因",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "抓地和耐磨都有提升",
           "quote": "但抓地和耐磨都有提升",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -180,21 +211,26 @@
           "quote": "保护性整体来说很不错",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "抗扭很棒，弯折点没问题",
           "quote": "抗扭灰常棒，而且弯折点没什么问题",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -203,14 +239,18 @@
           "quote": "抗扭灰常棒，而且弯折点没什么问题",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -219,9 +259,13 @@
           "quote": "前掌反馈不错，就是后跟有点重",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -235,23 +279,29 @@
           "quote": "颜值 满分5分打分3分",
           "source_id": "S4",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "大包子屁股太丑",
           "quote": "大包子屁股可实在是太丑辣！",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "个人觉得颜值还算不错",
           "quote": "而且个人觉得颜值也还算不错，并没有那么拉胯",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "single_source": false
     }
   },
   "controversies": [
@@ -516,6 +566,22 @@
           "reason": "原文称颜值还算不错"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 16,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 0
+    },
+    "unknown_dims": 3,
+    "perf_claims": 16
+  },
+  "unknown_dimensions": [
+    "透气",
+    "稳定",
+    "回弹"
+  ]
 }

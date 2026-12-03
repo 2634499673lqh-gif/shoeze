@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "nike-13",
   "brand": "耐克",
   "model": "Book 1",
@@ -39,30 +39,37 @@
           "quote": "后掌zoom",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "前后双气垫气压足",
           "quote": "前后双气垫，实战性能直接拉满",
           "source_id": "S8",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "前掌Zoom+后掌Formula 23，落地不震脚",
           "quote": "前掌Zoom Air+后掌Formula 23泡棉，落地不震脚",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "缓震回弹快准狠",
           "quote": "缓震回弹快准狠，启动零延迟",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -76,16 +83,21 @@
           "quote": "其他两双属于比较舒服的包裹，不大不小吧",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "包裹性直接拉满",
           "quote": "包裹性直接拉满！鞋面支撑稳如磐石",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -99,21 +111,26 @@
           "quote": "轻便灵活",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "轻便脚感",
           "quote": "轻便脚感+百搭颜值+超高性价比",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "mixed",
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -122,24 +139,41 @@
           "quote": "XDR外底材质+深纹理沟壑，水泥地刷街一个月依旧坚挺",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "耐磨橡胶底扛造",
           "quote": "耐磨橡胶底扛造又防滑",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "｜2025 年度鞋王｜又是穿搭属性>实战的⁉️ 那我今年的年度鞋王榜中啊肯定要有布克一代了！尤其是众多白色系的啊，基本上都入了个遍！不过这个耐高配色是这种珠光皮的，就非常容易褶皱！鞋面强度透气还是舒适程度，也都没有布料荔枝皮那么好，我是感觉",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
@@ -153,23 +187,29 @@
           "quote": "抓地外场不错",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "急停跳投不打滑",
           "quote": "外底波浪纹+多向切槽设计，急停跳投不打滑",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "防滑内外场无压力",
           "quote": "耐磨橡胶底扛造又防滑，内外场无缝切换无压力",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -183,16 +223,21 @@
           "quote": "鞋身外侧强度足够",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "鞋面支撑稳如磐石",
           "quote": "鞋面支撑稳如磐石",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
@@ -206,23 +251,29 @@
           "quote": "这个配色加了防侧翻角，稳定性我觉得够用的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "防侧翻很稳翻不过去",
           "quote": "驭帅和book都很稳，属于故意翻都翻不过去的那种",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "碳板TPU变向稳如磐石",
           "quote": "中底嵌入超大碳板+TPU稳定片，变向蹬地稳如磐石",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -236,13 +287,17 @@
           "quote": "缓震回弹快准狠，启动零延迟",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.5,
       "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
@@ -252,21 +307,36 @@
           "quote": "低帮圆头设计+纯白主体+红色细节点缀，清爽又吸睛",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         },
         {
           "text": "颜值好看",
           "quote": "颜值好看",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "适合出街穿搭",
           "quote": "这个配色会更适合出街来穿",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "包裹：驭帅很紧致，鞋面像曾经的crazyexplosive，包裹跟hd2016low差不多，压脚背的紧。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     }
@@ -534,6 +604,18 @@
           "reason": "布克一代配色适合出街穿"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 16,
+      "config": 3,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 2
+    },
+    "unknown_dims": 0,
+    "perf_claims": 16
+  },
+  "unknown_dimensions": []
 }

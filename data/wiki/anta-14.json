@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "anta-14",
   "brand": "安踏",
   "model": "KAI 1",
@@ -29,8 +29,8 @@
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -39,16 +39,21 @@
           "quote": "需要缓震的、自行更换一副5mm超临界鞋垫",
           "source_id": "S8",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "advice"
         },
         {
           "text": "需要薄底可换3mm纸片鞋垫",
           "quote": "需要薄底的、自行更换一副3mm纸片鞋垫",
           "source_id": "S8",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "advice"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -62,9 +67,13 @@
           "quote": "中后段锁定完美且可调节",
           "source_id": "S8",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -72,7 +81,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -80,12 +92,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -94,9 +109,13 @@
           "quote": "在意透气的、选择鞋头欧文logo版本",
           "source_id": "S8",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "advice"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -104,12 +123,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "neutral",
-      "confidence": 0.35,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
@@ -118,9 +140,13 @@
           "quote": "在意强度的、选择鞋头编织版本",
           "source_id": "S8",
           "polarity": "neutral",
-          "verified": true
+          "verified": true,
+          "kind": "advice"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
@@ -128,7 +154,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -136,12 +165,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -150,9 +182,13 @@
           "quote": "鞋子外形的设计 我很喜欢 包括用料 是配的上 欧文的签名鞋的",
           "source_id": "S13",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -365,6 +401,28 @@
           "reason": "引文直接肯定外形用料"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 1,
+      "advice": 4,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 9,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
 }

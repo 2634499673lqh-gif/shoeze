@@ -43,7 +43,7 @@ SQLite（150 双 / 9 品牌 · 1414 条真实证据：B站视频 832 + 热评 44
 
 ## 解释层：RAG / LLM Wiki
 
-`data/wiki/` 是离线编译的知识页：写入期把真实测评语料整理成「维度 → 正/负 claim → 逐字引文」，每条 claim 过两关（引文能在原文中找到；第二个 LLM 核查是否在说目标鞋、结论是否被引文蕴含、极性是否正确），配置名词与购买建议不算性能证据。查询期只读页面，不碰原始语料。
+`data/wiki/` 是离线编译的知识页：写入期把真实测评语料整理成「维度 → 正/负 claim → 逐字引文」，每条 claim 过两关（引文能在原文中找到；第二个 LLM 核查是否在说目标鞋、结论是否被引文蕴含、极性是否正确），配置名词与购买建议不算性能证据。Phase 1b 起每页带**覆盖状态**（`known` / `weak` / `unknown` / `conflict`）与 claim 类型（`perf` / `config` / `advice` / `fit` / `comment` / `off_dim` / `raw`）：unknown 维度解释时直接省略，weak 降调为「有测评提到」，conflict 必须正反并列；写入期标注零 LLM。查询期只读页面，不碰原始语料。
 
 ```bash
 python3 scripts/wiki_compile.py --shoes <ids> --force   # 编译试点页 → data/wiki/*.json（需 .env）
@@ -57,7 +57,7 @@ node --env-file=.env --import tsx scripts/test_wiki_explain.ts   # 对照 wiki /
 | `wiki` | 只读页面，确定性挑选 claim | 0 token |
 | `rag` | 原 Top3 snippet + LLM | 一次 LLM |
 
-Phase 1a 验证（20 鞋 × 4 画像 = 80 case，盲评）：Wiki·LLM 完全有据率 74% / 无据率 0% / 引文逐字准确率 100% / 分歧保留率 73% / 981 tokens per case；RAG·Top3 为 0% / 46% / 99% / 4% / 229 tokens；RAG·全文为 84% / 0% / 84% / 67% / 2199 tokens。报告见 `data/wiki/ab-report.md`，原始结果见 `data/wiki/ab-results.json`，人工抽检表见 `data/wiki/human-check.md`。RAG·全文有据率更高但引文准确率仅 84%，Wiki 以约 1/2 token 做到 100% 逐字可核验。
+Phase 1b 验证（20 鞋 × 4 画像 = 80 case，盲评）：Wiki·LLM 完全有据率 **96%** / 无据率 **0%** / 引文逐字准确率 **100%** / 分歧保留率 65% / 1276 tokens per case；Wiki·确定性 0 token 做到 **99%** / **0%** / **100%** / 27%；RAG·Top3 为 0% / 69% / 99% / 4% / 232 tokens；RAG·全文为 69% / 1% / 80% / 69% / 2197 tokens。报告见 `data/wiki/ab-report-phase1b3.md`，原始结果见 `data/wiki/ab-results-phase1b3.json`，人工抽检表见 `data/wiki/human-check-phase1b3.md`。Phase 1a 对照：Wiki·LLM 74%、确定性 22%。RAG·全文能看到全部语料，但引文逐字准确率明显低于 Wiki；Wiki 用可核验 claim 与覆盖标注把「过度推断」压到 0 无据。
 
 ## 本地运行
 
@@ -116,7 +116,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
 | 解释有据率（LLM） | 100%（100/100，DeepSeek；无证据时客观声明，引用不足则回退证据摘录） |
-| 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 74% 完全有据 / 0% 无据 / 100% 引文准确；RAG·Top3 0% / 46% / 99%；RAG·全文 84% / 0% / 84%（见 `data/wiki/ab-report.md`） |
+| 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 96% 完全有据 / 0% 无据 / 100% 引文准确；Wiki·确定性 99% / 0% / 100%（0 token）；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（见 `data/wiki/ab-report-phase1b3.md`） |
 | NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
 | Top10 覆盖 / 品牌多样性 | 40/150 双 · 平均 5.5 个品牌/画像（9 品牌库） |
 | P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |

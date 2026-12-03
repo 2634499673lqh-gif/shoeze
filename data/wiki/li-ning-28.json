@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-28",
   "brand": "李宁",
   "model": "利刃4",
@@ -37,28 +37,34 @@
           "quote": "上脚踩起来是韧弹的感受，蹬地不卸力",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "䨻缓震需磨合，初期外侧酸痛",
           "quote": "䨻缓震还需磨合",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "缓震极限一般",
           "quote": "缓震极限一般吧",
           "source_id": "S7",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -67,16 +73,21 @@
           "quote": "鞋楦前掌包裹感就挺紧致",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "fit"
         },
         {
           "text": "包裹良好",
           "quote": "包裹良好",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -84,7 +95,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -92,12 +106,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "negative",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -106,9 +123,13 @@
           "quote": "实战中还是挺闷脚的",
           "source_id": "S6",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -116,12 +137,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -130,7 +154,20 @@
           "quote": "高帮的设计对我这种外踝骨折过的人群来说有安全感",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面强度有待考证，后续会通过高强度比赛验证。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
@@ -140,12 +177,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -154,14 +194,18 @@
           "quote": "鞋底重心偏前，利于启动",
           "source_id": "S7",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -170,9 +214,13 @@
           "quote": "个人觉得颜值能给到8分",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
   "controversies": [
@@ -400,6 +448,23 @@
           "reason": "颜值8分肯定"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 7,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 4,
+    "perf_claims": 7
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "抓地",
+    "稳定"
+  ]
 }

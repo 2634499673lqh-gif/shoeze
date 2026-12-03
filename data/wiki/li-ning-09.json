@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "shoe_id": "li-ning-09",
   "brand": "李宁",
   "model": "闪击10",
@@ -36,23 +36,29 @@
           "quote": "全掌䨻轻弹科技，脚感澎湃",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "中底太软，卸力明显",
           "quote": "中底太软，卸力的一批",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "缓震表现不错",
           "quote": "缓震，舒适度都还不错",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -60,12 +66,15 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -74,14 +83,18 @@
           "quote": "上脚巨轻",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.5,
+      "level": "mixed",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -90,14 +103,27 @@
           "quote": "同时还更耐磨",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "买就对了❗️除了不耐磨❓闪击10实战测评：违背祖训",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
         }
       ]
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -106,9 +132,13 @@
           "quote": "透气，缓震，舒适度都还不错",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -122,16 +152,21 @@
           "quote": "前掌抓地快速启动",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "抓地表现不错",
           "quote": "抓地，耐磨，透气，缓震，舒适度都还不错",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -139,7 +174,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
@@ -147,7 +185,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -161,16 +202,21 @@
           "quote": "前掌超澎湃",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "全掌䨻带来澎湃动能",
           "quote": "在澎湃动能基础之上带来更好的减震回弹脚感",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -178,7 +224,10 @@
       "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
-      "claims": []
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
     }
   },
   "controversies": [
@@ -394,6 +443,23 @@
           "reason": "全掌䨻带来澎湃动能回弹"
         }
       }
-    }
-  }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 4,
+    "perf_claims": 10
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
 }

@@ -1,7 +1,7 @@
 {
  "project": "ShoeZe",
  "updated": "2026-12-03",
- "current": "phase-1a-wiki-done",
+ "current": "phase-1b-wiki-done",
  "overall_percent": 99,
  "milestones": [
   {
@@ -252,6 +252,42 @@
     },
     {
      "name": "花费控制：Phase 1a 累计 <¥5（目标 ≤¥10）",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "M7",
+   "name": "LLM Wiki Phase 1b（覆盖感知）",
+   "status": "done",
+   "percent": 100,
+   "items": [
+    {
+     "name": "覆盖状态标注 known/weak/unknown/conflict（写入期零 LLM，schema v2）",
+     "done": true
+    },
+    {
+     "name": "claim 分型 perf/config/advice/fit/comment/off_dim，剔除配置名词/评论/跨维度串味",
+     "done": true
+    },
+    {
+     "name": "确定性路径只写已核验 perf claim，0 token，unknown 省略、conflict 双写",
+     "done": true
+    },
+    {
+     "name": "LLM 路径覆盖语义 + 完整引文约束 + 引文守卫回退",
+     "done": true
+    },
+    {
+     "name": "A/B 80 case：LLM 有据 96% / 无据 0% / 引文 100%；确定性 99% / 0% / 100% / 0 token",
+     "done": true
+    },
+    {
+     "name": "人工抽检表 phase1b3（30 引文 + 20 理由，含无法判断）",
+     "done": true
+    },
+    {
+     "name": "花费控制：Phase 1b 累计约 ¥6–8（目标 ≤¥10）",
      "done": true
     }
    ]
