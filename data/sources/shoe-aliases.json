@@ -1,0 +1,22 @@
+{
+  "anta-02": { "any": ["狂潮5", "shock wave 5"], "none": [] },
+  "anta-14": { "any": ["kai 1", "kai1", "欧文1", "欧文一代", "欧文 1"], "none": [] },
+  "li-ning-28": { "any": ["利刃4", "利刃 4"], "none": [] },
+  "li-ning-21": { "any": ["利刃6", "利刃 6"], "none": [] },
+  "li-ning-02": { "any": ["韦德之道10", "韦德之道 10", "wow10", "韦10"], "none": [] },
+  "anta-20": { "any": ["狂潮3", "狂潮 3"], "none": [] },
+  "nike-13": { "any": ["book 1", "book1", "布克1", "布克一代", "布克 1"], "none": [] },
+  "361-01": { "any": ["ag5", "ag 5", "ag五"], "none": [] },
+  "361-02": { "any": ["ag4", "ag 4", "ag四"], "none": ["ag4 se", "ag4se", "ag4 soar"] },
+  "li-ning-13": { "any": ["驭帅16", "驭帅 16"], "none": [] },
+  "ua-12": { "any": ["embiid 1", "embiid1", "恩比德1", "恩比德一代", "恩比德 1"], "none": [] },
+  "anta-01": { "any": ["狂潮5", "shock wave 5"], "none": ["pro"] },
+  "361-03": { "any": ["ag3", "ag 3", "ag三"], "none": [] },
+  "li-ning-09": { "any": ["闪击10", "闪击 10"], "none": [] },
+  "peak-05": { "any": ["闪电9", "闪电 9"], "none": [] },
+  "li-ning-10": { "any": ["闪击9", "闪击 9"], "none": [] },
+  "li-ning-18": { "any": ["音速13", "音速 13"], "none": [] },
+  "nike-25": { "any": ["g.t. cut 4", "gt cut 4", "cut 4", "cut4"], "none": [] },
+  "anta-18": { "any": ["kt7", "kt 7"], "none": [] },
+  "nike-33": { "any": ["kyrie 7", "kyrie7", "欧文7", "欧文 7", "欧文七"], "none": [] }
+}

@@ -5,7 +5,9 @@
   raw = 5 + 5·Σ(vote·val)/Σvote；再按样本量收缩 final = 5 + (raw-5)·W/(W+1)，
   避免 2 条好评就打满 10 分。offtopic 来源剔除。
 回退路径（关键词规则）：subscore = 5 + 5·Σ(w·val)/Σw，情感三值 ±1/0。
-来源可信度权重：博主专栏长文 1.0 > 视频测评 0.8 > 虎扑长帖 0.7 > 评论区热评 0.4。
+来源可信度权重（按内容形态 + 作者分层）：
+  专栏 1.0 > T1 实战长测视频 1.0 ≈ 识货社区笔记 0.9 > 虎扑长帖 0.85 > 普通视频 0.75 > 评论热评 0.45。
+  可信度直接进入维度子分投票权重，影响最终排序（不是独立的排名加成）。
 Mock 阶段同权重 1.0；真实证据 ≥5 条的鞋只信真实来源。
 """
 
@@ -32,11 +34,31 @@ ENGINE_DIMS = [
     "cushion", "containment", "lightweight", "durability", "breathability",
     "grip", "support", "stability", "bounce", "looks",
 ]
-SOURCE_WEIGHTS = {"B站·专栏": 1.0, "B站": 0.8, "虎扑": 0.7, "B站·评论": 0.4}
+SOURCE_WEIGHTS = {"B站·专栏": 1.0, "识货": 0.9, "媒体": 0.8, "虎扑": 0.85, "B站": 0.75, "B站·评论": 0.45}
+# T1：长期实战长测/编辑型测评人；其视频按专栏级 1.0 计
+T1_AUTHORS = {
+    "ENZO1204", "鞋道馆", "极客鞋谈", "庄维老师", "XCin", "xcin",
+    "鞋吧Sneaker", "硬玩家", "亚当球鞋", "灰机佳明的球鞋",
+}
+
+
+def kind_weight(kind: str, author: str | None) -> float:
+    """来源分层：专栏 1.0；识货/虎扑消费者长文 0.9/0.85；普通视频 0.75；T1 视频 1.0。"""
+    if kind == "article":
+        return 1.0
+    if kind == "shihuo":
+        return 0.9
+    if kind == "hupu":
+        return 0.85
+    if kind == "web":
+        return 0.8
+    if author in T1_AUTHORS:
+        return 1.0
+    return 0.75
 
 
 def source_weight(e: dict) -> float:
-    return 1.0 if e.get("mock") else SOURCE_WEIGHTS.get(e.get("platform", ""), 0.8)
+    return 1.0 if e.get("mock") else SOURCE_WEIGHTS.get(e.get("platform", ""), 0.75)
 
 
 def llm_subscores() -> dict[str, dict[str, float]]:
@@ -46,11 +68,15 @@ def llm_subscores() -> dict[str, dict[str, float]]:
     if not ext_path.exists() or not txt_path.exists():
         return {}
     meta: dict[str, dict] = {}
-    for line in txt_path.read_text(encoding="utf-8").splitlines():
-        if line.strip():
-            r = json.loads(line)
-            if r.get("ok"):
-                meta[r["url"]] = r
+    for name in ("review-texts.jsonl", "shihuo-notes.jsonl"):
+        path = DATA_DIR / name
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                if r.get("ok"):
+                    meta[r["url"]] = r
     by_shoe: dict[str, dict[str, dict]] = defaultdict(dict)  # shoe -> url -> source
     for line in ext_path.read_text(encoding="utf-8").splitlines():
         if line.strip():
@@ -64,14 +90,17 @@ def llm_subscores() -> dict[str, dict[str, float]]:
         if not srcs:
             continue
         # 作者去重：同作者超过 2 条来源，整体降权 min(1, 2/n)
+        def author_key(m: dict):
+            return m.get("up_mid") or m.get("up_name") or m.get("url")
+
         author_n: dict = defaultdict(int)
         for s in srcs:
-            author_n[meta[s["url"]].get("up_mid")] += 1
+            author_n[author_key(meta[s["url"]])] += 1
         tally: dict[str, list[tuple[float, float]]] = defaultdict(list)
         for s in srcs:
             m = meta[s["url"]]
-            kind_w = {"article": 1.0, "hupu": 0.7}.get(m["kind"], 0.8)
-            author_f = min(1.0, 2.0 / author_n[m.get("up_mid")])
+            kind_w = kind_weight(m["kind"], m.get("up_name"))
+            author_f = min(1.0, 2.0 / author_n[author_key(m)])
             w = kind_w * s["conf"] * author_f
             for zh, val in s["dims"].items():
                 dim = DIM_MAP.get(zh)
@@ -101,6 +130,7 @@ def main() -> None:
         ("evidence.comments.jsonl", real_ev),
         ("evidence.articles.jsonl", real_ev),
         ("evidence.hupu.jsonl", real_ev),
+        ("evidence.shihuo.jsonl", real_ev),
     ):
         path = DATA_DIR / name
         if path.exists():

@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "shoe_id": "peak-05",
+  "brand": "匹克",
+  "model": "闪电9",
+  "aliases": [
+    "闪电9",
+    "闪电 9"
+  ],
+  "generated_at": "2026-12-03T07:51:06+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "28084b59716dcfad56f28ffd1e8050bc73bf32a4804ec4e6a56f759016989f55",
+  "corpus": {
+    "sources": 10,
+    "chars": 2838,
+    "rich_sources": 10
+  },
+  "status": "ok",
+  "summary": "匹克闪电9汇总 10 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：包裹、透气、抓地、支撑、稳定。存在分歧：缓震、轻量。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌超级魔弹配置",
+          "quote": "中低配置：全掌超级魔弹",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "后跟态极整体还算稳定",
+          "quote": "后跟的态极没有像以前一样没有那么不稳，但是整体还算稳定",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "中底tpu有异物感，发力过度有问题",
+          "quote": "中底有两块tpu，倒是对运动的力量引导，但是还是有异物感，发力过度还是有点问题",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋楦贴合性好，鞋面磨合时间短",
+          "quote": "鞋楦再次调整，贴合性好，鞋面磨合时间短",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "鞋舌厚，不怕拉进鞋带",
+          "quote": "鞋舌厚，不怕拉进鞋带",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "轻量化夏季后卫鞋",
+          "quote": "一双轻量化，透气的夏季后卫鞋",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "太厚太重不适合打羽毛球",
+          "quote": "性价比好，但太厚太重不适合打羽毛球",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "透气性不错",
+          "quote": "透气性还是不错的",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "透气夏季后卫鞋",
+          "quote": "透气的夏季后卫鞋",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地力还算不错",
+          "quote": "抓地力还算不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有动态支撑片，足弓支撑好且不磨脚",
+          "quote": "有动态支撑片，足弓支撑好且不磨脚",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外侧tpu对前掌稳定性还算不错",
+          "quote": "外侧tpu对前掌稳定性还算不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "后跟的态极没有像以前一样没有那么不稳，但是整体还算稳定",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "中底有两块tpu，倒是对运动的力量引导，但是还是有异物感，发力过度还是有点问题",
+        "source_id": "S7"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "lightweight",
+      "topic": "轻量",
+      "pro": {
+        "quote": "一双轻量化，透气的夏季后卫鞋",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "性价比好，但太厚太重不适合打羽毛球",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码：nike44.5对应闪电9 44",
+      "quote": "尺码:nike44.5,大三角43，闪现三44，这双闪电九44",
+      "source_id": "S1"
+    },
+    {
+      "text": "脚型适配广，大宽脚需试穿",
+      "quote": "脚型适配广，除了大宽脚需试穿都可选择",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "轻量"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Qi4y1C7qK",
+      "platform": "B站",
+      "published_at": "2022-03",
+      "title": "【ENZO】当下最好的国产地板流后卫鞋？闪电9 实战测评",
+      "chars": 391,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1yL4y1M71D",
+      "platform": "B站",
+      "published_at": "2022-03",
+      "title": "不用再看其他的了，匹克闪电9，你想知道的都在这",
+      "chars": 165,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1AZ4y1U7rT",
+      "platform": "B站",
+      "published_at": "2022-04",
+      "title": "匹克闪电9代真的那么好吗？一个月长测真实报告",
+      "chars": 286,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1x5411R7CM",
+      "platform": "B站",
+      "published_at": "2022-05",
+      "title": "「闪电9」虽美中有不足，但比闪现也不输",
+      "chars": 193,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1yD4y1479F",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "2022年度实战鞋性价比天花板|匹克闪电9",
+      "chars": 200,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1GeLqzSE5s",
+      "platform": "B站",
+      "published_at": "2025-04",
+      "title": "#匹克闪电9 性价比好，但太厚太重不适合打羽毛球，200斤以上的考虑 #羽毛球",
+      "chars": 202,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/read/cv20340091",
+      "platform": "B站·专栏",
+      "published_at": "2022-12",
+      "title": "买匹克闪电9前，你最好先看看它的问题哦~闪电9实战测评纯享版！",
+      "chars": 265,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/read/cv20340337",
+      "platform": "B站·专栏",
+      "published_at": "2022-12",
+      "title": "【亚当球鞋】迄今为止最舒适的匹克 匹克闪电9代实战测评",
+      "chars": 261,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/52471423.html",
+      "platform": "虎扑",
+      "published_at": "2022-03",
+      "title": "【给个叉评】闪电9、Big3实战打分图分享",
+      "chars": 272,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://m.hupu.com/bbs-share/53037114.html",
+      "platform": "虎扑",
+      "published_at": "2022-04",
+      "title": "Efficient Zone 近期球鞋测评 闪击8TD Dame 8  闪电9",
+      "chars": 603,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2765,
+      "completion_tokens": 1007,
+      "total_tokens": 3772,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2765
+    },
+    "latency_ms": 2952,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 3580,
+        "completion_tokens": 398,
+        "total_tokens": 3978,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3580
+      },
+      "latency_ms": 1477,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确闪电9配置描述"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后跟态极整体稳定"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "异物感发力有问题"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋楦贴合磨合短"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋舌厚不怕拉鞋带"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "轻量化透气后卫鞋"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "太厚太重不适合羽毛球"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "透气性不错"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "透气夏季后卫鞋"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地力还算不错"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓支撑好不磨脚"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌稳定性不错"
+        }
+      }
+    }
+  }
+}

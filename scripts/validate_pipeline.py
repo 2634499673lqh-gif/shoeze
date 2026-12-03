@@ -26,7 +26,7 @@ ZH_TO_DIM = {v: k for k, v in DIM_LABELS.items()}
 
 def load_evidence() -> list[dict]:
     out: list[dict] = []
-    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl"):
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl", "evidence.shihuo.jsonl"):
         path = DATA_DIR / name
         if path.exists():
             out += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -187,7 +187,7 @@ def main() -> int:
     lines.append("")
     lines.append("| 平台 | 条数 | 综合评判权重 |")
     lines.append("|---|---|---|")
-    weights = {"B站·专栏": "1.0", "B站": "0.8", "虎扑": "0.7", "B站·评论": "0.4"}
+    weights = {"B站·专栏": "1.0", "识货": "0.9", "媒体": "0.8", "虎扑": "0.85", "B站": "0.75（T1 视频 1.0）", "B站·评论": "0.45"}
     for p, n in platform_counts.most_common():
         base = p.replace("（Mock）", "")
         w = "1.0（Mock 占位）" if "（Mock）" in p else weights.get(base, "0.8")

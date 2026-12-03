@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "shoe_id": "anta-18",
+  "brand": "安踏",
+  "model": "KT7",
+  "aliases": [
+    "kt7",
+    "kt 7"
+  ],
+  "generated_at": "2026-12-03T07:51:31+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "597bd22635ef66d29e0cea5849e62558033df4ee9fd6375144c06d0bc3feeaf6",
+  "corpus": {
+    "sources": 18,
+    "chars": 5079,
+    "rich_sources": 13
+  },
+  "status": "ok",
+  "summary": "安踏KT7汇总 18 个真实来源、17 条可核验说法（覆盖 8/10 维）。优势：缓震、支撑、稳定、回弹、颜值。短板：轻量、抓地。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "全新发泡中底是全新体验，脚力足会很香",
+          "quote": "这个中底的新科技是在别的鞋子上从没有过的新体验，对于脚力足够的人来说会很香",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "缓震材料是这一代最突出亮点之一",
+          "quote": "这次全新升级的缓震材料是这一代最突出的亮点之一",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "后跟smart sam科技缓震封顶，大体重无压力",
+          "quote": "再加上后跟处smart sam科技，缓震直接宣判封顶，180斤以上大体重完全没有压力",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "包裹非常到位，实战不夹脚",
+          "quote": "初上脚时给我的第一感觉就是包裹非常到位",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "包裹性很棒但略感生硬",
+          "quote": "球鞋的包裹性很棒，不过略感生硬",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "脚踝锁定太牢固毫无灵活性",
+          "quote": "脚踝锁定的太牢固毫无灵活性",
+          "source_id": "S12",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋子偏重",
+          "quote": "鞋子还是偏重、场地感一般和耐用性不容忽略",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "43码450g重量可以接受",
+          "quote": "43码450g的重量算是可以接受",
+          "source_id": "S13",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底感觉防滑有点差",
+          "quote": "鞋底感觉防滑有点差",
+          "source_id": "S12",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "支撑性直接拉满，防侧翻OK",
+          "quote": "球鞋整体的支撑性直接拉满，外底做了加宽，防侧翻也OK",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "绝佳的保护性也带有一定灵活性",
+          "quote": "绝佳的保护性也带有一定的灵活性",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳得像装甲车，支撑抗扭转拉满",
+          "quote": "KT7稳得就像是一台装甲车，稳的不行",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中底充氮脚感软弹",
+          "quote": "中底充氮，脚感当真很软弹",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "超临界发泡材料更回弹更有韧劲",
+          "quote": "脂肪族EPTU超临界发泡材料明显感觉更回弹，更有韧劲",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "颜值极其炸裂，眼前一亮",
+          "quote": "KT7这一代的颜值我觉得极其炸裂",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "行云流水简洁大方，质感满满",
+          "quote": "整体给人一种行云流水的视觉体验并且质感满满",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "颜值在线，实战不输千元档",
+          "quote": "安踏kt7，不仅颜值在线，并且实战不输其他品牌千元档球鞋",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "初上脚时给我的第一感觉就是包裹非常到位",
+        "source_id": "S10"
+      },
+      "con": {
+        "quote": "脚踝锁定的太牢固毫无灵活性",
+        "source_id": "S12"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "前掌略宽，正常码勉强合适",
+      "quote": "前掌略宽，之前的安踏穿44.5，因为kt7有了44码，穿回我正常的44码，勉强合适",
+      "source_id": "S9"
+    },
+    {
+      "text": "低足弓宽脚初上脚包裹到位不夹脚",
+      "quote": "我的脚型是低足弓宽脚。初上脚时给我的第一感觉就是包裹非常到位",
+      "source_id": "S10"
+    },
+    {
+      "text": "鞋楦前掌略有收紧偏窄，宽脚慎重",
+      "quote": "鞋楦前掌略有收紧，偏窄，前掌脚宽的慎重",
+      "source_id": "S13"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "轻量",
+    "抓地"
+  ],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1ML4y167Ha",
+      "platform": "B站",
+      "published_at": "2021-10",
+      "title": "选哪双？KT7详细对比，不同配色材质也大有不同｜安踏KT7 “天使之城”“留白”",
+      "chars": 168,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1g34y1S7KV",
+      "platform": "B站",
+      "published_at": "2021-10",
+      "title": "KT7实战长测：买了的人和想买的人必看",
+      "chars": 463,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1dQ4y1Q7Pm",
+      "platform": "B站",
+      "published_at": "2021-10",
+      "title": "安踏KT7实战测评来了！适配大体重投射型、站桩型球员的好鞋！",
+      "chars": 155,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1EL411g7g5",
+      "platform": "B站",
+      "published_at": "2021-11",
+      "title": "EP812_KT7长测+拆解：少数人的专属好鞋",
+      "chars": 244,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1XL411K7Z8",
+      "platform": "B站",
+      "published_at": "2022-02",
+      "title": "拆解评测 Anta KT7 锦鲤版 安踏 篮球鞋- 新球鞋刽子手 第88期",
+      "chars": 195,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1GS4y137wP",
+      "platform": "B站",
+      "published_at": "2022-03",
+      "title": "首发：KT 7low实战初体验测评｜舒适调整版的KT7",
+      "chars": 210,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV17B4y1B7hW",
+      "platform": "B站",
+      "published_at": "2022-06",
+      "title": "并不灵活的KT7LOW实战测评：选KT7似乎更好？",
+      "chars": 150,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1i14y1E78s",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "安踏kt系列真的只是在无脑堆料吗？这个视频告诉你！——kt7实战测评",
+      "chars": 338,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/45434972.html",
+      "platform": "虎扑",
+      "published_at": "2021-10",
+      "title": "【给个叉评】安踏kt7实战初体验（优缺点分享）",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://m.hupu.com/bbs-share/45438914.html",
+      "platform": "虎扑",
+      "published_at": "2021-10",
+      "title": "[逸期一测]安踏KT7开箱测评，一双有高级感的实战鞋",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S11",
+      "url": "https://m.hupu.com/bbs-share/45473023.html",
+      "platform": "虎扑",
+      "published_at": "2021-10",
+      "title": "激流勇进——安踏KT7实战体验感触分享",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S12",
+      "url": "https://m.hupu.com/bbs-share/49304850.html",
+      "platform": "虎扑",
+      "published_at": "2022-02",
+      "title": "kt7实战个人真实感受",
+      "chars": 258,
+      "rich": true
+    },
+    {
+      "id": "S13",
+      "url": "https://m.hupu.com/bbs-share/54055203.html",
+      "platform": "虎扑",
+      "published_at": "2022-06",
+      "title": "安踏KT7的个人实战体验",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bilibili.com/video/BV1ef4y1c7D8",
+      "platform": "B站",
+      "published_at": "2021-10",
+      "title": "kt7实战测评—适合后卫吗？（初测）",
+      "chars": 124,
+      "rich": false
+    },
+    {
+      "id": "S15",
+      "url": "https://www.bilibili.com/video/BV1dq4y1g7nd",
+      "platform": "B站",
+      "published_at": "2021-11",
+      "title": "KT7代实战测评：不同位置打法体验漫谈",
+      "chars": 88,
+      "rich": false
+    },
+    {
+      "id": "S16",
+      "url": "https://www.bilibili.com/video/BV1wi4y1y7dG",
+      "platform": "B站",
+      "published_at": "2022-03",
+      "title": "KT7实战测评，长时间穿着个人感受，优缺点和购买建议",
+      "chars": 102,
+      "rich": false
+    },
+    {
+      "id": "S17",
+      "url": "https://www.bilibili.com/video/BV1AD4y1Y7gf",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "安踏Kt7火山汤海配色 开箱",
+      "chars": 59,
+      "rich": false
+    },
+    {
+      "id": "S18",
+      "url": "https://m.hupu.com/bbs-share/45376001.html",
+      "platform": "虎扑",
+      "published_at": "2021-09",
+      "title": "激流勇进",
+      "chars": 113,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 17,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 4420,
+      "completion_tokens": 1448,
+      "total_tokens": 5868,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4420
+    },
+    "latency_ms": 4643,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 19,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 7713,
+        "completion_tokens": 665,
+        "total_tokens": 8378,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 7713
+      },
+      "latency_ms": 2128,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KT7中底新体验正面"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称缓震材料为亮点"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称缓震封顶无压力"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹到位不夹脚"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹很棒略生硬"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文抱怨锁定过牢无灵活"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文明确说鞋子偏重"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述重量可接受"
+        },
+        "c9": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "评论指KT7高帮非目标低帮"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称防滑有点差"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称支撑拉满防侧翻OK"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称保护性绝佳带灵活"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称稳如装甲车"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅称看上去不一般非实测"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称脚感软弹"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称更回弹有韧劲"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称颜值极其炸裂"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称质感满满"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称颜值在线实战不输"
+        }
+      }
+    }
+  }
+}

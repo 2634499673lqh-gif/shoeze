@@ -31,9 +31,11 @@ def llm_dim_signals() -> dict[str, dict[str, int]]:
         return {}
     meta = {
         r["url"]
+        for name in ("review-texts.jsonl", "shihuo-notes.jsonl")
+        if (DATA_DIR / name).exists()
         for r in (
             json.loads(line)
-            for line in txt_path.read_text(encoding="utf-8").splitlines()
+            for line in (DATA_DIR / name).read_text(encoding="utf-8").splitlines()
             if line.strip()
         )
         if r.get("ok")
@@ -57,7 +59,7 @@ def llm_dim_signals() -> dict[str, dict[str, int]]:
 def main() -> None:
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
     evidence = []
-    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl"):
+    for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl", "evidence.shihuo.jsonl"):
         path = DATA_DIR / name
         if path.exists():
             evidence += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]

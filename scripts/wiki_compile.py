@@ -74,6 +74,12 @@ ALIASES = {
     "li-ning-02": ["韦德之道10", "韦德之道 10", "WOW10", "wow10"],
 }
 
+# 统一别名来源：data/sources/shoe-aliases.json（仅补缺，不覆盖内置更丰富的写法）
+_ALIAS_FILE = ROOT / "data" / "sources" / "shoe-aliases.json"
+if _ALIAS_FILE.exists():
+    for _sid, _rule in json.loads(_ALIAS_FILE.read_text(encoding="utf-8")).items():
+        ALIASES.setdefault(_sid, list(_rule.get("any") or []))
+
 
 # ---------------------------------------------------------------- env / http
 
@@ -168,16 +174,18 @@ def clean_text(s: str) -> str:
 
 def load_review_map() -> dict[str, dict]:
     out: dict[str, dict] = {}
-    if not REVIEW_PATH.exists():
-        return out
-    for line in REVIEW_PATH.read_text(encoding="utf-8").splitlines():
-        try:
-            e = json.loads(line)
-        except json.JSONDecodeError:
+    for name in ("review-texts.jsonl", "shihuo-notes.jsonl"):
+        path = ROOT / "data" / name
+        if not path.exists():
             continue
-        url = e.get("url")
-        if url:
-            out[url] = e
+        for line in path.read_text(encoding="utf-8").splitlines():
+            try:
+                e = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            url = e.get("url")
+            if url:
+                out[url] = e
     return out
 
 

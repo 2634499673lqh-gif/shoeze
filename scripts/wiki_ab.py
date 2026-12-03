@@ -35,7 +35,11 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import wiki_compile as w  # noqa: E402
 
 WIKI_DIR = ROOT / "data" / "wiki"
-PILOTS = ["anta-02", "anta-14", "li-ning-28", "li-ning-21", "li-ning-02"]
+_PILOT_FILE = ROOT / "data" / "pilot-shoes.json"
+if _PILOT_FILE.exists():
+    PILOTS = [s["id"] for s in json.loads(_PILOT_FILE.read_text(encoding="utf-8"))["selected"]]
+else:
+    PILOTS = ["anta-02", "anta-14", "li-ning-28", "li-ning-21", "li-ning-02"]
 
 BASE_WEIGHTS = {
     "cushion": 1.0,
@@ -86,6 +90,15 @@ PROFILES = [
         "court": "混合",
         "weight": 100,
         "prefs": {"cushion": 5, "support": 4, "durability": 4},
+    },
+    {
+        "id": "guard_outdoor_light",
+        "label": "后卫 / 室外 / 68kg / 投射无球",
+        "text": "预算 400 元，室外塑胶地，后卫，68kg，瘦脚，打法投射/无球跑动，看重轻量、抓地和缓震。",
+        "position": "后卫",
+        "court": "室外",
+        "weight": 68,
+        "prefs": {"lightweight": 4, "grip": 4, "cushion": 3},
     },
 ]
 

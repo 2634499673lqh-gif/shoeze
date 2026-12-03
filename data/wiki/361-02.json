@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "shoe_id": "361-02",
+  "brand": "361°",
+  "model": "AG4",
+  "aliases": [
+    "ag4",
+    "ag 4",
+    "ag四"
+  ],
+  "generated_at": "2026-12-03T07:50:36+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "03164ce0165f8f19714a57d34ce68a5566219efcfa4003fab4280417b77776d5",
+  "corpus": {
+    "sources": 9,
+    "chars": 2165,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "361°AG4汇总 9 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：轻量、抓地、支撑、稳定、回弹。存在分歧：缓震、耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震给力，大体重踩上去没问题",
+          "quote": "缓震也给力，我一百八十多斤，踩上去完全没问题，回弹杠杠的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "超临界中底软弹反馈好",
+          "quote": "361自主研发的超临界中底，按起来软软的，反馈特别棒",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "大体重或在意缓震极限需考虑",
+          "quote": "如果你是个大体重选手，或者特别在意缓震极限，那可能得再考虑考虑",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后段稍微有点掉跟但不会掉跟",
+          "quote": "后段稍微有点掉跟，但绝对不会掉跟",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "重量控制得不错",
+          "quote": "重量也控制得不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "相比前代重量减轻",
+          "quote": "重量减轻，重心降低，更有速度感",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "室内木地板磨损不大",
+          "quote": "我打的都是室内木地板，目前来看磨损真的不大",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "不建议打外场，纹路浅材质软",
+          "quote": "不建议用它打外场，纹路比较浅，鞋底材质也偏软",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地力不错，外场灰多也不怕",
+          "quote": "抓地力真心不错，外场打球灰多也不怕，稳稳当当的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "复杂纹路实战从未打滑",
+          "quote": "复杂且层次分明的纹路设计，让我在实战过程中从来没出现过打滑的情况",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻和稳定性都挺好",
+          "quote": "防侧翻和稳定性都挺好的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻和稳定性都挺好",
+          "quote": "防侧翻和稳定性都挺好的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "回弹杠杠的",
+          "quote": "回弹杠杠的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "中底反馈特别棒，跑动流畅",
+          "quote": "反馈特别棒。跑动起来一点也不拖沓，感觉超级流畅",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "缓震也给力，我一百八十多斤，踩上去完全没问题，回弹杠杠的",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "如果你是个大体重选手，或者特别在意缓震极限，那可能得再考虑考虑",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "我打的都是室内木地板，目前来看磨损真的不大",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "不建议用它打外场，纹路比较浅，鞋底材质也偏软",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "后段稍掉跟但不会掉跟",
+      "quote": "后段稍微有点掉跟，但绝对不会掉跟",
+      "source_id": "S2"
+    },
+    {
+      "text": "前掌脚扁、扁平足可尝试",
+      "quote": "前掌脚扁 足弓后天塌陷扁平足",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "轻量",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "耐磨"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1qu411N7as",
+      "platform": "B站",
+      "published_at": "2023-08",
+      "title": "意外❗️AG4实战测评：除耐磨没明显短板，均衡的锋线水桶鞋",
+      "chars": 382,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_4803897063001790722",
+      "platform": "媒体",
+      "published_at": "2023-10",
+      "title": "361°AG4外场实战利器！",
+      "chars": 175,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_4725005561671131288",
+      "platform": "媒体",
+      "published_at": "2023-10",
+      "title": "361°AG4实战体验：中底舒适",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.hupu.com/bbs-share/623137046.html",
+      "platform": "虎扑",
+      "published_at": "2023-11",
+      "title": "AG4 SOAR实战测评 | 锋线球鞋 全新的打开方式",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/626358855.html",
+      "platform": "虎扑",
+      "published_at": "2024-05",
+      "title": "[球鞋资讯]偏爱熊猫？戈登季后赛以来仅一场未上脚AG4熊猫配色",
+      "chars": 254,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1xN4y1X7ZW",
+      "platform": "B站",
+      "published_at": "2023-08",
+      "title": "AG4 实战测评：这双AG4真的跟过往的AG系列很不一样！？直接颠覆了我对于阿隆戈登签名鞋的认知！！",
+      "chars": 106,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/624073369.html",
+      "platform": "虎扑",
+      "published_at": "2024-01",
+      "title": "[流言板]穿国产的就是__！约基奇上脚361° Big 3 Future，戈登为AG4",
+      "chars": 152,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/625993993.html",
+      "platform": "虎扑",
+      "published_at": "2024-04",
+      "title": "[流言板]禁区战神！今日戈登上脚AG4，18中12狂砍29分15篮板",
+      "chars": 140,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3750159",
+      "platform": "识货",
+      "published_at": "2023-10",
+      "title": "361度戈登系列球星实战篮球鞋，AG3和AG4你更喜欢哪一个？",
+      "chars": 137,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 14,
+    "dropped_claims": 5,
+    "usage": {
+      "prompt_tokens": 2273,
+      "completion_tokens": 1332,
+      "total_tokens": 3605,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2273
+    },
+    "latency_ms": 4157,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 18,
+      "dropped": 4,
+      "usage": {
+        "prompt_tokens": 4537,
+        "completion_tokens": 591,
+        "total_tokens": 5128,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4537
+      },
+      "latency_ms": 1749,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确AG4缓震正面"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中底软弹反馈好"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "大体重需再考虑"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "轻微掉跟但不掉"
+        },
+        "c5": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "AG4 SOAR非目标款"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "重量控制不错"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "相比AG3重量减轻"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题非性能事实"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "室内磨损不大"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "不建议外场耐磨差"
+        },
+        "c11": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "AG4 SOAR非目标款"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地力不错"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实战从未打滑"
+        },
+        "c14": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "AG4 SOAR非目标款"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻稳定好"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳定性挺好"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "回弹正面"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "反馈好跑动流畅"
+        }
+      }
+    }
+  }
+}

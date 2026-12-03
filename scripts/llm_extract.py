@@ -21,7 +21,7 @@ MAX_CHARS = 7000
 # 估算单价（元/百万 token，按官网标准价保守估）
 PRICE_IN, PRICE_OUT = 2.0, 8.0
 
-SYSTEM = """你是篮球鞋测评证据分析器。输入是同一双鞋的多条测评来源（B站视频的标题/简介/网友热评、B站专栏全文，或虎扑实战长帖）。
+SYSTEM = """你是篮球鞋测评证据分析器。输入是同一双鞋的多条测评来源（B站视频的标题/简介/网友热评、B站专栏全文、虎扑实战长帖，或识货社区用户笔记）。
 对每条来源独立分析，只给文中明确评价了的维度打分。标尺：2=突出优点（测评明确称赞、列为该鞋核心卖点或顶级水准）；1=良好但非亮点；0=一般或仅提及无明确褒贬；-1=明显不足；-2=严重缺陷（劝退级）。测评明确称赞的维度应给 2，不要保守地全给 1。没提到的维度不要输出。
 维度限定（不得自创）：缓震 包裹 轻量 耐磨 透气 支撑 抓地 稳定 回弹 颜值。
 注意区分：稳定=防侧翻/抗扭；支撑=中足与鞋面支撑；回弹=启动响应/弹性；缓震=落地冲击吸收。
@@ -41,10 +41,10 @@ def load_key() -> str:
 def build_sources(rows: list[dict]) -> list[str]:
     out = []
     for r in rows:
-        kind = {"article": "专栏", "hupu": "虎扑长帖"}.get(r["kind"], "视频")
+        kind = {"article": "专栏", "hupu": "虎扑长帖", "shihuo": "识货笔记", "web": "媒体测评"}.get(r["kind"], "视频")
         parts = [f"标题：{r['title']}"]
         if r.get("desc"):
-            parts.append(("正文：" if r["kind"] in ("article", "hupu") else "简介：") + r["desc"])
+            parts.append(("正文：" if r["kind"] in ("article", "hupu", "shihuo", "web") else "简介：") + r["desc"])
         for c in r.get("comments", []):
             parts.append(f"热评[{c['like']}赞]：{c['text']}")
         out.append(f"（{kind}，作者：{r.get('up_name', '')}）\n" + "\n".join(parts))
@@ -73,18 +73,24 @@ def main() -> None:
     ap.add_argument("--shoes", default="")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--hupu-only", action="store_true", help="只抽取虎扑长帖（chunk 偏移 1000，避免与 B 站分块冲突）")
+    ap.add_argument("--force", action="store_true", help="忽略断点，重抽指定鞋（用于新增来源后刷新）")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     shoes = {s["id"]: s for s in json.loads((DATA / "shoes.seed.json").read_text())["shoes"]}
     by_shoe: dict[str, list[dict]] = defaultdict(list)
-    for line in (DATA / "review-texts.jsonl").read_text(encoding="utf-8").splitlines():
-        if line.strip():
+    for name in ("review-texts.jsonl", "shihuo-notes.jsonl"):
+        path = DATA / name
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
             r = json.loads(line)
             if r.get("ok") and (not args.hupu_only or r.get("kind") == "hupu"):
                 by_shoe[r["shoe_id"]].append(r)
-    # 专栏排前面（权重高，LLM 先看长文）；虎扑长帖次之
-    rank = {"article": 0, "hupu": 1, "video": 2}
+    # 专栏排前面（权重高，LLM 先看长文）；识货/虎扑长文次之
+    rank = {"article": 0, "shihuo": 1, "web": 1, "hupu": 2, "video": 3}
     for rows in by_shoe.values():
         rows.sort(key=lambda r: rank.get(r["kind"], 3))
 
@@ -93,7 +99,7 @@ def main() -> None:
         raise SystemExit("需要 --shoes、--all 或 --hupu-only")
 
     done: set[tuple[str, int]] = set()
-    if OUT.exists():
+    if OUT.exists() and not args.force:
         for line in OUT.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 r = json.loads(line)
@@ -101,6 +107,12 @@ def main() -> None:
 
     key = "" if args.dry_run else load_key()
     tin = tout = calls = 0
+    if args.force and OUT.exists() and not args.dry_run:
+        kept = [
+            line for line in OUT.read_text(encoding="utf-8").splitlines()
+            if line.strip() and json.loads(line)["shoe_id"] not in want
+        ]
+        OUT.write_text("".join(line + "\n" for line in kept), encoding="utf-8")
     with OUT.open("a", encoding="utf-8") as f:
         for sid in sorted(want & set(by_shoe)):
             s = shoes[sid]

@@ -8,7 +8,7 @@
     "利刃 4",
     "利刃四"
   ],
-  "generated_at": "2026-12-03T06:21:45+0000",
+  "generated_at": "2026-12-03T07:49:59+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,38 +16,67 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "c1489cba76e26510003bb2208fc9508d1a6502a06f57318e9808eef4a9681c99",
+  "evidence_hash": "da12d3114316774dff2a36ed56fba78c4a8bb64fe7fc5363095224043b944e69",
   "corpus": {
-    "sources": 7,
-    "chars": 1544,
-    "rich_sources": 4
+    "sources": 11,
+    "chars": 2669,
+    "rich_sources": 7
   },
-  "status": "thin",
-  "summary": "李宁利刃4汇总 7 个真实来源、1 条可核验说法（覆盖 1/10 维）。",
+  "status": "ok",
+  "summary": "李宁利刃4汇总 11 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：包裹、支撑、回弹、颜值。短板：透气。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "neutral",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "三层超临界缓震中底配置",
-          "quote": "三层超临界缓震中底",
-          "source_id": "S2",
-          "polarity": "neutral",
+          "text": "全掌䨻韧弹，蹬地不卸力",
+          "quote": "上脚踩起来是韧弹的感受，蹬地不卸力",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "䨻缓震需磨合，初期外侧酸痛",
+          "quote": "䨻缓震还需磨合",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "缓震极限一般",
+          "quote": "缓震极限一般吧",
+          "source_id": "S7",
+          "polarity": "con",
           "verified": true
         }
       ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌包裹紧致",
+          "quote": "鞋楦前掌包裹感就挺紧致",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "包裹良好",
+          "quote": "包裹良好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -67,11 +96,19 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "实战中挺闷脚",
+          "quote": "实战中还是挺闷脚的",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
@@ -83,11 +120,19 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "高帮设计有安全感",
+          "quote": "高帮的设计对我这种外踝骨折过的人群来说有安全感",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -99,26 +144,76 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底重心偏前，利于启动",
+          "quote": "鞋底重心偏前，利于启动",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "白珍珠配色颜值8分",
+          "quote": "个人觉得颜值能给到8分",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
     }
   },
-  "controversies": [],
-  "fit_notes": [],
-  "best_for": [],
-  "not_for": [],
-  "caveats": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "上脚踩起来是韧弹的感受，蹬地不卸力",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "䨻缓震还需磨合",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "瘦脚正常足弓前掌紧致",
+      "quote": "我是正常足弓瘦脚，穿普通勾子的长袜，鞋楦前掌包裹感就挺紧致",
+      "source_id": "S6"
+    },
+    {
+      "text": "怕挤脚或宽脚高脚背建议大半码",
+      "quote": "如果喜欢穿厚篮球袜的小伙伴但怕挤脚的，建议买大半码，宽脚高脚背的也建议买大半码",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "支撑",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "透气"
+  ],
+  "caveats": [
+    "缓震"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -158,6 +253,33 @@
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3625879",
+      "platform": "识货",
+      "published_at": "2023-07",
+      "title": "金镶玉别太雍贵❗️V2真是宁子配色巅峰了",
+      "chars": 158,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3982514",
+      "platform": "识货",
+      "published_at": "2024-03",
+      "title": "实战者别错过这双‼️但有几点需注意下…",
+      "chars": 595,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4770556",
+      "platform": "识货",
+      "published_at": "2024-11",
+      "title": "利刃4职业选手反馈",
+      "chars": 268,
+      "rich": true
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV15m4y1E7Ec",
       "platform": "B站",
       "published_at": "2023-07",
@@ -166,7 +288,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1iN4y1D7Ao",
       "platform": "B站",
       "published_at": "2023-11",
@@ -175,68 +297,107 @@
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1aA4m1L7xy",
       "platform": "B站",
       "published_at": "2024-02",
       "title": "利刃 4 个人使用感受分享",
       "chars": 32,
       "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6068739",
+      "platform": "识货",
+      "published_at": "2026-10",
+      "title": "进步了吗？最新之刃 vs 最强之刃",
+      "chars": 104,
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 1,
-    "dropped_claims": 3,
+    "verified_claims": 9,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1823,
-      "completion_tokens": 560,
-      "total_tokens": 2383,
+      "prompt_tokens": 2735,
+      "completion_tokens": 866,
+      "total_tokens": 3601,
       "prompt_tokens_details": {
-        "cached_tokens": 1664
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 1664,
-      "prompt_cache_miss_tokens": 159
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 1839
     },
-    "latency_ms": 3042,
+    "latency_ms": 2807,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
-      "dropped": 3,
+      "claims_checked": 9,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 1338,
-        "completion_tokens": 135,
-        "total_tokens": 1473,
+        "prompt_tokens": 4147,
+        "completion_tokens": 290,
+        "total_tokens": 4437,
         "prompt_tokens_details": {
-          "cached_tokens": 896
+          "cached_tokens": 128
         },
-        "prompt_cache_hit_tokens": 896,
-        "prompt_cache_miss_tokens": 442
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 4019
       },
-      "latency_ms": 1268,
+      "latency_ms": 1150,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述配置未评价"
+          "polarity": "pro",
+          "reason": "明确利刃4实战感受"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "配置名不能推出支撑"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "需磨合属负面"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "配置名不能推出稳定"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "极限一般属负面"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "配置名不能推出弹射感"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌包裹紧致肯定"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹良好肯定"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "闷脚属负面"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "有安全感肯定"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "利于启动肯定"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "颜值8分肯定"
         }
       }
     }

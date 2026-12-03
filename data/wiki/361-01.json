@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "shoe_id": "361-01",
+  "brand": "361°",
+  "model": "AG5",
+  "aliases": [
+    "ag5",
+    "ag 5",
+    "ag五"
+  ],
+  "generated_at": "2026-12-03T07:50:30+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ba7b095fa684f764fbbdfd4137a38e7bd591351263e461f679ca6596f0a191d1",
+  "corpus": {
+    "sources": 7,
+    "chars": 2897,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "361°AG5汇总 7 个真实来源、13 条可核验说法（覆盖 8/10 维）。优势：缓震、抓地、稳定、回弹、颜值。存在分歧：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌双密度ENRG-X加后掌超临界，前韧后稳",
+          "quote": "全掌双密度ENRG-X科技作为基础结构，并在后掌使用填腹式粗胚超临界发泡科技",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "大体重突破流脚感带劲",
+          "quote": "对于我们这种大体重突破流球手可以说是十分带劲的脚感",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "缓震优秀，200+大前锋穿着舒适",
+          "quote": "AG5缓震非常优秀，我这样的200+大前锋穿着都非常舒适",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "42码单只408.9g，锋线鞋中中等",
+          "quote": "AG5代42码单只重量为408.9g,在目前市面主流的锋线鞋款中属于一个较为中等的数据",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "耐磨给力，外场不担心",
+          "quote": "（耐磨）很给力！基本上类似前掌以及后跟外侧这几个主要的着力点纹路还都很清晰",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "打外场请谨慎",
+          "quote": "阿隆戈登AG5打外场请谨慎",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地耐磨适合高强度比赛",
+          "quote": "AG5的抓地和耐磨都很适合高强度比赛",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "X形SOAR PLATE链接前后掌",
+          "quote": "搭载在AG5上的SOAR PLATE是一条X形贯穿",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前后掌材料内嵌中底框架确保稳定",
+          "quote": "前、后掌特异性材料又内嵌在中底框架中，确保了整双鞋的稳定性",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "启动回馈直接迅速",
+          "quote": "相比起AG4以及其他采用全掌超临界的锋线鞋有着更为直接迅速的启动回馈",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "突破前掌有弹感助力",
+          "quote": "突破时前掌有“duang”的弹感，突破启动一刹那会感到脚底有助力",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外观霸道张扬",
+          "quote": "从整体外观看，更加霸道张扬，有一种踩碎地板的感觉",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "鞋头漆皮提升质感",
+          "quote": "鞋头一圈漆皮的材质给整双鞋平添了几分质感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "（耐磨）很给力！基本上类似前掌以及后跟外侧这几个主要的着力点纹路还都很清晰",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "阿隆戈登AG5打外场请谨慎",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "42码包裹舒适到位",
+      "quote": "选择42码的AG5代可以给我舒适且到位的包裹感受",
+      "source_id": "S3"
+    },
+    {
+      "text": "更适合宽脚用户",
+      "quote": "这一代AG5更加适合宽较的用户",
+      "source_id": "S3"
+    },
+    {
+      "text": "前掌弯折处鞋面易堆积需磨合",
+      "quote": "前脚掌弯折处的鞋面材料较多,容易出现堆积的情况,需要一定时间的磨合和适应",
+      "source_id": "S3"
+    },
+    {
+      "text": "内长偏短，建议选大半码",
+      "quote": "内长偏短，有顶脚的现象",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "耐磨"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1zZyQYcEzD",
+      "platform": "B站",
+      "published_at": "2024-10",
+      "title": "美国足科医生拆解评测 361度 AG5 戈登 篮球鞋- 新球鞋刽子手 第271期",
+      "chars": 237,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://m.hupu.com/bbs-share/628186913.html",
+      "platform": "虎扑",
+      "published_at": "2024-09",
+      "title": "测评丨AG5：“更好的鞋，不一定要更极致”",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/628207067.html",
+      "platform": "虎扑",
+      "published_at": "2024-10",
+      "title": "稳中求进,细节升级!AG5代实战测评!!!",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.hupu.com/bbs-share/628255266.html",
+      "platform": "虎扑",
+      "published_at": "2024-10",
+      "title": "【花落如风】开箱测评——AG5 暴力美学只是我的代名词之一",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/628272820.html",
+      "platform": "虎扑",
+      "published_at": "2024-10",
+      "title": "戈登亲自参与设计！？飞天遁地的361度AG5实战测评",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV198p4e2EP1",
+      "platform": "B站",
+      "published_at": "2024-09",
+      "title": "阿隆戈登AG5打外场请谨慎，不过鞋子的脚型适配很广，上脚的舒适度也很高。#实战篮球鞋 #球鞋测评 #球鞋耐磨",
+      "chars": 140,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1Ks2HYFEDu",
+      "platform": "B站",
+      "published_at": "2024-10",
+      "title": "361度AG5丹佛实战测评，反公式第一枪",
+      "chars": 108,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 13,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2668,
+      "completion_tokens": 1268,
+      "total_tokens": 3936,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2668
+    },
+    "latency_ms": 4230,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 13,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 6074,
+        "completion_tokens": 477,
+        "total_tokens": 6551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 6074
+      },
+      "latency_ms": 1956,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文描述中底配置，结论为配置概括"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持大体重脚感带劲"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持缓震优秀舒适"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文直接给出重量及中等评价"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持耐磨给力外场不担心"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题直接提示外场谨慎，负面"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持抓地耐磨适合高强度"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文仅描述SOAR PLATE结构"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持确保稳定性"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持启动回馈迅速"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持前掌弹感助力"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述外观霸道张扬"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持漆皮提升质感"
+        }
+      }
+    }
+  }
+}

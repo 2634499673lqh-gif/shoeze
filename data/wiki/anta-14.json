@@ -10,7 +10,7 @@
     "欧文1代",
     "欧文一代"
   ],
-  "generated_at": "2026-12-03T06:21:40+0000",
+  "generated_at": "2026-12-03T07:49:55+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,32 +18,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9b94ea9fa8200f339dad1685270d7eca2a731b789c62b04c94b3a398ef97bdb9",
+  "evidence_hash": "605c2b229470ca21f875abf465c31da376fa53e5d12dd1bb79211a4855d0b503",
   "corpus": {
-    "sources": 10,
-    "chars": 2582,
-    "rich_sources": 8
+    "sources": 13,
+    "chars": 3088,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "安踏KAI 1汇总 10 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、包裹、颜值。",
+  "summary": "安踏KAI 1汇总 13 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：包裹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "属于舒服脚感类型",
-          "quote": "属于舒服脚感类型",
-          "source_id": "S1",
-          "polarity": "pro",
+          "text": "需要缓震可换5mm超临界鞋垫",
+          "quote": "需要缓震的、自行更换一副5mm超临界鞋垫",
+          "source_id": "S8",
+          "polarity": "neutral",
           "verified": true
         },
         {
-          "text": "需要缓震可换超临界鞋垫",
-          "quote": "需要缓震的、自行更换一副5mm超临界鞋垫",
+          "text": "需要薄底可换3mm纸片鞋垫",
+          "quote": "需要薄底的、自行更换一副3mm纸片鞋垫",
           "source_id": "S8",
           "polarity": "neutral",
           "verified": true
@@ -108,11 +108,19 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": []
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "在意强度选鞋头编织版本",
+          "quote": "在意强度的、选择鞋头编织版本",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -134,20 +142,13 @@
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "黑武士配色太帅",
-          "quote": "这个黑武士太帅",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true
-        },
-        {
-          "text": "白幽灵简洁百搭",
-          "quote": "简洁、百搭的实战款",
-          "source_id": "S10",
+          "text": "外形设计很喜欢，用料配得上签名鞋",
+          "quote": "鞋子外形的设计 我很喜欢 包括用料 是配的上 欧文的签名鞋的",
+          "source_id": "S13",
           "polarity": "pro",
           "verified": true
         }
@@ -162,18 +163,17 @@
       "source_id": "S8"
     },
     {
-      "text": "前掌鞋面更贴合",
-      "quote": "前掌鞋面儿上方明显更加贴合",
-      "source_id": "S4"
-    },
-    {
-      "text": "不喜欢前掌空间可穿power袜调节",
+      "text": "不喜欢前掌有空间可穿power篮球袜调节",
       "quote": "不喜欢前掌有空间的，穿power篮球袜调节",
       "source_id": "S8"
+    },
+    {
+      "text": "黑武士配色前掌鞋面更贴合",
+      "quote": "前掌鞋面儿上方明显更加贴合",
+      "source_id": "S4"
     }
   ],
   "best_for": [
-    "缓震",
     "包裹",
     "颜值"
   ],
@@ -254,6 +254,24 @@
     },
     {
       "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4709808",
+      "platform": "识货",
+      "published_at": "2024-10",
+      "title": "🆚球鞋对比 欧文1、莫兰特1",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4809873",
+      "platform": "识货",
+      "published_at": "2024-12",
+      "title": "欧文1，ja2差距大，别选错了呀？",
+      "chars": 171,
+      "rich": true
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1T1421z7SN",
       "platform": "B站",
       "published_at": "2024-05",
@@ -262,50 +280,59 @@
       "rich": false
     },
     {
-      "id": "S10",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1Zy411v7Ei",
       "platform": "B站",
       "published_at": "2024-07",
       "title": "鞋会开箱 安踏 KAI1 白幽灵",
       "chars": 118,
       "rich": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5171154",
+      "platform": "识货",
+      "published_at": "2025-04",
+      "title": "欧文一代-实战测评",
+      "chars": 119,
+      "rich": false
     }
   ],
   "stats": {
     "verified_claims": 6,
-    "dropped_claims": 1,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2657,
-      "completion_tokens": 861,
-      "total_tokens": 3518,
+      "prompt_tokens": 3080,
+      "completion_tokens": 786,
+      "total_tokens": 3866,
       "prompt_tokens_details": {
-        "cached_tokens": 2432
+        "cached_tokens": 1792
       },
-      "prompt_cache_hit_tokens": 2432,
-      "prompt_cache_miss_tokens": 225
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 1288
     },
-    "latency_ms": 5242,
+    "latency_ms": 2518,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 1,
+      "claims_checked": 6,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2258,
-        "completion_tokens": 241,
-        "total_tokens": 2499,
+        "prompt_tokens": 1844,
+        "completion_tokens": 200,
+        "total_tokens": 2044,
         "prompt_tokens_details": {
           "cached_tokens": 128
         },
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2130
+        "prompt_cache_miss_tokens": 1716
       },
-      "latency_ms": 1904,
+      "latency_ms": 916,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确KAI1测评称舒服脚感"
+          "polarity": "neutral",
+          "reason": "购买建议非性能事实"
         },
         "c2": {
           "about_target": true,
@@ -317,31 +344,25 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确称中后段锁定完美"
+          "reason": "引文直接肯定锁定"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "选购建议非透气性能"
+          "reason": "选购建议非透气事实"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "维度为透气却谈强度"
+          "reason": "选购建议非支撑事实"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称黑武士太帅"
-        },
-        "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "称白幽灵简洁百搭"
+          "reason": "引文直接肯定外形用料"
         }
       }
     }

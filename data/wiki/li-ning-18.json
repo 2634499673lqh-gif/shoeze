@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "shoe_id": "li-ning-18",
+  "brand": "李宁",
+  "model": "音速13",
+  "aliases": [
+    "音速13",
+    "音速 13"
+  ],
+  "generated_at": "2026-12-03T07:51:18+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "c0563245bcf22398cff35706e440a88c0233c8d480d10dc88762fe6a7d8f4b57",
+  "corpus": {
+    "sources": 11,
+    "chars": 2721,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "李宁音速13汇总 11 个真实来源、23 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、轻量、耐磨、透气、抓地、支撑、稳定、回弹、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "全掌䨻加后掌云PLUS，缓震回弹兼顾",
+          "quote": "全掌䨻轻弹科技搭配后掌李宁云PLUS，脚感韧弹平衡，落地缓震与启动回弹兼顾",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "薄底属性但有一定缓震基础",
+          "quote": "既保证了滚动感又是一个薄底的属性，还带有一定的缓震基础",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "缓震还好",
+          "quote": "缓震还好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹舒适度和锁定感非常不错",
+          "quote": "总体包裹的舒适度还是锁定感！非常不错的球鞋",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "后段单薄但鞋垫上翻，包裹还可以",
+          "quote": "后段较为单薄，但是鞋垫部分有段上翻，包裹性还可以",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "单只约365g，轻量化设计",
+          "quote": "单只约365g轻量化设计，告别累赘感",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "TUFF RB橡胶耐磨，室内外皆可",
+          "quote": "TUFF RB耐磨橡胶搭配多向纹路，室内外场地皆能牢牢抓地",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "TUFF RB橡胶抓地耐磨",
+          "quote": "TUFF RB橡胶抓地耐磨",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "耐磨性还需再打打看",
+          "quote": "耐磨还要再打打",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "MONO纱透气网面，保持干爽",
+          "quote": "MONO纱透气网面+立体冲孔设计，双倍循环气流贯穿鞋舱",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "弹性莱卡加透气MONO纱，锁脚不闷脚",
+          "quote": "弹性莱卡材质结合透气MONO纱，锁脚不闷脚",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "闪电抓地，急停急启稳如磁吸",
+          "quote": "360°环状纹路大底+高弹橡胶配方，急停急启稳如磁吸",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "防滑性好",
+          "quote": "防滑性好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "多向纹路，室内外牢牢抓地",
+          "quote": "TUFF RB耐磨橡胶搭配多向纹路，室内外场地皆能牢牢抓地",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底立体抗扭TPU，高强度对抗不惧侧翻",
+          "quote": "中底立体抗扭TPU+动态锁定系统，高强度对抗不惧侧翻",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "全掌异构飞翼式T400碳板与PROBAR LOC抗扭",
+          "quote": "搭载全掌异构飞翼式T400碳板与PROBAR LOC中足抗扭装置",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "抗扭有强度，tpu推进片给力",
+          "quote": "抗扭有强度的，tpu推进片也很给力",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "急停变向稳如磐石，杜绝侧翻隐患",
+          "quote": "急停变向稳如磐石，杜绝侧翻隐患",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "变向急停稳得很",
+          "quote": "变相急停稳得很",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌䨻澎湃回弹，起跳化身弹簧",
+          "quote": "全掌䨻轻弹科技+智能缓震结构，落地瞬间化解冲击，起跳时化身弹簧助推器",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "前掌自然滚动感流畅，突破弹射感强",
+          "quote": "前掌自然滚动感流畅，突破第一步弹射感强劲",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "流线型机甲风拼接霓虹渐变配色",
+          "quote": "流线型机甲风拼接霓虹渐变配色",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "颜值是真能打",
+          "quote": "颜值是真能打",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "鞋楦不窄，适配人群更广泛",
+      "quote": "不窄的鞋楦适配人群更广泛",
+      "source_id": "S1"
+    },
+    {
+      "text": "瘦脚楦，宽脚不太友好",
+      "quote": "瘦脚楦，对于宽脚不太友好",
+      "source_id": "S3"
+    },
+    {
+      "text": "高脚背穿起来还可以，不会太压",
+      "quote": "高脚背（我就是）穿起来还可以，不会太压",
+      "source_id": "S3"
+    },
+    {
+      "text": "宽脚实战球鞋，鞋面偏宽",
+      "quote": "属于宽脚实战球鞋！跑动起来还是有优势的，总体上来讲鞋面还是偏宽一些的",
+      "source_id": "S5"
+    },
+    {
+      "text": "鞋面空间比上一代明显收缩",
+      "quote": "比起上一代 12 的话。空间还是要明显收缩了一些的",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1gZ9yYnEfH",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "【Sunzz潮课】李宁音速13 快速犀利且灵活！",
+      "chars": 259,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1pkQPYHEPB",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "又是版本答案！李宁音速13实战测评：真帅啊，我的哥",
+      "chars": 361,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1FYRqYEE2c",
+      "platform": "B站",
+      "published_at": "2025-04",
+      "title": "【ENZO】音速13实战测评：篮球鞋一定要有跑鞋属性！但没必要用力过猛！",
+      "chars": 370,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5189551",
+      "platform": "识货",
+      "published_at": "2025-04",
+      "title": "【李宁音速13 | 疾速战靴 稳赢全场】",
+      "chars": 454,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5243900",
+      "platform": "识货",
+      "published_at": "2025-05",
+      "title": "李宁 音速13 篮球鞋",
+      "chars": 137,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5812558",
+      "platform": "识货",
+      "published_at": "2026-04",
+      "title": "｜音速13｜轻战破局，贴地飞行的速度利器",
+      "chars": 636,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1eL9jYLEz9",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "【布拉格方程】颜值是真能打！李宁音速13上脚初体验",
+      "chars": 96,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1qbRYYeEUB",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "音速13实战测评❗25年迄今为止T0宽脚实战鞋❗好跑好突好投，还支持更多脚步❗",
+      "chars": 151,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1TRoiYwEBH",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "音速13、12实战感受对比",
+      "chars": 32,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1hKoBYkEjq",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "用实战说话🫵🏻关于音速13的三个痛点反馈",
+      "chars": 136,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5469074",
+      "platform": "识货",
+      "published_at": "2025-09",
+      "title": "新配色戳中我！这双球鞋内外场都能打🏀",
+      "chars": 89,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 23,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2798,
+      "completion_tokens": 1835,
+      "total_tokens": 4633,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2798
+    },
+    "latency_ms": 5442,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 23,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 9036,
+        "completion_tokens": 816,
+        "total_tokens": 9852,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 9036
+      },
+      "latency_ms": 2498,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确音速13，配置与结论一致"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "薄底有缓震基础，直接支持"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说音速13缓震还好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹锁定非常不错，直接支持"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后段单薄但包裹还可以"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "365g轻量化，直接支持"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TUFF RB耐磨，室内外抓地"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确音速13新配色，耐磨"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "耐磨待观察，不表态"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "MONO纱透气，保持干爽"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "莱卡加MONO纱不闷脚"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "急停急启稳如磁吸"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确防滑性好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "多向纹路室内外抓地"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭TPU不惧侧翻"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置，不表态"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭有强度，推进片给力"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳如磐石杜绝侧翻"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "变相急停稳得很"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "起跳化身弹簧，回弹肯定"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "滚动流畅弹射感强"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配色设计"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确音速13颜值能打"
+        }
+      }
+    }
+  }
+}

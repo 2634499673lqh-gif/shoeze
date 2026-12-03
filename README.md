@@ -21,7 +21,7 @@
 extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（150 双 / 9 品牌 · 1360 条真实证据：视频817+热评445+专栏24+虎扑74 · FTS5 + bge-small-zh 向量召回）
+SQLite（150 双 / 9 品牌 · 1414 条真实证据：B站视频 832 + 热评 445 + 专栏 24 + 虎扑 74 + 识货 34 + 媒体 5 · FTS5 + bge-small-zh 向量召回）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
@@ -46,7 +46,7 @@ SQLite（150 双 / 9 品牌 · 1360 条真实证据：视频817+热评445+专栏
 `data/wiki/` 是离线编译的知识页：写入期把真实测评语料整理成「维度 → 正/负 claim → 逐字引文」，每条 claim 过两关（引文能在原文中找到；第二个 LLM 核查是否在说目标鞋、结论是否被引文蕴含、极性是否正确），配置名词与购买建议不算性能证据。查询期只读页面，不碰原始语料。
 
 ```bash
-python3 scripts/wiki_compile.py        # 编译默认 5 双试点 → data/wiki/*.json（需 .env）
+python3 scripts/wiki_compile.py --shoes <ids> --force   # 编译试点页 → data/wiki/*.json（需 .env）
 node --env-file=.env --import tsx scripts/test_wiki_explain.ts   # 对照 wiki / wiki-llm / hybrid / rag
 ```
 
@@ -57,7 +57,7 @@ node --env-file=.env --import tsx scripts/test_wiki_explain.ts   # 对照 wiki /
 | `wiki` | 只读页面，确定性挑选 claim | 0 token |
 | `rag` | 原 Top3 snippet + LLM | 一次 LLM |
 
-最小验证（5 鞋 × 3 画像 = 15 case，盲评）：Wiki·LLM 完全有据率 67% / 无据率 0% / 分歧保留率 83% / 525 tokens per case；RAG·Top3 为 13% / 40% / 0% / 215 tokens。报告见 `data/wiki/ab-report.md`，原始结果见 `data/wiki/ab-results.json`。样本较小，属方向性验证。
+Phase 1a 验证（20 鞋 × 4 画像 = 80 case，盲评）：Wiki·LLM 完全有据率 74% / 无据率 0% / 引文逐字准确率 100% / 分歧保留率 73% / 981 tokens per case；RAG·Top3 为 0% / 46% / 99% / 4% / 229 tokens；RAG·全文为 84% / 0% / 84% / 67% / 2199 tokens。报告见 `data/wiki/ab-report.md`，原始结果见 `data/wiki/ab-results.json`，人工抽检表见 `data/wiki/human-check.md`。RAG·全文有据率更高但引文准确率仅 84%，Wiki 以约 1/2 token 做到 100% 逐字可核验。
 
 ## 本地运行
 
@@ -69,6 +69,7 @@ python3 scripts/collect.py --real      # 真实 B 站视频测评（低频）
 python3 scripts/collect_comments.py    # B 站测评视频热评
 python3 scripts/collect_articles.py    # B 站博主专栏长文
 python3 scripts/collect_hupu.py        # 虎扑运动装备区长帖
+python3 scripts/collect_shihuo.py      # 识货社区笔记（笔记↔goods 关联 + 别名过滤）
 python3 scripts/enrich_reviews.py --all  # 抓测评原文：视频简介+热评、专栏全文
 python3 scripts/llm_extract.py --all     # DeepSeek 逐条逐维情感抽取（-2~2 + 置信度）
 python3 scripts/compute_subscores.py   # 多源证据 → 加权维度子分（LLM 优先，规则回退）
@@ -77,6 +78,7 @@ node scripts/embed.mjs                 # bge 向量预计算（经 hf-mirror 下
 # 或一步完成并自检：
 npm run db:build && npm run db:check   # 建库 + 向量 + seed/管线校验
 python3 scripts/validate_pipeline.py   # 质量报告
+python3 scripts/make_human_check.py    # 生成 Wiki 人工抽检表（data/wiki/human-check.md）
 npm run dev                            # http://localhost:3000
 ```
 
@@ -97,7 +99,7 @@ npm run dev                            # http://localhost:3000
 
 ```bash
 npm run typecheck   # tsc --noEmit
-npm test            # 27 单测（评分/引擎/Agent/护栏/解释层）
+npm test            # 45 单测（评分/引擎/Agent/护栏/解释层）
 npm run eval        # 40 画像确定性评估（含 held-out）→ evals/report.md（Mock，零成本）
 npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/llm-report.md
 ```
@@ -114,7 +116,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
 | 解释有据率（LLM） | 100%（100/100，DeepSeek；无证据时客观声明，引用不足则回退证据摘录） |
-| 解释层 A/B（15 case 盲评，严格判定） | Wiki·LLM 67% 完全有据 / 0% 无据 / 83% 分歧保留；RAG·Top3 13% / 40% / 0%（见 `data/wiki/ab-report.md`） |
+| 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 74% 完全有据 / 0% 无据 / 100% 引文准确；RAG·Top3 0% / 46% / 99%；RAG·全文 84% / 0% / 84%（见 `data/wiki/ab-report.md`） |
 | NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
 | Top10 覆盖 / 品牌多样性 | 40/150 双 · 平均 5.5 个品牌/画像（9 品牌库） |
 | P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |

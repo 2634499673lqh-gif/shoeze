@@ -1,0 +1,535 @@
+{
+  "generated_at": "2026-12-03T07:25:24.265Z",
+  "profiles": 40,
+  "pilots": [
+    "anta-02",
+    "anta-14",
+    "li-ning-28",
+    "li-ning-21",
+    "li-ning-02"
+  ],
+  "selected": [
+    {
+      "id": "anta-02",
+      "brand": "安踏",
+      "model": "狂潮5 Pro",
+      "pilot": true,
+      "top10_freq": 0,
+      "case_kinds": [],
+      "real_evidence": 5,
+      "real_sources": 2
+    },
+    {
+      "id": "anta-14",
+      "brand": "安踏",
+      "model": "KAI 1",
+      "pilot": true,
+      "top10_freq": 0,
+      "case_kinds": [],
+      "real_evidence": 10,
+      "real_sources": 10
+    },
+    {
+      "id": "li-ning-28",
+      "brand": "李宁",
+      "model": "利刃4",
+      "pilot": true,
+      "top10_freq": 0,
+      "case_kinds": [],
+      "real_evidence": 7,
+      "real_sources": 7
+    },
+    {
+      "id": "li-ning-21",
+      "brand": "李宁",
+      "model": "利刃6",
+      "pilot": true,
+      "top10_freq": 0,
+      "case_kinds": [],
+      "real_evidence": 16,
+      "real_sources": 16
+    },
+    {
+      "id": "li-ning-02",
+      "brand": "李宁",
+      "model": "韦德之道10",
+      "pilot": true,
+      "top10_freq": 18,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 25,
+      "real_sources": 11
+    },
+    {
+      "id": "anta-20",
+      "brand": "安踏",
+      "model": "狂潮3",
+      "pilot": false,
+      "top10_freq": 28,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 6,
+      "real_sources": 6
+    },
+    {
+      "id": "nike-13",
+      "brand": "耐克",
+      "model": "Book 1",
+      "pilot": false,
+      "top10_freq": 24,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 6,
+      "real_sources": 3
+    },
+    {
+      "id": "361-01",
+      "brand": "361°",
+      "model": "AG5",
+      "pilot": false,
+      "top10_freq": 23,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 7,
+      "real_sources": 7
+    },
+    {
+      "id": "361-02",
+      "brand": "361°",
+      "model": "AG4",
+      "pilot": false,
+      "top10_freq": 23,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 5,
+      "real_sources": 5
+    },
+    {
+      "id": "li-ning-13",
+      "brand": "李宁",
+      "model": "驭帅16",
+      "pilot": false,
+      "top10_freq": 23,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 16,
+      "real_sources": 7
+    },
+    {
+      "id": "ua-12",
+      "brand": "UA",
+      "model": "Embiid 1",
+      "pilot": false,
+      "top10_freq": 20,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 3,
+      "real_sources": 3
+    },
+    {
+      "id": "anta-01",
+      "brand": "安踏",
+      "model": "狂潮5",
+      "pilot": false,
+      "top10_freq": 17,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 12,
+      "real_sources": 4
+    },
+    {
+      "id": "361-03",
+      "brand": "361°",
+      "model": "AG3",
+      "pilot": false,
+      "top10_freq": 16,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 4,
+      "real_sources": 4
+    },
+    {
+      "id": "li-ning-09",
+      "brand": "李宁",
+      "model": "闪击10",
+      "pilot": false,
+      "top10_freq": 16,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 10,
+      "real_sources": 5
+    },
+    {
+      "id": "peak-05",
+      "brand": "匹克",
+      "model": "闪电9",
+      "pilot": false,
+      "top10_freq": 16,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 27,
+      "real_sources": 10
+    },
+    {
+      "id": "li-ning-10",
+      "brand": "李宁",
+      "model": "闪击9",
+      "pilot": false,
+      "top10_freq": 15,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 11,
+      "real_sources": 5
+    },
+    {
+      "id": "li-ning-18",
+      "brand": "李宁",
+      "model": "音速13",
+      "pilot": false,
+      "top10_freq": 12,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 6,
+      "real_sources": 6
+    },
+    {
+      "id": "nike-25",
+      "brand": "耐克",
+      "model": "G.T. Cut 4",
+      "pilot": false,
+      "top10_freq": 12,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 7,
+      "real_sources": 7
+    },
+    {
+      "id": "anta-18",
+      "brand": "安踏",
+      "model": "KT7",
+      "pilot": false,
+      "top10_freq": 11,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 18,
+      "real_sources": 18
+    },
+    {
+      "id": "nike-33",
+      "brand": "耐克",
+      "model": "Kyrie 7",
+      "pilot": false,
+      "top10_freq": 11,
+      "case_kinds": [
+        "typical",
+        "extreme",
+        "conflict",
+        "heldout"
+      ],
+      "real_evidence": 11,
+      "real_sources": 11
+    }
+  ],
+  "top10_ranking": [
+    {
+      "id": "anta-20",
+      "brand": "安踏",
+      "model": "狂潮3",
+      "top10_freq": 28
+    },
+    {
+      "id": "nike-13",
+      "brand": "耐克",
+      "model": "Book 1",
+      "top10_freq": 24
+    },
+    {
+      "id": "361-01",
+      "brand": "361°",
+      "model": "AG5",
+      "top10_freq": 23
+    },
+    {
+      "id": "361-02",
+      "brand": "361°",
+      "model": "AG4",
+      "top10_freq": 23
+    },
+    {
+      "id": "li-ning-13",
+      "brand": "李宁",
+      "model": "驭帅16",
+      "top10_freq": 23
+    },
+    {
+      "id": "ua-12",
+      "brand": "UA",
+      "model": "Embiid 1",
+      "top10_freq": 20
+    },
+    {
+      "id": "li-ning-02",
+      "brand": "李宁",
+      "model": "韦德之道10",
+      "top10_freq": 18
+    },
+    {
+      "id": "anta-01",
+      "brand": "安踏",
+      "model": "狂潮5",
+      "top10_freq": 17
+    },
+    {
+      "id": "361-03",
+      "brand": "361°",
+      "model": "AG3",
+      "top10_freq": 16
+    },
+    {
+      "id": "li-ning-09",
+      "brand": "李宁",
+      "model": "闪击10",
+      "top10_freq": 16
+    },
+    {
+      "id": "peak-05",
+      "brand": "匹克",
+      "model": "闪电9",
+      "top10_freq": 16
+    },
+    {
+      "id": "li-ning-10",
+      "brand": "李宁",
+      "model": "闪击9",
+      "top10_freq": 15
+    },
+    {
+      "id": "li-ning-18",
+      "brand": "李宁",
+      "model": "音速13",
+      "top10_freq": 12
+    },
+    {
+      "id": "nike-25",
+      "brand": "耐克",
+      "model": "G.T. Cut 4",
+      "top10_freq": 12
+    },
+    {
+      "id": "anta-18",
+      "brand": "安踏",
+      "model": "KT7",
+      "top10_freq": 11
+    },
+    {
+      "id": "nike-33",
+      "brand": "耐克",
+      "model": "Kyrie 7",
+      "top10_freq": 11
+    },
+    {
+      "id": "qiaodan-05",
+      "brand": "中乔体育",
+      "model": "战戟5",
+      "top10_freq": 11
+    },
+    {
+      "id": "li-ning-12",
+      "brand": "李宁",
+      "model": "驭帅17",
+      "top10_freq": 10
+    },
+    {
+      "id": "nike-32",
+      "brand": "耐克",
+      "model": "KD 14",
+      "top10_freq": 10
+    },
+    {
+      "id": "nike-03",
+      "brand": "耐克",
+      "model": "LeBron 20",
+      "top10_freq": 9
+    },
+    {
+      "id": "peak-03",
+      "brand": "匹克",
+      "model": "态极大三角4",
+      "top10_freq": 9
+    },
+    {
+      "id": "qiaodan-7",
+      "brand": "中乔体育",
+      "model": "锋刺6 Pro",
+      "top10_freq": 9
+    },
+    {
+      "id": "ua-10",
+      "brand": "UA",
+      "model": "Curry 7",
+      "top10_freq": 9
+    },
+    {
+      "id": "li-ning-19",
+      "brand": "李宁",
+      "model": "闪击12",
+      "top10_freq": 5
+    },
+    {
+      "id": "li-ning-23",
+      "brand": "李宁",
+      "model": "驭帅14",
+      "top10_freq": 4
+    },
+    {
+      "id": "adidas-04",
+      "brand": "adidas",
+      "model": "Dame 9",
+      "top10_freq": 3
+    },
+    {
+      "id": "nike-07",
+      "brand": "耐克",
+      "model": "G.T. Jump 2",
+      "top10_freq": 3
+    },
+    {
+      "id": "nike-23",
+      "brand": "耐克",
+      "model": "LeBron 23",
+      "top10_freq": 3
+    },
+    {
+      "id": "361-05",
+      "brand": "361°",
+      "model": "BIG3 4.0 Pro",
+      "top10_freq": 2
+    },
+    {
+      "id": "361-10",
+      "brand": "361°",
+      "model": "BIG3 3.0",
+      "top10_freq": 2
+    },
+    {
+      "id": "peak-02",
+      "brand": "匹克",
+      "model": "态极闪现4",
+      "top10_freq": 2
+    },
+    {
+      "id": "peak-10",
+      "brand": "匹克",
+      "model": "态极大三角2",
+      "top10_freq": 2
+    },
+    {
+      "id": "ua-08",
+      "brand": "UA",
+      "model": "Fox 1",
+      "top10_freq": 2
+    },
+    {
+      "id": "xtep-02",
+      "brand": "特步",
+      "model": "游云5",
+      "top10_freq": 2
+    },
+    {
+      "id": "xtep-08",
+      "brand": "特步",
+      "model": "游云7",
+      "top10_freq": 2
+    },
+    {
+      "id": "xtep-11",
+      "brand": "特步",
+      "model": "林书豪3",
+      "top10_freq": 2
+    },
+    {
+      "id": "anta-23",
+      "brand": "安踏",
+      "model": "海沃德3",
+      "top10_freq": 1
+    },
+    {
+      "id": "li-ning-11",
+      "brand": "李宁",
+      "model": "驭帅18",
+      "top10_freq": 1
+    },
+    {
+      "id": "li-ning-14",
+      "brand": "李宁",
+      "model": "反伍5",
+      "top10_freq": 1
+    },
+    {
+      "id": "ua-02",
+      "brand": "UA",
+      "model": "Curry 10",
+      "top10_freq": 1
+    }
+  ]
+}

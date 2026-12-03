@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "shoe_id": "nike-33",
+  "brand": "耐克",
+  "model": "Kyrie 7",
+  "aliases": [
+    "kyrie 7",
+    "kyrie7",
+    "欧文7",
+    "欧文 7",
+    "欧文七"
+  ],
+  "generated_at": "2026-12-03T07:51:37+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "9f2c8c76ae2e0ba0e76a620ee11dea7b2291d49ca0382216632267b2226e4b86",
+  "corpus": {
+    "sources": 11,
+    "chars": 2543,
+    "rich_sources": 7
+  },
+  "status": "ok",
+  "summary": "耐克Kyrie 7汇总 11 个真实来源、13 条可核验说法（覆盖 7/10 维）。优势：包裹、轻量、抓地、稳定、颜值。存在分歧：缓震、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "前掌大气垫，后掌硬",
+          "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "前后掌差变小，脚感更好",
+          "quote": "脚感体验更好，前后掌差变小",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "投手鞋的缓震",
+          "quote": "投手鞋的缓震",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹到位",
+          "quote": "包裹到位",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋身轻了",
+          "quote": "但是轻了",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "抓地力很好",
+          "quote": "抓地力很好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "抓地很好",
+          "quote": "抓地很好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "变态的抓地性能",
+          "quote": "变态的抓地性能",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋面支撑优秀",
+          "quote": "鞋面支撑优秀",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "足弓缺乏支撑",
+          "quote": "足弓缺乏支撑",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "没有足弓支撑",
+          "quote": "没有足弓支撑",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有明显的防侧翻设计",
+          "quote": "有明显的防侧翻设计",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "设计符合大部分人的审美",
+          "quote": "设计符合大部分人的审美",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "脚感体验更好，前后掌差变小",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "鞋面支撑优秀",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "足弓缺乏支撑",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "前高后低，亚洲蹲时用脚后跟支撑",
+      "quote": "平常还没感觉明显的前高后低，亚洲蹲直接感觉你在用脚后跟支撑身体",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "轻量",
+    "抓地",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV15K4y1j7yE",
+      "platform": "B站",
+      "published_at": "2020-11",
+      "title": "EP677_欧文7代开箱初体验：如果不推荐购买，你们还会下单吗",
+      "chars": 249,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1kD4y1X7hC",
+      "platform": "B站",
+      "published_at": "2020-11",
+      "title": "【ENZO】欧文7 (Kyrie 7) 实战测评+打分——实战最爽的一代 但是有硬伤",
+      "chars": 411,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Tp4y167Pu",
+      "platform": "B站",
+      "published_at": "2020-12",
+      "title": "欧文7实战分享“还可以”",
+      "chars": 310,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1N5411V7ax",
+      "platform": "B站",
+      "published_at": "2020-12",
+      "title": "【评论码数有惊喜】测评|Kyrie欧文7代真假细节对比，这水平真的有点出乎意料",
+      "chars": 199,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1NU4y1x739",
+      "platform": "B站",
+      "published_at": "2021-01",
+      "title": "不负责球鞋评测：Kyrie 7",
+      "chars": 190,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1J54y1H7UB",
+      "platform": "B站",
+      "published_at": "2021-06",
+      "title": "性价比依旧！Nike Kyrie 7欧文七代实战测评",
+      "chars": 437,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1Ut4y1d7P3",
+      "platform": "B站",
+      "published_at": "2024-01",
+      "title": "【Sunzz潮课】欧文 7 的五个缺点！Nike Kyrie 7 后卫专属！",
+      "chars": 379,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1V54y1a7nZ",
+      "platform": "B站",
+      "published_at": "2021-03",
+      "title": "【开箱】Nike绝美欧文7 Kyrie Concepts联名｜最细节解读球鞋埃及元素｜你不了解的神秘欧文",
+      "chars": 127,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV14o4y1Q71X",
+      "platform": "B站",
+      "published_at": "2021-07",
+      "title": "380¥购入欧文7音乐主题，全方面测评是否能实战！",
+      "chars": 56,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1no4y1D7Jc",
+      "platform": "B站",
+      "published_at": "2021-08",
+      "title": "致敬和无趣 ：Nike Kyrie 7 “气象员”开箱视频",
+      "chars": 143,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1w84y1r7mR",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "沉浸式拆解，欧文7白金配置究竟如何？",
+      "chars": 42,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 13,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2603,
+      "completion_tokens": 928,
+      "total_tokens": 3531,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2603
+    },
+    "latency_ms": 3142,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 13,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 3692,
+        "completion_tokens": 435,
+        "total_tokens": 4127,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3692
+      },
+      "latency_ms": 1554,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说欧文7后掌硬"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "对比6代脚感更好"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述缓震类型"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定包裹到位"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说轻了"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定抓地力好"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定抓地很好"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定抓地性能"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定鞋面支撑"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说足弓缺支撑"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说没有足弓支撑"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定防侧翻设计"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定设计审美"
+        }
+      }
+    }
+  }
+}

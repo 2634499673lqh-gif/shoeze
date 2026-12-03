@@ -91,12 +91,24 @@ def existing_urls() -> set[str]:
 
 
 def main() -> None:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shoes", default="", help="只补指定鞋 id（逗号分隔）")
+    ap.add_argument("--hupu-per", type=int, default=2)
+    ap.add_argument("--bili-per", type=int, default=4)
+    args = ap.parse_args()
+
     shoes = low_shoes()
+    if args.shoes:
+        want = set(args.shoes.split(","))
+        all_shoes = {s["id"]: s for s in load_json(DATA_DIR / "shoes.seed.json")["shoes"]}
+        shoes = [all_shoes[i] for i in want if i in all_shoes]
     seen = existing_urls()
     bili_out: list[dict] = []
     hupu_out: list[dict] = []
     bili = BilibiliAdapter()
-    print(f"targets: {len(shoes)} shoes with real<5")
+    print(f"targets: {len(shoes)} shoes")
 
     for i, shoe in enumerate(shoes):
         keys = aliases(shoe["model"])
@@ -113,7 +125,7 @@ def main() -> None:
                 time.sleep(2)
                 continue
             for v in videos:
-                if v["url"] in seen or got >= 4:
+                if v["url"] in seen or got >= args.bili_per:
                     continue
                 title_n = norm(v["title"])
                 if not any(k in title_n for k in keys):
@@ -143,7 +155,7 @@ def main() -> None:
         hgot = 0
         hq = extra[0] if extra else shoe["model"]
         for q in (f"{hq} 实战", f"{hq} 测评"):
-            if hgot >= 2:
+            if hgot >= args.hupu_per:
                 break
             try:
                 results = search_posts(q)
@@ -151,7 +163,7 @@ def main() -> None:
                 time.sleep(1.0)
                 continue
             for it in results:
-                if hgot >= 2:
+                if hgot >= args.hupu_per:
                     break
                 tid = str(it.get("id", ""))
                 title = strip_tags(it.get("title") or "")

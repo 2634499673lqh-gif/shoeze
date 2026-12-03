@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "shoe_id": "361-03",
+  "brand": "361°",
+  "model": "AG3",
+  "aliases": [
+    "ag3",
+    "ag 3",
+    "ag三"
+  ],
+  "generated_at": "2026-12-03T07:50:57+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "f04e8beb0bcc285b9f8afcdf969596c78ec92a95b593f505132f2ccc4886c055",
+  "corpus": {
+    "sources": 9,
+    "chars": 3377,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "361°AG3汇总 9 个真实来源、9 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、支撑、稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "双科技中底偏韧，回弹好于前代",
+          "quote": "中底特性主打是韧，回弹效果好于前代的Q超弹",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面支撑与强度不错，包裹舒适",
+          "quote": "整体支撑与强度都是非常不错的包裹，配合上新的鞋楦也更为舒适",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "42码444g，重量中规中矩",
+          "quote": "42码444g，整体重量中规中矩",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面兼顾透气与支撑",
+          "quote": "能兼顾透气和鞋面支撑",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳定系统各方向提供充足支撑",
+          "quote": "在各个方向的都可提供充足的支撑性",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抗扭片与TPU配合保持鞋身稳定",
+          "quote": "在保持鞋身稳定的同时，对力的传导能力也较为不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "上层ENRG-X PLUS回弹68%",
+          "quote": "上层全掌的ENRG-X PLUS0是68%回弹",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "上脚比摆拍更好看",
+          "quote": "AG3是一双上脚比摆拍更好看的鞋",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "颜值不肿，质感提升多",
+          "quote": "可以说是终于不肿了哈哈哈哈哈，质感也提升了非常非常的多",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "新鞋楦跟差8mm，更适合小个子球员",
+      "quote": "相比前两代会更适合小个子球员了",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "透气",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1VD4y1z7i3",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "【首发】AG3开箱：够帅了吧？能不能一雪前耻？能不能打？戈登3代开箱简介【无恰】",
+      "chars": 416,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/read/cv18524085",
+      "platform": "B站·专栏",
+      "published_at": "2022-09",
+      "title": "AG3测评 依旧水桶鞋定位 适合大多数人群穿着",
+      "chars": 1360,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/59708448.html",
+      "platform": "虎扑",
+      "published_at": "2023-04",
+      "title": "[流言板]戈登今日上脚AG3 MID 红酒配色",
+      "chars": 147,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2209949",
+      "platform": "识货",
+      "published_at": "2022-09",
+      "title": "AG3 中秋配色 | 用月饼礼盒做配色还是头一次",
+      "chars": 470,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2272338",
+      "platform": "识货",
+      "published_at": "2022-10",
+      "title": "AG3的首发配色,\"中秋\"配色挺耐看的~",
+      "chars": 489,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/57127257.html",
+      "platform": "虎扑",
+      "published_at": "2022-12",
+      "title": "[流言板]年度扣篮战靴！戈登今日上脚AG3 Pro 碳临界",
+      "chars": 149,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2229921",
+      "platform": "识货",
+      "published_at": "2022-09",
+      "title": "｜AG3PRO+球员版开箱！全新CQT科技解读！对比球员版有何区别？#AG3Pro #阿隆戈登#球鞋测评",
+      "chars": 107,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2272332",
+      "platform": "识货",
+      "published_at": "2022-10",
+      "title": "361° AG 3 MID '月美家圆",
+      "chars": 102,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3750159",
+      "platform": "识货",
+      "published_at": "2023-10",
+      "title": "361度戈登系列球星实战篮球鞋，AG3和AG4你更喜欢哪一个？",
+      "chars": 137,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 9,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 3047,
+      "completion_tokens": 935,
+      "total_tokens": 3982,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3047
+    },
+    "latency_ms": 3227,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 5662,
+        "completion_tokens": 366,
+        "total_tokens": 6028,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 5662
+      },
+      "latency_ms": 1417,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说AG3中底偏韧回弹好"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定支撑强度与包裹舒适"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文直接给出重量并称中规中矩"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说兼顾透气与支撑"
+        },
+        "c5": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现在上下文中"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说各方向充足支撑"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说保持鞋身稳定"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文仅描述回弹率配置"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定上脚颜值"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值质感提升"
+        }
+      }
+    }
+  }
+}

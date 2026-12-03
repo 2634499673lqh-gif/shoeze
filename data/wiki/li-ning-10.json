@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "shoe_id": "li-ning-10",
+  "brand": "李宁",
+  "model": "闪击9",
+  "aliases": [
+    "闪击9",
+    "闪击 9"
+  ],
+  "generated_at": "2026-12-03T07:51:11+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "8247ed0660f060e46089fe0949f04711d7dacb1b8a247a64bacdb81f8425ee71",
+  "corpus": {
+    "sources": 5,
+    "chars": 1914,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "李宁闪击9汇总 5 个真实来源、10 条可核验说法（覆盖 5/10 维）。优势：包裹、轻量、支撑、稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋脚一体性强，包裹贴合",
+          "quote": "鞋脚一体性很强，几乎没有什么存在感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "鞋楦适配宽脚，鞋带孔锁死脚面",
+          "quote": "完美适配我的宽脚，非常贴合脚面，8组鞋带孔可以牢牢的锁死脚面",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "超低帮但无掉跟",
+          "quote": "虽然说是超低帮，但是个人穿着下来并没有掉跟的情况",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "44码单只375克，非常轻",
+          "quote": "44码单只375克的重量，是我穿过最轻的篮球鞋",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "43.5码单只365克，超级轻",
+          "quote": "43.5码的闪击9单只重量365克，真的超级轻",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "TPU和LOGO设计提供支撑",
+          "quote": "内侧的TPU和外侧李宁LOGO贯穿中底的设计起到了很大的支撑作用",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "后跟硬质海绵加强稳定性",
+          "quote": "鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻角加宽，支撑稳定性强",
+          "quote": "结合防侧翻角的加宽，鞋子整体实战中的支撑稳定性还是非常强的，不太容易出现侧翻的情况",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值非常高",
+          "quote": "第一眼看到就爱了，颜值非常的高",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "外观速度感极强",
+          "quote": "整双鞋速度感极强",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "鞋楦适配宽脚，高脚背可试",
+      "quote": "完美适配我的宽脚",
+      "source_id": "S3"
+    },
+    {
+      "text": "尺码建议正常李宁球鞋选择",
+      "quote": "尺码建议正常李宁球鞋选择",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "轻量",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1n14y1Y7w5",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "【ENZO】优秀的后卫鞋 但小毛病也不少 闪击9实战测评",
+      "chars": 311,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Kd4y1i7cx",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "闪击9实战长测：最好的后卫鞋？差一点，抄底的价格够弥补了！",
+      "chars": 369,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/55710004.html",
+      "platform": "虎扑",
+      "published_at": "2022-09",
+      "title": "快出天际-闪击9 Premium实战测评",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.hupu.com/bbs-share/55819462.html",
+      "platform": "虎扑",
+      "published_at": "2022-10",
+      "title": "【球鞋日记】李宁 闪击9 实战测评——最符合“闪击”系列定位的一双后卫好鞋",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1CLW5eaEnp",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "大型纪录片李宁 闪击9",
+      "chars": 28,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 10,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1962,
+      "completion_tokens": 1016,
+      "total_tokens": 2978,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1962
+    },
+    "latency_ms": 2928,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4838,
+        "completion_tokens": 352,
+        "total_tokens": 5190,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4838
+      },
+      "latency_ms": 1183,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9测评，直接支持"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪击9，直接支持"
+        }
+      }
+    }
+  }
+}

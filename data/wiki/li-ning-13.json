@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "shoe_id": "li-ning-13",
+  "brand": "李宁",
+  "model": "驭帅16",
+  "aliases": [
+    "驭帅16",
+    "驭帅 16"
+  ],
+  "generated_at": "2026-12-03T07:50:42+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "a7f7a292234a7ece18b3a0aa9aa62ac9b3360dec3798e15ae4e4f4be8ac19c56",
+  "corpus": {
+    "sources": 7,
+    "chars": 2758,
+    "rich_sources": 7
+  },
+  "status": "ok",
+  "summary": "李宁驭帅16汇总 7 个真实来源、20 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、耐磨、抓地、支撑、稳定、回弹。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底澎湃，缓震够用",
+          "quote": "我就很喜欢这种中底的澎湃感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "全掌beng，脚感适合压马路",
+          "quote": "全掌beng 但不确定是哪一种类型的就是了，脚感很适合压马路",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "脚感偏软，缓震够用，适合大体重内线",
+          "quote": "鞋子的脚感整体来说偏软，缓震也够用，很适合大体重内线穿着",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面包裹与强度都不错",
+          "quote": "鞋面 包裹与强度都不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "包裹性鞋脚一体性很不错",
+          "quote": "包裹性鞋脚一体性很不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "系紧鞋带后包裹很到位",
+          "quote": "鞋子实战过程中，在鞋带系紧之后，包裹很到位，很贴合双脚",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "43码421g，中等水平但合理",
+          "quote": "重量 43码421g，中等水平，但这个位置的话，这个重量还是蛮合理的就是了",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "43.5码430克，体感比实际更轻",
+          "quote": "驭帅16穿在脚上时给我的重量体感比实际测出来的430克更轻",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底耐磨有提升",
+          "quote": "但抓地和耐磨都有提升",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "外场半个月无明显磨损",
+          "quote": "半个月实战(几乎每天都打)，外底并未出现明显磨损",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "抓地表现相当棒",
+          "quote": "抓地表现相当的棒！在木地板上全程都抓的特别特",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "偏滑外场也未打滑",
+          "quote": "驭帅16目前没有发生过，也可能是由于我个人打法原因",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "抓地和耐磨都有提升",
+          "quote": "但抓地和耐磨都有提升",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "保护性整体很不错",
+          "quote": "保护性整体来说很不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "抗扭很棒，弯折点没问题",
+          "quote": "抗扭灰常棒，而且弯折点没什么问题",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抗扭很棒，弯折点没问题",
+          "quote": "抗扭灰常棒，而且弯折点没什么问题",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌反馈不错",
+          "quote": "前掌反馈不错，就是后跟有点重",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "颜值满分5分打3分",
+          "quote": "颜值 满分5分打分3分",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "大包子屁股太丑",
+          "quote": "大包子屁股可实在是太丑辣！",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "个人觉得颜值还算不错",
+          "quote": "而且个人觉得颜值也还算不错，并没有那么拉胯",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "而且个人觉得颜值也还算不错，并没有那么拉胯",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "大包子屁股可实在是太丑辣！",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋楦正常偏宽",
+      "quote": "楦形 正常偏宽",
+      "source_id": "S4"
+    },
+    {
+      "text": "足弓适合正常偏扁",
+      "quote": "足弓适合正常偏扁",
+      "source_id": "S4"
+    },
+    {
+      "text": "原鞋垫偏厚，初上脚可能卡小脚趾",
+      "quote": "鞋子的原鞋垫偏厚，初上脚可能会出现卡小脚趾的情况",
+      "source_id": "S7"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV17L4y1T7ik",
+      "platform": "B站",
+      "published_at": "2022-06",
+      "title": "驭帅16开箱实战分享：这很安踏！",
+      "chars": 256,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1wY411T7sq",
+      "platform": "B站",
+      "published_at": "2022-06",
+      "title": "李宁驭帅16实战评测！驭帅16悄么声儿上市了，“驭帅买单不买双”这个说法到底对不对？今天来带铁子们看一看！",
+      "chars": 233,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1eN4y1c7f1",
+      "platform": "B站",
+      "published_at": "2022-08",
+      "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
+      "chars": 322,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv18340500",
+      "platform": "B站·专栏",
+      "published_at": "2022-08",
+      "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
+      "chars": 381,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/read/cv17892826",
+      "platform": "B站·专栏",
+      "published_at": "2022-08",
+      "title": "【无恰】驭帅16实战测评｜性能跟颜值一样拉跨？鞋楦改回宽脚",
+      "chars": 410,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/54213960.html",
+      "platform": "虎扑",
+      "published_at": "2022-06",
+      "title": "【球鞋日记】李宁 驭帅16 实战测评——比驭帅15还要水桶的全位置实战鞋",
+      "chars": 601,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/55413738.html",
+      "platform": "虎扑",
+      "published_at": "2022-09",
+      "title": "驭帅16半个月外场实战体验",
+      "chars": 555,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 20,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2630,
+      "completion_tokens": 1408,
+      "total_tokens": 4038,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2630
+    },
+    "latency_ms": 4353,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 20,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 7775,
+        "completion_tokens": 702,
+        "total_tokens": 8477,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 7775
+      },
+      "latency_ms": 2650,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说驭帅16中底澎湃"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "全掌beng且脚感适合压马路"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文明确偏软够用适合大体重"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说包裹与强度不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定鞋脚一体性"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说包裹到位"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述重量数据与合理评价"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称体感比430克更轻"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说耐磨有提升"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称外底无明显磨损"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说抓地相当棒"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称偏滑外场未打滑"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说抓地有提升"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定保护性"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定抗扭弯折"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定抗扭弯折"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说前掌反馈不错"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅给出评分未表褒贬"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文直接批评屁股丑"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称颜值还算不错"
+        }
+      }
+    }
+  }
+}

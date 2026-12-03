@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "shoe_id": "ua-12",
+  "brand": "UA",
+  "model": "Embiid 1",
+  "aliases": [
+    "embiid 1",
+    "embiid1",
+    "恩比德1",
+    "恩比德一代",
+    "恩比德 1"
+  ],
+  "generated_at": "2026-12-03T07:50:47+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "95f1c373975283bfbb32fdb75a3ae3a24784cc544846e8e7681e488879c69a2c",
+  "corpus": {
+    "sources": 5,
+    "chars": 1311,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "UAEmbiid 1汇总 5 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、耐磨、支撑、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后掌Micro-G与HOVR双重科技，吸震卓越无震脚感",
+          "quote": "中底后掌经过Micro-G以及HOVR的双重科技加持后，呈现出的脚感绝非单薄，卓越的吸震体验",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "前掌场地感明显，后掌缓震够用",
+          "quote": "前掌场地感明显，后掌虽不至于软弹，但是缓震绝对够用",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "大底纹路极深，耐磨性无忧",
+          "quote": "大底拥有极为深厚的纹路，足以为你提供无忧的耐磨性",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "纹路沟壑深，耐磨防滑有保证",
+          "quote": "纹路沟壑相当深，耐磨防滑程度不出意外应该是有充足保证",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "硕大TPU侧翼提供强大支撑与稳定性",
+          "quote": "通过鞋面硕大的TPU侧翼为整双鞋提供了强大的支撑与稳定性",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "TPU侧翼提供强大支撑与稳定性",
+          "quote": "通过鞋面硕大的TPU侧翼为整双鞋提供了强大的支撑与稳定性",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "系紧第二与第三鞋带孔可牢牢锁定双足",
+      "quote": "在系紧第二与第三个鞋带孔后，鞋面内外的侧翼向里收紧，将双足牢牢锁定",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "耐磨",
+    "支撑",
+    "稳定"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV11Z4y1K7b4",
+      "platform": "B站",
+      "published_at": "2020-08",
+      "title": "【亚当球鞋】Vol.52 UA 恩比德1代 embiid #1 实战测评 大帝的新装",
+      "chars": 228,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1JD4y1d71e",
+      "platform": "B站",
+      "published_at": "2020-10",
+      "title": "【ENZO】恩比德1代 Embiid One 实战测评 老MicroG的感觉又回来了",
+      "chars": 370,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1TmfoB9EJ1",
+      "platform": "B站",
+      "published_at": "2026-02",
+      "title": "【老鞋机测】“中锋不卖鞋”谁都不例外，UA 恩比德1代。",
+      "chars": 235,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://sports.sina.cn/nba/2020-09-24/detail-iivhvpwy8486260.d.html",
+      "platform": "媒体",
+      "published_at": "2020-09",
+      "title": "L7 测评｜绝不接受定义的 UA Embiid One",
+      "chars": 274,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.flightclub.cn/m4/home/news/59708",
+      "platform": "媒体",
+      "published_at": "2020-09",
+      "title": "高端礼盒带编号！这双「签名鞋」初代就顶配！",
+      "chars": 204,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1597,
+      "completion_tokens": 793,
+      "total_tokens": 2390,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1597
+    },
+    "latency_ms": 2839,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1756,
+        "completion_tokens": 221,
+        "total_tokens": 1977,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1756
+      },
+      "latency_ms": 1079,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Embiid One后掌吸震卓越"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说前掌场地感后掌够用"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说大底纹路深耐磨无忧"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "纹路深耐磨防滑有保证"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU侧翼提供支撑稳定"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU侧翼提供支撑稳定"
+        }
+      }
+    }
+  }
+}
