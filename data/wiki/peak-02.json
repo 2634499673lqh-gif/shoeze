@@ -1,0 +1,345 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-02",
+  "brand": "匹克",
+  "model": "态极闪现4",
+  "aliases": [
+    "闪现4",
+    "闪现 4",
+    "flash4",
+    "flash 4"
+  ],
+  "generated_at": "2026-12-03T08:45:03+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "3613d637d5cc1e2e379c8dba6dff10762ba8e13da569dd529a8b9683b5515b12",
+  "corpus": {
+    "sources": 8,
+    "chars": 1612,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "匹克态极闪现4汇总 8 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：包裹。短板：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟内收猫舌布加强贴合限位",
+          "quote": "后跟内收采用了猫舌布材质加强了后跟的贴合限位",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "鞋码鞋楦的不合理导致大码丧失包裹，小码会顶脚趾。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "可能是迄今为止最好的闪现！| 匹克闪现4代力量版实战初体验！",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "保留前几代大部分元素",
+          "quote": "保留了前几代大部分的元素",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "没有独特记忆点，看一眼记不住",
+          "quote": "没有独特的记忆点，看一眼记不住长什么样子",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "内长偏长，建议选小一码或半码",
+      "quote": "内长总体还是偏长，建议选小一码或半码",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "包裹"
+  ],
+  "not_for": [
+    "颜值"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1La411T7S4",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "闪现4全能款：瑕不掩瑜，迭代中进步令人惊喜 | 闪现4开箱实战体验分享",
+      "chars": 440,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV11S4y1t7Sb",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "【ENZO】闪现4“力量版”实战测评",
+      "chars": 257,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1r24y1o7DX",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "闪现4全能版实战测评：这才是闪现系列该有的样子！",
+      "chars": 179,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1sg4y1d7sk",
+      "platform": "B站",
+      "published_at": "2023-10",
+      "title": "闪现4力量版:实战长测！掉到1开一点也不意外！",
+      "chars": 311,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1Mr4y1J7NV",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "匹克闪现4“鹊桥”简单开箱",
+      "chars": 54,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1rY4y1A7FC",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "可能是迄今为止最好的闪现！| 匹克闪现4代力量版实战初体验！",
+      "chars": 152,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1ta411P7xg",
+      "platform": "B站",
+      "published_at": "2022-08",
+      "title": "闪现4力量版实战测评：这双力量版我觉得对我来说才是一个真正符台我定位的闪现4！",
+      "chars": 93,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1uK411Z7vd",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "闪现4 力量版：自费博主的真实测评！",
+      "chars": 126,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1836,
+      "completion_tokens": 491,
+      "total_tokens": 2327,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1836
+    },
+    "latency_ms": 1833,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1119,
+        "completion_tokens": 110,
+        "total_tokens": 1229,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1119
+      },
+      "latency_ms": 868,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确闪现4后跟猫舌布加强贴合"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述保留前代元素"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指闪现4鹊桥无记忆点"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 2
+    },
+    "unknown_dims": 8,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

@@ -228,6 +228,27 @@ def _parse_reason_map(raw: str, shoes: list[dict]) -> dict[str, str]:
     return out
 
 
+def _merge_usage(dst: dict, src: dict) -> dict:
+    for k, v in (src or {}).items():
+        if isinstance(v, (int, float)):
+            dst[k] = dst.get(k, 0) + v
+    return dst
+
+
+def gen_chunked(fn, profile: dict, shoes: list[dict], size: int) -> tuple[dict, dict, int]:
+    """把大批鞋拆成多次请求，避免 Rag·全文 prompt 超出上下文。"""
+    got: dict[str, str] = {}
+    usage: dict = {}
+    latency = 0
+    for i in range(0, len(shoes), size):
+        part = shoes[i : i + size]
+        g, u, l = fn(profile, part)
+        got.update(g)
+        _merge_usage(usage, u)
+        latency += l
+    return got, usage, latency
+
+
 def gen_rag_top3(profile: dict, shoes: list[dict]) -> tuple[dict, dict, int]:
     blocks = []
     for i, s in enumerate(shoes):
@@ -682,11 +703,20 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--judge-workers", type=int, default=4)
     parser.add_argument("--tag", default="", help="输出后缀，如 phase1b → ab-report-phase1b.md")
+    parser.add_argument("--sample", default="", help="样本文件，默认 data/pilot-shoes.json")
+    parser.add_argument("--only-ok", action="store_true", help="只评估 status=ok 的页（薄页单独统计）")
     args = parser.parse_args()
-    global OUT_SUFFIX
+    global OUT_SUFFIX, PILOTS
     OUT_SUFFIX = f"-{args.tag}" if args.tag else ""
+    if args.sample:
+        path = Path(args.sample)
+        if not path.exists():
+            path = ROOT / args.sample
+        PILOTS = [s["id"] for s in json.loads(path.read_text(encoding="utf-8"))["selected"]]
     w.load_env()
     shoes = load_shoes()
+    if args.only_ok:
+        shoes = [s for s in shoes if s["page"] and s["page"].get("status") == "ok"]
     missing = [s["id"] for s in shoes if not s["page"]]
     if missing:
         raise SystemExit(f"缺少 Wiki 页：{missing}，先运行 scripts/wiki_compile.py")
@@ -700,9 +730,9 @@ def main() -> None:
     for prof in PROFILES:
         arm_reasons: dict[str, dict[str, str]] = {}
         tasks = {
-            "rag_top3": gen_rag_top3,
-            "rag_full": gen_rag_full,
-            "wiki_llm": gen_wiki_llm,
+            "rag_top3": lambda p, ss: gen_chunked(gen_rag_top3, p, ss, 12),
+            "rag_full": lambda p, ss: gen_chunked(gen_rag_full, p, ss, 6),
+            "wiki_llm": lambda p, ss: gen_chunked(gen_wiki_llm, p, ss, 8),
         }
         with ThreadPoolExecutor(max_workers=3) as pool:
             futs = {pool.submit(fn, prof, shoes): arm for arm, fn in tasks.items()}
@@ -813,7 +843,7 @@ def main() -> None:
             if cov in cov_counts:
                 cov_counts[cov] += 1
     findings = [
-        f"样本：{len(shoes)} 双 × {len(PROFILES)} 画像 = {len(case_index)} case；编译页为 Phase 1a 产物 + 覆盖标注，本次未重新调用 LLM 编译。",
+        f"样本：{len(shoes)} 双 × {len(PROFILES)} 画像 = {len(case_index)} case；含既有 Phase 1 页与 Phase 2a 新编译页（均带覆盖标注）。",
         f"覆盖状态：known {cov_counts['known']} / weak {cov_counts['weak']} / unknown {cov_counts['unknown']} / conflict {cov_counts['conflict']}（共 {len(shoes) * len(w.DIMS)} 个维度）。",
         "Wiki 路径对 unknown 维度直接省略，不写分数/来源数/“来源未明确”等系统元信息；conflict 维度正反并列，weak 维度用“有测评提到”降调；确定性路径只写已核验 perf claim，未核验 raw 仅留给 LLM 路径/UI。",
         "Wiki·确定性路径查询期 0 LLM、0 token；Wiki·LLM 只读取已核验 claim，查询期约 1.3k tokens/case。",

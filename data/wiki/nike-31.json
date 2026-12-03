@@ -1,0 +1,422 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-31",
+  "brand": "耐克",
+  "model": "Kobe 9 Protro",
+  "aliases": [
+    "科比9",
+    "科比 9",
+    "kobe9",
+    "kobe 9",
+    "zk9"
+  ],
+  "generated_at": "2026-12-03T08:43:48+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b40809a49ca6a94f68ef608c952c31ad19da8093cacc4cf6d494f906b797eed1",
+  "corpus": {
+    "sources": 7,
+    "chars": 1862,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 9 Protro汇总 7 个真实来源、8 条可核验说法（覆盖 4/10 维）。优势：稳定。短板：耐磨。存在分歧：缓震、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌弹跳优秀",
+          "quote": "前掌弹跳优秀",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟缓震灾难级别",
+          "quote": "后跟制动以及缓震都是灾难级别",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟硬",
+          "quote": "这鞋后跟硬的一批，硬的很",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "到他这里了说这那都好，是不是耐克给他充钱了，哈哈给钱后说的真好啊！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "复刻版不耐磨，仅适合压马路",
+          "quote": "复刻版纯压马路用",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "外场三场磨平鞋底",
+          "quote": "答案是三场外场就够了",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "比科8更稳，满足防崴脚需求",
+          "quote": "那么这双新复刻的 科9 将满足你的要求",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "复刻外形向PT最高版本靠拢",
+          "quote": "复刻版外形，有点向当年pt最高版本靠拢",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "本身还是挺帅的",
+          "quote": "本身帅还是挺帅的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "前掌弹跳优秀",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "后跟制动以及缓震都是灾难级别",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "本身帅还是挺帅的",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "复刻版外形，有点向当年pt最高版本靠拢",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "稳定"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "缓震",
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1uy411q7Cc",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "【首发】实战测评！科比9低帮复刻VS元年！造型被完爆，实战也略输！What can I say？（zoom kobe9 elite low protro）",
+      "chars": 228,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1BZpseSEBu",
+      "platform": "B站",
+      "published_at": "2024-09",
+      "title": "Kobe 9 Elite Protro实战短测：2分钟告诉你这双鞋的实战感受！如果你也喜欢科比球鞋那这双纯白复刻你真别错过！",
+      "chars": 196,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1nvHQe4EAk",
+      "platform": "B站",
+      "published_at": "2024-09",
+      "title": "【ENZO】Kobe 9 Protro高帮版 实战测评",
+      "chars": 396,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1Yf2xYHEQt",
+      "platform": "B站",
+      "published_at": "2024-10",
+      "title": "【Sunzz潮课】两个缺点 Nike KOBE9 ELITE Low 别太冲动！",
+      "chars": 510,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1kMy5zuERM",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "科比9精英实战长测｜可以奖励自己一双科比9",
+      "chars": 328,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1JWFQzZEAP",
+      "platform": "B站",
+      "published_at": "2026-02",
+      "title": "把科比9的鞋底磨平，需要多少场球？丨NIKE Kobe IX Protro EM（战损版）静态测评",
+      "chars": 141,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1eUDsBWEsL",
+      "platform": "B站",
+      "published_at": "2026-04",
+      "title": "实战测评 科比9 ELITE：可以，但是没必要",
+      "chars": 63,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2025,
+      "completion_tokens": 706,
+      "total_tokens": 2731,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2025
+    },
+    "latency_ms": 2369,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2314,
+        "completion_tokens": 279,
+        "total_tokens": 2593,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2314
+      },
+      "latency_ms": 1222,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说科9前掌弹跳优秀"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说后跟缓震灾难"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引述他人称后跟硬"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "复刻版纯压马路用"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "三场外场磨平鞋底"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "满足防崴脚需求"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "外形向PT版本靠拢"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "本身帅还是挺帅"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 5,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

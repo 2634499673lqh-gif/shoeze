@@ -1,0 +1,306 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-08",
+  "brand": "匹克",
+  "model": "态极闪现6",
+  "aliases": [
+    "闪现6",
+    "闪现 6",
+    "flash6",
+    "flash 6"
+  ],
+  "generated_at": "2026-12-03T08:45:08+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "11b3af7b7b75119448a566a9022aa269170f4c7cc5a6b8e2031002dd35f79303",
+  "corpus": {
+    "sources": 5,
+    "chars": 1153,
+    "rich_sources": 4
+  },
+  "status": "thin",
+  "summary": "匹克态极闪现6汇总 5 个真实来源、2 条可核验说法（覆盖 1/10 维）。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "篮球鞋测评：匹克闪现6超轻版——一双被市场遗忘的小体重后卫实战利器",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外观变化让人感觉陌生",
+          "quote": "外观的变化总让我感觉有些陌生",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外观挺帅，流线感强不臃肿",
+          "quote": "这个闪现的外观还挺帅的。我觉得应该算是最有束缚感的一代吧，或者说是流线感，看着瘦瘦的也不肿。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "这个闪现的外观还挺帅的。我觉得应该算是最有束缚感的一代吧，或者说是流线感，看着瘦瘦的也不肿。",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "外观的变化总让我感觉有些陌生",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码调整后44码约等于45码",
+      "quote": "这次改成了44码约等于45码 比44.5的大一点点 距离标准45码有亏一点点点点点点",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV11i42167um",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "【Sunzz潮课】闪现6 没翻车也不惊艳！",
+      "chars": 312,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV16veEehE3F",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "「果子碎碎念」开箱速评：为什么闪现6代的中底需要《拆开》来说？什么样的鞋带能被成为“自适应”",
+      "chars": 199,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1NDxseTEFD",
+      "platform": "B站",
+      "published_at": "2024-10",
+      "title": "实测｜不如上一代！新鞋面小问题有点多：匹克闪现6长测拆解",
+      "chars": 268,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1hDVhzdEYi",
+      "platform": "B站",
+      "published_at": "2025-05",
+      "title": "篮球鞋测评：匹克闪现6超轻版——一双被市场遗忘的小体重后卫实战利器",
+      "chars": 228,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1rS411w7ER",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "【九方上脚】闪现6成强者口粮了？但脾气是真的倔啊…",
+      "chars": 146,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1548,
+      "completion_tokens": 544,
+      "total_tokens": 2092,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1548
+    },
+    "latency_ms": 1886,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 802,
+        "completion_tokens": 75,
+        "total_tokens": 877,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 802
+      },
+      "latency_ms": 612,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说外观陌生，负面"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说外观帅、流线感"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

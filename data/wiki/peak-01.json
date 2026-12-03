@@ -1,0 +1,383 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-01",
+  "brand": "匹克",
+  "model": "态极闪现5",
+  "aliases": [
+    "闪现5",
+    "闪现 5",
+    "flash5",
+    "flash 5"
+  ],
+  "generated_at": "2026-12-03T08:45:06+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "2cb1706a9e9fae124b840c85aa0d971c3b07906e0e109b3f1edcc75355e26fe5",
+  "corpus": {
+    "sources": 6,
+    "chars": 842,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "匹克态极闪现5汇总 6 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、耐磨、抓地。存在分歧：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "偏软弹，适合轻体重",
+          "quote": "偏软弹，轻体重！",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "偏软弹，轻体重！",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨超强",
+          "quote": "还有超强的抓地和耐磨",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地超强",
+          "quote": "还有超强的抓地和耐磨",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "步态引导不错",
+          "quote": "步态引导不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "内扣+压脚背很难磨合解决",
+          "quote": "内扣+压脚背很难磨合解决",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "偏软弹，轻体重！",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "步态引导不错",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "内扣+压脚背很难磨合解决",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "瘦脚长时间穿小脚趾不舒服，宽脚劝退",
+      "quote": "瘦脚时间长了小脚趾也会不舒服。宽脚劝退",
+      "source_id": "S2"
+    },
+    {
+      "text": "压脚背很难磨合解决",
+      "quote": "内扣+压脚背很难磨合解决",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "耐磨",
+    "抓地"
+  ],
+  "not_for": [],
+  "caveats": [
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1aH4y1D7mL",
+      "platform": "B站",
+      "published_at": "2023-09",
+      "title": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
+      "chars": 248,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Bw411y7ji",
+      "platform": "B站",
+      "published_at": "2023-10",
+      "title": "闪现5 实战测评！确实好穿，但只值200！",
+      "chars": 148,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1a6421M7Wi",
+      "platform": "B站",
+      "published_at": "2024-02",
+      "title": "【购买不推荐】匹克闪现5实战分享 步态引导不错，但内扣+压脚背很难磨合解决",
+      "chars": 175,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1qj41187s7",
+      "platform": "B站",
+      "published_at": "2023-09",
+      "title": "闪现5测评",
+      "chars": 64,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1A84y1m7wg",
+      "platform": "B站",
+      "published_at": "2023-10",
+      "title": "【布拉格方程】匹克闪现5『开箱+上脚初体验』｜真的是最强一代？",
+      "chars": 85,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Eg4y1X7PZ",
+      "platform": "B站",
+      "published_at": "2023-11",
+      "title": "EP1015_闪现5长测拆解：脱胎换骨！变相狂魔欧文不考虑一下？",
+      "chars": 122,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1349,
+      "completion_tokens": 645,
+      "total_tokens": 1994,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1349
+    },
+    "latency_ms": 2081,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1086,
+        "completion_tokens": 175,
+        "total_tokens": 1261,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1086
+      },
+      "latency_ms": 993,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题闪现5测评，直接支持"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "长测明确说超强耐磨"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "长测明确说超强抓地"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确步态引导不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确内扣难解决"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 3
+    },
+    "unknown_dims": 4,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "透气",
+    "支撑",
+    "颜值"
+  ]
+}

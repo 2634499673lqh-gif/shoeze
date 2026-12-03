@@ -1,0 +1,482 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-32",
+  "brand": "耐克",
+  "model": "KD 14",
+  "aliases": [
+    "杜兰特14",
+    "杜兰特 14",
+    "kd14",
+    "kd 14"
+  ],
+  "generated_at": "2026-12-03T08:43:52+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "9c1cdd3bd3fddb428780e979ff8e78b93f6091b56a319d038f14ff3d94ec7334",
+  "corpus": {
+    "sources": 10,
+    "chars": 1562,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "耐克KD 14汇总 10 个真实来源、8 条可核验说法（覆盖 4/10 维）。优势：缓震。存在分歧：包裹、支撑、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "适合对缓震有要求的锋线",
+          "quote": "对缓震有要求的锋线们穿着",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "有较好包裹",
+          "quote": "有较好包裹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹差，可能为适配大众鞋楦",
+          "quote": "包裹差，是因为适合了大众的鞋楦？",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "足弓支撑到位",
+          "quote": "足弓支撑到位",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "足弓支撑差",
+          "quote": "足弓支撑差",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "掉跟，外侧tpu打久了就硌脚，足弓支撑差",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "除了丑没什么缺点",
+          "quote": "KD14除了丑没什么缺点",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "看着臃肿",
+          "quote": "虽然看着臃肿",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "我觉得很帅",
+          "quote": "我觉得很帅",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "有较好包裹",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "包裹差，是因为适合了大众的鞋楦？",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "足弓支撑到位",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "足弓支撑差",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "我觉得很帅",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "KD14除了丑没什么缺点",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "静态上脚舒适，底楦顶尖设计",
+      "quote": "静态上交舒适，底楦顶尖设计",
+      "source_id": "S2"
+    },
+    {
+      "text": "魔术贴适配中高脚背",
+      "quote": "对于魔术贴，中高脚背都可适配",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋楦好，无需磨合",
+      "quote": "kd14鞋楦好 无需磨合",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震"
+  ],
+  "not_for": [],
+  "caveats": [
+    "包裹",
+    "支撑",
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1AQ4y1R72A",
+      "platform": "B站",
+      "published_at": "2021-06",
+      "title": "【亚当球鞋】Vol.91 Nike KD 14 凯文杜兰特14 实战测评",
+      "chars": 181,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1RQ4y1y7Nw",
+      "platform": "B站",
+      "published_at": "2021-08",
+      "title": "【ENZO】KD14实战测评：一双特别“能跑”的篮球鞋",
+      "chars": 431,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1zq4y1o7YQ",
+      "platform": "B站",
+      "published_at": "2021-09",
+      "title": "KD14实战测评：人不可貌相，鞋亦不可貌相",
+      "chars": 243,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1WL411V7bi",
+      "platform": "B站",
+      "published_at": "2022-01",
+      "title": "KD14上脚实战感受及购买建议",
+      "chars": 189,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1g4NneyEtU",
+      "platform": "B站",
+      "published_at": "2025-02",
+      "title": "【Sunzz潮课】Nike KD14 不拉垮但是很别扭！",
+      "chars": 207,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV13b4y1y7jF",
+      "platform": "B站",
+      "published_at": "2021-07",
+      "title": "杜兰特14 Kd14实战测评",
+      "chars": 34,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1564y1z7LU",
+      "platform": "B站",
+      "published_at": "2021-07",
+      "title": "kd14实战到底怎么样呢，快来看看",
+      "chars": 90,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1FQ4y1e792",
+      "platform": "B站",
+      "published_at": "2021-08",
+      "title": "外底终于加宽了！！KD14实战测评",
+      "chars": 54,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1TZ4y1r7AP",
+      "platform": "B站",
+      "published_at": "2022-03",
+      "title": "【开箱】KD14\"乳腺癌\"配色  中规中矩？",
+      "chars": 62,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1su4y1Z78M",
+      "platform": "B站",
+      "published_at": "2023-06",
+      "title": "24_2_kd14拆解视频",
+      "chars": 71,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 3,
+    "usage": {
+      "prompt_tokens": 1869,
+      "completion_tokens": 1002,
+      "total_tokens": 2871,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1869
+    },
+    "latency_ms": 2963,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 2369,
+        "completion_tokens": 310,
+        "total_tokens": 2679,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2369
+      },
+      "latency_ms": 1169,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KD14锋线缓震推荐"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "课代表总结KD14包裹好"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称KD14包裹差"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "开胶非耐磨维度"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "课代表称足弓支撑到位"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称足弓支撑差"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称KD14丑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "称KD14看着臃肿"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称KD14很帅"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 3,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

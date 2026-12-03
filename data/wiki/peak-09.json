@@ -1,0 +1,488 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-09",
+  "brand": "匹克",
+  "model": "维金斯1",
+  "aliases": [
+    "维金斯1",
+    "维金斯 1",
+    "wiggins1",
+    "aw1"
+  ],
+  "generated_at": "2026-12-03T08:45:00+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "eec79764f10c88bc5296666245a57eaff45216aabbecfb365285beee9e74ce08",
+  "corpus": {
+    "sources": 14,
+    "chars": 2835,
+    "rich_sources": 8
+  },
+  "status": "ok",
+  "summary": "匹克维金斯1汇总 14 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地。短板：耐磨。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "贴地情况下仍有脚感，难得",
+          "quote": "尤其在贴地的情况下还能有脚感，难得",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹是亮点",
+          "quote": "赢在了抓地和包裹",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "匹克的都大一码，直接买41码就行，我李宁42，安踏12.5匹克41刚好合适。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "【Sunzz潮课】惊喜！匹克维金斯 AW1 赢在了抓地和包裹但是尺码却很迷！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场耐磨表现令人无语",
+          "quote": "耐磨我无语了！我不应该拿它打外场！",
+          "source_id": "S13",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地是亮点",
+          "quote": "赢在了抓地和包裹",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "【ENZO】憋了一年多！千呼万唤始出来～维金斯1代 (AW1) & 澎湃大三角 开箱+实战初测简评",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "维金斯一代澎湃系统实战测评",
+          "source_id": "S12",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "白金配色有高级感",
+          "quote": "白金配色的高级感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配色像绿头苍蝇",
+          "quote": "老是出这种绿头苍蝇一样的配色",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "白金配色的高级感",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "老是出这种绿头苍蝇一样的配色",
+        "source_id": "S11"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "匹克尺码偏大，建议比李宁小一码",
+      "quote": "匹克的都大一码，直接买41码就行，我李宁42",
+      "source_id": "S1"
+    },
+    {
+      "text": "尺码很迷，建议试穿",
+      "quote": "尺码却很迷",
+      "source_id": "S3"
+    },
+    {
+      "text": "码数太奇怪，难以推荐",
+      "quote": "码数太奇怪了",
+      "source_id": "S8"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "抓地"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Vv4y1d7WM",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "维金斯一代开箱&实战初测｜注意尺码选择，上脚非常惊喜！",
+      "chars": 199,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1iW4y1u7zn",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "开发周期18个月！威金斯一代交卷能考多少分呢？维金斯1代",
+      "chars": 405,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Te411K7AD",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "【Sunzz潮课】惊喜！匹克维金斯 AW1 赢在了抓地和包裹但是尺码却很迷！",
+      "chars": 246,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1N24y1X7h9",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "AW1实战党先别急❗三个严重问题你需要了解，维金斯再等等！",
+      "chars": 359,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1y24y1Q7bo",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "【ENZO】憋了一年多！千呼万唤始出来～维金斯1代 (AW1) & 澎湃大三角 开箱+实战初测简评",
+      "chars": 321,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Zg411H7X9",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "【亚当球鞋】定位精准的全能战士 匹克 维金斯1代 AW1 实战测评",
+      "chars": 201,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1x24y1W763",
+      "platform": "B站",
+      "published_at": "2023-02",
+      "title": "【对比测评】匹克22年最强实战鞋该怎么选？AW1 Switch VS AW1 一体式",
+      "chars": 307,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1u84y1A7Qk",
+      "platform": "B站",
+      "published_at": "2023-03",
+      "title": "EP939_维金斯1代长测拆解：买来实战不贵，就是缺点球星味儿！",
+      "chars": 169,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1AG4y1377o",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "测评正儿八经的维金斯一代！适合什么类型的球员？可更换中底穿着什么感觉？实战感受如何？铁子们听我逐一跟你们说….…",
+      "chars": 128,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1q24y1U7ff",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "维金斯1代测评：到底什么是真正的可置换中底球鞋，看完你就明白了！",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1zg411J7TC",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "你好“渣”啊！我好喜欢！匹克维金斯1代 AW1开箱 实战初体验！",
+      "chars": 149,
+      "rich": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1VG4y127eY",
+      "platform": "B站",
+      "published_at": "2023-01",
+      "title": "维金斯一代澎湃系统实战测评",
+      "chars": 56,
+      "rich": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bilibili.com/video/BV1cb411Z7wt",
+      "platform": "B站",
+      "published_at": "2023-03",
+      "title": "【布拉格方程】匹克AW1实战初测｜耐磨我无语了！我不应该拿它打外场！",
+      "chars": 154,
+      "rich": false
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bilibili.com/video/BV1x7LnzxE3k",
+      "platform": "B站",
+      "published_at": "2025-04",
+      "title": "1开捡漏匹克威金斯AW1代篮球鞋开箱测评！",
+      "chars": 68,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2944,
+      "completion_tokens": 758,
+      "total_tokens": 3702,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2944
+    },
+    "latency_ms": 2543,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1792,
+        "completion_tokens": 241,
+        "total_tokens": 2033,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1792
+      },
+      "latency_ms": 1020,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说AW1贴地有脚感"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问句非事实结论"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确包裹是亮点"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确耐磨差"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确抓地是亮点"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称白金配色有高级感"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论吐槽配色像绿头苍蝇"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 4
+    },
+    "unknown_dims": 4,
+    "perf_claims": 4
+  },
+  "unknown_dimensions": [
+    "透气",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
+}

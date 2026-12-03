@@ -1,0 +1,496 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-13",
+  "brand": "adidas",
+  "model": "Harden Vol. 9",
+  "aliases": [
+    "哈登9",
+    "哈登 9",
+    "harden9",
+    "harden vol 9",
+    "harden vol. 9"
+  ],
+  "generated_at": "2026-12-03T08:44:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "5658f0f12d645f42386691a3a7905531a3a7babf2129b40c1f53a978fd41f5a7",
+  "corpus": {
+    "sources": 10,
+    "chars": 2278,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "adidasHarden Vol. 9汇总 10 个真实来源、12 条可核验说法（覆盖 8/10 维）。优势：轻量、透气、稳定、回弹、颜值。短板：耐磨、抓地。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "脚感变得没那么澎湃",
+          "quote": "但是脚感方面变得没那么澎湃了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感更弹",
+          "quote": "更弹的脚感",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震对大体重极其友好",
+          "quote": "防侧翻和缓震对大体重极其友好",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体更轻",
+          "quote": "更轻更薄更透气更好穿",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨不行",
+          "quote": "抓地不行耐磨也不行",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "更透气",
+          "quote": "更轻更薄更透气更好穿",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地不行",
+          "quote": "抓地不行耐磨也不行",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "上脚感觉真的稳",
+          "quote": "上脚第一个感受就是：真的稳",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "防侧翻和缓震对大体重极其友好，落地很有安全感。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感Q弹",
+          "quote": "脚感Q弹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "设计出色用心",
+          "quote": "设计确实很出色用心",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "颜值超绝",
+          "quote": "更超绝的颜值",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "帅是真的帅",
+          "quote": "帅是真的帅",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "更弹的脚感",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "但是脚感方面变得没那么澎湃了",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "轻量",
+    "透气",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨",
+    "抓地"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1wCkdYgEvd",
+      "platform": "B站",
+      "published_at": "2024-12",
+      "title": "【Sunzz潮课】Adidas Harden Vol.9 更轻更薄更好穿！",
+      "chars": 398,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1nKCaY3EeW",
+      "platform": "B站",
+      "published_at": "2024-12",
+      "title": "大变化❗️哈登9详细实战测评：极致低趴、脚感Q弹",
+      "chars": 457,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1EUrLYDEWr",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "【ENZO】帅是真的帅！实战啥的一边儿稍稍～哈登9实战测评",
+      "chars": 302,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1XMnyz7EtE",
+      "platform": "B站",
+      "published_at": "2025-09",
+      "title": "鞋会开箱 adidas Harden Vol9",
+      "chars": 196,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV18Ep16TEUp",
+      "platform": "B站",
+      "published_at": "2026-10",
+      "title": "350块捡漏哈登9！82公斤带伤后卫实战排雷，稳还是重？",
+      "chars": 313,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1mscGeMEN7",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "哈登9实战长测！",
+      "chars": 117,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1BHfHY5Epi",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "哈登9实战测评：之前我就说过哈登8可能是给哈登9铺路！颜值上等的同时性能如何？看完你就知道！",
+      "chars": 143,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV13kMUztETn",
+      "platform": "B站",
+      "published_at": "2025-06",
+      "title": "哈登9穿着和实战感受分享",
+      "chars": 112,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV17Kn2ztEPF",
+      "platform": "B站",
+      "published_at": "2025-09",
+      "title": "哈登9新配色 红色警戒",
+      "chars": 103,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1V8nozQEph",
+      "platform": "B站",
+      "published_at": "2025-09",
+      "title": "【灰机实战】阿迪达斯 哈登9，打一次，褶皱就很明显了！",
+      "chars": 137,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2368,
+      "completion_tokens": 840,
+      "total_tokens": 3208,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2368
+    },
+    "latency_ms": 2563,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 3904,
+        "completion_tokens": 427,
+        "total_tokens": 4331,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3904
+      },
+      "latency_ms": 1371,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说哈登9脚感不澎湃"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称哈登9更弹脚感"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称缓震对大体重友好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称哈登9更轻"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称哈登9耐磨不行"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称哈登9更透气"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称哈登9抓地不行"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称上脚真的稳"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称哈登9脚感Q弹"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称哈登9设计出色"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文称哈登9颜值超绝"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称哈登9帅"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 2,
+    "perf_claims": 10
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "支撑"
+  ]
+}

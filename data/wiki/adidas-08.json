@@ -1,0 +1,446 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-08",
+  "brand": "adidas",
+  "model": "Trae Young 2",
+  "aliases": [
+    "特雷杨2",
+    "特雷杨 2",
+    "吹杨2",
+    "trae2",
+    "trae young 2"
+  ],
+  "generated_at": "2026-12-03T08:44:45+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ef97fb50a5305b70e39ae0b0bcc46fc0c21c16cd76d19a02c0f461b45a911c97",
+  "corpus": {
+    "sources": 8,
+    "chars": 1686,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "adidasTrae Young 2汇总 8 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、稳定、颜值。短板：轻量。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟boost缓震完全足够",
+          "quote": "后跟boost缓震完全足够",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌韧弹",
+          "quote": "前掌韧弹",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹贼好",
+          "quote": "包裹贼好",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "右脚包裹没左脚紧",
+          "quote": "右脚包裹没左脚紧",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量还特重",
+          "quote": "重量还特重",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体称重不轻",
+          "quote": "整体称重不轻",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防滑在外场油漆地都非常稳定",
+          "quote": "防滑在外场油漆地都非常稳定",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "加宽外地也别稳定",
+          "quote": "加宽外地也别稳定",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋子帅是真的帅",
+          "quote": "鞋子帅是真的帅",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "包裹贼好",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "右脚包裹没左脚紧",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "适合宽脚但宽脚穿不进去",
+      "quote": "适合宽脚，但是宽脚穿不进去",
+      "source_id": "S3"
+    },
+    {
+      "text": "穿脱困难，领口卡脚",
+      "quote": "最逆天的穿脱体验",
+      "source_id": "S6"
+    },
+    {
+      "text": "脚背杀手，穿脱为难",
+      "quote": "脚背杀手特雷杨",
+      "source_id": "S5"
+    },
+    {
+      "text": "拉开鞋领后可穿入",
+      "quote": "拉开了鞋领后，一下子就穿进去了",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [
+    "轻量"
+  ],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1HV4y1T7qJ",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "特雷杨2代实战测评：极致稳定且异常灵活，两类球员的福音。非典型后卫好鞋！trae2意外之喜！",
+      "chars": 230,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Tg41167wL",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "【亚当球鞋】变化并不明显 Adidas Trae Young 2 阿迪达斯 特雷杨2代 实战测评",
+      "chars": 227,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1ZD4y1C79G",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "EP900_特雷杨2代实战体验：适合宽脚，但是宽脚穿不进去",
+      "chars": 286,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1md4y1b75f",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "【ENZO】特雷杨2代 (Trae Young 2) 实战测评：阿迪今年第二好的实战鞋 但你不一定穿得进去",
+      "chars": 348,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1fG4y1k7Tm",
+      "platform": "B站",
+      "published_at": "2023-01",
+      "title": "【九方上脚】脚背杀手特雷杨!尺码&清洗&脚感一分钟解答 | Adidas 吹杨2",
+      "chars": 185,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1fY4y1P7Cn",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "特雷杨2代！最逆天的穿脱体验…阿迪定位最高的签名鞋！/吹羊2代",
+      "chars": 142,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1UR4y1D7uc",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "Adidas 特雷杨2代 Trae Young2实战初体验",
+      "chars": 132,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1Re4y1E7Ko",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "adidas Trae Young 2实战测评！特雷杨2代有点当年老天足的味道！实战能比一代好么？看测评！",
+      "chars": 136,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 9,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2008,
+      "completion_tokens": 830,
+      "total_tokens": 2838,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2008
+    },
+    "latency_ms": 2634,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2563,
+        "completion_tokens": 312,
+        "total_tokens": 2875,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2563
+      },
+      "latency_ms": 1082,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说特雷杨2后跟boost足够"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论直接描述前掌韧弹"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论说包裹贼好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指出右脚包裹不紧"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "正文说重量特重"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称整体称重不轻"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论肯定外场防滑稳定"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称加宽外地稳定"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文直接夸鞋子帅"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 8,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 4,
+    "perf_claims": 8
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "支撑",
+    "回弹"
+  ]
+}

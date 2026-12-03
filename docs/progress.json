@@ -1,7 +1,7 @@
 {
  "project": "ShoeZe",
  "updated": "2026-12-03",
- "current": "phase-1b-wiki-done",
+ "current": "phase-2a-expansion-done",
  "overall_percent": 99,
  "milestones": [
   {
@@ -288,6 +288,42 @@
     },
     {
      "name": "花费控制：Phase 1b 累计约 ¥6–8（目标 ≤¥10）",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "M8",
+   "name": "Phase 2a 扩样泛化验证（40 双新鞋）",
+   "status": "done",
+   "percent": 100,
+   "items": [
+    {
+     "name": "按品牌配额 + 可用来源等距抽 40 双新鞋，组成 60 双样本",
+     "done": true
+    },
+    {
+     "name": "补 40 双中文别名；Kyrie 8/Kyrie Infinity 等变体修正",
+     "done": true
+    },
+    {
+     "name": "40 双新页编译 + 覆盖标注：33 ok / 7 thin（17.5%）",
+     "done": true
+    },
+    {
+     "name": "A/B 212 case：LLM 91% 有据 / 0% 无据 / 100% 引文；确定性 94% / 1% / 100% / 0 token",
+     "done": true
+    },
+    {
+     "name": "新旧分组：LLM 96.2% → 87.9%，确定性 97.5% → 92.4%",
+     "done": true
+    },
+    {
+     "name": "薄页原因归档（衍生款混写 3、语料过短 4）",
+     "done": true
+    },
+    {
+     "name": "花费控制：Phase 2a 约 ¥2.5–4",
      "done": true
     }
    ]

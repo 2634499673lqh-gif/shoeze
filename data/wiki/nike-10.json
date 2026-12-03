@@ -1,0 +1,375 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-10",
+  "brand": "耐克",
+  "model": "KD 17",
+  "aliases": [
+    "杜兰特17",
+    "杜兰特 17",
+    "kd17",
+    "kd 17"
+  ],
+  "generated_at": "2026-12-03T08:43:45+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "fd085c41edf20d1dcc4e1472bf75070d30ba0e4ae7611d2421f3ea8774991579",
+  "corpus": {
+    "sources": 6,
+    "chars": 1417,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克KD 17汇总 6 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震、回弹、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "脚感软弹澎湃",
+          "quote": "软弹的脚感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌用Air Sole气垫",
+          "quote": "后掌气垫用的竟然是Air Sole",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "严重的板脚感和尖头鞋型是它最大的缺点！",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "跳投确实舒服",
+          "quote": "跳投确实舒服",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值有所回暖",
+          "quote": "颜值有所回暖",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外观好看合胃口",
+          "quote": "这个外观确实好看，很合我胃口啊",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "鞋头尖，可能拇外翻",
+      "quote": "试试就知道拇外翻了",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋头尖",
+      "quote": "鞋头一个比一个尖",
+      "source_id": "S2"
+    },
+    {
+      "text": "建议买大半码",
+      "quote": "鞋买大半码",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1uD421G7Mg",
+      "platform": "B站",
+      "published_at": "2024-05",
+      "title": "意外好穿❗KD17实战评测：12之后最好的KD，预定一个top10？性能均衡，脚感澎湃",
+      "chars": 322,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Zw4m1v77m",
+      "platform": "B站",
+      "published_at": "2024-06",
+      "title": "【Sunzz潮课】夹子球鞋！Nike KD17 失望大于期待！",
+      "chars": 315,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1NE421N7Ga",
+      "platform": "B站",
+      "published_at": "2024-06",
+      "title": "「KD17长测拆解」近期最强耐克？跳投确实舒服，但也有许多不足！",
+      "chars": 188,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV17S421R7GW",
+      "platform": "B站",
+      "published_at": "2024-07",
+      "title": "KD17实战测评：兄弟们催更已久的KD17测评终于来了！！你说为啥作为一双正代签名鞋，后掌气垫用的竟然是Air Sole？！",
+      "chars": 294,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV11y411e7Ky",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "【实战测评】是软弹 还是泄力？| Nike KD17代 颜值有所回暖 实战表现乏善可陈",
+      "chars": 162,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1c2p3eDEKS",
+      "platform": "B站",
+      "published_at": "2024-09",
+      "title": "KD17目前最好看的配色～为什么我试呢？",
+      "chars": 136,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 3,
+    "usage": {
+      "prompt_tokens": 1705,
+      "completion_tokens": 754,
+      "total_tokens": 2459,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1705
+    },
+    "latency_ms": 2605,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 3,
+      "usage": {
+        "prompt_tokens": 2085,
+        "completion_tokens": 269,
+        "total_tokens": 2354,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2085
+      },
+      "latency_ms": 1023,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "KD17评测称软弹脚感"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问句未定论"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置"
+        },
+        "c4": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "说的是KD系列非17代"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确KD17跳投舒服"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称颜值回暖"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称外观好看"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论泛指非特指KD17"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

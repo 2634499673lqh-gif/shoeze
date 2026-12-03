@@ -96,8 +96,12 @@ def main() -> None:
     ap.add_argument("--claims", type=int, default=30)
     ap.add_argument("--reasons", type=int, default=20)
     ap.add_argument("--tag", default="", help="对应 ab-results[-tag].json，并输出 human-check[-tag].md/.csv")
+    ap.add_argument("--sample", default="", help="样本文件，默认 data/pilot-shoes.json")
     args = ap.parse_args()
     suffix = f"-{args.tag}" if args.tag else ""
+    global PILOT
+    if args.sample:
+        PILOT = Path(args.sample) if Path(args.sample).exists() else ROOT / args.sample
 
     pages = load_pages()
     claims = collect_claims(pages)

@@ -1,0 +1,312 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-11",
+  "brand": "特步",
+  "model": "林书豪3",
+  "aliases": [
+    "林书豪3",
+    "林书豪 3",
+    "jeremy lin 3",
+    "jlin3"
+  ],
+  "generated_at": "2026-12-03T08:45:45+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "af23699bad3fe5f49e06cd998ba5203ab14a670b467b90fed1fea38efdfab603",
+  "corpus": {
+    "sources": 8,
+    "chars": 1607,
+    "rich_sources": 6
+  },
+  "status": "thin",
+  "summary": "特步林书豪3汇总 8 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "适合追求强度与稳定性的选手",
+          "quote": "特别适合追求球鞋强度与稳定性的精英实战选手",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外形结合林书豪个人元素",
+          "quote": "在外形设计上也充分结合了林书豪的个人元素",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "稳定"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1zh4y1H7mK",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "实战长测，林书豪3讲点不一样的！",
+      "chars": 182,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV17T411p7iB",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "保护拉满❗️林书豪3代详细实战测评：去年的TOP级选手，今年值得买吗？",
+      "chars": 346,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1mP411S74Z",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "打磨终出精品，后卫鞋里的佼佼者！林书豪 3 简评",
+      "chars": 174,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1L84y1u7Ay",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "拖更快一年，林书豪3代终于来了！！特步 JLin3 开箱简评",
+      "chars": 269,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1ts4y1g7pq",
+      "platform": "B站",
+      "published_at": "2023-05",
+      "title": "【亚当球鞋】不错的内线鞋！特步 林书豪3代 JLIN3 实战测评",
+      "chars": 158,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1vw411Y7Sp",
+      "platform": "B站",
+      "published_at": "2023-09",
+      "title": "不负责球鞋评测：特步 JLin3 林书豪3代",
+      "chars": 312,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1Xg4y1j7Bo",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "有个数据很惊喜，整体距TOP还差些新意！|特步林书豪3拆解",
+      "chars": 75,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1uh41157Xp",
+      "platform": "B站",
+      "published_at": "2023-05",
+      "title": "【新鞋短评】林书豪3对比林书豪2SE 深度玩家的真实体验 特步真的很用心",
+      "chars": 91,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1945,
+      "completion_tokens": 514,
+      "total_tokens": 2459,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1945
+    },
+    "latency_ms": 1707,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 958,
+        "completion_tokens": 104,
+        "total_tokens": 1062,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 958
+      },
+      "latency_ms": 619,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题感叹式，非性能事实"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持结论"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述设计元素不评颜值"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 9,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
+  ]
+}

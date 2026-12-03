@@ -1,0 +1,395 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-15",
+  "brand": "安踏",
+  "model": "KAI 2",
+  "aliases": [
+    "kai2",
+    "kai 2",
+    "欧文2",
+    "欧文 2"
+  ],
+  "generated_at": "2026-12-03T08:45:22+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "591decd7286d31dd7ade4aa65221e21fc7c88c7dee0b651d259ea70f841cc84e",
+  "corpus": {
+    "sources": 8,
+    "chars": 1233,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "安踏KAI 2汇总 8 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：缓震。短板：耐磨、稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌很弹且灵活",
+          "quote": "前掌很弹而且很灵活",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "对缓震不在意的后卫可穿",
+          "quote": "对球鞋缓震不在意的风骚型后卫们穿着",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缪斯配色水晶底不耐磨",
+          "quote": "缪斯配色水晶底不耐磨",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "魔鬼主场｜欧文2代防滑抓地实战测评",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "力线内扣",
+          "quote": "力线内扣",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "隐藏很深的外翻鞋",
+          "quote": "隐藏很深的外翻鞋",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观难看",
+          "quote": "这欧文二更难看",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "设计有安踏味道",
+          "quote": "这个设计又很有安踏的味道",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "适合窄脚型低脚背",
+      "quote": "窄脚型 低脚背",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震"
+  ],
+  "not_for": [
+    "耐磨",
+    "稳定",
+    "颜值"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1LSZqY7Ecz",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "【Sunzz潮课】安踏 KAI2 忘不掉的前任！",
+      "chars": 229,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1vK5DzHEoY",
+      "platform": "B站",
+      "published_at": "2025-04",
+      "title": "【ENZO】隐藏很深的外翻鞋：安踏欧文2 (Kai2) 实战测评",
+      "chars": 191,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1JoM9zpEAV",
+      "platform": "B站",
+      "published_at": "2025-07",
+      "title": "欧文2详细实战测评：特别好穿，但年度最差设计不足为过。",
+      "chars": 353,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1tsX6YYEnC",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "欧文2实战测评！力线内扣，衰减偏快！",
+      "chars": 117,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1MGZgYZEvy",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "欧文2实战测评：这双鞋到底适不适合打球？",
+      "chars": 141,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV15eEvzQEb4",
+      "platform": "B站",
+      "published_at": "2025-05",
+      "title": "ATSV频道｜欧文2新配色“回忆”上脚体验",
+      "chars": 48,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1cxuozNECM",
+      "platform": "B站",
+      "published_at": "2025-07",
+      "title": "魔鬼主场｜欧文2代防滑抓地实战测评",
+      "chars": 94,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1uSbqz1E7W",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "欧文2达拉斯配色开箱细节爆炸",
+      "chars": 60,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1630,
+      "completion_tokens": 675,
+      "total_tokens": 2305,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1630
+    },
+    "latency_ms": 2120,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1446,
+        "completion_tokens": 257,
+        "total_tokens": 1703,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1446
+      },
+      "latency_ms": 1284,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说欧文2前掌弹灵活"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "推荐不在意缓震者，非性能评价"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说缪斯配色不耐磨"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题直指欧文2力线内扣"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题称欧文2为外翻鞋"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称欧文二更难看"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述设计风格，不表态好坏"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 1
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

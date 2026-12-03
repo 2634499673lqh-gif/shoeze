@@ -234,7 +234,14 @@ def main() -> int:
     lines.append("4. 定期重跑本报告与 evals，避免文档数字陈旧")
 
     out = DOCS_DIR / "quality-report.md"
-    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    tail = ""
+    if out.exists():
+        old = out.read_text(encoding="utf-8")
+        # 保留 Phase 1a / 1b / 2a 等人工验收章节，自动段只重写文件前半部分
+        marker = old.find("\n---\n\n# Phase 1a 验收")
+        if marker >= 0:
+            tail = old[marker:]
+    out.write_text("\n".join(lines) + tail + "\n", encoding="utf-8")
     print(f"wrote {out}")
     print(
         f"shoes={len(shoes)} evidence={len(evidence)} real={n_real} "

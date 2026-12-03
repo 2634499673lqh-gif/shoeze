@@ -1,0 +1,456 @@
+{
+  "schema_version": 2,
+  "shoe_id": "ua-9",
+  "brand": "UA",
+  "model": "Curry 8",
+  "aliases": [
+    "库里8",
+    "库里 8",
+    "curry8",
+    "curry 8"
+  ],
+  "generated_at": "2026-12-03T08:45:37+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "46f159a9dc85056afc8e500b4d7522564cc0469241d95582a7ab21cc81925eb5",
+  "corpus": {
+    "sources": 9,
+    "chars": 1351,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "UACurry 8汇总 9 个真实来源、7 条可核验说法（覆盖 3/10 维）。优势：缓震。短板：包裹、耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "FLOW科技带来大幅提升的软弹脚感",
+          "quote": "但当软弹也是大幅度的提升了",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "难得的脚感是用户持续穿它的原因",
+          "quote": "就喜欢这种编制面料和这次难得的脚感",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "变相急停时存在顶脚趾问题",
+          "quote": "变相急停确实有顶脚趾的问题",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验｜库里系列的又一巅峰，可惜不耐用。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏负面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "FLOW材质导致耐磨性差",
+          "quote": "从库里8开始上了 FLOW 就慢慢不耐磨丧良心了",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋底耐磨被形容为橡皮擦",
+          "quote": "写作库里八，读作橡皮擦",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "长测指出可惜不耐用",
+          "quote": "可惜不耐用",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "评论认为耐磨拉胯",
+          "quote": "耐摩拉夸",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但当软弹也是大幅度的提升了，所以就看你是要耐磨还是脚感了！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "变相急停确实有顶脚趾的问题，准备效仿一下鞋带系法。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但当软弹也是大幅度的提升了，所以就看你是要耐磨还是脚感了！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "适合体重较轻的投手型球员",
+      "quote": "体重较轻，投手，这就是神鞋",
+      "source_id": "S1"
+    },
+    {
+      "text": "整体适合中型体重灵活射手",
+      "quote": "整体适合中型体重，跑动类型，灵活的射手们穿着",
+      "source_id": "S3"
+    },
+    {
+      "text": "室内穿着很重要",
+      "quote": "需要注意的就是室内穿着很重要",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震"
+  ],
+  "not_for": [
+    "包裹",
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV16Z4y137VV",
+      "platform": "B站",
+      "published_at": "2020-11",
+      "title": "库里8实战体验：只专注于像库里一样的“有钱人”？",
+      "chars": 234,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Fp4y1a7ae",
+      "platform": "B站",
+      "published_at": "2021-03",
+      "title": "【ENZO】库里8实战测评+打分 新一代室内后卫神鞋",
+      "chars": 359,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1G7dUBhECv",
+      "platform": "B站",
+      "published_at": "2026-04",
+      "title": "【Sunzz潮课】UA Curry8 不耐磨丧良心的开端！",
+      "chars": 266,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1Nh411277y",
+      "platform": "B站",
+      "published_at": "2021-01",
+      "title": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1cK4y1D7Tj",
+      "platform": "B站",
+      "published_at": "2021-03",
+      "title": "Weartester - Curry 8代 实战测评",
+      "chars": 72,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Bv41177bM",
+      "platform": "B站",
+      "published_at": "2021-04",
+      "title": "库里8球鞋测评！这双篮球鞋太厉害了，就一个缺点，打篮球的时候不能穿。",
+      "chars": 117,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1hF411p7SX",
+      "platform": "B站",
+      "published_at": "2022-01",
+      "title": "curry库里8代实战测评",
+      "chars": 32,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1aF411p7V7",
+      "platform": "B站",
+      "published_at": "2022-01",
+      "title": "curry库里8代vs库里9代 实战对比测评",
+      "chars": 59,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1cP411L7X9",
+      "platform": "B站",
+      "published_at": "2022-08",
+      "title": "库里8代，这双鞋有很多优点，但是我可能不会长期穿它实战……",
+      "chars": 139,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1677,
+      "completion_tokens": 846,
+      "total_tokens": 2523,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1677
+    },
+    "latency_ms": 3149,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 2225,
+        "completion_tokens": 305,
+        "total_tokens": 2530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2225
+      },
+      "latency_ms": 1516,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说库里8软弹大幅提升"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "用户称难得脚感持续穿"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确顶脚趾问题"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文截断无实质内容"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题口号非事实"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "FLOW不耐磨明确"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "橡皮擦喻耐磨差"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "长测称不耐用"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称耐磨拉胯"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 5
+    },
+    "unknown_dims": 5,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "透气",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
+}

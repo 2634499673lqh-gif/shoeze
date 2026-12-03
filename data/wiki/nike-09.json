@@ -1,0 +1,390 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-09",
+  "brand": "耐克",
+  "model": "Ja 1",
+  "aliases": [
+    "莫兰特1",
+    "莫兰特 1",
+    "ja1",
+    "ja 1"
+  ],
+  "generated_at": "2026-12-03T08:43:34+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0ef55a7baa227846e0433814547b12422d9e69fa90a11981115114a00c76c9b4",
+  "corpus": {
+    "sources": 7,
+    "chars": 2009,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "耐克Ja 1汇总 7 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：耐磨、抓地、支撑。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋脚一体性是明显优点",
+          "quote": "鞋脚一体性都是他明显的优点",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "有评论认为包裹不够",
+          "quote": "还觉得这个包裹不够",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "先说一下个人的基本情况，体重72-73kg，锋卫摇摆人，跑动较多，模板巴特勒，脚型正常偏瘦、高脚背、正常足弓、轻微拇外翻，场地全部为外场（刷漆水泥地/灰多塑胶地）。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "先说一下个人的基本情况，体重72-73kg，锋卫摇摆人，跑动较多，模板巴特勒，脚型正常偏瘦、高脚背、正常足弓、轻微拇外翻，场地全部为外场（刷漆水泥地/灰多塑胶地）。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨是明显优点",
+          "quote": "耐磨,鞋面强度,以及鞋脚一体性都是他明显的优点",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地是明显优点",
+          "quote": "总的来说抓地,耐磨,鞋面强度,以及鞋脚一体性都是他明显的优点",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度是明显优点",
+          "quote": "鞋面强度,以及鞋脚一体性都是他明显的优点",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "鞋脚一体性都是他明显的优点",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "还觉得这个包裹不够",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "瘦脚有拇外翻倾向者慎选",
+      "quote": "我是瘦脚鞋楦的拇外翻倾向真不是乱说的",
+      "source_id": "S4"
+    },
+    {
+      "text": "正常及微宽脚以上易拇外翻",
+      "quote": "这鞋正常及微宽脚以上都会有拇外翻",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "耐磨",
+    "抓地",
+    "支撑"
+  ],
+  "not_for": [],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Ch41137Fz",
+      "platform": "B站",
+      "published_at": "2023-04",
+      "title": "教你快如闪电❗JA1莫兰特实战评测：签名鞋的意义是什么？我快不快关球鞋什么事？",
+      "chars": 343,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1km4y1t7un",
+      "platform": "B站",
+      "published_at": "2023-05",
+      "title": "【ENZO】初代即绝唱？莫兰特1代 (JA1) 实战测评",
+      "chars": 382,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV18M4y1v7Le",
+      "platform": "B站",
+      "published_at": "2023-05",
+      "title": "【Sunzz潮课】莫兰特 1 代！Nike JA 1 能打篮球的滑板鞋！",
+      "chars": 166,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1rJ4m157JA",
+      "platform": "B站",
+      "published_at": "2024-04",
+      "title": "500块入手 莫兰特1代 改良版本 JA1 SE 假牙配色 性价比 B级 莫兰特一代 Ja1 ja1",
+      "chars": 273,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/633074462.html",
+      "platform": "虎扑",
+      "published_at": "2025-06",
+      "title": "谈谈最近穿的几双球鞋的主观体验（lbj20、21/ja1/闪击8/闪现2/gt hustle3）",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1akKNe3EqV",
+      "platform": "B站",
+      "published_at": "2025-02",
+      "title": "战损版莫兰特1 ja1 实战长测！",
+      "chars": 131,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/61462531.html",
+      "platform": "虎扑",
+      "published_at": "2023-07",
+      "title": "有jrs知道Ja1实战如何吗",
+      "chars": 111,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2134,
+      "completion_tokens": 770,
+      "total_tokens": 2904,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2134
+    },
+    "latency_ms": 2243,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1437,
+        "completion_tokens": 212,
+        "total_tokens": 1649,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1437
+      },
+      "latency_ms": 1115,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说鞋脚一体性是优点"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称包裹不够"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确耐磨是优点"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确抓地是优点"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确鞋面强度是优点"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "泛论钩子非特指该鞋"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 5,
+    "perf_claims": 4
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "透气",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

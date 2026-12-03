@@ -59,6 +59,8 @@ node --env-file=.env --import tsx scripts/test_wiki_explain.ts   # 对照 wiki /
 
 Phase 1b 验证（20 鞋 × 4 画像 = 80 case，盲评）：Wiki·LLM 完全有据率 **96%** / 无据率 **0%** / 引文逐字准确率 **100%** / 分歧保留率 65% / 1276 tokens per case；Wiki·确定性 0 token 做到 **99%** / **0%** / **100%** / 27%；RAG·Top3 为 0% / 69% / 99% / 4% / 232 tokens；RAG·全文为 69% / 1% / 80% / 69% / 2197 tokens。报告见 `data/wiki/ab-report-phase1b3.md`，原始结果见 `data/wiki/ab-results-phase1b3.json`，人工抽检表见 `data/wiki/human-check-phase1b3.md`。Phase 1a 对照：Wiki·LLM 74%、确定性 22%。RAG·全文能看到全部语料，但引文逐字准确率明显低于 Wiki；Wiki 用可核验 claim 与覆盖标注把「过度推断」压到 0 无据。
 
+Phase 2a 扩样（新增 40 双未调过的鞋，53 个 ok 页 × 4 画像 = 212 case）：Wiki·LLM **91%** 有据 / **0%** 无据 / **100%** 引文；Wiki·确定性 **94%** / **1%** / **100%** / 0 token。旧页 96.2% → 新页 87.9%，泛化成立但打折扣；新增鞋 7/40 为薄页（17.5%），且新页 known 维度只有 1.8%，说明下一步瓶颈是补来源而不是调 prompt。报告见 `data/wiki/ab-report-phase2a.md`。
+
 ## 本地运行
 
 ```bash
@@ -117,6 +119,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | 追问有效性 | 100%（5/5） |
 | 解释有据率（LLM） | 100%（100/100，DeepSeek；无证据时客观声明，引用不足则回退证据摘录） |
 | 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 96% 完全有据 / 0% 无据 / 100% 引文准确；Wiki·确定性 99% / 0% / 100%（0 token）；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（见 `data/wiki/ab-report-phase1b3.md`） |
+| 解释层扩样 A/B（212 case，40 双新鞋） | Wiki·LLM 91% 有据 / 0% 无据 / 100% 引文；Wiki·确定性 94% / 1% / 100%（0 token）；新鞋 7/40 薄页、known 维度 1.8%（见 `data/wiki/ab-report-phase2a.md`） |
 | NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
 | Top10 覆盖 / 品牌多样性 | 40/150 双 · 平均 5.5 个品牌/画像（9 品牌库） |
 | P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |

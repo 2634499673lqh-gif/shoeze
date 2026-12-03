@@ -1,0 +1,360 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-07",
+  "brand": "耐克",
+  "model": "G.T. Jump 2",
+  "aliases": [
+    "gt jump2",
+    "gt jump 2",
+    "jump2",
+    "g.t. jump 2"
+  ],
+  "generated_at": "2026-12-03T08:43:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "c540d5e2df44fa4371b68aeef49dc8c1a6b60dbb30ee17c1159fb083c9a67c90",
+  "corpus": {
+    "sources": 5,
+    "chars": 1142,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "耐克G.T. Jump 2汇总 5 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震。短板：耐磨。存在分歧：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感炸裂，缓震出色",
+          "quote": "今年脚感最炸裂的实战鞋",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "厚底但脚感丝滑",
+          "quote": "能把这么厚底的内线鞋做的这么丝滑",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "设计可能不太耐用",
+          "quote": "看别人说他这个设计的有点不太耐用",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重心没有看起来那么高",
+          "quote": "看拆解感觉中心没有看起来那么高",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "感觉没有一代稳定",
+          "quote": "感觉没有一代稳定",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "我的cut2两只脚气垫都漏气了，还有就是稳定性怎么样",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "看拆解感觉中心没有看起来那么高",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "感觉没有一代稳定",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "缓震"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1TP411r76e",
+      "platform": "B站",
+      "published_at": "2023-07",
+      "title": "【ENZO】今年脚感最炸裂的实战鞋！名副其实！真的很好飞！GT JUMP 2 实战测评",
+      "chars": 323,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1em4y177PT",
+      "platform": "B站",
+      "published_at": "2023-07",
+      "title": "美国足科医生拆解评测 Nike G.T. Jump 2 约基奇 耐克 篮球鞋- 新球鞋刽子手 第164期",
+      "chars": 407,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1ANXqYSE2K",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "Nike Air Zoom G.T. Jump 2代 实战长测 确实是内线实战好鞋，但是不能无脑入！",
+      "chars": 181,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV13x4y1Y7VE",
+      "platform": "B站",
+      "published_at": "2024-04",
+      "title": "GT jump2代测评，非精英级慎入！随时踩着蹦床是什么感觉？",
+      "chars": 108,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1aK3TzQEqg",
+      "platform": "B站",
+      "published_at": "2025-07",
+      "title": "gtjump2上脚实测（已实战，有什么问题都可以问，up是184cm,体重85kg）",
+      "chars": 123,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1517,
+      "completion_tokens": 640,
+      "total_tokens": 2157,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1517
+    },
+    "latency_ms": 1937,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 2138,
+        "completion_tokens": 238,
+        "total_tokens": 2376,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2138
+      },
+      "latency_ms": 1102,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确目标鞋且赞脚感"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论指目标鞋厚底丝滑"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问标题非性能事实"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "评论猜测非耐磨事实"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称设计不太耐用"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称重心没那么高"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称不如一代稳定"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
+  ]
+}

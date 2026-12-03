@@ -1,0 +1,428 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-28",
+  "brand": "耐克",
+  "model": "Kobe 5 Protro",
+  "aliases": [
+    "科比5",
+    "科比 5",
+    "kobe5",
+    "kobe 5",
+    "zk5"
+  ],
+  "generated_at": "2026-12-03T08:43:38+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "51cdc5ad4d3049556ccf845fbf0bb062ff1c925cb3112ee959756725eee41516",
+  "corpus": {
+    "sources": 9,
+    "chars": 2260,
+    "rich_sources": 7
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 5 Protro汇总 9 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定。存在分歧：缓震、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "有脚感，但被指疯狂减配",
+          "quote": "疯狂减配的zk5protro",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "有脚感，整体好穿",
+          "quote": "有脚感，有抓地，有稳定性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "底太软有点泄力",
+          "quote": "個人覺得科5底太軟了",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地表现好",
+          "quote": "有脚感，有抓地，有稳定性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳定性好",
+          "quote": "有脚感，有抓地，有稳定性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "复刻版外观显臃肿",
+          "quote": "复刻版本感觉挺臃肿的",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "紫色鞋面有茄子喷感觉",
+          "quote": "我感觉这个鞋面的紫有当年茄子喷的感觉",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "有脚感，有抓地，有稳定性",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "疯狂减配的zk5protro",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "我感觉这个鞋面的紫有当年茄子喷的感觉",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "复刻版本感觉挺臃肿的",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "选对尺码后适合人群广泛",
+      "quote": "选对尺码以后适合的人群很广泛",
+      "source_id": "S3"
+    },
+    {
+      "text": "脚型不适配就别硬穿",
+      "quote": "脚型适配。不适配就别硬穿",
+      "source_id": "S7"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "稳定"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1ef4y1X7QK",
+      "platform": "B站",
+      "published_at": "2020-09",
+      "title": "科比5 protro 实战测评-时代的符号，一双哪怕减配都想拥有的神鞋",
+      "chars": 178,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1w5411E7Te",
+      "platform": "B站",
+      "published_at": "2021-02",
+      "title": "「WEN实战」疯狂减配的zk5protro  凭什么还是年度「最强」？",
+      "chars": 283,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1MtcqeVET2",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "【Sunzz潮课】Nike KOBE5 不能看价格的实战利器！",
+      "chars": 432,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1pvrmYSE7h",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "开箱｜「画蛇添足」还是「锦上添花」？NIKE KOBE 5 Protro 曼巴之年 值得入手吗？",
+      "chars": 226,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1rwfABREHj",
+      "platform": "B站",
+      "published_at": "2026-02",
+      "title": "（又是需要天选之脚）美国足科医生拆解评测 nike zoom kobe 5 protro 科比 耐克 篮球鞋- 新球鞋刽子手 第377期",
+      "chars": 327,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1mXoWBWEhx",
+      "platform": "B站",
+      "published_at": "2026-04",
+      "title": "【ENZO】时隔6年！用新体系再次测评 Kobe 5 Protro",
+      "chars": 340,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1wg4G6uEPf",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "科比5Protro实战长测｜现如今最强的科比球鞋",
+      "chars": 292,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1Py4y1S7dz",
+      "platform": "B站",
+      "published_at": "2020-12",
+      "title": "kobe 5 protro 5rings",
+      "chars": 93,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1eD421n7sJ",
+      "platform": "B站",
+      "published_at": "2024-04",
+      "title": "【对比分享】Nike Kobe 5 Protro vs  gt cut 1 强行对比",
+      "chars": 89,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2332,
+      "completion_tokens": 810,
+      "total_tokens": 3142,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2332
+    },
+    "latency_ms": 2543,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2342,
+        "completion_tokens": 245,
+        "total_tokens": 2587,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2342
+      },
+      "latency_ms": 1286,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确指zk5protro减配"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文明确说有脚感好穿"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称科5底太软泄力"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文明确说有抓地"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文明确说有稳定性"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称复刻版臃肿"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称紫色像茄子喷"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "支撑",
+    "回弹",
+    "颜值"
+  ]
+}

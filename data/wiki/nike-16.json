@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-16",
+  "brand": "耐克",
+  "model": "Freak 6",
+  "aliases": [
+    "字母哥6",
+    "字母哥 6",
+    "freak6",
+    "freak 6",
+    "zoom freak 6"
+  ],
+  "generated_at": "2026-12-03T08:43:58+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "8d32cd8babc7473fc1bc7226b38fa2a0512c469e73c0eee01ba2e98edb896c4e",
+  "corpus": {
+    "sources": 5,
+    "chars": 941,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克Freak 6汇总 5 个真实来源、3 条可核验说法（覆盖 3/10 维）。优势：缓震、包裹、回弹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震可以",
+          "quote": "缓震可以",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹不错",
+          "quote": "包裹不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌有助推感",
+          "quote": "前掌有助推感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚可试穿",
+      "quote": "宽脚试穿",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1vPYWePEsq",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "鞋会开箱 Nike Giannis Freak 6",
+      "chars": 249,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1jzxge7ErF",
+      "platform": "B站",
+      "published_at": "2024-09",
+      "title": "【灰机开箱】简单≠普通，耐克Freak 6，字母哥6代终于开箱了。",
+      "chars": 189,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/631230682.html",
+      "platform": "虎扑",
+      "published_at": "2025-03",
+      "title": "【球鞋特写】库兹马上脚黄灰色Freak6，空砍全队最高22分",
+      "chars": 186,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.hupu.com/bbs-share/632244435.html",
+      "platform": "虎扑",
+      "published_at": "2025-04",
+      "title": "[流言板]阿德托昆博上脚荧光绿色Freak6，空砍30分20篮板13助攻",
+      "chars": 205,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1MZYyeUEab",
+      "platform": "B站",
+      "published_at": "2024-08",
+      "title": "字母哥新鞋！Freak6实战测评",
+      "chars": 112,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1386,
+      "completion_tokens": 494,
+      "total_tokens": 1880,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1386
+    },
+    "latency_ms": 1628,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 690,
+        "completion_tokens": 113,
+        "total_tokens": 803,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 690
+      },
+      "latency_ms": 731,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确Freak6，直接评价缓震"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确Freak6，直接评价包裹"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确Freak6，直接描述助推"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

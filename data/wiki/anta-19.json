@@ -1,0 +1,640 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-19",
+  "brand": "安踏",
+  "model": "KT6",
+  "aliases": [
+    "kt6",
+    "kt 6",
+    "汤普森6",
+    "汤普森 6"
+  ],
+  "generated_at": "2026-12-03T08:45:13+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "1895a11025f855176a92c1ca38000da89b7219a34d39615380df4937c190f3b9",
+  "corpus": {
+    "sources": 18,
+    "chars": 5415,
+    "rich_sources": 11
+  },
+  "status": "ok",
+  "summary": "安踏KT6汇总 18 个真实来源、12 条可核验说法（覆盖 6/10 维）。优势：支撑、颜值。短板：轻量、稳定。存在分歧：缓震、包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震软弹，落地不震脚",
+          "quote": "上脚后能明显感受到软弹，跳跃落地也完全没有震脚的感觉",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震软有余而韧不足",
+          "quote": "还是显得软有余而韧不足",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "缓震非常优秀",
+          "quote": "缓震非常优秀",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹紧致，鞋脚一体",
+          "quote": "感觉只有两个字——紧致",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌硬质安踏标挤脚",
+          "quote": "前掌硬质安踏标挤的我想死",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "2.包裹（9分）刚拿到这双鞋，看到这大块的魔术贴，就知道它的包裹不可能差。",
+          "source_id": "S9",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋子重量偏重",
+          "quote": "不跟脚，重",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋子属于那种能让别人惊艳一眼，低调但是经得起推敲的颜值，鞋面不像安踏前几代（某代）那种低端容易磨损的感觉，我查了官网说叫莱卡面料，可能跟徕卡沾点关系的比较牛逼。",
+          "source_id": "S10",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "保护性出色，高帮设计更具保护性",
+          "quote": "安全性是它最大的优点，尤其是高帮的设计更具保护性",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "保护性评分高",
+          "quote": "保护性（9分）",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底像板，动作时鞋子上下窜",
+          "quote": "鞋底像一块板，虽然柔韧，但是鞋面好像带不动这个鞋底，在做动作时，鞋子会上下窜",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "对于喜欢突破的我来说启动有一些拖沓，毕竟这是为联盟的顶尖射手汤神打造的战靴，稳定性是更为重要的。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "上脚后能明显感受到软弹，跳跃落地也完全没有震脚的感觉。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "对于喜欢突破的我来说启动有一些拖沓，毕竟这是为联盟的顶尖射手汤神打造的战靴，稳定性是更为重要的。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "颜值OK，国风强烈",
+          "quote": "KT6的颜值我个人是觉得OK的",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外观简约高级",
+          "quote": "整体颜值算不上惊艳，用简约来形容我觉得很合适",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中国风配色适合装饰",
+          "quote": "中国风配色，像山水觉和千里江山图都很适合当装饰品放在桌子上",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "上脚后能明显感受到软弹，跳跃落地也完全没有震脚的感觉",
+        "source_id": "S9"
+      },
+      "con": {
+        "quote": "还是显得软有余而韧不足",
+        "source_id": "S9"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "感觉只有两个字——紧致",
+        "source_id": "S9"
+      },
+      "con": {
+        "quote": "前掌硬质安踏标挤的我想死",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚慎选，前掌TPU挤脚",
+      "quote": "这鞋就是宽脚杀手，尤其是前掌那个安踏标tpu",
+      "source_id": "S2"
+    },
+    {
+      "text": "尺码正码，按平时码买",
+      "quote": "尺码呢我觉得正码，就按照平时你的码买就行了",
+      "source_id": "S8"
+    },
+    {
+      "text": "个人感觉偏大半码",
+      "quote": "个人感觉偏大半码",
+      "source_id": "S11"
+    }
+  ],
+  "best_for": [
+    "支撑",
+    "颜值"
+  ],
+  "not_for": [
+    "轻量",
+    "稳定"
+  ],
+  "caveats": [
+    "缓震",
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV11i4y1E7Fj",
+      "platform": "B站",
+      "published_at": "2020-09",
+      "title": "【高祖讲鞋】安踏KT6实战测评，适用人群，穿搭",
+      "chars": 413,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV16t4y1v7Uw",
+      "platform": "B站",
+      "published_at": "2020-10",
+      "title": "【ENZO】KT6实战测评——稳若泰山的又一国产佳作！",
+      "chars": 328,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Vp4y1r7B4",
+      "platform": "B站",
+      "published_at": "2020-11",
+      "title": "EP682_KT6长测+拆解：球鞋实战到位，静待汤普森满血回归",
+      "chars": 478,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1AU4y1b7ud",
+      "platform": "B站",
+      "published_at": "2021-05",
+      "title": "【亚当球鞋】Vol.85 安踏KT6 LOW 实战测评 中庸才是王道？",
+      "chars": 260,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1dT4y1o7qY",
+      "platform": "B站",
+      "published_at": "2021-10",
+      "title": "安踏KT6高山流水开箱测评，不是射手的我也想穿射手鞋",
+      "chars": 341,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV14JDdYNE65",
+      "platform": "B站",
+      "published_at": "2024-11",
+      "title": "【Sunzz潮课】安踏 KT6 堆料怪不好穿！",
+      "chars": 269,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/38284686.html",
+      "platform": "虎扑",
+      "published_at": "2020-09",
+      "title": "【元气装备】KT6实战测评——总体很棒，纯射手的福音，瑕疵需注意",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/38286508.html",
+      "platform": "虎扑",
+      "published_at": "2020-09",
+      "title": "【安踏KT6】开箱&实战测评",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/39008512.html",
+      "platform": "虎扑",
+      "published_at": "2020-11",
+      "title": "KT6实战测评——射手的不二之选",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://m.hupu.com/bbs-share/38990163.html",
+      "platform": "虎扑",
+      "published_at": "2020-11",
+      "title": "KT6首发配色长篇实战测评——体验顶级射手的脚感",
+      "chars": 602,
+      "rich": true
+    },
+    {
+      "id": "S11",
+      "url": "https://m.hupu.com/bbs-share/42497063.html",
+      "platform": "虎扑",
+      "published_at": "2021-04",
+      "title": "KT6实战简评",
+      "chars": 287,
+      "rich": true
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1ih411X7Rp",
+      "platform": "B站",
+      "published_at": "2020-09",
+      "title": "KT6实战测评：华丽变身的颜值与实战兼备的球星战靴？",
+      "chars": 114,
+      "rich": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bilibili.com/video/BV1pa411A7bH",
+      "platform": "B站",
+      "published_at": "2020-10",
+      "title": "【亚当球鞋】Vol.57 安踏KT6 克莱汤普森6代实战测评",
+      "chars": 143,
+      "rich": false
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bilibili.com/video/BV1Ci4y1L7ct",
+      "platform": "B站",
+      "published_at": "2020-11",
+      "title": "舍友宿舍开箱kt6",
+      "chars": 81,
+      "rich": false
+    },
+    {
+      "id": "S15",
+      "url": "https://www.bilibili.com/video/BV1dA411M7oa",
+      "platform": "B站",
+      "published_at": "2021-02",
+      "title": "安踏ANTA KT6实战测评",
+      "chars": 125,
+      "rich": false
+    },
+    {
+      "id": "S16",
+      "url": "https://www.bilibili.com/video/BV1Uy4y1t7fM",
+      "platform": "B站",
+      "published_at": "2021-04",
+      "title": "kt6山水觉 淡雅的配色中透露着实战的力量！",
+      "chars": 50,
+      "rich": false
+    },
+    {
+      "id": "S17",
+      "url": "https://www.bilibili.com/video/BV12y4y1p7q4",
+      "platform": "B站",
+      "published_at": "2021-05",
+      "title": "安踏kt6不动如山测评",
+      "chars": 65,
+      "rich": false
+    },
+    {
+      "id": "S18",
+      "url": "https://m.hupu.com/bbs-share/34758536.html",
+      "platform": "虎扑",
+      "published_at": "2020-04",
+      "title": "年度实战神鞋预定? 安踏KT6",
+      "chars": 50,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 4451,
+      "completion_tokens": 1093,
+      "total_tokens": 5544,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4451
+    },
+    "latency_ms": 3862,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 14,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 5102,
+        "completion_tokens": 497,
+        "total_tokens": 5599,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 5102
+      },
+      "latency_ms": 1762,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说KT6软弹不震脚"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接说软有余韧不足"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接评价缓震非常优秀"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "平庸指其他方面非缓震"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文说紧致且鞋脚一体"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说前掌标挤脚"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "缺点直接写重"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定高帮保护性"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "保护性评分9分属正面"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅泛论稳定性重要非鞋款事实"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文描述动作时上下窜"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文说颜值OK且国风强"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "简约形容属正面评价"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称配色适合装饰"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 7,
+      "raw": 5
+    },
+    "unknown_dims": 4,
+    "perf_claims": 4
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "透气",
+    "抓地",
+    "支撑"
+  ]
+}

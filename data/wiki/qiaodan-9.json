@@ -1,0 +1,368 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-9",
+  "brand": "中乔体育",
+  "model": "毒牙3.0",
+  "aliases": [
+    "毒牙3",
+    "毒牙 3",
+    "毒牙3.0"
+  ],
+  "generated_at": "2026-12-03T08:45:42+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "6bd189a0598a53bac5d9de8bdb0473d0c8e40ad0f50568a17bf6c3b3e0f07024",
+  "corpus": {
+    "sources": 6,
+    "chars": 1195,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "中乔体育毒牙3.0汇总 6 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：抓地、颜值。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中底太软强度不够，上强度后脚胀疼",
+          "quote": "中底硬度30，太软了，强度不够，能揉成球",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震极限挺高",
+          "quote": "缓震极限倒是挺高的",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "毒牙3.0实战测评！宽脚后卫实战口粮好鞋！",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底摩擦力相当不错",
+          "quote": "鞋底的摩擦力也相当不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "反正我上强度打完一个百分，脚胀疼了2天。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "设计很帅，后跟牙齿配青色像竹叶青",
+          "quote": "毒牙3的设计个人感觉真的很帅，尤其是后面的牙齿，和青色搭配起来给人竹叶青的感觉",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "德古拉配色好看",
+          "quote": "另外一个德古拉配色也是鞋如其名的好看",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "缓震极限倒是挺高的",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "中底硬度30，太软了，强度不够，能揉成球",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "抓地",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1MC4y177PY",
+      "platform": "B站",
+      "published_at": "2023-11",
+      "title": "毒牙3.0实战测评！宽脚后卫实战口粮好鞋！",
+      "chars": 321,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1yT421r7SM",
+      "platform": "B站",
+      "published_at": "2024-07",
+      "title": "【布拉格方程】中乔毒牙3.0『实战体验分享』｜吹爆它！近几个月最给我惊喜的球鞋！",
+      "chars": 222,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1mpCUYeE9A",
+      "platform": "B站",
+      "published_at": "2024-10",
+      "title": "毒牙3这双实战篮球鞋是我之前错过的“小宝藏”鞋款！这个性价比可以冲了！",
+      "chars": 209,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV14xzvYnEoi",
+      "platform": "B站",
+      "published_at": "2024-11",
+      "title": "毒牙3&PRO3对比测评｜究竟是什么造成销量的差距",
+      "chars": 223,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1K2ehekEw2",
+      "platform": "B站",
+      "published_at": "2024-07",
+      "title": "毒牙3实战分享，穿第二场就已经脱胶了",
+      "chars": 109,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV17MX9YQELU",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "【布拉格方程】中乔毒牙3.5｜3.0对比｜耐磨依旧是问题！",
+      "chars": 111,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1603,
+      "completion_tokens": 643,
+      "total_tokens": 2246,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1603
+    },
+    "latency_ms": 2084,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1430,
+        "completion_tokens": 212,
+        "total_tokens": 1642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1430
+      },
+      "latency_ms": 958,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说毒牙3中底太软强度不够"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说缓震极限挺高"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "脱胶非耐磨维度"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说摩擦力相当不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确夸毒牙3设计帅"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说德古拉配色好看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-07",
+  "brand": "安踏",
+  "model": "KT8",
+  "aliases": [
+    "kt8",
+    "kt 8",
+    "汤普森8",
+    "汤普森 8"
+  ],
+  "generated_at": "2026-12-03T08:45:18+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "e3edc1c32dccddfe548386954c4289b8d0cf22d90a3fa269259a823d784536e0",
+  "corpus": {
+    "sources": 10,
+    "chars": 3132,
+    "rich_sources": 8
+  },
+  "status": "ok",
+  "summary": "安踏KT8汇总 10 个真实来源、15 条可核验说法（覆盖 7/10 维）。优势：颜值。短板：包裹、耐磨、支撑、稳定。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "全掌氮科技中底，缓震材质内嵌框架",
+          "quote": "全掌安踏氮科技中底，这个中底缓震材质不是外露的，是内嵌在缓震框架里面的",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "中底调教满意，前后过渡感不错",
+          "quote": "值得表扬的是中底的调教很满意，前后过度感不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "小体重觉得太硬",
+          "quote": "首先太硬，不知道是碳板还是太轻",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "高帮包裹不紧实不舒服",
+          "quote": "高帮包裹不紧实不舒服",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "低帮导致后跟不稳",
+          "quote": "低帮导致后跟不稳",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋带低帮后跟不紧",
+          "quote": "鞋带低帮后跟不紧",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "43码单只重量444g",
+          "quote": "43码单只重量：444g",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底不耐磨，纹路太薄",
+          "quote": "鞋底不耐磨，鞋底纹路太薄",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "两场就开始纹路减少",
+          "quote": "kt我2场直接开始减少",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌异型碳板刚性太足",
+          "quote": "全掌异型碳板，是Y字形的，刚性真的太足了",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "负面感受来自刚性过盛",
+          "quote": "所有的负面感受都来自刚性过盛",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但是我可以很负责的告诉大家，鞋面的强度很足！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "低帮导致后跟不稳",
+          "quote": "低帮导致后跟不稳",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋带低帮后跟不紧",
+          "quote": "鞋带低帮后跟不紧",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "八代鞋型很帅",
+          "quote": "八代鞋型很帅",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "很有美式风格，也很好看",
+          "quote": "很有美式风格，也很好看",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "值得表扬的是中底的调教很满意，前后过度感不错",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "首先太硬，不知道是碳板还是太轻",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "SPEED FIBER鞋面偏紧，宽脚建议大半码",
+      "quote": "脚宽的我选择了大半码（43）",
+      "source_id": "S7"
+    },
+    {
+      "text": "LA版本鞋面有延展性，按正常码选",
+      "quote": "LA版本鞋面有一定延展性、我选KT7的尺码42.5正好",
+      "source_id": "S7"
+    },
+    {
+      "text": "尺码偏小一点点，需调整鞋带",
+      "quote": "这双鞋是不是就是比正常的尺码偏小一点点",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [
+    "包裹",
+    "耐磨",
+    "支撑",
+    "稳定"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV16G4y1z7fz",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "安踏KT8开箱：品细节，等配色，听预测",
+      "chars": 303,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1sP4y1S7ha",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "【ENZO】KT8实战测评：中底结构进步大 可变鞋帮太鸡肋",
+      "chars": 358,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1vD4y1e7Qo",
+      "platform": "B站",
+      "published_at": "2022-11",
+      "title": "EP917_KT8长测&拆解：期待效果未达，实战问题不大",
+      "chars": 256,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1e4kjYmEHF",
+      "platform": "B站",
+      "published_at": "2024-12",
+      "title": "KT7&KT8&KT10实战对比测评～安踏放弃KT的证明",
+      "chars": 219,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1HT61YTEWz",
+      "platform": "B站",
+      "published_at": "2025-01",
+      "title": "【Sunzz潮课】安踏 KT8 的三个缺点！",
+      "chars": 288,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV17g1tzuEc1",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "KT8 安踏克莱汤普森正代8代 安踏KT8测评",
+      "chars": 180,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/55820738.html",
+      "platform": "虎扑",
+      "published_at": "2022-10",
+      "title": "KT8两周实战体验，评价反转！？【长文慎入】",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/56231492.html",
+      "platform": "虎扑",
+      "published_at": "2022-11",
+      "title": "【布拉格分享】来自“球鞋毁灭者”的KT8实战测评【最强的一代，我最爱的一代】",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1t8411b7GG",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "安踏KT8实战测评！KT8代到底穿着怎么样？可变式鞋帮设计有什么作用？今天这期球鞋测评解答铁子们的这些问题！",
+      "chars": 175,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/read/cv19989608",
+      "platform": "B站·专栏",
+      "published_at": "2022-11",
+      "title": "KT8实战测评：一双专为射手而生的签名鞋，看完或许你有新的看法？",
+      "chars": 147,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 15,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2971,
+      "completion_tokens": 1165,
+      "total_tokens": 4136,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2971
+    },
+    "latency_ms": 3609,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 15,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4673,
+        "completion_tokens": 495,
+        "total_tokens": 5168,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4673
+      },
+      "latency_ms": 1544,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确KT8配置描述"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中底调教满意"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "小体重觉得太硬"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "高帮包裹不紧实"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "低帮后跟不稳"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "低帮后跟不紧"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "重量数据描述"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "鞋底不耐磨"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "两场纹路减少"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "碳板刚性描述"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "负面来自刚性过盛"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "低帮后跟不稳"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "低帮后跟不紧"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "八代鞋型很帅"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "美式风格好看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 3,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 6,
+      "raw": 1
+    },
+    "unknown_dims": 4,
+    "perf_claims": 6
+  },
+  "unknown_dimensions": [
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

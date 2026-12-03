@@ -1,0 +1,299 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-22",
+  "brand": "耐克",
+  "model": "Sabrina 3",
+  "aliases": [
+    "萨布丽娜3",
+    "萨布丽娜 3",
+    "sabrina3",
+    "sabrina 3"
+  ],
+  "generated_at": "2026-12-03T08:44:01+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "e484608383405b125bf5f87418971dbb086b6d9ab9c579d8ee2b66337b2bb25f",
+  "corpus": {
+    "sources": 5,
+    "chars": 1614,
+    "rich_sources": 5
+  },
+  "status": "thin",
+  "summary": "耐克Sabrina 3汇总 5 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "别瞅毒液5纸面配置高，实际上还真没Sabrina这样的舒适度和响应性好，一个是纯硬，一个是柔和承托踩上就走。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缆绳加全攀外底锁定稳，动起来稳",
+          "quote": "这个缆绳+全攀外底是有说法，强度不怎么高但是锁定稳，动起来稳",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "标题称其帅",
+          "quote": "帅、低、平、稳",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "鞋头拇外翻挤脚，瘦脚也难受",
+      "quote": "鞋头拇外翻太tm挤脚了，我瘦脚穿着都超级难受",
+      "source_id": "S1"
+    },
+    {
+      "text": "标题指拇外翻问题",
+      "quote": "但是拇外翻且毫无新意",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1k5bdzHESW",
+      "platform": "B站",
+      "published_at": "2025-07",
+      "title": "LZL知足｜最强一代！Nike Sabrina 3 详细实战测评！设计、质感、做工、用料以及实战穿着体验和适配人群全方位剖析。",
+      "chars": 422,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1nevczkE2E",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "【ENZO】入手前必看！Sabrina3实战测评",
+      "chars": 264,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1wuYYzwEMs",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "帅帅的敷衍！Sabrina 3实战测评：帅、低、平、稳！但是拇外翻且毫无新意【鞋道馆】",
+      "chars": 405,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1NwbKz7EQB",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "（比起2代全面提升）美国足科医生拆解评测 nike sabrina 3 萨布丽娜 篮球鞋- 新球鞋刽子手 第330期",
+      "chars": 292,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/642534334.html",
+      "platform": "虎扑",
+      "published_at": "2026-09",
+      "title": "sabrina3代测评",
+      "chars": 231,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1762,
+      "completion_tokens": 571,
+      "total_tokens": 2333,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1762
+    },
+    "latency_ms": 1864,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 991,
+        "completion_tokens": 72,
+        "total_tokens": 1063,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 991
+      },
+      "latency_ms": 1471,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说Sabrina3锁定稳"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称帅，但整体敷衍"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

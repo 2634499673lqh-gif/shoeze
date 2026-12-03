@@ -1,0 +1,381 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-29",
+  "brand": "耐克",
+  "model": "Kobe 6 Protro",
+  "aliases": [
+    "科比6",
+    "科比 6",
+    "kobe6",
+    "kobe 6",
+    "zk6"
+  ],
+  "generated_at": "2026-12-03T08:43:31+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "a1e8b49f652ceec4ffa4ca666df0acd1ae2559d6f2ece6cf000abbd2c6084906",
+  "corpus": {
+    "sources": 12,
+    "chars": 1846,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 6 Protro汇总 12 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：缓震、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "复刻后跟泡棉软，几场强度就塌陷",
+          "quote": "5.6复刻后跟泡棉软，几场强度就塌陷前高后低",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前高后低很严重，影响跟腱小腿",
+          "quote": "听来听去就是前高后低很严重，会影响跟腱小腿",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前高后低影响跟腱小腿",
+          "quote": "听来听去就是前高后低很严重，会影响跟腱小腿",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值确实是很不错",
+          "quote": "不过颜值确实是很不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [
+    "缓震",
+    "稳定"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Kz4y127Uf",
+      "platform": "B站",
+      "published_at": "2021-03",
+      "title": "Kobe 6 Protro和元年科比6代对比测评",
+      "chars": 170,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1aL4y187DF",
+      "platform": "B站",
+      "published_at": "2021-09",
+      "title": "【ENZO】跟腱杀手？Kobe 6 Protro实战测评 对比Hyperattack",
+      "chars": 425,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1xhRnYyECR",
+      "platform": "B站",
+      "published_at": "2025-03",
+      "title": "zk6全明星深度实战测评！是不是韭菜鞋？和zk4、zk5怎么选？",
+      "chars": 263,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1rPK56tEui",
+      "platform": "B站",
+      "published_at": "2026-07",
+      "title": "都说科比6实战强，我穿它怎么就不得劲儿",
+      "chars": 182,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1V34y1H7G7",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "真是开箱 莆田灭世实战版本 zk6 科比6 季后赛,所见即所得。实在是太完美了",
+      "chars": 110,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Cs5NzrEfq",
+      "platform": "B站",
+      "published_at": "2025-05",
+      "title": "H12 Kobe 6 Protro 3.0 “ALL-STAR”科比6全明星黑红开箱",
+      "chars": 116,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1CFtuzHEkT",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "Nike Kobe 6 Protro 科比6代！青峰侠【Star版本】实战首选！",
+      "chars": 89,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1vYxy6UEEy",
+      "platform": "B站",
+      "published_at": "2026-10",
+      "title": "【全新升级】ZK6@Star.S 全新模具 双气垫大底全方位解析 Protro的中底外观➕元年的实战脚感",
+      "chars": 175,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1WAyxzGERa",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "VF科比6对比Star科比6 市面两家中流砥柱 究竟该选择谁？",
+      "chars": 70,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV11x1czVEHB",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "科比6暴力橙实战测评",
+      "chars": 26,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1vqsk65EZL",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "科比6测评 star 双气垫 全网唯一真实客观测评",
+      "chars": 60,
+      "rich": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV11t4P69EVH",
+      "platform": "B站",
+      "published_at": "2026-11",
+      "title": "【DK made】Zoom Kobe 6 Protro Dodgers PE 圆头系带 减震防滑 蓝白道奇队 实战篮球鞋 科比6代 馒头不够的兄弟可以看看",
+      "chars": 160,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2196,
+      "completion_tokens": 590,
+      "total_tokens": 2786,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2196
+    },
+    "latency_ms": 1907,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1714,
+        "completion_tokens": 178,
+        "total_tokens": 1892,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1714
+      },
+      "latency_ms": 905,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说复刻后跟泡棉塌陷"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称前高后低影响跟腱"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "泡棉塌陷非耐磨"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "前高后低影响跟腱小腿"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定颜值不错"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 9,
+    "perf_claims": 1
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

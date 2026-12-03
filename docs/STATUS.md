@@ -126,6 +126,19 @@
 - 产物：`data/wiki/ab-report-phase1b3.md` / `ab-results-phase1b3.json` / `human-check-phase1b3.md/.csv`；`docs/quality-report.md` Phase 1b 章节。
 - 自检：typecheck ✓ · 45/45 单测 ✓ · Wiki 引文离线核对 80/80 逐字命中 · 确定性理由 80/80 有引文、无超长。
 
+## 2026-12-03 Phase 2a 扩样：40 双新鞋泛化验证（当前最新）
+
+- **目的**：Phase 1b 的 96% / 99% 来自 20 双来源较富的试点，需验证是否过拟合。从剩余 130 双按品牌配额 + 可用来源等距抽 40 双（不挑高覆盖），编译后跑 4 画像 × 53 个 ok 页 = 212 case。
+- **薄页**：新增 40 双里 7 双 thin = **17.5%**（总样本 7/60 = 11.7%），高于 <10% 目标。原因均为数据：BIG3 6.0 Pro / Dame 8 Extply / AJ38 低帮等衍生款混写 3 双，语料过短 4 双；已列名单与原因，不靠调 prompt 掩盖。
+- **覆盖状态**：53 页 530 维 known 52（9.8%）/ weak 189 / unknown 249 / conflict 40。旧页 known 23.0%，新页仅 **1.8%**——新鞋几乎全是单来源，解释正确率高但信息密度低。
+- **A/B（212 case）**：Wiki·LLM 有据 **91%** / 无据 **0%** / 引文 **100%** / 1013 tokens；Wiki·确定性有据 **94%** / 无据 **1%** / 引文 **100%** / 0 token；RAG·Top3 2% / 46%；RAG·全文 82% / 0% / 91%。
+- **旧 vs 新**：LLM 96.2% → 87.9%（−8.3pp），确定性 97.5% → 92.4%（−5.1pp）；新鞋仍高于 70% 门槛，0–1.5% 无据、100% 引文。
+- **别名**：补 40 双中文别名（data/sources/shoe-aliases.json，现 60 双）；Kyrie 8 = 欧文8 = Kyrie Infinity，nike-34 从 0 claim 恢复到 6 claim。
+- **工程**：wiki_ab 支持 `--sample` / `--only-ok` 与分块生成（RAG·全文 6 双/请求，避免超上下文）；wiki_compile 的 index 改为合并写入，避免只编译新页时丢掉旧页；validate_pipeline 保留人工验收章节。
+- **花费**：编译约 38 万 tokens + 生成/裁判约 124 万 tokens，粗估 ¥2.5–4（含一次别名修正重编译）。
+- 产物：`data/phase2-shoes.json`、`data/wiki/ab-report-phase2a.md`、`ab-results-phase2a.json`、`human-check-phase2a.md/.csv`。
+- 自检：typecheck ✓ · 45/45 单测 ✓ · 212/212 确定性理由有引文且逐字命中 ✓ · pipeline errors=0。
+
 ## 阻塞项（需要用户提供才能继续）
 
 1. ~~DeepSeek API Key~~ ✅ 已接入（.env，gitignore），解释层激活，解释有据率 100%（100/100）

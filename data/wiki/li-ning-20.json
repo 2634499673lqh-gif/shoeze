@@ -1,0 +1,402 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-20",
+  "brand": "李宁",
+  "model": "驭帅19",
+  "aliases": [
+    "驭帅19",
+    "驭帅 19",
+    "yushuai19"
+  ],
+  "generated_at": "2026-12-03T08:44:38+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "d691af2aa02e34ec93499db26ed94f5582f8dee12da778283e4f1ee93358b248",
+  "corpus": {
+    "sources": 6,
+    "chars": 1515,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "李宁驭帅19汇总 6 个真实来源、6 条可核验说法（覆盖 4/10 维）。短板：缓震、支撑、稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震确实差点意思，感觉比利刃4震脚",
+          "quote": "缓震确实差点意思，感觉比利刃4震脚",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "驭帅19v2实战测评，对我来说体验不如高帮，耐磨一般！",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "｜驭帅19v2实战测评，对我来说体验不如高帮，耐磨一般！",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "驭帅19v2拆解长测，重心不是很低，抓地很出色！",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "伪高帮，高帮支撑就是一张纸差不多",
+          "quote": "伪高帮，这高帮支撑就是一张纸差不多",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "确实是伪高帮，崴脚时听到咔的一声",
+          "quote": "确实是伪高帮，崴脚的时候听到咔的一声",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前后掌割裂严重",
+          "quote": "前后掌割裂严重",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "看来这个落差大可能也是崴脚的原因之一。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "之前好像穿利刃4也踩过人脚，但没崴，也可能是幸存者偏差，角度问题吧。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "没有之前cba曝光的驭帅19帅",
+          "quote": "虽然没有之前cba曝光的驭帅19帅",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "这个颜色有点不好看",
+          "quote": "这个颜色有点不好看",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "扁平足足弓有明显异物感",
+      "quote": "因为我是扁平足，所以足弓有很明显的异物感",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [],
+  "not_for": [
+    "缓震",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1qZBGYKERd",
+      "platform": "B站",
+      "published_at": "2024-12",
+      "title": "高帮极速鞋‼️李宁驭帅19实战测评：太不团队了",
+      "chars": 315,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1sNBAYDE5Z",
+      "platform": "B站",
+      "published_at": "2024-12",
+      "title": "李宁驭帅19实战测评",
+      "chars": 253,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1XaPue2Ex5",
+      "platform": "B站",
+      "published_at": "2025-02",
+      "title": "「驭帅19长测拆解」去掉Ultra的门槛，实战依旧值得看",
+      "chars": 405,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1XDy6B1Ezj",
+      "platform": "B站",
+      "published_at": "2025-10",
+      "title": "篮球鞋实战测评：李宁驭帅19v2，当代篮球鞋款中“pro bounce精神”的优秀继任者",
+      "chars": 354,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV19Yb9zhEi2",
+      "platform": "B站",
+      "published_at": "2025-07",
+      "title": "驭帅19v2实战测评，对我来说体验不如高帮，耐磨一般！",
+      "chars": 86,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1LUhgzJETZ",
+      "platform": "B站",
+      "published_at": "2025-08",
+      "title": "驭帅19v2拆解长测，重心不是很低，抓地很出色！",
+      "chars": 102,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 775,
+      "total_tokens": 2515,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1740
+    },
+    "latency_ms": 2438,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 2469,
+        "completion_tokens": 280,
+        "total_tokens": 2749,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2469
+      },
+      "latency_ms": 1026,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说驭帅19缓震差"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称高帮支撑如纸"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称伪高帮并崴脚"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称前后掌割裂严重"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题式感叹非性能事实"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "称不如曝光款帅"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称颜色不好看"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "泛谈系列非目标鞋款"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 5
+    },
+    "unknown_dims": 4,
+    "perf_claims": 4
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "透气",
+    "回弹"
+  ]
+}

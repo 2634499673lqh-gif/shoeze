@@ -953,33 +953,38 @@ def compile_shoe(
 
 
 def write_index(pages: list[dict]) -> None:
+    path = WIKI_DIR / "index.json"
+    old: dict[str, dict] = {}
+    if path.exists():
+        try:
+            old = {p["shoe_id"]: p for p in json.loads(path.read_text(encoding="utf-8")).get("pages", [])}
+        except (json.JSONDecodeError, KeyError):
+            old = {}
+    new = {
+        p["shoe_id"]: {
+            "shoe_id": p["shoe_id"],
+            "brand": p["brand"],
+            "model": p["model"],
+            "status": p["status"],
+            "evidence_hash": p["evidence_hash"],
+            "sources": p["corpus"]["sources"],
+            "chars": p["corpus"]["chars"],
+            "verified_claims": p["stats"]["verified_claims"],
+            "dropped_claims": p["stats"]["dropped_claims"],
+            "dimensions_covered": sum(1 for d in p["dimensions"].values() if d.get("claims")),
+            "controversies": len(p.get("controversies") or []),
+            "mode": p["compiler"]["mode"],
+            "verifier_ok": (p["stats"].get("verifier") or {}).get("ok"),
+        }
+        for p in pages
+    }
+    merged = {**old, **new}
     index = {
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "schema_version": SCHEMA_VERSION,
-        "pages": [
-            {
-                "shoe_id": p["shoe_id"],
-                "brand": p["brand"],
-                "model": p["model"],
-                "status": p["status"],
-                "evidence_hash": p["evidence_hash"],
-                "sources": p["corpus"]["sources"],
-                "chars": p["corpus"]["chars"],
-                "verified_claims": p["stats"]["verified_claims"],
-                "dropped_claims": p["stats"]["dropped_claims"],
-                "dimensions_covered": sum(
-                    1 for d in p["dimensions"].values() if d.get("claims")
-                ),
-                "controversies": len(p.get("controversies") or []),
-                "mode": p["compiler"]["mode"],
-                "verifier_ok": (p["stats"].get("verifier") or {}).get("ok"),
-            }
-            for p in sorted(pages, key=lambda x: x["shoe_id"])
-        ],
+        "pages": [merged[k] for k in sorted(merged)],
     }
-    (WIKI_DIR / "index.json").write_text(
-        json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
+    path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main() -> None:

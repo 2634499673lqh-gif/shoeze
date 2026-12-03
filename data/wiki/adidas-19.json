@@ -1,0 +1,329 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-19",
+  "brand": "adidas",
+  "model": "Don Issue 4",
+  "aliases": [
+    "米切尔4",
+    "米切尔 4",
+    "don issue 4",
+    "don4"
+  ],
+  "generated_at": "2026-12-03T08:44:54+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "44d20c5ff4bcfc74f5c724c96487940bde65d4191df72636296073a463fa1e41",
+  "corpus": {
+    "sources": 6,
+    "chars": 1713,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "adidasDon Issue 4汇总 6 个真实来源、3 条可核验说法（覆盖 3/10 维）。优势：缓震、包裹、抓地。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "新中底布提升韧度与抗衰减",
+          "quote": "米4新中底布，lightsrike韧度明显提升，抗衰减度大幅度提升",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹不掉后跟",
+          "quote": "包裹不掉 后 跟！！！！",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "我觉得，确实，拔管子，一了百了，轻轻松松。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底抓地完美",
+          "quote": "鞋底抓地完美",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "脚背偏低，适合大体重",
+      "quote": "这双脚背低了点，穿着感觉很韧弹，是我很喜欢的大体重专属场地感",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "抓地"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1cU4y1k7D8",
+      "platform": "B站",
+      "published_at": "2022-08",
+      "title": "全新设计细节值得你的关注 | 米切尔4实战测评",
+      "chars": 332,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV11d4y1P7im",
+      "platform": "B站",
+      "published_at": "2022-08",
+      "title": "EP886_米切尔4代开箱初体验：依旧是上市就5折 可惜弱点没有进步",
+      "chars": 332,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV13G4y1z7wN",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "【ENZO】米切尔4实战测评：细节进步大 中底啥时候换？",
+      "chars": 450,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1wV4y1w7NJ",
+      "platform": "B站",
+      "published_at": "2022-12",
+      "title": "米切尔4代 实战测评：结构出彩，超出预期！2开冲爆！",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1ts4y1T7W9",
+      "platform": "B站",
+      "published_at": "2023-05",
+      "title": "【Sunzz潮课】300元！米切尔 4 代最大的优点就是便宜！",
+      "chars": 269,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1oK411Z71j",
+      "platform": "B站",
+      "published_at": "2022-09",
+      "title": "adidas D.O.N. Issue 4实战评测！米切尔4代到底是进步了还是退步了？今天代铁子们仔细看看！",
+      "chars": 114,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1856,
+      "completion_tokens": 649,
+      "total_tokens": 2505,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1856
+    },
+    "latency_ms": 2152,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 1572,
+        "completion_tokens": 191,
+        "total_tokens": 1763,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1572
+      },
+      "latency_ms": 853,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确米4中底布提升韧度抗衰减"
+        },
+        "c2": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "泛指阿迪bounce/lightstrike非专指米4"
+        },
+        "c3": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论个人脚感且与正文体重矛盾"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "省流明确米4包裹不掉跟"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "省流明确米4抓地完美"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

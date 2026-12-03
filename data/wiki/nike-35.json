@@ -1,0 +1,408 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-35",
+  "brand": "耐克",
+  "model": "Air Jordan 38",
+  "aliases": [
+    "aj38",
+    "air jordan 38",
+    "乔丹38"
+  ],
+  "generated_at": "2026-12-03T08:44:05+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "49cc2c80a9d1da337e63b6cdcf29f730cf2770ee6f1e7bf606e3369f7da17389",
+  "corpus": {
+    "sources": 8,
+    "chars": 1172,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "耐克Air Jordan 38汇总 8 个真实来源、4 条可核验说法（覆盖 1/10 维）。短板：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "第一场鞋底就碎裂，被称为通病",
+          "quote": "第一场鞋底就有碎裂",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "内侧掉渣影响不大",
+          "quote": "内侧掉渣其实没什么影响",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "外侧防侧翻脚大面积开裂不能接受",
+          "quote": "外侧防侧翻脚会大面积开裂就让人不能接受了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "开胶问题导致不适合实战党",
+          "quote": "aj38开胶的问题就导致这个鞋不可能值得实战党使用",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "AJ38外场防滑测评抢先看！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "AJ38外场防滑测评抢先看！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        },
+        {
+          "quote": "魔鬼主场抓地测评见真章！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "正码穿问题不大",
+      "quote": "它正码穿问题是不大",
+      "source_id": "S1"
+    },
+    {
+      "text": "宽脚会被挤小脚趾",
+      "quote": "宽脚的人会被挤小脚趾",
+      "source_id": "S1"
+    },
+    {
+      "text": "宽脚建议选大0.5-1码",
+      "quote": "建议宽脚人群购买可以选大0.5-1码",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1q1421D7A6",
+      "platform": "B站",
+      "published_at": "2024-03",
+      "title": "【灰机实战】鞋底碎裂是通病？！AJ38实战体验来了！欢迎穿过的朋友分享感受。",
+      "chars": 286,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1fE421L7m8",
+      "platform": "B站",
+      "published_at": "2024-05",
+      "title": "【布拉格方程】AJ38低帮『实战体验分享』｜一小时就开胶，失望！",
+      "chars": 270,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1KM4y1p7oq",
+      "platform": "B站",
+      "published_at": "2023-08",
+      "title": "AJ38外场防滑测评抢先看！和AJ8到底哪家强？魔鬼主场抓地测评见真章！",
+      "chars": 78,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1Yz4y1M7kr",
+      "platform": "B站",
+      "published_at": "2023-08",
+      "title": "AJ38实战测评！中底结构值得嚼碎了研究！",
+      "chars": 124,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1cj411r72u",
+      "platform": "B站",
+      "published_at": "2023-08",
+      "title": "AJ38实战测评：对于我个人而言，它是一代合格的转型之作，那它对于你而言，会是那双“梦中情鞋”吗？",
+      "chars": 146,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1ZN4y1i7zt",
+      "platform": "B站",
+      "published_at": "2024-01",
+      "title": "AJ38低帮实战初体验！优化后确实是比高帮更可靠的实战鞋！/Jordan38 low",
+      "chars": 105,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1uW421N7Vm",
+      "platform": "B站",
+      "published_at": "2024-02",
+      "title": "aj38low实战测评！低帮结构脚感都不变，还更灵活！喜欢aj32的选手不容错过！",
+      "chars": 88,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV13F4m1N79U",
+      "platform": "B站",
+      "published_at": "2024-04",
+      "title": "Aj38low郭艾伦测评",
+      "chars": 75,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 6,
+    "usage": {
+      "prompt_tokens": 1613,
+      "completion_tokens": 1002,
+      "total_tokens": 2615,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1613
+    },
+    "latency_ms": 2861,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 6,
+      "usage": {
+        "prompt_tokens": 2125,
+        "completion_tokens": 341,
+        "total_tokens": 2466,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2125
+      },
+      "latency_ms": 1501,
+      "verdicts": {
+        "c1": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "低帮郭艾伦配色非目标款"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确鞋底碎裂"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅评论者个人观点"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称不能接受"
+        },
+        "c5": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "低帮非目标款"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "开胶致不适合实战"
+        },
+        "c7": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "低帮郭艾伦配色非目标款"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "低帮非目标款"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题无性能结论"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "低帮郭艾伦配色非目标款"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 0,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 3
+    },
+    "unknown_dims": 8,
+    "perf_claims": 0
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}
