@@ -54,7 +54,7 @@ interface LivePayload {
   };
   clarifyCount: number;
   issues: string[];
-  reasonSource?: 'llm' | 'template';
+  reasonSource?: 'llm' | 'wiki' | 'wiki-llm' | 'hybrid' | 'template';
   top: LiveShoe[];
   rejectedCount: number;
   candidateCount: number;
@@ -406,8 +406,16 @@ export default function ResultsPage() {
                 ? `自检 ${live.issues.length === 0 ? "通过" : `${live.issues.length} 问题`}`
                 : `离线快照 · 模板解释`}
             </Chip>
-            <Chip tone={view.reasonSource === 'llm' ? 'accent' : 'ghost'}>
-              {view.reasonSource === 'llm' ? 'LLM 有据解释' : '确定性模板解释'}
+            <Chip tone={view.reasonSource === 'template' ? 'ghost' : 'accent'}>
+              {view.reasonSource === 'llm'
+                ? 'LLM 有据解释'
+                : view.reasonSource === 'wiki-llm'
+                  ? 'Wiki 知识页 + LLM 解释'
+                  : view.reasonSource === 'wiki'
+                    ? 'Wiki 知识页解释'
+                    : view.reasonSource === 'hybrid'
+                      ? 'Wiki + RAG 混合解释'
+                      : '确定性模板解释'}
             </Chip>
           </div>
         </div>

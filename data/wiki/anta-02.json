@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "shoe_id": "anta-02",
+  "brand": "安踏",
+  "model": "狂潮5 Pro",
+  "aliases": [
+    "狂潮5",
+    "狂潮5Pro",
+    "狂潮5 Pro",
+    "Shock Wave 5"
+  ],
+  "generated_at": "2026-12-03T06:21:34+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "85165c0a374d3ca774358ec0afe506c2abaf4b795ccda65ae8c54e9aa8ef68f4",
+  "corpus": {
+    "sources": 2,
+    "chars": 532,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "安踏狂潮5 Pro汇总 2 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "曜日配色阳光明媚",
+          "quote": "很明媚的阳光",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1rF411D7xs",
+      "platform": "B站",
+      "published_at": "2023-09",
+      "title": "鞋会开箱 | 安踏 狂潮5 Pro 黑武士 & 传承",
+      "chars": 293,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/read/cv28494460",
+      "platform": "B站·专栏",
+      "published_at": "2023-12",
+      "title": "欧文的狂潮5Pro PE配色—— Sun曜日配色抢鲜开箱",
+      "chars": 239,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 1,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 992,
+      "completion_tokens": 393,
+      "total_tokens": 1385,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 224
+    },
+    "latency_ms": 1931,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 770,
+        "completion_tokens": 87,
+        "total_tokens": 857,
+        "prompt_tokens_details": {
+          "cached_tokens": 636
+        },
+        "prompt_cache_hit_tokens": 636,
+        "prompt_cache_miss_tokens": 134
+      },
+      "latency_ms": 797,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论非事实，且非直接描述"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持结论"
+        }
+      }
+    }
+  }
+}

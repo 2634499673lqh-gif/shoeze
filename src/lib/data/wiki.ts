@@ -1,0 +1,85 @@
+/**LLM Wiki 读取层：编译产物在 data/wiki/{shoe_id}.json，运行时只读，不调用 LLM。
+ *
+ * 页面由 scripts/wiki_compile.py 在写入期生成并逐条核验引文；
+ * 查询期只需按用户画像挑选已核验 claim，因此延迟/成本与 RAG 完全不同。
+ */
+import { readFileSync, statSync } from 'node:fs';
+import path from 'node:path';
+
+export interface WikiClaim {
+  text: string;
+  quote: string;
+  source_id: string;
+  polarity: 'pro' | 'con' | 'neutral';
+  verified?: boolean;
+}
+
+export interface WikiDimension {
+  label: string;
+  level: 'strong' | 'positive' | 'neutral' | 'mixed' | 'negative' | 'weak' | 'insufficient';
+  confidence: number;
+  consensus: string;
+  evidence_sources: number;
+  claims: WikiClaim[];
+}
+
+export interface WikiControversy {
+  dim: string;
+  topic: string;
+  pro: { quote: string; source_id: string };
+  con: { quote: string; source_id: string };
+  note: string;
+}
+
+export interface WikiPage {
+  schema_version: number;
+  shoe_id: string;
+  brand: string;
+  model: string;
+  aliases?: string[];
+  generated_at: string;
+  compiler: { name: string; version: string; prompt_version: string; model: string; mode: string };
+  evidence_hash: string;
+  corpus: { sources: number; chars: number; rich_sources: number };
+  status: 'ok' | 'thin';
+  summary: string;
+  dimensions: Record<string, WikiDimension>;
+  controversies: WikiControversy[];
+  fit_notes: { text: string; quote: string; source_id: string }[];
+  best_for: string[];
+  not_for: string[];
+  caveats: string[];
+  sources: {
+    id: string;
+    url: string;
+    platform: string;
+    published_at: string;
+    title: string;
+    chars: number;
+    rich: boolean;
+  }[];
+  stats: Record<string, unknown>;
+}
+
+const cache = new Map<string, { mtimeMs: number; page: WikiPage | null }>();
+
+export function loadWiki(shoeId: string): WikiPage | null {
+  if (!/^[a-z0-9-]+$/.test(shoeId)) return null;
+  const file = path.join(process.cwd(), 'data', 'wiki', `${shoeId}.json`);
+  let mtimeMs: number;
+  try {
+    mtimeMs = statSync(file).mtimeMs;
+  } catch {
+    return null;
+  }
+  const hit = cache.get(shoeId);
+  if (hit && hit.mtimeMs === mtimeMs) return hit.page;
+  try {
+    const page = JSON.parse(readFileSync(file, 'utf8')) as WikiPage;
+    cache.set(shoeId, { mtimeMs, page });
+    return page;
+  } catch {
+    cache.set(shoeId, { mtimeMs, page: null });
+    return null;
+  }
+}

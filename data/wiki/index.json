@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-03T06:22:00+0000",
+  "schema_version": 1,
+  "pages": [
+    {
+      "shoe_id": "anta-02",
+      "brand": "安踏",
+      "model": "狂潮5 Pro",
+      "status": "thin",
+      "evidence_hash": "85165c0a374d3ca774358ec0afe506c2abaf4b795ccda65ae8c54e9aa8ef68f4",
+      "sources": 2,
+      "chars": 532,
+      "verified_claims": 1,
+      "dropped_claims": 1,
+      "dimensions_covered": 1,
+      "controversies": 0,
+      "mode": "llm+verify",
+      "verifier_ok": true
+    },
+    {
+      "shoe_id": "anta-14",
+      "brand": "安踏",
+      "model": "KAI 1",
+      "status": "ok",
+      "evidence_hash": "9b94ea9fa8200f339dad1685270d7eca2a731b789c62b04c94b3a398ef97bdb9",
+      "sources": 10,
+      "chars": 2582,
+      "verified_claims": 6,
+      "dropped_claims": 1,
+      "dimensions_covered": 4,
+      "controversies": 0,
+      "mode": "llm+verify",
+      "verifier_ok": true
+    },
+    {
+      "shoe_id": "li-ning-02",
+      "brand": "李宁",
+      "model": "韦德之道10",
+      "status": "ok",
+      "evidence_hash": "3a9bd32e0c72315521f12b8f32940ea357853f1639b817fb5b2d8dae4ea11a96",
+      "sources": 11,
+      "chars": 3692,
+      "verified_claims": 17,
+      "dropped_claims": 1,
+      "dimensions_covered": 9,
+      "controversies": 1,
+      "mode": "llm+verify",
+      "verifier_ok": true
+    },
+    {
+      "shoe_id": "li-ning-21",
+      "brand": "李宁",
+      "model": "利刃6",
+      "status": "ok",
+      "evidence_hash": "747e3dbdec27c57ff03770f0858a729e9cd7720ca3a5397333f4af8c7521f462",
+      "sources": 16,
+      "chars": 2090,
+      "verified_claims": 5,
+      "dropped_claims": 2,
+      "dimensions_covered": 4,
+      "controversies": 1,
+      "mode": "llm+verify",
+      "verifier_ok": true
+    },
+    {
+      "shoe_id": "li-ning-28",
+      "brand": "李宁",
+      "model": "利刃4",
+      "status": "thin",
+      "evidence_hash": "c1489cba76e26510003bb2208fc9508d1a6502a06f57318e9808eef4a9681c99",
+      "sources": 7,
+      "chars": 1544,
+      "verified_claims": 1,
+      "dropped_claims": 3,
+      "dimensions_covered": 1,
+      "controversies": 0,
+      "mode": "llm+verify",
+      "verifier_ok": true
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "shoe_id": "li-ning-02",
+  "brand": "李宁",
+  "model": "韦德之道10",
+  "aliases": [
+    "韦德之道10",
+    "韦德之道 10",
+    "WOW10",
+    "wow10"
+  ],
+  "generated_at": "2026-12-03T06:21:57+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "3a9bd32e0c72315521f12b8f32940ea357853f1639b817fb5b2d8dae4ea11a96",
+  "corpus": {
+    "sources": 11,
+    "chars": 3692,
+    "rich_sources": 9
+  },
+  "status": "ok",
+  "summary": "李宁韦德之道10汇总 11 个真实来源、17 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹、颜值。短板：透气。存在分歧：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "轻体重也能踩开䨻，缓震脚感好",
+          "quote": "虽然我的体重较轻，但是依然可以踩开䨻，可以明显感受到中底缓震",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "缓震完全够用，中底配置顶级",
+          "quote": "两双鞋的缓震对我来说都是完全够用的",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面厚实有支撑，包裹好不易变形",
+          "quote": "鞋面的材料比较厚实有支撑，可以很好的包裹，不易变形",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "鞋楦前中后段包裹贴合，可给10分",
+          "quote": "整个鞋楦的前中后段包裹都相当贴合",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": []
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "使用半年鞋底磨损不高",
+          "quote": "使用半年后鞋底磨损不高",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "外底相当耐磨",
+          "quote": "这一代的外底不仅抓地表现优秀，还相当耐磨",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "鞋底贴纸处纹路崩掉，建议少打外场",
+          "quote": "这些地方的鞋底纹路不见了，可以看到不是被磨掉的，而是崩掉了",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面厚实，透气性一般",
+          "quote": "鞋面材料比较厚实，透气性一般",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true
+        },
+        {
+          "text": "透气及格不捂脚，但距优秀有差距",
+          "quote": "透气性方面，可以给到及格水平，不捂脚，但距离优秀方面，还有一段路要走",
+          "source_id": "S9",
+          "polarity": "neutral",
+          "verified": true
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋底纹路密集，防滑效果不错",
+          "quote": "比较密集，防滑效果不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "抓地比9代优秀太多，表现优秀",
+          "quote": "比9代优秀太多了，这才是合格的篮球鞋外底",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "高帮保护脚踝，前侧外突防侧翻",
+          "quote": "高帮可以极好的保护脚踝",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        },
+        {
+          "text": "抗扭与防侧翻都相当优秀",
+          "quote": "整双鞋的抗扭与防侧翻都是相当优秀的水平",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "重心贴地，防侧翻角延伸设计",
+          "quote": "WOW10的重心是做的非常贴地的，防侧翻角的延申设计",
+          "source_id": "S9",
+          "polarity": "neutral",
+          "verified": true
+        },
+        {
+          "text": "前侧外突可很好防止侧翻",
+          "quote": "可以很好的防止侧翻",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "动态脚感回弹明显，受益于异形碳板",
+          "quote": "动态脚感也是回弹很明显的，可能是受益于异形碳板",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "阳光之州配色好看，颜值不错",
+          "quote": "是好看的，颜值不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "使用半年后鞋底磨损不高",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "这些地方的鞋底纹路不见了，可以看到不是被磨掉的，而是崩掉了",
+        "source_id": "S7"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "高帮41码比耐克41大半码",
+      "quote": "鞋子比耐克41大半码",
+      "source_id": "S7"
+    },
+    {
+      "text": "41码初上脚前掌有空间，中段两侧挤压",
+      "quote": "初上脚感觉前脚掌有一定空间，舒适度高，脚掌中段两侧有挤压感",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "透气"
+  ],
+  "caveats": [
+    "耐磨"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1CW4y127Z9",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "韦德之道10绽放上脚体验及尺码建议",
+      "chars": 149,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1td4y1S7ov",
+      "platform": "B站",
+      "published_at": "2022-07",
+      "title": "带你们看看李宁韦德之道10不市售配色！",
+      "chars": 242,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1jM411t7uj",
+      "platform": "B站",
+      "published_at": "2023-01",
+      "title": "李宁韦德之道10 测试R1配色开箱及上脚",
+      "chars": 168,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1ek4y1H7pc",
+      "platform": "B站",
+      "published_at": "2023-06",
+      "title": "配置降级还不耐磨❗️韦德之道10高低帮居然相差这么多❗️",
+      "chars": 586,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1VH4y1f7fx",
+      "platform": "B站",
+      "published_at": "2023-10",
+      "title": "『新款速递』倒闭预定？韦德之道10动物园开个箱",
+      "chars": 161,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/read/cv17391303",
+      "platform": "B站·专栏",
+      "published_at": "2022-07",
+      "title": "韦德之道10（wow10）开箱&上脚初体验",
+      "chars": 428,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/read/cv32003846",
+      "platform": "B站·专栏",
+      "published_at": "2024-02",
+      "title": "韦德之道10篮球爱好者真实体验",
+      "chars": 641,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/55541160.html",
+      "platform": "虎扑",
+      "published_at": "2022-09",
+      "title": "关于AJ37和WOW10的实战感受",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/56225880.html",
+      "platform": "虎扑",
+      "published_at": "2022-11",
+      "title": "\"年度最佳实战鞋？\"——WOW10实战长测",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV178411x7nd",
+      "platform": "B站",
+      "published_at": "2022-10",
+      "title": "韦德之道10白热 需要了解的细节",
+      "chars": 38,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV15w411q7oo",
+      "platform": "B站",
+      "published_at": "2023-10",
+      "title": "开箱‼️李宁韦德之道10绅士",
+      "chars": 73,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 17,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 3375,
+      "completion_tokens": 1372,
+      "total_tokens": 4747,
+      "prompt_tokens_details": {
+        "cached_tokens": 3200
+      },
+      "prompt_cache_hit_tokens": 3200,
+      "prompt_cache_miss_tokens": 175
+    },
+    "latency_ms": 5389,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 18,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 9061,
+        "completion_tokens": 623,
+        "total_tokens": 9684,
+        "prompt_tokens_details": {
+          "cached_tokens": 640
+        },
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 8421
+      },
+      "latency_ms": 3942,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说WOW10轻体重可踩开"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "对比中称缓震够用配置顶级"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述鞋面包裹好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹可给10分"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称半年磨损不高"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称外底相当耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出纹路崩掉缺点"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "透气一般偏负面"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "及格但不优秀，中性偏弱"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称防滑效果不错"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抓地优秀"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称高帮保护脚踝"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抗扭防侧翻优秀"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述重心与设计"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称可防侧翻"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称回弹明显"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称颜值不错"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文仅说见仁见智，丑是评论"
+        }
+      }
+    }
+  }
+}
