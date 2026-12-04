@@ -8,7 +8,7 @@
     "air jordan 38",
     "乔丹38"
   ],
-  "generated_at": "2026-12-03T08:44:05+0000",
+  "generated_at": "2026-12-04T02:08:16+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,84 +16,83 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "49cc2c80a9d1da337e63b6cdcf29f730cf2770ee6f1e7bf606e3369f7da17389",
+  "evidence_hash": "f6461e131aa89056dfd4202694138cfb6c7ba279575f829947a66af0323e4a10",
   "corpus": {
-    "sources": 8,
-    "chars": 1172,
-    "rich_sources": 2
+    "sources": 11,
+    "chars": 2288,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "耐克Air Jordan 38汇总 8 个真实来源、4 条可核验说法（覆盖 1/10 维）。短板：耐磨。",
+  "status": "ok",
+  "summary": "耐克Air Jordan 38汇总 11 个真实来源、18 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定、颜值。短板：耐磨。存在分歧：回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底被评最舒服篮球鞋，脚感爆炸不泄力",
+          "quote": "中底是我穿过最舒服的篮球鞋，没有之一",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "全掌气垫加肥龙框架，脚感爆炸",
+          "quote": "全掌Zoom Stoble搭配致敬aj8x型绑带的pebax板，以及首次使用的cushlon3.0，脚感在相当爆炸的同时",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中段和后跟包裹很足，整体包裹正常",
+          "quote": "中段和后跟包裹很足，是我穿了这么多鞋中最足的一双之一",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体包裹处于正常水平",
+          "quote": "整体包裹处于一个正常水平",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
       "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "durability": {
-      "label": "耐磨",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "第一场鞋底就碎裂，被称为通病",
-          "quote": "第一场鞋底就有碎裂",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "内侧掉渣影响不大",
-          "quote": "内侧掉渣其实没什么影响",
-          "source_id": "S1",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "外侧防侧翻脚大面积开裂不能接受",
-          "quote": "外侧防侧翻脚会大面积开裂就让人不能接受了",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "开胶问题导致不适合实战党",
-          "quote": "aj38开胶的问题就导致这个鞋不可能值得实战党使用",
+          "text": "42码单只重量380g",
+          "quote": "Jordan AJ38 42码380g",
           "source_id": "S4",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
           "kind": "off_dim"
         }
@@ -103,8 +102,53 @@
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "AJ38外场防滑测评抢先看！",
-          "source_id": "S3",
+          "quote": "鞋面由皮质和编织混搭，上脚重量意外的轻，中段镂空很透气，但强度相当足，pebax板在侧向给的支撑恍惚中有种aj28侧向碳板的感觉。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "第一场鞋底就碎裂，防侧翻角大面积开裂",
+          "quote": "第一场鞋底就有碎裂",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "防侧翻角穿9个月基本断干净，是设计问题",
+          "quote": "防侧翻角不用说，我的穿了9个月左右基本断干净了，确实是设计问题",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "耐磨一般但够用",
+          "quote": "耐磨一般但够用",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "外底这双龙年配色是xdr，抓地很稳，耐磨一般但够用，主要是纹路细了点。",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "verified": false
@@ -113,110 +157,213 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中段镂空很透气",
+          "quote": "中段镂空很透气",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中段有非常多打孔",
+          "quote": "中段有非常多的打孔",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "龙年配色XDR外底抓地很稳",
+          "quote": "外底这双龙年配色是xdr，抓地很稳",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓支撑太足，扁平足需选大半码",
+          "quote": "由于pebax支撑片的存在，这双鞋的足弓支撑给的太足",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "advice"
+        },
+        {
+          "text": "Pebax板侧向支撑强，有AJ28碳板感",
+          "quote": "pebax板在侧向给的支撑恍惚中有种aj28侧向碳板的感觉",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "X型TPU上包提升前中段稳定和防侧翻",
+          "quote": "对于前中段的稳定有非常好的控制作用，防侧翻有非常好的提高",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻非常NB，加宽外底不易翻",
+          "quote": "好在防侧翻非常nb，pebax延伸和防侧翻角让你基本不会翻过去，加上加宽的外底",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感爆炸，弹射感不算很足但不拖沓",
+          "quote": "脚感在相当爆炸的同时没有太过泄力",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "Pebax板未一体，弹射感不算很足",
+          "quote": "比较可惜的是pebax板没有做成一体，因此弹射感不算很足",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
       "source_count": 1,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "AJ38外场防滑测评抢先看！",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "verified": false
-        },
-        {
-          "quote": "魔鬼主场抓地测评见真章！",
-          "source_id": "S3",
+          "quote": "比较可惜的是pebax板没有做成一体，因此弹射感不算很足，但绝不是拖沓的那一种。",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "verified": false
         }
       ]
     },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值真他妈的帅，高帮很牛逼",
+          "quote": "颜值：真他妈的帅，这个高帮真的牛逼",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [
+  "controversies": [
     {
-      "text": "正码穿问题不大",
-      "quote": "它正码穿问题是不大",
-      "source_id": "S1"
-    },
-    {
-      "text": "宽脚会被挤小脚趾",
-      "quote": "宽脚的人会被挤小脚趾",
-      "source_id": "S1"
-    },
-    {
-      "text": "宽脚建议选大0.5-1码",
-      "quote": "建议宽脚人群购买可以选大0.5-1码",
-      "source_id": "S1"
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "脚感在相当爆炸的同时没有太过泄力",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "比较可惜的是pebax板没有做成一体，因此弹射感不算很足",
+        "source_id": "S5"
+      },
+      "note": "同一来源前后说法不一"
     }
   ],
-  "best_for": [],
+  "fit_notes": [
+    {
+      "text": "宽脚建议选大0.5-1码，正码会挤小脚趾",
+      "quote": "建议宽脚人群购买可以选大0.5-1码",
+      "source_id": "S1"
+    },
+    {
+      "text": "扁平足选大半码，其他脚型正常即可",
+      "quote": "扁平足选打半码，其他脚型正常即可",
+      "source_id": "S5"
+    },
+    {
+      "text": "鞋头处有点空，中后段包裹足",
+      "quote": "鞋头处有点空，好在中段和后跟包裹很足",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
   "not_for": [
     "耐磨"
   ],
-  "caveats": [],
+  "caveats": [
+    "回弹"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -238,6 +385,33 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/read/cv23674835",
+      "platform": "B站·专栏",
+      "published_at": "2023-05",
+      "title": "AJ38开箱+实战初体验分享！乔34以来最好的正代？今年啥配置？",
+      "chars": 304,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv23788446",
+      "platform": "B站·专栏",
+      "published_at": "2023-05",
+      "title": "Air Jordan 38开箱：AJ正代的魅力消失了？",
+      "chars": 327,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://bbs.hupu.com/637623934.html",
+      "platform": "虎扑",
+      "published_at": "2026-02",
+      "title": "AJ38分享",
+      "chars": 485,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1KM4y1p7oq",
       "platform": "B站",
       "published_at": "2023-08",
@@ -246,7 +420,7 @@
       "rich": false
     },
     {
-      "id": "S4",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1Yz4y1M7kr",
       "platform": "B站",
       "published_at": "2023-08",
@@ -255,7 +429,7 @@
       "rich": false
     },
     {
-      "id": "S5",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1cj411r72u",
       "platform": "B站",
       "published_at": "2023-08",
@@ -264,7 +438,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1ZN4y1i7zt",
       "platform": "B站",
       "published_at": "2024-01",
@@ -273,7 +447,7 @@
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1uW421N7Vm",
       "platform": "B站",
       "published_at": "2024-02",
@@ -282,7 +456,7 @@
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV13F4m1N79U",
       "platform": "B站",
       "published_at": "2024-04",
@@ -292,117 +466,179 @@
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 6,
+    "verified_claims": 18,
+    "dropped_claims": 4,
     "usage": {
-      "prompt_tokens": 1613,
-      "completion_tokens": 1002,
-      "total_tokens": 2615,
+      "prompt_tokens": 2425,
+      "completion_tokens": 1609,
+      "total_tokens": 4034,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2176
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1613
+      "prompt_cache_hit_tokens": 2176,
+      "prompt_cache_miss_tokens": 249
     },
-    "latency_ms": 2861,
+    "latency_ms": 5398,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 6,
+      "claims_checked": 22,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 2125,
-        "completion_tokens": 341,
-        "total_tokens": 2466,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2125
+        "prompt_tokens": 8192,
+        "completion_tokens": 762,
+        "total_tokens": 8954,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 7808
       },
-      "latency_ms": 1501,
+      "latency_ms": 4190,
       "verdicts": {
         "c1": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "低帮郭艾伦配色非目标款"
+          "reason": "明确评AJ38中底最舒服"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确鞋底碎裂"
+          "polarity": "pro",
+          "reason": "引文直接称脚感爆炸"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅评论者个人观点"
+          "polarity": "pro",
+          "reason": "引文称中后段包裹最足"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文称不能接受"
+          "polarity": "neutral",
+          "reason": "正常水平属中性描述"
         },
         "c5": {
-          "about_target": false,
+          "about_target": true,
           "entailed": false,
-          "polarity": "con",
-          "reason": "低帮非目标款"
+          "polarity": "pro",
+          "reason": "引文无380g数据"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "开胶致不适合实战"
+          "polarity": "neutral",
+          "reason": "仅列重量数据"
         },
         "c7": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "低帮郭艾伦配色非目标款"
+          "reason": "首场碎裂属负面"
         },
         "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "断角属设计问题负面"
+        },
+        "c9": {
           "about_target": false,
           "entailed": false,
           "polarity": "con",
-          "reason": "低帮非目标款"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅标题无性能结论"
+          "reason": "低帮衍生版非目标款"
         },
         "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "一般但够用偏中性"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说AJ38中段透气"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述鞋面打孔配置"
+        },
+        "c13": {
           "about_target": false,
           "entailed": false,
+          "polarity": "con",
+          "reason": "低帮衍生版且为评论"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "低帮郭艾伦配色非目标款"
+          "reason": "龙年配色抓地稳"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓支撑足需大半码"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "侧向支撑强如碳板"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "X型TPU提升稳定防侧翻"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻强不易翻"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "脚感爆炸不泄力"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "弹射感不足"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确AJ38且直接夸颜值"
+        },
+        "c22": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是AJ38 Low郭艾伦配色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 0,
-      "advice": 0,
+      "perf": 10,
+      "config": 3,
+      "advice": 1,
       "fit": 0,
       "comment": 0,
       "off_dim": 4,
       "raw": 3
     },
-    "unknown_dims": 8,
-    "perf_claims": 0
+    "unknown_dims": 1,
+    "perf_claims": 10
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
-    "透气",
-    "支撑",
-    "稳定",
-    "回弹",
-    "颜值"
+    "缓震"
   ]
 }

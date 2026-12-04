@@ -1,356 +1,396 @@
 {
- "project": "ShoeZe",
- "updated": "2026-12-03",
- "current": "phase-2a-expansion-done",
- "overall_percent": 99,
- "milestones": [
-  {
-   "id": "M0",
-   "name": "骨架与可见 UI",
-   "status": "done",
-   "percent": 100,
-   "items": [
+  "project": "ShoeZe",
+  "updated": "2026-12-04",
+  "current": "block-1-source-backfill-done",
+  "overall_percent": 99,
+  "milestones": [
     {
-     "name": "Next.js + Tailwind 工程 / 类型检查",
-     "done": true
+      "id": "M0",
+      "name": "骨架与可见 UI",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "Next.js + Tailwind 工程 / 类型检查",
+          "done": true
+        },
+        {
+          "name": "深色科技风设计令牌",
+          "done": true
+        },
+        {
+          "name": "首页双入口（表单 / 自然语言）",
+          "done": true
+        },
+        {
+          "name": "追问交互（Mock）",
+          "done": true
+        },
+        {
+          "name": "结果页 Top10（分数环 / 雷达 / 对比）",
+          "done": true
+        },
+        {
+          "name": "Provider 抽象（Mock / DeepSeek）",
+          "done": true
+        },
+        {
+          "name": "截图验收包交付",
+          "done": true
+        }
+      ]
     },
     {
-     "name": "深色科技风设计令牌",
-     "done": true
+      "id": "M1",
+      "name": "数据管线与鞋库",
+      "status": "in_progress",
+      "percent": 96,
+      "items": [
+        {
+          "name": "seed 鞋库 150 双 / 9 品牌（5年热门+复刻）",
+          "done": true
+        },
+        {
+          "name": "采集骨架 collect.py（--mock）",
+          "done": true
+        },
+        {
+          "name": "Mock 证据 1116 条",
+          "done": true
+        },
+        {
+          "name": "SQLite + FTS5 落库",
+          "done": true
+        },
+        {
+          "name": "覆盖率校验 + 质量报告（0 缺口）",
+          "done": true
+        },
+        {
+          "name": "真实采集适配器（B站 195 条严格匹配/68 双）",
+          "done": true
+        },
+        {
+          "name": "评论区热评采集（194视频→486条）",
+          "done": true
+        },
+        {
+          "name": "博主专栏长文采集（29篇严格过滤）",
+          "done": true
+        },
+        {
+          "name": "多来源加权综合评判（专栏1.0/视频0.8/热评0.4）",
+          "done": true
+        },
+        {
+          "name": "虎扑长帖采集（26 帖/15 双，权重 0.7）",
+          "done": true
+        },
+        {
+          "name": "LLM 结构化抽取替换 Mock",
+          "done": true
+        },
+        {
+          "name": "图片资产（150/150 真实鞋图，AI 插画仅兜底）",
+          "done": true
+        },
+        {
+          "name": "bge 真实向量召回（bge-small-zh-v1.5 离线+运行时）",
+          "done": true
+        }
+      ]
     },
     {
-     "name": "首页双入口（表单 / 自然语言）",
-     "done": true
+      "id": "M2",
+      "name": "推荐引擎与 Agent 循环",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "加权打分引擎（纯函数）",
+          "done": true
+        },
+        {
+          "name": "硬约束过滤 + FTS5 召回",
+          "done": true
+        },
+        {
+          "name": "证据聚合子分入库（91×10）",
+          "done": true
+        },
+        {
+          "name": "LangGraph.js 状态图 + 工具",
+          "done": true
+        },
+        {
+          "name": "/api/agent 路由 + 冒烟通过",
+          "done": true
+        },
+        {
+          "name": "单测 19/19",
+          "done": true
+        },
+        {
+          "name": "LLM 有据解释层（批量+预算护栏，待 key 激活）",
+          "done": true
+        },
+        {
+          "name": "DeepSeek 真实接通（解释层已激活）",
+          "done": true
+        }
+      ]
     },
     {
-     "name": "追问交互（Mock）",
-     "done": true
+      "id": "M3",
+      "name": "UI 完整化",
+      "status": "in_progress",
+      "percent": 88,
+      "items": [
+        {
+          "name": "首页/追问/结果页接真实 API",
+          "done": true
+        },
+        {
+          "name": "详情页证据溯源 + 维度筛选",
+          "done": true
+        },
+        {
+          "name": "对比页 2–3 双横评",
+          "done": true
+        },
+        {
+          "name": "反馈入库（feedback.jsonl）",
+          "done": true
+        },
+        {
+          "name": "偏好开关化 + 结果页再调整（画像 patch → 原地重排）",
+          "done": true
+        },
+        {
+          "name": "截图验收 05–12",
+          "done": true
+        },
+        {
+          "name": "限流/预算提示（随 M5）",
+          "done": false
+        }
+      ]
     },
     {
-     "name": "结果页 Top10（分数环 / 雷达 / 对比）",
-     "done": true
+      "id": "M4",
+      "name": "评估",
+      "status": "in_progress",
+      "percent": 98,
+      "items": [
+        {
+          "name": "40 画像测试集（30 开发 + 10 held-out）+ 5 追问链路",
+          "done": true
+        },
+        {
+          "name": "确定性指标全 100% / P95 31ms",
+          "done": true
+        },
+        {
+          "name": "evals/report.md + README",
+          "done": true
+        },
+        {
+          "name": "解释有据率 100%（100/100）+ NDCG@10 0.928（40 画像，含 10 held-out）",
+          "done": true
+        }
+      ],
+      "progress": 98,
+      "notes": [
+        "NDCG@10 0.928（平均相关性 1.69/3，40 画像）；Top10 覆盖 40/150、平均 5.5 品牌/画像；预算上沿超限率 27.5% 留待价格专项"
+      ]
     },
     {
-     "name": "Provider 抽象（Mock / DeepSeek）",
-     "done": true
+      "id": "M5",
+      "name": "部署与发布",
+      "status": "in_progress",
+      "percent": 67,
+      "items": [
+        {
+          "name": "限流/日封顶/缓存降级（实测）",
+          "done": true
+        },
+        {
+          "name": "README 架构/评测/诚实性",
+          "done": true
+        },
+        {
+          "name": "公网部署（需用户账号）",
+          "done": false
+        }
+      ]
     },
     {
-     "name": "截图验收包交付",
-     "done": true
+      "id": "M6",
+      "name": "LLM Wiki Phase 1a",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "20 双试点扩样 + 识货/媒体补源（可用来源全部 ≥5，薄样本 0/20）",
+          "done": true
+        },
+        {
+          "name": "来源可信度进入维度子分投票（专栏/T1/识货/虎扑/媒体/视频/评论）",
+          "done": true
+        },
+        {
+          "name": "20 页 Wiki 编译：逐字引文 + 第二模型核查",
+          "done": true
+        },
+        {
+          "name": "A/B 80 case：Wiki·LLM 有据 74% / 无据 0% / 引文 100%",
+          "done": true
+        },
+        {
+          "name": "人工抽检表（30 引文 + 20 理由，含无法判断兜底）",
+          "done": true
+        },
+        {
+          "name": "花费控制：Phase 1a 累计 <¥5（目标 ≤¥10）",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "name": "LLM Wiki Phase 1b（覆盖感知）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "覆盖状态标注 known/weak/unknown/conflict（写入期零 LLM，schema v2）",
+          "done": true
+        },
+        {
+          "name": "claim 分型 perf/config/advice/fit/comment/off_dim，剔除配置名词/评论/跨维度串味",
+          "done": true
+        },
+        {
+          "name": "确定性路径只写已核验 perf claim，0 token，unknown 省略、conflict 双写",
+          "done": true
+        },
+        {
+          "name": "LLM 路径覆盖语义 + 完整引文约束 + 引文守卫回退",
+          "done": true
+        },
+        {
+          "name": "A/B 80 case：LLM 有据 96% / 无据 0% / 引文 100%；确定性 99% / 0% / 100% / 0 token",
+          "done": true
+        },
+        {
+          "name": "人工抽检表 phase1b3（30 引文 + 20 理由，含无法判断）",
+          "done": true
+        },
+        {
+          "name": "花费控制：Phase 1b 累计约 ¥6–8（目标 ≤¥10）",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "name": "Phase 2a 扩样泛化验证（40 双新鞋）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "按品牌配额 + 可用来源等距抽 40 双新鞋，组成 60 双样本",
+          "done": true
+        },
+        {
+          "name": "补 40 双中文别名；Kyrie 8/Kyrie Infinity 等变体修正",
+          "done": true
+        },
+        {
+          "name": "40 双新页编译 + 覆盖标注：33 ok / 7 thin（17.5%）",
+          "done": true
+        },
+        {
+          "name": "A/B 212 case：LLM 91% 有据 / 0% 无据 / 100% 引文；确定性 94% / 1% / 100% / 0 token",
+          "done": true
+        },
+        {
+          "name": "新旧分组：LLM 96.2% → 87.9%，确定性 97.5% → 92.4%",
+          "done": true
+        },
+        {
+          "name": "薄页原因归档（衍生款混写 3、语料过短 4）",
+          "done": true
+        },
+        {
+          "name": "花费控制：Phase 2a 约 ¥2.5–4",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "name": "板块一 补源攻坚（7 薄页 + 薄页率）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "定位根因：B站视频层 desc 为模板废话，正文在音频里，加视频数量无效",
+          "done": true
+        },
+        {
+          "name": "补 6 条作者原文长测（媒体/虎扑）+ 3 篇识货笔记 + 6 篇 B站专栏",
+          "done": true
+        },
+        {
+          "name": "collect_articles.py / collect_hupu.py 支持 --shoes 且合并而非覆盖",
+          "done": true
+        },
+        {
+          "name": "收录规则：排除平台 AI 摘要/聚合改写；真实来源必须 https",
+          "done": true
+        },
+        {
+          "name": "7 薄页 → 5 转 ok；薄页率 17.5% → 3.3%（2/60）",
+          "done": true
+        },
+        {
+          "name": "修掉核查器输出溢出（分批核查）+ 核查失败标记 verified=false",
+          "done": true
+        },
+        {
+          "name": "确定性路径过滤未核验 claim；60 页 0 核查失败、600 claim 引文 miss=0",
+          "done": true
+        },
+        {
+          "name": "花费：采集 0 API，重编译+抽取约 ¥0.1",
+          "done": true
+        }
+      ]
     }
-   ]
+  ],
+  "blockers": [
+    {
+      "item": "部署账号（Vercel/Cloudflare）",
+      "needed_at": "M5 公网",
+      "owner": "user"
+    },
+    {
+      "item": "GitHub 仓库 + token",
+      "needed_at": "推送",
+      "owner": "user",
+      "optional": true
+    }
+  ],
+  "automation": {
+    "cron_job": "ca_WMW7FFFRBZO5RJQHCVQJVFZ2GV",
+    "interval": "每 60 分钟（平台最小间隔）",
+    "mode": "已暂停（新沙箱无工作区）；推进改为主会话内进行，待 GitHub 后重建 clone→push 版任务"
   },
-  {
-   "id": "M1",
-   "name": "数据管线与鞋库",
-   "status": "in_progress",
-   "percent": 96,
-   "items": [
-    {
-     "name": "seed 鞋库 150 双 / 9 品牌（5年热门+复刻）",
-     "done": true
-    },
-    {
-     "name": "采集骨架 collect.py（--mock）",
-     "done": true
-    },
-    {
-     "name": "Mock 证据 1116 条",
-     "done": true
-    },
-    {
-     "name": "SQLite + FTS5 落库",
-     "done": true
-    },
-    {
-     "name": "覆盖率校验 + 质量报告（0 缺口）",
-     "done": true
-    },
-    {
-     "name": "真实采集适配器（B站 195 条严格匹配/68 双）",
-     "done": true
-    },
-    {
-     "name": "评论区热评采集（194视频→486条）",
-     "done": true
-    },
-    {
-     "name": "博主专栏长文采集（29篇严格过滤）",
-     "done": true
-    },
-    {
-     "name": "多来源加权综合评判（专栏1.0/视频0.8/热评0.4）",
-     "done": true
-    },
-    {
-     "name": "虎扑长帖采集（26 帖/15 双，权重 0.7）",
-     "done": true
-    },
-    {
-     "name": "LLM 结构化抽取替换 Mock",
-     "done": true
-    },
-    {
-     "name": "图片资产（150/150 真实鞋图，AI 插画仅兜底）",
-     "done": true
-    },
-    {
-     "name": "bge 真实向量召回（bge-small-zh-v1.5 离线+运行时）",
-     "done": true
-    }
-   ]
-  },
-  {
-   "id": "M2",
-   "name": "推荐引擎与 Agent 循环",
-   "status": "done",
-   "percent": 100,
-   "items": [
-    {
-     "name": "加权打分引擎（纯函数）",
-     "done": true
-    },
-    {
-     "name": "硬约束过滤 + FTS5 召回",
-     "done": true
-    },
-    {
-     "name": "证据聚合子分入库（91×10）",
-     "done": true
-    },
-    {
-     "name": "LangGraph.js 状态图 + 工具",
-     "done": true
-    },
-    {
-     "name": "/api/agent 路由 + 冒烟通过",
-     "done": true
-    },
-    {
-     "name": "单测 19/19",
-     "done": true
-    },
-    {
-     "name": "LLM 有据解释层（批量+预算护栏，待 key 激活）",
-     "done": true
-    },
-    {
-     "name": "DeepSeek 真实接通（解释层已激活）",
-     "done": true
-    }
-   ]
-  },
-  {
-   "id": "M3",
-   "name": "UI 完整化",
-   "status": "in_progress",
-   "percent": 88,
-   "items": [
-    {
-     "name": "首页/追问/结果页接真实 API",
-     "done": true
-    },
-    {
-     "name": "详情页证据溯源 + 维度筛选",
-     "done": true
-    },
-    {
-     "name": "对比页 2–3 双横评",
-     "done": true
-    },
-    {
-     "name": "反馈入库（feedback.jsonl）",
-     "done": true
-    },
-    {
-     "name": "偏好开关化 + 结果页再调整（画像 patch → 原地重排）",
-     "done": true
-    },
-    {
-     "name": "截图验收 05–12",
-     "done": true
-    },
-    {
-     "name": "限流/预算提示（随 M5）",
-     "done": false
-    }
-   ]
-  },
-  {
-   "id": "M4",
-   "name": "评估",
-   "status": "in_progress",
-   "percent": 98,
-   "items": [
-    {
-     "name": "40 画像测试集（30 开发 + 10 held-out）+ 5 追问链路",
-     "done": true
-    },
-    {
-     "name": "确定性指标全 100% / P95 31ms",
-     "done": true
-    },
-    {
-     "name": "evals/report.md + README",
-     "done": true
-    },
-    {
-     "name": "解释有据率 100%（100/100）+ NDCG@10 0.928（40 画像，含 10 held-out）",
-     "done": true
-    }
-   ],
-   "progress": 98,
-   "notes": [
-    "NDCG@10 0.928（平均相关性 1.69/3，40 画像）；Top10 覆盖 40/150、平均 5.5 品牌/画像；预算上沿超限率 27.5% 留待价格专项"
-   ]
-  },
-  {
-   "id": "M5",
-   "name": "部署与发布",
-   "status": "in_progress",
-   "percent": 67,
-   "items": [
-    {
-     "name": "限流/日封顶/缓存降级（实测）",
-     "done": true
-    },
-    {
-     "name": "README 架构/评测/诚实性",
-     "done": true
-    },
-    {
-     "name": "公网部署（需用户账号）",
-     "done": false
-    }
-   ]
-  },
-  {
-   "id": "M6",
-   "name": "LLM Wiki Phase 1a",
-   "status": "done",
-   "percent": 100,
-   "items": [
-    {
-     "name": "20 双试点扩样 + 识货/媒体补源（可用来源全部 ≥5，薄样本 0/20）",
-     "done": true
-    },
-    {
-     "name": "来源可信度进入维度子分投票（专栏/T1/识货/虎扑/媒体/视频/评论）",
-     "done": true
-    },
-    {
-     "name": "20 页 Wiki 编译：逐字引文 + 第二模型核查",
-     "done": true
-    },
-    {
-     "name": "A/B 80 case：Wiki·LLM 有据 74% / 无据 0% / 引文 100%",
-     "done": true
-    },
-    {
-     "name": "人工抽检表（30 引文 + 20 理由，含无法判断兜底）",
-     "done": true
-    },
-    {
-     "name": "花费控制：Phase 1a 累计 <¥5（目标 ≤¥10）",
-     "done": true
-    }
-   ]
-  },
-  {
-   "id": "M7",
-   "name": "LLM Wiki Phase 1b（覆盖感知）",
-   "status": "done",
-   "percent": 100,
-   "items": [
-    {
-     "name": "覆盖状态标注 known/weak/unknown/conflict（写入期零 LLM，schema v2）",
-     "done": true
-    },
-    {
-     "name": "claim 分型 perf/config/advice/fit/comment/off_dim，剔除配置名词/评论/跨维度串味",
-     "done": true
-    },
-    {
-     "name": "确定性路径只写已核验 perf claim，0 token，unknown 省略、conflict 双写",
-     "done": true
-    },
-    {
-     "name": "LLM 路径覆盖语义 + 完整引文约束 + 引文守卫回退",
-     "done": true
-    },
-    {
-     "name": "A/B 80 case：LLM 有据 96% / 无据 0% / 引文 100%；确定性 99% / 0% / 100% / 0 token",
-     "done": true
-    },
-    {
-     "name": "人工抽检表 phase1b3（30 引文 + 20 理由，含无法判断）",
-     "done": true
-    },
-    {
-     "name": "花费控制：Phase 1b 累计约 ¥6–8（目标 ≤¥10）",
-     "done": true
-    }
-   ]
-  },
-  {
-   "id": "M8",
-   "name": "Phase 2a 扩样泛化验证（40 双新鞋）",
-   "status": "done",
-   "percent": 100,
-   "items": [
-    {
-     "name": "按品牌配额 + 可用来源等距抽 40 双新鞋，组成 60 双样本",
-     "done": true
-    },
-    {
-     "name": "补 40 双中文别名；Kyrie 8/Kyrie Infinity 等变体修正",
-     "done": true
-    },
-    {
-     "name": "40 双新页编译 + 覆盖标注：33 ok / 7 thin（17.5%）",
-     "done": true
-    },
-    {
-     "name": "A/B 212 case：LLM 91% 有据 / 0% 无据 / 100% 引文；确定性 94% / 1% / 100% / 0 token",
-     "done": true
-    },
-    {
-     "name": "新旧分组：LLM 96.2% → 87.9%，确定性 97.5% → 92.4%",
-     "done": true
-    },
-    {
-     "name": "薄页原因归档（衍生款混写 3、语料过短 4）",
-     "done": true
-    },
-    {
-     "name": "花费控制：Phase 2a 约 ¥2.5–4",
-     "done": true
-    }
-   ]
+  "checks": {
+    "typecheck": "pass",
+    "tests": "45/45 pass",
+    "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
+    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 位置标签 150/150, 真实鞋图 150/150, 109 条价格校准记录, LLM 逐维评分 150/150 双, 真实覆盖达标 115/150（35 双证据较薄）, offtopic 剔除149条"
   }
- ],
- "blockers": [
-  {
-   "item": "部署账号（Vercel/Cloudflare）",
-   "needed_at": "M5 公网",
-   "owner": "user"
-  },
-  {
-   "item": "GitHub 仓库 + token",
-   "needed_at": "推送",
-   "owner": "user",
-   "optional": true
-  }
- ],
- "automation": {
-  "cron_job": "ca_WMW7FFFRBZO5RJQHCVQJVFZ2GV",
-  "interval": "每 60 分钟（平台最小间隔）",
-  "mode": "已暂停（新沙箱无工作区）；推进改为主会话内进行，待 GitHub 后重建 clone→push 版任务"
- },
- "checks": {
-  "typecheck": "pass",
-  "tests": "45/45 pass",
-  "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-  "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 位置标签 150/150, 真实鞋图 150/150, 109 条价格校准记录, LLM 逐维评分 150/150 双, 真实覆盖达标 115/150（35 双证据较薄）, offtopic 剔除149条"
- }
 }

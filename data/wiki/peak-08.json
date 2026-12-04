@@ -9,7 +9,7 @@
     "flash6",
     "flash 6"
   ],
-  "generated_at": "2026-12-03T08:45:08+0000",
+  "generated_at": "2026-12-04T02:07:22+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -150,8 +150,8 @@
           "kind": "perf"
         },
         {
-          "text": "外观挺帅，流线感强不臃肿",
-          "quote": "这个闪现的外观还挺帅的。我觉得应该算是最有束缚感的一代吧，或者说是流线感，看着瘦瘦的也不肿。",
+          "text": "外观挺帅，流线感强",
+          "quote": "这个闪现的外观还挺帅的",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -168,7 +168,7 @@
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "这个闪现的外观还挺帅的。我觉得应该算是最有束缚感的一代吧，或者说是流线感，看着瘦瘦的也不肿。",
+        "quote": "这个闪现的外观还挺帅的",
         "source_id": "S2"
       },
       "con": {
@@ -180,8 +180,8 @@
   ],
   "fit_notes": [
     {
-      "text": "尺码调整后44码约等于45码",
-      "quote": "这次改成了44码约等于45码 比44.5的大一点点 距离标准45码有亏一点点点点点点",
+      "text": "匹克调整了尺码，44码约等于45码",
+      "quote": "这次匹克偷偷调整尺码了 原来匹克的44码等于其他45码 这次改成了44码约等于45码",
       "source_id": "S1"
     }
   ],
@@ -242,30 +242,30 @@
     "dropped_claims": 0,
     "usage": {
       "prompt_tokens": 1548,
-      "completion_tokens": 544,
-      "total_tokens": 2092,
+      "completion_tokens": 521,
+      "total_tokens": 2069,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1548
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 140
     },
-    "latency_ms": 1886,
+    "latency_ms": 1883,
     "verifier": {
       "ok": true,
       "claims_checked": 2,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 802,
+        "prompt_tokens": 774,
         "completion_tokens": 75,
-        "total_tokens": 877,
+        "total_tokens": 849,
         "prompt_tokens_details": {
-          "cached_tokens": 0
+          "cached_tokens": 384
         },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 802
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 390
       },
-      "latency_ms": 612,
+      "latency_ms": 580,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -277,7 +277,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说外观帅、流线感"
+          "reason": "引文说外观帅、流线感强"
         }
       }
     },

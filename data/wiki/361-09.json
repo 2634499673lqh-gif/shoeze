@@ -9,7 +9,7 @@
     "大三6",
     "big3 six"
   ],
-  "generated_at": "2026-12-03T08:45:40+0000",
+  "generated_at": "2026-12-04T02:07:21+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -248,15 +248,15 @@
     "dropped_claims": 0,
     "usage": {
       "prompt_tokens": 2211,
-      "completion_tokens": 362,
-      "total_tokens": 2573,
+      "completion_tokens": 358,
+      "total_tokens": 2569,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2211
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 163
     },
-    "latency_ms": 1264,
+    "latency_ms": 1878,
     "verifier": {
       "ok": true,
       "claims_checked": 0,

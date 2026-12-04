@@ -9,7 +9,7 @@
     "sabrina3",
     "sabrina 3"
   ],
-  "generated_at": "2026-12-03T08:44:01+0000",
+  "generated_at": "2026-12-04T02:06:57+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,78 +17,138 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "e484608383405b125bf5f87418971dbb086b6d9ab9c579d8ee2b66337b2bb25f",
+  "evidence_hash": "1bfc79d797336a58e3cdaa767ceaa2800b6370ad2a08f935de87ce6b76afb2ad",
   "corpus": {
-    "sources": 5,
-    "chars": 1614,
-    "rich_sources": 5
+    "sources": 8,
+    "chars": 2628,
+    "rich_sources": 8
   },
-  "status": "thin",
-  "summary": "耐克Sabrina 3汇总 5 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：稳定、颜值。",
+  "status": "ok",
+  "summary": "耐克Sabrina 3汇总 8 个真实来源、13 条可核验说法（覆盖 8/10 维）。优势：包裹、轻量、耐磨、透气、颜值。存在分歧：缓震、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "raw_evidence": [
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "别瞅毒液5纸面配置高，实际上还真没Sabrina这样的舒适度和响应性好，一个是纯硬，一个是柔和承托踩上就走。",
-          "source_id": "S1",
+          "text": "前掌气垫有反馈但整体缓震不够",
+          "quote": "前掌还是能感受到气垫的存在的，但是整体缓震比较差",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底泡棉加前掌气垫脚感不错",
+          "quote": "中底的泡棉加上前掌的AIR ZOOM气垫 也能给上不错的脚感",
+          "source_id": "S6",
           "polarity": "pro",
-          "kind": "raw",
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹性能很不错",
+          "quote": "不过这个包裹性能还是很不错的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中段飞线包裹不错后段不掉跟",
+          "quote": "中段因为有飞线，包裹还是挺不错的，后段也没问题，不会掉跟",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
       "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "40.5码仅320克",
+          "quote": "重量方面40.5码320克",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上脚非常轻",
+          "quote": "这双鞋上脚非常的轻",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
       "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "大底比较耐磨",
+          "quote": "大底也比较耐磨",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面轻薄透气",
+          "quote": "鞋面虽然比较轻薄透气",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -103,34 +163,68 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度一般对抗易受伤",
+          "quote": "但是强度的话比较一般 打球对抗容易受伤",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缆绳加全攀外底锁定稳",
+          "quote": "这个缆绳+全攀外底是有说法，强度不怎么高但是锁定稳",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
       "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "缆绳加全攀外底锁定稳，动起来稳",
-          "quote": "这个缆绳+全攀外底是有说法，强度不怎么高但是锁定稳，动起来稳",
+          "text": "鞋头尖宽脚大体重易外翻",
+          "quote": "鞋头比较尖 对宽脚大体重的选手不够友好容易外翻",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "动起来稳",
+          "quote": "动起来稳",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "总的来说，这双鞋上脚非常的轻，重心很低，典型的薄底快靴。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -151,9 +245,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "标题称其帅",
-          "quote": "帅、低、平、稳",
-          "source_id": "S3",
+          "text": "颜值很耐看",
+          "quote": "颜值方面可以说是很耐看的",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -164,25 +258,82 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "中底的泡棉加上前掌的AIR ZOOM气垫 也能给上不错的脚感",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "前掌还是能感受到气垫的存在的，但是整体缓震比较差",
+        "source_id": "S7"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "这个缆绳+全攀外底是有说法，强度不怎么高但是锁定稳",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "但是强度的话比较一般 打球对抗容易受伤",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "动起来稳",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "鞋头比较尖 对宽脚大体重的选手不够友好容易外翻",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "鞋头拇外翻挤脚，瘦脚也难受",
+      "text": "鞋头拇外翻挤脚瘦脚也难受",
       "quote": "鞋头拇外翻太tm挤脚了，我瘦脚穿着都超级难受",
       "source_id": "S1"
     },
     {
-      "text": "标题指拇外翻问题",
-      "quote": "但是拇外翻且毫无新意",
-      "source_id": "S3"
+      "text": "鞋头尖对宽脚大体重不友好",
+      "quote": "鞋头比较尖 对宽脚大体重的选手不够友好容易外翻",
+      "source_id": "S6"
+    },
+    {
+      "text": "内长偏长微宽瘦脚建议小半码",
+      "quote": "这双鞋内长有点长，微宽。看起来鞋头尖尖的，但是穿起来不难受，没有拇的感觉！",
+      "source_id": "S7"
+    },
+    {
+      "text": "瘦脚建议选小半码",
+      "quote": "但如果你是瘦脚，我建议选小半码",
+      "source_id": "S7"
     }
   ],
   "best_for": [
-    "稳定",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
     "颜值"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "缓震",
+    "支撑",
+    "稳定"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -228,72 +379,159 @@
       "title": "sabrina3代测评",
       "chars": 231,
       "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5674052",
+      "platform": "识货",
+      "published_at": "2026-01",
+      "title": "耐克Sabrina 3有2点不足都知道吗？",
+      "chars": 372,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6135028",
+      "platform": "识货",
+      "published_at": "2026-11",
+      "title": "小体重实战党不能错过萨布丽娜3！性价比超高！",
+      "chars": 434,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6161482",
+      "platform": "识货",
+      "published_at": "2026-12",
+      "title": "萨布丽娜3和克拉克1，两大女星签名鞋应该怎么选？",
+      "chars": 208,
+      "rich": true
     }
   ],
   "stats": {
-    "verified_claims": 2,
+    "verified_claims": 13,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1762,
-      "completion_tokens": 571,
-      "total_tokens": 2333,
+      "prompt_tokens": 2517,
+      "completion_tokens": 1134,
+      "total_tokens": 3651,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1152
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1762
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 1365
     },
-    "latency_ms": 1864,
+    "latency_ms": 3892,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
+      "claims_checked": 13,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 991,
-        "completion_tokens": 72,
-        "total_tokens": 1063,
+        "prompt_tokens": 4460,
+        "completion_tokens": 429,
+        "total_tokens": 4889,
         "prompt_tokens_details": {
-          "cached_tokens": 0
+          "cached_tokens": 128
         },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 991
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 4332
       },
-      "latency_ms": 1471,
+      "latency_ms": 1557,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论明确说Sabrina3锁定稳"
+          "polarity": "con",
+          "reason": "明确说缓震差"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题称帅，但整体敷衍"
+          "reason": "原文称脚感不错"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹很不错"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹不错不掉跟"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称上脚非常轻"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称大底耐磨"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称轻薄透气"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称强度一般易受伤"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称锁定稳"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称易外翻"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称动起来稳"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称颜值耐看"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 11,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
       "off_dim": 1,
       "raw": 1
     },
-    "unknown_dims": 8,
-    "perf_claims": 1
+    "unknown_dims": 2,
+    "perf_claims": 11
   },
   "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "耐磨",
-    "透气",
     "抓地",
-    "支撑",
-    "稳定",
     "回弹"
   ]
 }

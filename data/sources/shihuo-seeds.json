@@ -6,7 +6,9 @@
   {
     "shoe_id": "anta-02",
     "goods_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=3736766&styleId=177663309",
-    "note_urls": ["https://m.shihuo.cn/page/findCommunityDetail?id=5614122"]
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5614122"
+    ]
   },
   {
     "shoe_id": "li-ning-28",
@@ -18,7 +20,9 @@
   },
   {
     "shoe_id": "li-ning-21",
-    "note_urls": ["https://m.shihuo.cn/page/findCommunityDetail?id=5573143"]
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5573143"
+    ]
   },
   {
     "shoe_id": "nike-13",
@@ -30,15 +34,27 @@
   },
   {
     "shoe_id": "361-02",
-    "note_urls": ["https://m.shihuo.cn/page/findCommunityDetail?id=3750159"]
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=3750159"
+    ]
   },
   {
     "shoe_id": "361-03",
-    "note_urls": ["https://m.shihuo.cn/page/findCommunityDetail?id=3750159"]
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=3750159"
+    ]
   },
   {
     "shoe_id": "li-ning-18",
     "goods_url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=7304768&styleId=565473253",
-    "note_urls": ["https://m.shihuo.cn/page/findCommunityDetail?id=5956369"]
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5956369"
+    ]
+  },
+  {
+    "shoe_id": "nike-22",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5674052"
+    ]
   }
 ]

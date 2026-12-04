@@ -349,7 +349,9 @@ def _perf_claims(page: dict, dim: str) -> list[dict]:
     return [
         c
         for c in claims
-        if (c.get("kind") or "perf") == "perf" and len(re.sub(r"\s+", "", c.get("quote") or "")) >= 6
+        if (c.get("kind") or "perf") == "perf"
+        and c.get("verified") is not False
+        and len(re.sub(r"\s+", "", c.get("quote") or "")) >= 6
     ]
 
 

@@ -59,15 +59,34 @@ def post_body(tid: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-shoes", type=int, default=0)
+    ap.add_argument("--shoes", default="", help="只采指定鞋 id（逗号分隔）")
+    ap.add_argument("--per-shoe", type=int, default=2)
     args = ap.parse_args()
 
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
+    if args.shoes:
+        want = set(args.shoes.split(","))
+        shoes = [s for s in shoes if s["id"] in want]
     if args.max_shoes:
         shoes = shoes[: args.max_shoes]
+    alias_rules = {}
+    alias_path = DATA_DIR / "sources" / "shoe-aliases.json"
+    if alias_path.exists():
+        alias_rules = json.loads(alias_path.read_text(encoding="utf-8"))
+    out_path = DATA_DIR / "evidence.hupu.jsonl"
+    known = set()
+    if out_path.exists():
+        known = {
+            json.loads(l)["url"]
+            for l in out_path.read_text(encoding="utf-8").splitlines()
+            if l.strip()
+        }
     out: list[dict] = []
     ok = fail = 0
     for i, shoe in enumerate(shoes):
         keys = aliases(shoe["model"])
+        extra = [a for a in (alias_rules.get(shoe["id"], {}).get("any") or [])]
+        keys = list(dict.fromkeys(keys + [re.sub(r"[\s.\-·—]", "", a).lower() for a in extra]))
         # 查询词：优先别名（规避球员实体），带测评动词；部分词服务端 400，逐个容错
         queries = [f"{keys[-1]} 实战", f"{keys[0]} 测评"]
         picked: list[dict] = []
@@ -83,7 +102,7 @@ def main() -> None:
             for it in results:
                 tid = str(it.get("id", ""))
                 title = strip_tags(it.get("title") or "")
-                flat = title.replace(" ", "").lower()
+                flat = re.sub(r"[\s.\-·—]", "", title).lower()
                 # 标题含型号 + 测评动词，排除求购/提问/售后帖
                 if (
                     tid in seen
@@ -93,9 +112,9 @@ def main() -> None:
                     continue
                 seen.add(tid)
                 picked.append(it)
-                if len(picked) >= 2:
+                if len(picked) >= args.per_shoe:
                     break
-            if len(picked) >= 2:
+            if len(picked) >= args.per_shoe:
                 break
             time.sleep(1.0)
         if not search_ok:
@@ -111,18 +130,22 @@ def main() -> None:
         for it in picked:
             tid = str(it["id"])
             title = strip_tags(it.get("title") or "")
+            url = f"https://m.hupu.com/bbs-share/{tid}.html"
+            if url in known:
+                continue
             try:
                 body = post_body(tid)
             except Exception:
                 body = strip_tags(it.get("content") or "")
             if len(body) < 40:
                 body = strip_tags(it.get("content") or "")
-            flat = body.replace(" ", "").lower()
+            flat = re.sub(r"[\s.\-·—]", "", body).lower()
             # 正文含本型号 + 主贴或标题含测评动词，排除求购/闲聊帖
             if not any(k in flat for k in keys) or not any(
                 w in title or w in body[:800] for w in REVIEW_WORDS
             ):
                 continue
+            known.add(url)
             dims, sentiment = rule_extract(body[:2000])
             ts = int(it.get("addtime") or 0)
             out.append(
@@ -130,7 +153,7 @@ def main() -> None:
                     "id": f"{shoe['id']}-hupu{tid[-6:]}",
                     "shoe_id": shoe["id"],
                     "platform": "虎扑",
-                    "url": f"https://m.hupu.com/bbs-share/{tid}.html",
+                    "url": url,
                     "published_at": time.strftime("%Y-%m", time.gmtime(ts)) if ts else "",
                     "snippet": f"{title}｜{body}"[:600],
                     "dimensions": dims,
@@ -144,13 +167,15 @@ def main() -> None:
             ok += 1
         else:
             fail += 1
-        if (i + 1) % 10 == 0:
-            print(f"[{i+1}/{len(shoes)}] ok={ok} fail={fail} posts={len(out)}")
+        print(f"[{i+1}/{len(shoes)}] {shoe['id']} hupu+{got}")
         time.sleep(0.8)
 
-    path = DATA_DIR / "evidence.hupu.jsonl"
-    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in out), encoding="utf-8")
-    print(f"wrote {path.name}: {len(out)} posts, shoes ok={ok} fail={fail}")
+    old = []
+    if out_path.exists():
+        old = [json.loads(l) for l in out_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+    merged = old + [r for r in out if r["url"] not in {o["url"] for o in old}]
+    out_path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in merged), encoding="utf-8")
+    print(f"wrote {out_path.name}: +{len(merged) - len(old)} new, {len(merged)} total; shoes ok={ok} fail={fail}")
 
 
 if __name__ == "__main__":

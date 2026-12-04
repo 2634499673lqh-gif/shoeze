@@ -9,7 +9,7 @@
     "jeremy lin 3",
     "jlin3"
   ],
-  "generated_at": "2026-12-03T08:45:45+0000",
+  "generated_at": "2026-12-04T02:07:14+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,58 +17,151 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "af23699bad3fe5f49e06cd998ba5203ab14a670b467b90fed1fea38efdfab603",
+  "evidence_hash": "de900b397d5acf33052ec37dbafb67476511c799b75fcd5ccc18782c4edb6d3c",
   "corpus": {
-    "sources": 8,
-    "chars": 1607,
-    "rich_sources": 6
+    "sources": 11,
+    "chars": 2796,
+    "rich_sources": 9
   },
-  "status": "thin",
-  "summary": "特步林书豪3汇总 8 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：稳定。",
+  "status": "ok",
+  "summary": "特步林书豪3汇总 11 个真实来源、23 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、支撑、稳定、回弹、颜值。短板：轻量、耐磨。存在分歧：抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "positive",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "全掌X-TEP BOOOM缓震出色",
+          "quote": "作为特步当家的旗舰缓震科技，可以说是非常的出色了",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外露后掌保证不错缓震体验",
+          "quote": "外露之后也能保证不错的缓震体验",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "特爆中底调教不太软适合突破",
+          "quote": "特爆中底的调教不会太软，非常适合突破",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "发泡材料缓震效果很好",
+          "quote": "鞋子的缓震效果很好，特步用的发泡材料还是非常舒适的",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋面强度支撑包裹中上水平",
+          "quote": "鞋面的强度、支撑、包裹以及抗扭转性能都处于中上水平",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "正常码中等袜包裹极致",
+          "quote": "选择正常码数即可体验到极致的包裹感",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面填充少但包裹性强",
+          "quote": "虽然鞋面填充物较少，但是鞋子的包裹性很强",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "一体式鞋舌包裹不压脚背",
+          "quote": "鞋舌采用一体式分区填充设计，在保证包裹的同时又不会压脚背",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
       "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中帮鞋近400g重量有待改善",
+          "quote": "单鞋将近400G，作为一双中帮鞋来说，重量上还是有待改善的",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "在比赛中的一些变相动作，鞋面也能很好地固定双脚，让你在做出动作时更加轻松自如。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "系列通病不耐磨",
+          "quote": "依然存在着系列通病——不耐磨",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -83,37 +176,75 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地力非常出色",
+          "quote": "这款鞋的抓地力非常出色",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋底覆盖和抓地防滑好",
+          "quote": "林书豪3的鞋底覆盖面积和抓地防滑性能都很好",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "水晶底易积灰需注意打滑",
+          "quote": "这款的水晶底容易积灰，所以在场地不太干净的情况下，要特别注意一下打滑的问题",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
       "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "stability": {
-      "label": "稳定",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "适合追求强度与稳定性的选手",
-          "quote": "特别适合追求球鞋强度与稳定性的精英实战选手",
-          "source_id": "S1",
+          "text": "外侧TPU包边鞋身稳定性出色",
+          "quote": "外侧超大面积的TPU包边使得鞋身稳定性较为出色",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "环抱式TPU安全性拉满",
+          "quote": "加上中后段的环抱式TPU设计，安全性直接拉满",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "碳板增强结构稳定和推进",
+          "quote": "上层的超大面积的碳板也增强了结构的稳定性和推进",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "抗扭很好刚上脚有些板脚",
+          "quote": "鞋子的抗扭很好，甚至刚上脚的时候感觉有些板脚",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -123,29 +254,82 @@
       "source_count": 1,
       "single_source": true
     },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后掌上翻加宽中底稳定性出色",
+          "quote": "后掌的材料上翻和加宽设计配合上外底材料的上包使得中底的稳定性非常出色",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻性能无需担心",
+          "quote": "你完全不用为这双鞋的防侧翻性能担心",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "single_source": false
+    },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "突破推进感十足",
+          "quote": "突破时的推进感十足",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "启动反馈快速",
+          "quote": "良好的抓地力和快速的启动反馈",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌较薄场地感不错",
+          "quote": "较薄的前掌具有不错的场地感",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源提及，仅描述/不表态",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
           "text": "外形结合林书豪个人元素",
           "quote": "在外形设计上也充分结合了林书豪的个人元素",
           "source_id": "S1",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
           "kind": "config"
         }
@@ -155,13 +339,53 @@
       "single_source": false
     }
   },
-  "controversies": [],
-  "fit_notes": [],
-  "best_for": [
-    "稳定"
+  "controversies": [
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "这款鞋的抓地力非常出色",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "这款的水晶底容易积灰，所以在场地不太干净的情况下，要特别注意一下打滑的问题",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
   ],
-  "not_for": [],
-  "caveats": [],
+  "fit_notes": [
+    {
+      "text": "正常码中等厚度袜包裹极致",
+      "quote": "穿着中等厚度的篮球袜，选择正常码数即可体验到极致的包裹感",
+      "source_id": "S8"
+    },
+    {
+      "text": "宽脚可能挤脚建议先试",
+      "quote": "脚宽的同学一定要先试试，可能会有些挤脚",
+      "source_id": "S9"
+    },
+    {
+      "text": "低脚背前掌可再低一点",
+      "quote": "由于本人脚面比较低，所以感觉前掌脚面位置再降低那么一丢丢就更完美了",
+      "source_id": "S9"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "轻量",
+    "耐磨"
+  ],
+  "caveats": [
+    "抓地"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -219,6 +443,33 @@
     },
     {
       "id": "S7",
+      "url": "https://www.bilibili.com/read/cv22868185",
+      "platform": "B站·专栏",
+      "published_at": "2023-04",
+      "title": "拖更快一年，林书豪3代终于来了！！特步 JLin3 开箱简评",
+      "chars": 526,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5887790922822841091",
+      "platform": "媒体",
+      "published_at": "2024-10",
+      "title": "特步林书豪3代：速度型后卫的完美匹配",
+      "chars": 266,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://post.m.smzdm.com/p/a5o4m89k/",
+      "platform": "媒体",
+      "published_at": "2024-11",
+      "title": "众测报告——林书豪三代上脚体验",
+      "chars": 397,
+      "rich": true
+    },
+    {
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1Xg4y1j7Bo",
       "platform": "B站",
       "published_at": "2023-04",
@@ -227,7 +478,7 @@
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1uh41157Xp",
       "platform": "B站",
       "published_at": "2023-05",
@@ -237,76 +488,195 @@
     }
   ],
   "stats": {
-    "verified_claims": 2,
+    "verified_claims": 23,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1945,
-      "completion_tokens": 514,
-      "total_tokens": 2459,
+      "prompt_tokens": 2802,
+      "completion_tokens": 1628,
+      "total_tokens": 4430,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1152
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1945
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 1650
     },
-    "latency_ms": 1707,
+    "latency_ms": 8364,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
+      "claims_checked": 24,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 958,
-        "completion_tokens": 104,
-        "total_tokens": 1062,
+        "prompt_tokens": 8296,
+        "completion_tokens": 862,
+        "total_tokens": 9158,
         "prompt_tokens_details": {
-          "cached_tokens": 0
+          "cached_tokens": 128
         },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 958
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 8168
       },
-      "latency_ms": 619,
+      "latency_ms": 4336,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "标题感叹式，非性能事实"
+          "reason": "明确说林书豪3中底缓震出色"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持结论"
+          "reason": "直接支持外露后掌缓震体验"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说林书豪3中底不软适合突破"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说缓震效果很好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持鞋面强度支撑包裹中上"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持正常码包裹极致"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持填充少但包裹强"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持一体式鞋舌包裹不压脚背"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
           "polarity": "neutral",
-          "reason": "仅描述设计元素不评颜值"
+          "reason": "仅给重量数据，未评价尚可"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说重量有待改善"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说系列通病不耐磨"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说抓地力非常出色"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持抓地防滑好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说水晶底易积灰打滑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持TPU包边稳定性出色"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持环抱TPU安全性拉满"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持碳板增强稳定推进"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持抗扭好但初上脚板脚"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持后掌设计稳定性出色"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说无需担心防侧翻"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说突破推进感十足"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持启动反馈快速"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持前掌薄场地感不错"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持外形结合个人元素"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 16,
       "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 5,
+      "raw": 1
     },
-    "unknown_dims": 9,
-    "perf_claims": 1
+    "unknown_dims": 2,
+    "perf_claims": 16
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
-    "耐磨",
     "透气",
-    "抓地",
-    "支撑",
-    "回弹",
     "颜值"
   ]
 }

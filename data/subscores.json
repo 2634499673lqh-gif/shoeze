@@ -613,16 +613,16 @@
       "looks": 7.9
     },
     "adidas-05": {
-      "cushion": 6.6,
-      "containment": 5.0,
-      "lightweight": 5.8,
-      "durability": 5.0,
+      "cushion": 6.0,
+      "containment": 5.8,
+      "lightweight": 5.6,
+      "durability": 2.9,
       "breathability": 5.0,
       "grip": 5.0,
-      "support": 5.0,
-      "stability": 5.0,
+      "support": 5.8,
+      "stability": 5.8,
       "bounce": 5.0,
-      "looks": 5.4
+      "looks": 6.0
     },
     "adidas-06": {
       "cushion": 5.9,
@@ -1105,16 +1105,16 @@
       "looks": 7.2
     },
     "nike-22": {
-      "cushion": 5.0,
-      "containment": 4.0,
-      "lightweight": 5.0,
-      "durability": 5.0,
-      "breathability": 5.0,
+      "cushion": 4.5,
+      "containment": 7.1,
+      "lightweight": 8.2,
+      "durability": 6.0,
+      "breathability": 6.0,
       "grip": 5.0,
-      "support": 4.9,
-      "stability": 8.0,
-      "bounce": 6.0,
-      "looks": 6.1
+      "support": 3.4,
+      "stability": 7.2,
+      "bounce": 6.6,
+      "looks": 6.4
     },
     "nike-23": {
       "cushion": 6.7,
@@ -1393,16 +1393,16 @@
       "looks": 5.0
     },
     "nike-35": {
-      "cushion": 6.7,
-      "containment": 5.3,
-      "lightweight": 6.7,
-      "durability": 5.9,
-      "breathability": 5.0,
-      "grip": 4.8,
-      "support": 5.0,
-      "stability": 4.7,
-      "bounce": 5.0,
-      "looks": 5.9
+      "cushion": 7.6,
+      "containment": 6.7,
+      "lightweight": 6.0,
+      "durability": 5.0,
+      "breathability": 6.0,
+      "grip": 6.4,
+      "support": 7.2,
+      "stability": 6.0,
+      "bounce": 6.0,
+      "looks": 6.8
     },
     "li-ning-23": {
       "cushion": 6.3,
@@ -1597,16 +1597,16 @@
       "looks": 5.0
     },
     "adidas-17": {
-      "cushion": 5.0,
-      "containment": 5.0,
+      "cushion": 7.8,
+      "containment": 5.4,
       "lightweight": 5.0,
-      "durability": 5.0,
+      "durability": 4.1,
       "breathability": 5.0,
-      "grip": 5.0,
-      "support": 5.0,
-      "stability": 5.7,
-      "bounce": 5.0,
-      "looks": 7.1
+      "grip": 7.0,
+      "support": 4.8,
+      "stability": 7.1,
+      "bounce": 6.4,
+      "looks": 5.6
     },
     "adidas-18": {
       "cushion": 4.1,
@@ -1765,16 +1765,16 @@
       "looks": 5.0
     },
     "xtep-11": {
-      "cushion": 6.5,
-      "containment": 5.8,
-      "lightweight": 5.0,
-      "durability": 4.2,
+      "cushion": 7.8,
+      "containment": 8.3,
+      "lightweight": 4.0,
+      "durability": 3.0,
       "breathability": 5.0,
-      "grip": 5.0,
-      "support": 7.8,
-      "stability": 7.8,
-      "bounce": 5.0,
-      "looks": 5.9
+      "grip": 7.7,
+      "support": 8.0,
+      "stability": 8.5,
+      "bounce": 7.7,
+      "looks": 6.0
     },
     "xtep-12": {
       "cushion": 5.0,

@@ -9,7 +9,7 @@
     "dame8",
     "dame 8"
   ],
-  "generated_at": "2026-12-03T08:44:48+0000",
+  "generated_at": "2026-12-04T02:06:46+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,38 +17,38 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "13d5f5e57c18cff4da496d49d25f5af7becbda3eabc697e000a98fd66df7ca1b",
+  "evidence_hash": "e05281c36889bdc6089575d3fa7bb28dec4bf3477d5ecbfdabc33cb8a81d4f26",
   "corpus": {
-    "sources": 6,
-    "chars": 1305,
-    "rich_sources": 3
+    "sources": 9,
+    "chars": 2584,
+    "rich_sources": 6
   },
-  "status": "thin",
-  "summary": "adidasDame 8汇总 6 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：缓震。",
+  "status": "ok",
+  "summary": "adidasDame 8汇总 9 个真实来源、5 条可核验说法（覆盖 5/10 维）。优势：包裹、支撑、稳定。短板：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中底性能大提升",
-          "quote": "中底性能大提升",
+          "text": "Bounce Pro脚感无明显提升，缓震极限较低",
+          "quote": "Bouncepro的脚感并没有明显提升，缓震极限也较低",
           "source_id": "S5",
-          "polarity": "pro",
+          "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "[星星眼]UP主，罗斯son of chi ，伦纳德1，OMN1S 选哪个好，打水泥地，对耐磨和脚踝保护性有一定要求，缓震不震腿就行[保佑]",
-          "source_id": "S4",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "verified": false
@@ -57,28 +57,26 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防掉跟设计和包裹感受不错",
+          "quote": "防掉跟设计和包裹感受不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "durability": {
-      "label": "耐磨",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -89,8 +87,37 @@
       "single_source": true,
       "raw_evidence": [
         {
+          "quote": "在这场轻松的表演赛上，利指导上脚了自己全新一代签名鞋：利拉德8代。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底耐磨性不佳，粉色区域材质柔软易磨损",
+          "quote": "外底耐磨性不佳：特别是粉色区域的材质非常柔软",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "single_source": false,
+      "raw_evidence": [
+        {
           "quote": "[星星眼]UP主，罗斯son of chi ，伦纳德1，OMN1S 选哪个好，打水泥地，对耐磨和脚踝保护性有一定要求，缓震不震腿就行[保佑]",
-          "source_id": "S4",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "verified": false
@@ -121,25 +148,43 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "支撑稳定性强",
+          "quote": "支撑稳定性强",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "支撑稳定性强",
+          "quote": "支撑稳定性强",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -167,15 +212,20 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚型适用",
+      "text": "保持宽脚型特点",
       "quote": "依旧保持了 宽脚型 的特点",
       "source_id": "S2"
     }
   ],
   "best_for": [
-    "缓震"
+    "包裹",
+    "支撑",
+    "稳定"
   ],
-  "not_for": [],
+  "not_for": [
+    "缓震",
+    "耐磨"
+  ],
   "caveats": [],
   "sources": [
     {
@@ -198,6 +248,33 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/read/cv12868648",
+      "platform": "B站·专栏",
+      "published_at": "2021-08",
+      "title": "利拉德8代什么时候出？利拉德8代篮球鞋上脚图曝光",
+      "chars": 544,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv18023064",
+      "platform": "B站·专栏",
+      "published_at": "2022-08",
+      "title": "Adidas Dame Certified实战篮球鞋曝光！像极了利拉德8代签名球鞋｜Adidas Dame Certified实战篮球鞋关注运动品牌Adidas的球迷朋友们都知道，虽然开拓者当家球星达米安-利拉德上赛季的表现已经有下滑趋势，",
+      "chars": 416,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5133044243840019757",
+      "platform": "媒体",
+      "published_at": "2025-01",
+      "title": "利拉德8的三大缺点，你知道吗？",
+      "chars": 319,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://m.hupu.com/bbs-share/56899462.html",
       "platform": "虎扑",
       "published_at": "2022-12",
@@ -206,7 +283,7 @@
       "rich": true
     },
     {
-      "id": "S4",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1m34y1i79w",
       "platform": "B站",
       "published_at": "2022-01",
@@ -215,7 +292,7 @@
       "rich": false
     },
     {
-      "id": "S5",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1u3411G7F2",
       "platform": "B站",
       "published_at": "2022-06",
@@ -224,7 +301,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1SF411k7nd",
       "platform": "B站",
       "published_at": "2023-09",
@@ -234,68 +311,88 @@
     }
   ],
   "stats": {
-    "verified_claims": 1,
+    "verified_claims": 5,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1653,
-      "completion_tokens": 509,
-      "total_tokens": 2162,
+      "prompt_tokens": 2506,
+      "completion_tokens": 695,
+      "total_tokens": 3201,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 384
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1653
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 2122
     },
-    "latency_ms": 1708,
+    "latency_ms": 2467,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
+      "claims_checked": 6,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 720,
-        "completion_tokens": 76,
-        "total_tokens": 796,
+        "prompt_tokens": 1736,
+        "completion_tokens": 198,
+        "total_tokens": 1934,
         "prompt_tokens_details": {
-          "cached_tokens": 0
+          "cached_tokens": 128
         },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 720
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1608
       },
-      "latency_ms": 584,
+      "latency_ms": 1093,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题明确指利拉德8且肯定中底"
+          "polarity": "con",
+          "reason": "明确说利拉德8缓震差"
         },
         "c2": {
-          "about_target": false,
+          "about_target": true,
           "entailed": false,
           "polarity": "pro",
-          "reason": "评测Extply衍生版，评论非正文"
+          "reason": "仅标题无正文支撑"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定包裹不错"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文说耐磨不佳"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定支撑稳定"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定稳定性强"
         }
       }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 1,
+      "perf": 5,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 2
+      "raw": 3
     },
-    "unknown_dims": 8,
-    "perf_claims": 0
+    "unknown_dims": 4,
+    "perf_claims": 5
   },
   "unknown_dimensions": [
-    "包裹",
-    "轻量",
     "透气",
     "抓地",
-    "支撑",
-    "稳定",
     "回弹",
     "颜值"
   ]

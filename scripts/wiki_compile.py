@@ -65,6 +65,7 @@ PROMPT_VERSION = "wiki-v0"
 SCHEMA_VERSION = 2
 MAX_SOURCE_CHARS = 1800
 MAX_TOTAL_CHARS = 16_000
+VERIFY_CHUNK = 10
 
 ALIASES = {
     "anta-02": ["狂潮5", "狂潮5Pro", "狂潮5 Pro", "Shock Wave 5"],
@@ -610,44 +611,60 @@ def verify_page(page: dict, shoe: dict, sources: list[dict]) -> dict:
         page["stats"]["verifier"] = {"ok": True, "claims_checked": 0, "dropped": 0}
         return page
 
-    blocks = []
-    for c in claims:
-        src = src_map.get(c["source_id"]) or {}
-        blocks.append(
-            f"[{c['claim_id']}] 维度={c['label']}\n"
-            f"结论：{c['text']}\n引文：「{c['quote']}」\n"
-            f"来源：{src.get('id', '?')} {src.get('platform', '')} {src.get('published_at', '')} "
-            f"标题：{src.get('title', '')}\n上下文：{(src.get('text') or '')[:1000]}"
+    def mark_unverified(err: str) -> dict:
+        """核查失败时不能把 claim 当成已核验：逐条标记 verified=False。"""
+        for dim in DIMS:
+            for c in page["dimensions"][dim]["claims"]:
+                c["verified"] = False
+        page["stats"]["verifier"] = {
+            "ok": False,
+            "error": err,
+            "claims_checked": len(claims),
+        }
+        return page
+
+    # 分批核查：claim 多时单次输出会超出 max_tokens，JSON 被截断导致整页核查失败
+    verdicts: dict = {}
+    usage: dict = {}
+    latency = 0
+    for i in range(0, len(claims), VERIFY_CHUNK):
+        part = claims[i : i + VERIFY_CHUNK]
+        blocks = []
+        for c in part:
+            src = src_map.get(c["source_id"]) or {}
+            blocks.append(
+                f"[{c['claim_id']}] 维度={c['label']}\n"
+                f"结论：{c['text']}\n引文：「{c['quote']}」\n"
+                f"来源：{src.get('id', '?')} {src.get('platform', '')} {src.get('published_at', '')} "
+                f"标题：{src.get('title', '')}\n上下文：{(src.get('text') or '')[:1000]}"
+            )
+        prompt = VERIFY_PROMPT.format(
+            brand=shoe["brand"],
+            model=shoe["model"],
+            aliases=alias_text(shoe["id"], shoe["model"]),
+            blocks="\n\n".join(blocks),
         )
-    prompt = VERIFY_PROMPT.format(
-        brand=shoe["brand"],
-        model=shoe["model"],
-        aliases=alias_text(shoe["id"], shoe["model"]),
-        blocks="\n\n".join(blocks),
-    )
-    messages = [
-        {"role": "system", "content": "你是严格的篮球鞋事实核查员，只输出 JSON。"},
-        {"role": "user", "content": prompt},
-    ]
-    try:
-        raw, usage, latency = call_llm(messages, temperature=0.0, max_tokens=1800)
-        verdicts = _extract_json(raw)
-    except Exception as e:  # noqa: BLE001
-        page["stats"]["verifier"] = {
-            "ok": False,
-            "error": f"{type(e).__name__}: {str(e)[:160]}",
-            "claims_checked": len(claims),
-        }
-        return page
-    if isinstance(verdicts.get("verdicts"), dict):
-        verdicts = verdicts["verdicts"]
+        messages = [
+            {"role": "system", "content": "你是严格的篮球鞋事实核查员，只输出 JSON。"},
+            {"role": "user", "content": prompt},
+        ]
+        try:
+            raw, u, l = call_llm(messages, temperature=0.0, max_tokens=1800)
+            got = _extract_json(raw)
+        except Exception as e:  # noqa: BLE001
+            return mark_unverified(f"{type(e).__name__}: {str(e)[:160]}")
+        if isinstance(got.get("verdicts"), dict):
+            got = got["verdicts"]
+        if not isinstance(got, dict) or len(got) < max(1, len(part) // 2):
+            return mark_unverified("verdict coverage too low")
+        verdicts.update(got)
+        for k, v in (u or {}).items():
+            if isinstance(v, (int, float)):
+                usage[k] = usage.get(k, 0) + v
+        latency += l
+
     if not isinstance(verdicts, dict) or len(verdicts) < max(1, len(claims) // 2):
-        page["stats"]["verifier"] = {
-            "ok": False,
-            "error": "verdict coverage too low",
-            "claims_checked": len(claims),
-        }
-        return page
+        return mark_unverified("verdict coverage too low")
 
     kept: list[dict] = []
     dropped = 0

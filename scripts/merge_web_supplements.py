@@ -68,7 +68,7 @@ def main() -> None:
         dims, sentiment = rule_extract(s["title"] + s["desc"])
         ev.append({
             "id": f"{s['shoe_id']}-web{abs(hash(s['url'])) % 100000}",
-            "shoe_id": s["shoe_id"], "platform": "媒体", "url": s["url"],
+            "shoe_id": s["shoe_id"], "platform": s.get("platform", "媒体"), "url": s["url"],
             "published_at": s["published_at"][:7], "snippet": (s["title"] + "｜" + s["desc"])[:400],
             "dimensions": dims, "sentiment": sentiment, "mock": False,
         })
