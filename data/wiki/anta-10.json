@@ -1,0 +1,369 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-10",
+  "brand": "安踏",
+  "model": "轻狂3",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:32:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "3c4162082701bd4098158e8b21ec994178af919c097ec07f28e8acc64d43322e",
+  "corpus": {
+    "sources": 4,
+    "chars": 1295,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "安踏轻狂3汇总 4 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：支撑。短板：缓震、抓地。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "negative",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌氮气配置，缓震行程偏短",
+          "quote": "中底 氮气材料+材料外包，前掌外侧tpu硬度较高，缓震行程偏短",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "没脚感劝退",
+          "quote": "没脚感这个的确劝退",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "最便宜的全掌氮气：轻狂3 别和我说减法 不狂还叫年轻人吗",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "安踏轻狂3实战评测！实战测测安踏为快速突破型后卫打造的轻狂3，就用玖哥教我的脚步！别说，这鞋还真给了我小惊喜！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底人字形纹路，橡胶底需磨合，水晶吸灰",
+          "quote": "外底 采用了人字形纹路，橡胶底需要磨合，水晶吸灰",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "实战中出现打滑",
+          "quote": "这双轻狂3又滑了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "别再问我，怎么别人家抓地都好着，就你抓地拉了，你是不是踏子黑。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面材料过硬但支撑足够",
+          "quote": "鞋面材料过硬，但支撑足够",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "前掌空间偏大，中段锁定不错",
+      "quote": "前掌空间偏大，中段锁定不错",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "支撑"
+  ],
+  "not_for": [
+    "缓震",
+    "抓地"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1hF411t7t7",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2022-02",
+      "title": "最便宜的全掌氮气：轻狂3 别和我说减法 不狂还叫年轻人吗",
+      "chars": 711,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1xq4y147BY",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-03",
+      "title": "安踏轻狂3实战评测！实战测测安踏为快速突破型后卫打造的轻狂3，就用玖哥教我的脚步！别说，这鞋还真给了我小惊喜！",
+      "chars": 205,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV14T4y1D7Kp",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2022-03",
+      "title": "安踏 轻狂3代 实战测评：屌丝版aj32",
+      "chars": 196,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv20348415",
+      "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
+      "published_at": "2022-12",
+      "title": "【亚当球鞋】优秀的配置没有带来优秀的实战体验 安踏轻狂3代实战测评",
+      "chars": 183,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1606,
+      "completion_tokens": 651,
+      "total_tokens": 2257,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 838
+    },
+    "latency_ms": 2417,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1657,
+        "completion_tokens": 174,
+        "total_tokens": 1831,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1529
+      },
+      "latency_ms": 1008,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确轻狂3，缓震行程偏短"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指轻狂3没脚感"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述外底配置"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称轻狂3打滑"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确支撑足够"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 3
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

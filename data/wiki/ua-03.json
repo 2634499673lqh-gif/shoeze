@@ -1,0 +1,424 @@
+{
+  "schema_version": 2,
+  "shoe_id": "ua-03",
+  "brand": "UA",
+  "model": "Curry 9",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:37+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "4f51894989c5a1a521132531afeac1295b7bf7b8a43e8c0af83f00bf43c60991",
+  "corpus": {
+    "sources": 6,
+    "chars": 1356,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "UACurry 9汇总 6 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：包裹、轻量。短板：支撑、稳定。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底脚感有不同调校",
+          "quote": "中底脚感也有不同的调校",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "结合Flow缓震中底提供助力",
+          "quote": "结合Flow缓震中底，让这双鞋能够为库里提供更多的助力",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "初上脚感觉缓震差",
+          "quote": "初上脚感觉像重心低且鞋面强度加强但缓震差版的gh3",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面能够搂住脚",
+          "quote": "鞋面能够搂住脚",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "UA Warp鞋面提升轻量化",
+          "quote": "用编织技术将球鞋的轻量化提升了一个层级",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(7赞)：真哥敢不敢穿这个去水泥地干一场[doge] 评论(3赞)：说真的，就没有一双内扣没有外侧硬直tpu包边缓震还好的篮球鞋么[笑哭]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "内测支撑强于外侧，内高外低危险",
+          "quote": "内测支撑明显强于外侧，内高外低，非常危险",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 2,
+      "trust_weight": 1.2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "评论(8赞)：我这双鞋，内测支撑明显强于外侧，内高外低，非常危险，算是内扣的反向版。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "内高外低非常危险",
+          "quote": "内高外低，非常危险",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "结合Flow缓震中底，让这双鞋能够为库里提供更多的助力",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "初上脚感觉像重心低且鞋面强度加强但缓震差版的gh3",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "包裹",
+    "轻量"
+  ],
+  "not_for": [
+    "支撑",
+    "稳定"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1t34y1B7Zh",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2022-01",
+      "title": "EP830_Curry9代开箱实战：库里战靴再升级？依旧没有竞争对手！",
+      "chars": 327,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Pxui6eEmF",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2026-08",
+      "title": "【Sunzz潮课】UA Curry9 比上不足比下有余！",
+      "chars": 262,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/633301868.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/633301868.html",
+      "published_at": "2025-06",
+      "title": "[流言板]球鞋老照片：库里上脚联名CURRY9，成就生涯庆祝名场面",
+      "chars": 463,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1334y117Yb",
+      "platform": "B站",
+      "author": "爱德华鞋评",
+      "author_id": "390044565",
+      "published_at": "2022-02",
+      "title": "极致的后卫球鞋-安德玛库里9代curry 9实战测评",
+      "chars": 58,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1ba411y73g",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2022-02",
+      "title": "库里8代、curry9代实战对比测评：9代缺点的补充！",
+      "chars": 103,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/45379806.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/45379806.html",
+      "published_at": "2021-09",
+      "title": "【给个叉评】水花兄弟分别上脚各自签名鞋，kt7、Curry9",
+      "chars": 143,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1651,
+      "completion_tokens": 732,
+      "total_tokens": 2383,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1651
+    },
+    "latency_ms": 2683,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2167,
+        "completion_tokens": 252,
+        "total_tokens": 2419,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2167
+      },
+      "latency_ms": 1194,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确说Curry9中底有不同调校"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确Curry9结合Flow提供助力"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称初上脚缓震差"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "测评称鞋面能搂住脚"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确Warp提升轻量化"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称内高外低危险"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称内高外低危险"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

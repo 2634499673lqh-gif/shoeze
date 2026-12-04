@@ -1,0 +1,583 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-05",
+  "brand": "耐克",
+  "model": "G.T. Cut 2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:54+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "4df942e67cb9de5e812f147e1c46ce0e77672f014f858de1e1da6ffd4e62db56",
+  "corpus": {
+    "sources": 7,
+    "chars": 2121,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "耐克G.T. Cut 2汇总 7 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：缓震、回弹。短板：包裹、耐磨、稳定。存在分歧：抓地、支撑、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震出色，急停跳投最舒服",
+          "quote": "这是一双我穿过急停跳投最舒服的篮球鞋，绝对得益于它的缓震",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "现在想想那会应该是磨合完了，脚踩下去了所以才没有掉跟的感觉。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋带系紧后无掉跟，包裹不贴合但强度够",
+          "quote": "鞋带系紧一点没出现过掉跟情况，包裹虽然不贴和但不会不足因为鞋面强度是够的",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "后跟锁定不好，上脚感觉后跟很空",
+          "quote": "这个鞋后跟锁定真的不太好，本身是超低帮设计，后跟填充不多而且内置tpu也比较软上脚感觉后跟是很空的",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "初上脚掉跟，磨合后消失",
+          "quote": "穿上去没多久足弓就开始疼了，甚至还出现了掉跟现象",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "enzo有一点没说这个鞋后跟锁定真的不太好，本身是超低帮设计，后跟填充不多而且内置tpu也比较软上脚感觉后跟是很空的。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后掌变相处一个月磨平，不耐磨",
+          "quote": "兔年配色我穿了大概一个月后掌做变相的地方已经磨平了 感觉有点不耐磨",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "虽然这配色是水晶底的，但不管是在水泥塑胶还是木地板它的防滑性能我愿意给到93",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "多种场地防滑性能给到93分",
+          "quote": "不管是在水泥塑胶还是木地板它的防滑性能我愿意给到93",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "回南天走路滑",
+          "quote": "最近广东回南天走路滑死了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度足够",
+          "quote": "包裹虽然不贴和但不会不足因为鞋面强度是够的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面强度不够",
+          "quote": "鞋面强度不够，延展性，等等",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "重心高，不适合常规打球",
+          "quote": "这鞋不适合常规打球，重心高",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重心小高，不太接受",
+          "quote": "重心小高，磨合期较长",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "下快攻有助推感，像越野车",
+          "quote": "穿这双鞋下快攻，我是第一次感觉到球鞋是真的有助推的，感觉就像一辆越野车",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值有点不行",
+          "quote": "颜值确实是有点内个了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "配色挑得好，挺喜欢",
+          "quote": "这配色确实挑的好，挺喜欢的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "不管是在水泥塑胶还是木地板它的防滑性能我愿意给到93",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "最近广东回南天走路滑死了",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "包裹虽然不贴和但不会不足因为鞋面强度是够的",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "鞋面强度不够，延展性，等等",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "这配色确实挑的好，挺喜欢的",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "颜值确实是有点内个了",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "初上脚顶足弓，磨合后消失",
+      "quote": "也没有顶足弓的现象",
+      "source_id": "S6"
+    },
+    {
+      "text": "磨合期较长",
+      "quote": "磨合期较长",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "回弹"
+  ],
+  "not_for": [
+    "包裹",
+    "耐磨",
+    "稳定"
+  ],
+  "caveats": [
+    "抓地",
+    "支撑",
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1rU4y1r7Dd",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-08",
+      "title": "Nike Air Zoom G.T. CUT 2实战测评",
+      "chars": 222,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1hW4y1n71i",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2022-10",
+      "title": "【ENZO】ZOOM GT CUT 2实战测评& 1代2代对比",
+      "chars": 483,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1xe411c7hY",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2022-12",
+      "title": "【布拉格方程】耐克NikeG.T. Cut2『开箱上脚初体验』｜真的有那么爽？｜耐克的鞋楦调教，舒适度调教确实有功力，但是这双鞋重心我不太接受！",
+      "chars": 259,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1z24y1x79x",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2023-03",
+      "title": "7开的GT CUT2值不值得买？实战告诉你！",
+      "chars": 307,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/55814959.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/55814959.html",
+      "published_at": "2022-10",
+      "title": "如何看待球鞋测评博主Enzo 恩佐将Nike gtcut2誉为年度顶级实战鞋的说法？",
+      "chars": 180,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/626316780.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/626316780.html",
+      "published_at": "2024-05",
+      "title": "Gtcut2实战年测-球鞋版越野车",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1Sp4y1V7M3",
+      "platform": "B站",
+      "author": "魔也兽也",
+      "author_id": "1996904258",
+      "published_at": "2023-08",
+      "title": "实战利器认证？来看看G.T. Cut 2的中底配置。",
+      "chars": 67,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 14,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2161,
+      "completion_tokens": 1239,
+      "total_tokens": 3400,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2161
+    },
+    "latency_ms": 4440,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 14,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 5505,
+        "completion_tokens": 476,
+        "total_tokens": 5981,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 5377
+      },
+      "latency_ms": 1964,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说目标鞋缓震好"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "包裹不贴合但强度够"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "后跟锁定差"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "初掉跟后磨合消失"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "一个月磨平不耐磨"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "多场地防滑93分"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "回南天走路滑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面强度够"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "鞋面强度不够"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "重心高不适合常规"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说重心小高不太接受"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述有助推感"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说颜值有点内个"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文说配色挑得好挺喜欢"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 9,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 3
+    },
+    "unknown_dims": 3,
+    "perf_claims": 9,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "透气",
+    "回弹"
+  ]
+}

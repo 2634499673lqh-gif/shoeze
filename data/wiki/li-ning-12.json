@@ -1,0 +1,514 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-12",
+  "brand": "李宁",
+  "model": "驭帅17",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:40:00+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "9a7b37f87ebeac12eb7f00821bdf87af71ee42f3842895c0d189b143163d686d",
+  "corpus": {
+    "sources": 7,
+    "chars": 1838,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "李宁驭帅17汇总 7 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、抓地、支撑、稳定、回弹、颜值。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震极限较大，适合大体重锋线",
+          "quote": "较大的缓震极限适合大体重锋线才是驭帅的主要特征",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌重心不贴地，有一定肉感",
+          "quote": "前掌的重心不算特别贴地，有一定肉感",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "起跳回弹充足，有驭帅14Boom的感觉",
+          "quote": "起跳时的回弹感受很充足，有点驭帅14Boom的意思",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹基础层面做得不错",
+          "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "传统保护性高帮鞋但动作被束缚",
+          "quote": "驭帅17传统保护性高帮鞋 但是动作被束缚在",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地基础层面做得不错",
+          "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "足弓支撑良好",
+          "quote": "抗扭片内侧有明显的足弓上翻，提供良好的足弓支撑",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "整体保护表现非常出色",
+          "quote": "整体的保护表现，非常出色",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "我穿14䨻内扣，内侧䨻支撑太软了，发力的时候总感觉怪怪的 热评（4 赞）：那这么说高帮不就刚刚好",
+          "source_id": "S7",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟稳定性未因形变减分",
+          "quote": "后跟的稳定性并没有因为性感而减分",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌防侧翻三要素达标",
+          "quote": "前掌的防侧翻三要素达标",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "启动反馈不错",
+          "quote": "启动反馈不错",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值长在评论者审美点上",
+          "quote": "又是一双长在了我的颜值G点的李宁球鞋",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "驭帅17传统保护性高帮鞋 但是动作被束缚在",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "楦型适中，宽脚磨合后可穿",
+      "quote": "楦型适中，宽脚在磨合一阵后也能驾驭",
+      "source_id": "S6"
+    },
+    {
+      "text": "瘦脚和正常脚型可直接穿",
+      "quote": "瘦脚和正常脚型直接穿，没毛病",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Vu411a777",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2023-06",
+      "title": "李宁驭帅17实战测评！依旧稳！如！老！狗！",
+      "chars": 153,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1to4y1J7TP",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-06",
+      "title": "驭帅17❗️实战测评：最喜欢的一代驭帅",
+      "chars": 469,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Du4y1U7gN",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-07",
+      "title": "【ENZO】驭帅正统在利刃？驭帅17实战测评 + 利刃4 vs 驭帅17对比",
+      "chars": 265,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1xG411o7Cy",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-08",
+      "title": "驭帅17Low实战测评：帅了吗❓没啥太大变化，v2这次来的早了些",
+      "chars": 204,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/read/cv23785640",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2023-05",
+      "title": "驭帅17开箱分析！今年啥配置？SAS系统之于现在的李宁有什么意义？",
+      "chars": 298,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.163.com/dy/article/I9KQCHHR0517IG8A.html",
+      "platform": "媒体",
+      "author": "XCin球鞋顾问",
+      "author_id": "",
+      "published_at": "2023-07",
+      "title": "销量不如后辈？驭帅系列，还有未来吗？驭帅17简评",
+      "chars": 310,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1jw411a7TD",
+      "platform": "B站",
+      "author": "小Q鞋狗",
+      "author_id": "1650520901",
+      "published_at": "2023-10",
+      "title": "驭帅 17low 慎入！鞋面强度…一言难尽，低足弓劝退",
+      "chars": 139,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2035,
+      "completion_tokens": 1017,
+      "total_tokens": 3052,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      },
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 1011
+    },
+    "latency_ms": 3090,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4040,
+        "completion_tokens": 423,
+        "total_tokens": 4463,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3784
+      },
+      "latency_ms": 1899,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说驭帅缓震极限适合大体重锋线"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述前掌重心与肉感，中性"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定回弹充足"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说包裹做得不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指动作被束缚，负面"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说抓地做得不错"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说提供良好足弓支撑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定整体保护出色"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定后跟稳定性未减分"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定防侧翻达标"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说启动反馈不错"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论者称长在颜值点上"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 7,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 2
+    },
+    "unknown_dims": 3,
+    "perf_claims": 7,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气"
+  ]
+}

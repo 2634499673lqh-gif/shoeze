@@ -1,0 +1,282 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-02",
+  "brand": "adidas",
+  "model": "Harden Vol. 7",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:37+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "eda2f2cc8bb02215d57243520c4ae6f1d1f77f592c780036ff35915d1786ab39",
+  "corpus": {
+    "sources": 3,
+    "chars": 841,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "adidasHarden Vol. 7汇总 3 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "当然这两双鞋都不算是传统的小快灵类型的轻质后卫鞋，所以重量这方面就看你自己了！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观设计极具概念感",
+          "quote": "除了极具概念的外观设计",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "适合宽脚型",
+      "quote": "哈登7 更适合宽脚型",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Z24y1a7CR",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2023-01",
+      "title": "adidas Harden Vol.7实战测评。铁子们催的哈登7评测来了！除了极具概念的外观设计！它可谓是阿迪近7、8年实战篮球鞋的天！花！板！",
+      "chars": 278,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1dT42167ig",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-07",
+      "title": "【Sunzz潮课】Adidas Harden Vol.7和8的对比测评！",
+      "chars": 410,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Dw4m1f7kv",
+      "platform": "B站",
+      "author": "乐福遥",
+      "author_id": "301910847",
+      "published_at": "2024-02",
+      "title": "【乐福测评】设计back to千禧年❗️阿迪能否荣光重现❓哈登7代(Adidas Harden Vol.7)实战长测",
+      "chars": 153,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 1,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1279,
+      "completion_tokens": 438,
+      "total_tokens": 1717,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1279
+    },
+    "latency_ms": 1483,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 1,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 571,
+        "completion_tokens": 39,
+        "total_tokens": 610,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 571
+      },
+      "latency_ms": 521,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说哈登7外观极具概念"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 0,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 9,
+    "perf_claims": 0,
+    "covered_dims": 1,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

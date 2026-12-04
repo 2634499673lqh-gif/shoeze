@@ -1,0 +1,375 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-04",
+  "brand": "李宁",
+  "model": "桀骜2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:07+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "dea5fcec1fa960811ad0fc10e9ef2bc2f68e8f185865c20d6487f3bb2458f412",
+  "corpus": {
+    "sources": 7,
+    "chars": 1054,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "李宁桀骜2汇总 7 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "桀骜2low实战测评！宽脚好鞋！比反伍2好穿！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚轻如燕舞球场， 外实战力更飞扬。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "不止于耐磨！整体颜值和配色丰富度也相当不错|李宁桀骜2代拆解",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "篮球鞋外场极限防滑抓地测评｜-",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "篮球鞋外场极限防滑抓地测评｜-",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "大体重强度党、室外党的实战利器——桀骜2代！",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体颜值和配色丰富度不错",
+          "quote": "整体颜值和配色丰富度也相当不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1C4k4YtEhP",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2024-12",
+      "title": "【ENZO】野性中多了点细腻：桀骜2代实战测评",
+      "chars": 315,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1PCXWYjEVR",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2025-03",
+      "title": "桀骜2low实战测评！宽脚好鞋！比反伍2好穿！",
+      "chars": 170,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1u9dpYhEZE",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2025-04",
+      "title": "不止于耐磨！整体颜值和配色丰富度也相当不错|李宁桀骜2代拆解",
+      "chars": 208,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1CvrsYnEYb",
+      "platform": "B站",
+      "author": "周凡Fan",
+      "author_id": "295528370",
+      "published_at": "2025-01",
+      "title": "桀骜 2 魔鬼主场 | 除了抓地耐磨，更好穿还能打？咱们拭目以待！篮球鞋外场极限防滑抓地测评",
+      "chars": 98,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1dJNVeNEiM",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2025-02",
+      "title": "大体重强度党、室外党的实战利器——桀骜2代！",
+      "chars": 64,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1BQovY5EjY",
+      "platform": "B站",
+      "author": "SolerBros球鞋兄弟",
+      "author_id": "37516952",
+      "published_at": "2025-03",
+      "title": "【球鞋兄弟】都说桀骜2好穿，长测告诉你比桀骜初代好在哪！",
+      "chars": 143,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1F1o5YZEbj",
+      "platform": "B站",
+      "author": "祖祖祖權",
+      "author_id": "49641208",
+      "published_at": "2025-04",
+      "title": "桀骜2实战后分享",
+      "chars": 56,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 1,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1520,
+      "completion_tokens": 515,
+      "total_tokens": 2035,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1520
+    },
+    "latency_ms": 1994,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 898,
+        "completion_tokens": 113,
+        "total_tokens": 1011,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 898
+      },
+      "latency_ms": 694,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题仅提及耐磨，未直接支持适合外场"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题为疑问式测评预告，非抓地事实"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值配色"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 6
+    },
+    "unknown_dims": 4,
+    "perf_claims": 1,
+    "covered_dims": 6,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "透气",
+    "稳定",
+    "回弹"
+  ]
+}

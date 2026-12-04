@@ -1,0 +1,481 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-21",
+  "brand": "安踏",
+  "model": "水花4",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:32:35+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "640468800aee4a7a98743f826ed087b37c54dc31c4ba2a28a4f98ae858384625",
+  "corpus": {
+    "sources": 7,
+    "chars": 1175,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "安踏水花4汇总 7 个真实来源、9 条可核验说法（覆盖 7/10 维）。优势：抓地、稳定。短板：缓震、透气、回弹。存在分歧：支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌偏软，滚动流畅，但整体偏薄",
+          "quote": "前掌偏软，滚动流畅，但是还是偏薄",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "材料厚度问题导致整体回弹体验偏弱",
+          "quote": "因为材料厚度问题整体回弹体验偏弱",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "👟水花4对鞋面、魔术贴、TPU、中底科技都改用了更强的材料，但没有根本上的改变，对支线鞋款来讲是不错的做法👏🏻。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面锁定正常，其他包裹支撑正常",
+          "quote": "锁定正常，前掌弯折可能有压迫感，鞋带拉的过紧可能勒脚，其他包裹支撑正常",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "mixed",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "穿了后不透气",
+          "quote": "但是穿了后也不透气",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但是穿了后也不透气，却损失了很多侧向强度。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "吸灰和抓地都非常优秀",
+          "quote": "但是吸灰和抓地都非常优秀",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓支撑比异形3好了很多很多",
+          "quote": "足弓支撑比异形3好了很多很多",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "损失了很多侧向强度，得亏有魔术贴兜着",
+          "quote": "却损失了很多侧向强度。得亏有魔术贴兜着",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但是穿了后也不透气，却损失了很多侧向强度。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓处超大面积TPU对稳定性有不错表现",
+          "quote": "足弓处的超大面积tpu对稳定性和力的传导都有不错的表现",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体回弹体验偏弱",
+          "quote": "整体回弹体验偏弱",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "足弓支撑比异形3好了很多很多",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "却损失了很多侧向强度。得亏有魔术贴兜着",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "楦形正常偏窄，扁平足劝退",
+      "quote": "楦形 正常偏窄，扁平足劝退",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "稳定"
+  ],
+  "not_for": [
+    "缓震",
+    "透气",
+    "回弹"
+  ],
+  "caveats": [
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1eZ4y1o7pf",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2022-02",
+      "title": "【亚当球鞋】配置提升 性能照旧 安踏水花4代实战测评",
+      "chars": 186,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1wR4y1V7pN",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-03",
+      "title": "安踏水花4实战评测！相比上一代进步很多，但是依然有很多不足！",
+      "chars": 160,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV14D4y1w7XD",
+      "platform": "B站",
+      "author": "永远的斯蒂芬_STX",
+      "author_id": "182025232",
+      "published_at": "2023-02",
+      "title": "水花4&水花3对比丨保守有效的升级⏫",
+      "chars": 156,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv20467372",
+      "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
+      "published_at": "2022-12",
+      "title": "水花4实战测评：优缺点都给大家盘的明明白白了！最后那句话是关于水花系列球鞋...",
+      "chars": 295,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV13Y411L765",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2022-02",
+      "title": "安踏 水花4代 实战测评",
+      "chars": 86,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1sa411E76h",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2022-05",
+      "title": "水花4实战测评：优缺点都给大家盘的明明白白了！最后那句话是关于水花系列球鞋清洗问题，你怎么看？",
+      "chars": 164,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1UB4y1G7MG",
+      "platform": "B站",
+      "author": "球鞋博主百晓生",
+      "author_id": "1008927856",
+      "published_at": "2022-08",
+      "title": "水花4玉兔开箱分享",
+      "chars": 128,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 9,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1591,
+      "completion_tokens": 849,
+      "total_tokens": 2440,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1207
+    },
+    "latency_ms": 2639,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2527,
+        "completion_tokens": 313,
+        "total_tokens": 2840,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2399
+      },
+      "latency_ms": 1163,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文直接描述前掌软薄"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接说回弹偏弱"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文描述锁定包裹正常"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说不透气"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定抓地优秀"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定足弓支撑更好"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说损失侧向强度"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定稳定性表现"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接说回弹偏弱"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 1,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 3
+    },
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "稳定",
+    "颜值"
+  ]
+}

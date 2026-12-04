@@ -1,0 +1,420 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-14",
+  "brand": "耐克",
+  "model": "Sabrina 2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:06+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "512026c050eade4795e78624efa8d872444c2e9bcef74a6802a5d74ed4b22b5f",
+  "corpus": {
+    "sources": 5,
+    "chars": 1667,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "耐克Sabrina 2汇总 5 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、稳定、回弹、颜值。存在分歧：支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "贴地稳定有回馈",
+          "quote": "贴地，稳定，有回馈",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹还行",
+          "quote": "包裹还行",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "强度也够",
+          "quote": "强度也够吧",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底刚性不够是硬伤",
+          "quote": "中底刚性不够是一个特别大的硬伤",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳定",
+          "quote": "贴地，稳定，有回馈",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有回馈",
+          "quote": "贴地，稳定，有回馈",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外观是最大卖点",
+          "quote": "外观依旧是他的最大卖点",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值还能打",
+          "quote": "颜值还能打",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "强度也够吧",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "中底刚性不够是一个特别大的硬伤",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1SH4y1c7ka",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2024-07",
+      "title": "【亚当球鞋】进步巨大！Nike Sabrina 2 萨布丽娜2代：外观依旧是他的最大卖点！",
+      "chars": 420,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1RS411c7fq",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-07",
+      "title": "Man❗️又平替科比啦❓Sabrina2实战测评：这次确实不错",
+      "chars": 418,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1eb421J7z9",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2024-07",
+      "title": "Sabrina 2实战测评:我敢直言这双鞋和科比5 Protro相似度达到85%以上！看到最后告诉你这双鞋适合哪些打法人群！",
+      "chars": 276,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV16fSRYREqr",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2024-11",
+      "title": "气垫为何不澎湃？！买科比不如买它？|耐克Sabrina2拆解",
+      "chars": 330,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1kuxyzLEqz",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2025-10",
+      "title": "【灰机实战】哪有“平替”！耐克 Sabrina 2实战感受来了！",
+      "chars": 223,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1796,
+      "completion_tokens": 729,
+      "total_tokens": 2525,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1796
+    },
+    "latency_ms": 2420,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 2996,
+        "completion_tokens": 341,
+        "total_tokens": 3337,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2996
+      },
+      "latency_ms": 1265,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Sabrina2贴地稳定有回馈"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "标题疑问句非事实陈述"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说包裹还行"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "鞋面衰减非耐磨维度"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说强度也够"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说刚性不够硬伤"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说稳定"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说有回馈"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确说外观最大卖点"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说颜值还能打"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 6,
+    "perf_claims": 5,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "回弹"
+  ]
+}

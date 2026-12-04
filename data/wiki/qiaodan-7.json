@@ -1,0 +1,373 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-7",
+  "brand": "中乔体育",
+  "model": "锋刺6 Pro",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "09b138444e830fd5832ecc8d9b983c7b18755ff733ed729fea915a25fd527c2b",
+  "corpus": {
+    "sources": 5,
+    "chars": 933,
+    "rich_sources": 2
+  },
+  "status": "ok",
+  "summary": "中乔体育锋刺6 Pro汇总 5 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、抓地、稳定、回弹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "巭材料很弹，韧劲十足，反馈很好",
+          "quote": "巭材料很弹。韧劲十足，反馈很好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "个人感觉脚感不错。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地、吸灰表现非常好",
+          "quote": "抓地、吸灰表现非常好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体稳定，前端外底加宽和防侧翻角",
+          "quote": "它就两个优点材料和稳定",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前端外底加宽和防侧翻角，有tpu限制形变",
+          "quote": "前端外底做了加宽和防侧翻角，有tpu限制材料形变",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "巭材料很弹，启动不拖沓",
+          "quote": "巭材料很弹。韧劲十足，反馈很好，启动不拖沓",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "前掌正常范围，千万不能买小尺码",
+      "quote": "前掌不算宽，算是正常范围，千万不能买小尺码",
+      "source_id": "S5"
+    },
+    {
+      "text": "瘦脚低脚背需买大一码，否则顶脚趾",
+      "quote": "我是瘦脚低脚背 李宁44 这个必须45 不然顶脚趾",
+      "source_id": "S5"
+    },
+    {
+      "text": "宽脚能穿",
+      "quote": "这鞋宽脚能穿",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "稳定",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1sg411H7jH",
+      "platform": "B站",
+      "author": "高祖讲货",
+      "author_id": "327714547",
+      "published_at": "2022-12",
+      "title": "锋刺6PRO没一点锋刺的样子，KJ上脚的篮球鞋会是怎样？",
+      "chars": 209,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1m44y1U7ho",
+      "platform": "B站",
+      "author": "鹄途道长爱篮球",
+      "author_id": "2554172",
+      "published_at": "2022-12",
+      "title": "进步最大！锋刺6 PRO 长测+拆解！",
+      "chars": 304,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1WR4y167HE",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2022-12",
+      "title": "年度实战鞋黑马？锋刺6 PRO 实战测评",
+      "chars": 135,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1kD4y1G79C",
+      "platform": "B站",
+      "author": "Jasonn杰森教练",
+      "author_id": "403385437",
+      "published_at": "2023-02",
+      "title": "【杰森测评】可能是最详细的对比，锋刺6 Pro vs 锋刺6 Pro Low | 外场 | 内场 | 性能 | 全对比 ！",
+      "chars": 153,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1Fr4y1R7t9",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2023-08",
+      "title": "锋刺6Pro:实战长测！小伙伴真实测评！",
+      "chars": 132,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 772,
+      "total_tokens": 2138,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1366
+    },
+    "latency_ms": 2982,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1646,
+        "completion_tokens": 182,
+        "total_tokens": 1828,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1646
+      },
+      "latency_ms": 996,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说锋刺6pro且直接支持"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说锋刺6pro且直接支持"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说锋刺6pro且直接支持"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置未表态"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说锋刺6pro且直接支持"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "支撑",
+    "颜值"
+  ]
+}

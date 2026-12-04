@@ -1,0 +1,483 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-15",
+  "brand": "adidas",
+  "model": "Harden Vol. 5",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:48+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ec18d0ce1c3ddabfe4104b28067bc5b3bbc25aaa5c7d93d59ede0c22589c3813",
+  "corpus": {
+    "sources": 8,
+    "chars": 2030,
+    "rich_sources": 7
+  },
+  "status": "ok",
+  "summary": "adidasHarden Vol. 5汇总 8 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：稳定。短板：包裹、轻量、耐磨、回弹、颜值。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震是这双鞋最优秀的地方之一",
+          "quote": "最优秀的地方就是缓震和防侧翻方面",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋垫是boost材质",
+          "quote": "鞋垫是boost",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "没脚感没回弹",
+          "quote": "没脚感，没回弹",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹性不好",
+          "quote": "包裹性也不好了",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量问题十分致命",
+          "quote": "重量问题十分致命",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底耐久有待考量",
+          "quote": "中底的耐久也有待考量",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋身整体刚性特别强",
+          "quote": "鞋身整体刚性特别强",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻是优秀方面之一",
+          "quote": "最优秀的地方就是缓震和防侧翻方面",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "没有回弹",
+          "quote": "没脚感，没回弹",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "像童鞋",
+          "quote": "哈登5真的像童鞋",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "最优秀的地方就是缓震和防侧翻方面",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "没脚感，没回弹",
+        "source_id": "S7"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "建议买正常码，坚持磨合",
+      "quote": "所以哈登鞋就是要买正常码，坚持磨合好就是双好鞋",
+      "source_id": "S2"
+    },
+    {
+      "text": "适合宽脚型",
+      "quote": "适合宽脚型",
+      "source_id": "S7"
+    }
+  ],
+  "best_for": [
+    "稳定"
+  ],
+  "not_for": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "回弹",
+    "颜值"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1wz4y1y747",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2020-10",
+      "title": "哈登5开箱：大改变？我觉可",
+      "chars": 211,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV17K411P73N",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2020-11",
+      "title": "EP674_哈登5代开箱+初体验：初体验感觉一般，但没准会越穿越香，重量问题十分致命",
+      "chars": 231,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1ft4y1a7Tc",
+      "platform": "B站",
+      "author": "WEN鞋评",
+      "author_id": "358758049",
+      "published_at": "2020-11",
+      "title": "「WEN实战长测」穿哈登5打球还不如穿添柏岚？这是一双一般人根本无法体验的旗舰款！",
+      "chars": 328,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1zo4y197oA",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2021-02",
+      "title": "【ENZO】哈登5 实战测评 集众多缺点于一身 再次探底签名鞋实战下限",
+      "chars": 336,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1Sv411Y72g",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2021-02",
+      "title": "【亚当球鞋】Vol.72 Adidas harden Vol.5 哈登5代实战测评",
+      "chars": 292,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Pg4y1U7bR",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2024-01",
+      "title": "【灰机实战】一双球星正代战靴，竟然能做成这样？？实战体验-阿迪达斯 哈登5",
+      "chars": 185,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1os421K7nN",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-05",
+      "title": "【Sunzz潮课】Adidas Harden Vol.5 钢铁是怎么炼成的？",
+      "chars": 324,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1gv4y1f7as",
+      "platform": "B站",
+      "author": "SNEAKERTALK",
+      "author_id": "693161626",
+      "published_at": "2021-01",
+      "title": "Adidas Harden Vol.5 哈登的5代新战靴开箱！！！",
+      "chars": 123,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 10,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 2150,
+      "completion_tokens": 897,
+      "total_tokens": 3047,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2150
+    },
+    "latency_ms": 2995,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2607,
+        "completion_tokens": 340,
+        "total_tokens": 2947,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2607
+      },
+      "latency_ms": 1356,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说哈登5缓震最优秀"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述鞋垫材质"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说没脚感没回弹"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论说包裹性不好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题称重量致命"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "中底耐久有待考量"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述刚性配置"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻被列为最优秀"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说没回弹"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称像童鞋"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 5,
+    "perf_claims": 6,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "颜值"
+  ]
+}

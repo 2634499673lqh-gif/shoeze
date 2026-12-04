@@ -1,0 +1,323 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-04",
+  "brand": "安踏",
+  "model": "狂潮4 Pro",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:32:38+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "04e6d7dde2268c86468e3664702ca771cc1a9229f532cc6cd589cf10e19430f1",
+  "corpus": {
+    "sources": 5,
+    "chars": 1290,
+    "rich_sources": 4
+  },
+  "status": "thin",
+  "summary": "安踏狂潮4 Pro汇总 5 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：支撑、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "超大碳板又厚又硬，抗扭没问题",
+          "quote": "超大面积的碳板又厚又硬，抗扭肯定木有问题了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "质感和颜值很不错",
+          "quote": "在质感和颜值这一块确实很不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋身设计细节非常丰富",
+          "quote": "鞋身设计细节更是非常丰富",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "有驾驭门槛，挑脚型",
+      "quote": "但有驾驭门槛，而且挑脚型",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "支撑",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV19T41117wN",
+      "platform": "B站",
+      "author": "唐水杂货铺",
+      "author_id": "1331113168",
+      "published_at": "2023-01",
+      "title": "劣势变优势，体验峰回路转 狂潮4PRO 来啦",
+      "chars": 180,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1xD4y1J7wE",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2023-02",
+      "title": "【亚当球鞋】PRO同样不能打 升级仅限强度 安踏狂潮4 PRO 实战测评",
+      "chars": 217,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1s8411g72n",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2023-02",
+      "title": "遇强则强！狂潮4pro实战如何?适合哪些人？",
+      "chars": 213,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv20288963",
+      "platform": "B站·专栏",
+      "author": "SolerBros球鞋兄弟",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "什么叫草根篮球天花板啊～安踏狂潮4Pro野球帝联名开箱｜作为姗姗来迟的狂潮4Pro首发配色，这双与野球帝的联名方方面面都可以说是国内草根篮球天花板之间的合作了！为什么选择野球帝来联名，我们觉得DDDD自不用多说，看完这双鞋你就懂了！ 这次的",
+      "chars": 595,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1w84y1e7Yq",
+      "platform": "B站",
+      "author": "旭哥不运动",
+      "author_id": "1570078928",
+      "published_at": "2023-01",
+      "title": "狂潮4pro初测实战感受，碳板拯救一切！",
+      "chars": 85,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1657,
+      "completion_tokens": 545,
+      "total_tokens": 2202,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1145
+    },
+    "latency_ms": 1832,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1215,
+        "completion_tokens": 111,
+        "total_tokens": 1326,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 575
+      },
+      "latency_ms": 793,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4Pro，碳板抗扭肯定"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论指该鞋质感和颜值不错"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "联名款细节丰富，正面"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2,
+    "covered_dims": 2,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

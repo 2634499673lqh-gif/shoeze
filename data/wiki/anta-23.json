@@ -1,0 +1,613 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-23",
+  "brand": "安踏",
+  "model": "海沃德3",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:27:11+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0e84b6ac211c52b6833aa5ff56883d8ee9c889650f48596cf2d8402448fec1d2",
+  "corpus": {
+    "sources": 16,
+    "chars": 4450,
+    "rich_sources": 10
+  },
+  "status": "ok",
+  "summary": "安踏海沃德3汇总 16 个真实来源、12 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、支撑、回弹、颜值。存在分歧：抓地。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌氮科技面积大厚度可观，回弹效率不错",
+          "quote": "前掌填腹式氮气科技，鞋垫之下，外底之上就是氮气科技，面积很大厚度可观，使得前掌基本上都踩在回弹效率不错的材料上",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "70多公斤缓震够用，脚感很爽",
+          "quote": "缓震 很爽，我70多公斤，够用",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹惊艳，鞋面牢牢包住双脚",
+          "quote": "初上脚，这双鞋的包裹就很惊艳",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌极致包裹，小脚趾有压迫需磨合",
+          "quote": "穿进去就立马感受到前掌的极致包裹",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "HARNESS绑带拉紧后中段包裹紧致",
+          "quote": "拉紧的同时，非常明显的感受到内靴进一步收紧，中端的包裹很紧致",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟海绵凸起，包裹好且不掉跟",
+          "quote": "后跟内侧跟腱部分也有海绵凸起，使得球鞋整体包裹很不错，也没有掉跟的出现",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(682赞)：超跑联名“年轻人的第一辆法拉利” 地平线联名 “虚拟现实” 真有你们的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "室内木地板抓地很棒，不沾灰没问题",
+          "quote": "抓地 不沾灰没问题，抓地很棒",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "沾灰后还是有点滑",
+          "quote": "沾灰还是有点滑",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抗扭不错，后跟两块TPU，脚踝没问题",
+          "quote": "抗扭不错，后跟有两块tpu，脚踝也没啥问题",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "启动很爽，有点ZK5的感觉",
+          "quote": "启动 也很爽，有人说平替zk5，确实有点zk5的感觉",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值高，个人认为是安踏最好看的鞋",
+          "quote": "很满意，个人认为是安踏最好看的鞋了",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "相比前两代好看太多",
+          "quote": "相比前面两代真的好看太多",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地 不沾灰没问题，抓地很棒",
+        "source_id": "S10"
+      },
+      "con": {
+        "quote": "沾灰还是有点滑",
+        "source_id": "S10"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋楦偏窄，宽脚建议试穿后决定",
+      "quote": "宽脚则建议实体店试穿后决定",
+      "source_id": "S9"
+    },
+    {
+      "text": "正常脚型可选正常安踏码",
+      "quote": "跟我一样正常脚型的朋友还是可以选正常安踏码",
+      "source_id": "S9"
+    },
+    {
+      "text": "窄脚选正常码包裹会非常好",
+      "quote": "窄脚选正常码包裹会非常好",
+      "source_id": "S9"
+    },
+    {
+      "text": "鞋楦太窄，建议专柜试穿",
+      "quote": "鞋楦太窄了，实在太窄了",
+      "source_id": "S10"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "支撑",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "抓地"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Jf4y1K75m",
+      "platform": "B站",
+      "author": "小周DD潮流频道",
+      "author_id": "288186188",
+      "published_at": "2021-11",
+      "title": "海沃德3实战开箱，明年的性价比之王!",
+      "chars": 277,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Kg411N71s",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2021-11",
+      "title": "海沃德3圣诞配色开箱+初测：共同见证，意外之喜！gh3初体验",
+      "chars": 340,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1hM4y1c7iX",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2021-12",
+      "title": "安踏海沃德3评测！瘦鞋楦，瘦脚后卫的性价比选择！你觉得如何?",
+      "chars": 176,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1SF41187tb",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2021-12",
+      "title": "一步封神：海沃德3代实战长测，买GH3之前，你最好看过这个视频",
+      "chars": 555,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1vZ4y1D7wL",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2021-12",
+      "title": "【ENZO】海沃德3(GH3)实战测评 干货细节解析",
+      "chars": 370,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1ZT4y1U7YK",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2022-03",
+      "title": "EP849_海沃德3长测拆解：有设计的签名鞋，但是冲击顶端还差点意思",
+      "chars": 260,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.hupu.com/bbs-share/46801186.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/46801186.html",
+      "published_at": "2021-12",
+      "title": "踏子GH3实战评测，男人就喜欢这么紧致的包裹！！",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/46824926.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/46824926.html",
+      "published_at": "2021-12",
+      "title": "【虎扑众测】GH3测评",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/46881089.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/46881089.html",
+      "published_at": "2021-12",
+      "title": "GH3实战初测：有点小毛病的性价比好鞋",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S10",
+      "url": "https://m.hupu.com/bbs-share/47034200.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/47034200.html",
+      "published_at": "2022-01",
+      "title": "gh3实战测评",
+      "chars": 200,
+      "rich": true
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1kL4y1n7a2",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2021-12",
+      "title": "【亚当球鞋】并不是第一眼美女 安踏海沃德3 GH3 实战测评",
+      "chars": 134,
+      "rich": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1SM4y1c75q",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2021-12",
+      "title": "全方位升级｜海沃德3代 GH3实战测评",
+      "chars": 102,
+      "rich": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bilibili.com/video/BV17U4y1d715",
+      "platform": "B站",
+      "author": "慢慢穿搭日记",
+      "author_id": "1568794150",
+      "published_at": "2022-03",
+      "title": "安踏海沃德3球鞋测评",
+      "chars": 26,
+      "rich": false
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bilibili.com/video/BV1FM4y1h7Jr",
+      "platform": "B站",
+      "author": "豪豪哥嚎嚎帅",
+      "author_id": "15847617",
+      "published_at": "2023-04",
+      "title": "海沃德4和海沃德3对比 gh4 vs gh3",
+      "chars": 88,
+      "rich": false
+    },
+    {
+      "id": "S15",
+      "url": "https://www.bilibili.com/video/BV1zz421d7n1",
+      "platform": "B站",
+      "author": "川贝金银花",
+      "author_id": "3546610984291063",
+      "published_at": "2024-02",
+      "title": "[球鞋开箱]安踏海沃德3",
+      "chars": 58,
+      "rich": false
+    },
+    {
+      "id": "S16",
+      "url": "https://www.bilibili.com/video/BV1wyczegEVm",
+      "platform": "B站",
+      "author": "Alpha鞋评",
+      "author_id": "3546647564912696",
+      "published_at": "2025-01",
+      "title": "海沃德3实战测评",
+      "chars": 55,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 3977,
+      "completion_tokens": 1142,
+      "total_tokens": 5119,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3977
+    },
+    "latency_ms": 3912,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4654,
+        "completion_tokens": 424,
+        "total_tokens": 5078,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 4526
+      },
+      "latency_ms": 2253,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确GH3前掌氮科技回弹好"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "GH3缓震够用很爽"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "GH3包裹惊艳包住双脚"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌极致包裹需磨合"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "绑带拉紧中段包裹紧致"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后跟海绵包裹好不掉跟"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "室内不沾灰抓地很棒"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "沾灰后抓地有点滑"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭不错脚踝没问题"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "启动爽有ZK5感觉"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说gh3颜值满意"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确对比前两代更好看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 11,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 3,
+    "perf_claims": 11,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "稳定"
+  ]
+}

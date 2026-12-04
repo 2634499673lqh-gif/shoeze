@@ -1,0 +1,491 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-25",
+  "brand": "李宁",
+  "model": "音速10",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:35:33+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "908f00b3fbd8f7f0c50f29d4954ec0f8991cf0c35f80d6640c8ac1bdc315934f",
+  "corpus": {
+    "sources": 13,
+    "chars": 1960,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "李宁音速10汇总 13 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：耐磨、抓地。短板：缓震、透气、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌非常薄，缓震是短板",
+          "quote": "前掌非常薄，大拇指发力时容易磨出水泡",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟偏软，投篮稳定性稍差",
+          "quote": "后跟偏软投篮稳定性稍差",
+          "source_id": "S13",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "三个月外场磨损不明显",
+          "quote": "三个月的外场实战下来，鞋底的磨损并不明显",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "三个月的外场实战下来，鞋底的磨损并不明显，抓地力依然出色，没有出现打滑的情况。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "日常穿着有点闷脚",
+          "quote": "日常穿着时还是有点闷脚",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地力出色，没有打滑",
+          "quote": "抓地力依然出色，没有出现打滑的情况",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "三个月的外场实战下来，鞋底的磨损并不明显，抓地力依然出色，没有出现打滑的情况。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "低帮设计脚踝锁定不够",
+          "quote": "低帮设计导致脚踝处锁定不够",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "鞋楦偏长",
+      "quote": "鞋楦偏长",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "耐磨",
+    "抓地"
+  ],
+  "not_for": [
+    "缓震",
+    "透气",
+    "支撑"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1yR4y157VZ",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2022-03",
+      "title": "含䨻指数？适合字母哥风格球员，音速10实战初体验",
+      "chars": 258,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1mt4y137rq",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2022-08",
+      "title": "颜值超高4开小韦德10？音速10v2实战评测【球鞋网课】",
+      "chars": 439,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5341675823692769874",
+      "platform": "媒体",
+      "author": "故事说到一半",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "李宁音速10三个月使用体验：优缺点全解析",
+      "chars": 231,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1d3411p7zH",
+      "platform": "B站",
+      "author": "九方_NOISAM",
+      "author_id": "10524077",
+      "published_at": "2022-03",
+      "title": "【九方上脚】包裹是亮点，但有个缺点不能忍？| 李宁音速10 团队TD",
+      "chars": 112,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1sS4y1N7Ru",
+      "platform": "B站",
+      "author": "九方_NOISAM",
+      "author_id": "10524077",
+      "published_at": "2022-03",
+      "title": "配置颜值全升级，但是真的有风险？| 李宁音速10 樱花粉",
+      "chars": 106,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1DL411w7bW",
+      "platform": "B站",
+      "author": "慢慢穿搭日记",
+      "author_id": "1568794150",
+      "published_at": "2022-03",
+      "title": "李宁音速10团队版球鞋测评",
+      "chars": 32,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1rZ4y167MR",
+      "platform": "B站",
+      "author": "PT球鞋",
+      "author_id": "396828648",
+      "published_at": "2022-03",
+      "title": "李宁音速10上脚初体验",
+      "chars": 123,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1P3411s7y3",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-03",
+      "title": "李宁音速10实战测评！音速10的实战性能，完爆字母哥2！另外，这个樱花猛男粉可太得我心了！",
+      "chars": 131,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1HY4y1p7Po",
+      "platform": "B站",
+      "author": "九方_NOISAM",
+      "author_id": "10524077",
+      "published_at": "2022-03",
+      "title": "差的可不止一个䨻！音速10团队版VS正式版 | 李宁",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1A34y1t7M1",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2022-04",
+      "title": "音速10实战测评：音速系列十年磨一剑，这把剑会是你的选择吗？",
+      "chars": 103,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1TS4y1e7LL",
+      "platform": "B站",
+      "author": "BZ-涅缁",
+      "author_id": "86571676",
+      "published_at": "2022-04",
+      "title": "音速10实战初体验：2个致命问题",
+      "chars": 79,
+      "rich": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1t34y1s7sJ",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-04",
+      "title": "李宁音速10TD实战评测！如何给球鞋测评增加点难度？比如和杨皓喆这样的职业球员单挑来评测音速10TD！",
+      "chars": 146,
+      "rich": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bilibili.com/video/BV1Mr4y1R7aH",
+      "platform": "B站",
+      "author": "松花江上的蛋",
+      "author_id": "402407775",
+      "published_at": "2023-08",
+      "title": "音速10半年体验",
+      "chars": 127,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 2285,
+      "completion_tokens": 738,
+      "total_tokens": 3023,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1901
+    },
+    "latency_ms": 2340,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 1959,
+        "completion_tokens": 289,
+        "total_tokens": 2248,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1831
+      },
+      "latency_ms": 1126,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说音速10前掌薄"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论直接说后跟偏软"
+        },
+        "c3": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "标题为团队TD非目标款"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说音速10磨损不明显"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说音速10闷脚"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说音速10抓地出色"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说音速10脚踝锁定不够"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指音速10v2非目标款"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 2
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3,
+    "covered_dims": 3,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

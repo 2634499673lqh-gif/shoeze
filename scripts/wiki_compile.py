@@ -626,15 +626,21 @@ def verify_page(page: dict, shoe: dict, sources: list[dict]) -> dict:
         return page
 
     def mark_unverified(err: str) -> dict:
-        """核查失败时不能把 claim 当成已核验：逐条标记 verified=False。"""
+        """核查失败时不能把 claim 当成已核验：逐条标记 verified=False。
+
+        同时把 verified_claims 归零并重算 status/summary，否则会出现
+        “核查失败但仍以旧统计判为 ok”的假可信页面。
+        """
         for dim in DIMS:
             for c in page["dimensions"][dim]["claims"]:
                 c["verified"] = False
+        page["stats"]["verified_claims"] = 0
         page["stats"]["verifier"] = {
             "ok": False,
             "error": err,
             "claims_checked": len(claims),
         }
+        _refresh_summary(page)
         return page
 
     # 分批核查：claim 多时单次输出会超出 max_tokens，JSON 被截断导致整页核查失败

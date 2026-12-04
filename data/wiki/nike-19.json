@@ -1,0 +1,319 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-19",
+  "brand": "耐克",
+  "model": "Tatum 1",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:04+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "1e417dd2108d5602947f0dc9e9fa2f944e821c0936843cd175d8944d4cfaec26",
+  "corpus": {
+    "sources": 3,
+    "chars": 987,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "耐克Tatum 1汇总 3 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：轻量。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底配置好但被指不再沿用",
+          "quote": "这么好的中底配置说不用就不用了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌重心高且前高后低",
+          "quote": "把前掌重心调那么高，到你们口中这种超低落差还成了优点",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "实战者反馈鞋子轻",
+          "quote": "他们就说轻而且内场木地板快攻爽",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(367赞)：值得好好看完的一期～I MEAN IT[奶茶干杯]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "这么好的中底配置说不用就不用了",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "把前掌重心调那么高，到你们口中这种超低落差还成了优点",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "轻量"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1qh41137vv",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-04",
+      "title": "理想设计和实用主义的冲突，这次塔图姆1代怕是.....|Jordan Tatum1塔图姆1代拆解",
+      "chars": 218,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1eM4y1b73X",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-05",
+      "title": "【ENZO】当反常识的新事物出现，你的第一反应是什么？塔图姆1代 (Tatum 1) 深度实战长测",
+      "chars": 534,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1UP41197Mx",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2023-05",
+      "title": "【亚当球鞋】对于你来说，这双鞋足够用了！Jordan Tatum 1 塔图姆1代 实战测评",
+      "chars": 235,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 522,
+      "total_tokens": 1825,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1303
+    },
+    "latency_ms": 1864,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 947,
+        "completion_tokens": 109,
+        "total_tokens": 1056,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 947
+      },
+      "latency_ms": 1105,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论指塔图姆1中底配置好"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论批评前掌重心高"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实战者反馈轻且快攻爽"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2,
+    "covered_dims": 3,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-06",
+  "brand": "李宁",
+  "model": "全城12",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:23:44+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "5059c44dc7724359b1a7de734f6085e62e218beddb0211f08585abb41dd76b3c",
+  "corpus": {
+    "sources": 4,
+    "chars": 489,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "李宁全城12汇总 4 个真实来源、2 条可核验说法（覆盖 1/10 维）。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "希望脚感不要太硬[打call][呲牙]",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "评论认为全城12比全城11好看",
+          "quote": "我觉得比全城11好看",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "评论认为颜值不如全城11V2",
+          "quote": "我觉得颜值不如11V2",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "我觉得比全城11好看",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "我觉得颜值不如11V2",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1cc41127LQ",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2023-12",
+      "title": "李宁全城12实战测评！预定年度阵容？表现稳定，比代言人可靠！",
+      "chars": 272,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1F4Hme7EaK",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2024-09",
+      "title": "全城12夏季版究竟耐不耐磨？内不内扣？",
+      "chars": 168,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1DF2mY3EoX",
+      "platform": "B站",
+      "author": "HiZZCARE球鞋护理",
+      "author_id": "1685972238",
+      "published_at": "2024-10",
+      "title": "李宁全城12",
+      "chars": 23,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV12KdNYzEmN",
+      "platform": "B站",
+      "author": "名字懒得取啊",
+      "author_id": "180714636",
+      "published_at": "2025-04",
+      "title": "李宁全城12实战长测",
+      "chars": 26,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1021,
+      "completion_tokens": 461,
+      "total_tokens": 1482,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1021
+    },
+    "latency_ms": 2017,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 773,
+        "completion_tokens": 73,
+        "total_tokens": 846,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 773
+      },
+      "latency_ms": 498,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确比较全城12与11颜值"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论认为颜值不如11V2"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 5
+    },
+    "unknown_dims": 5,
+    "perf_claims": 2,
+    "covered_dims": 5,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

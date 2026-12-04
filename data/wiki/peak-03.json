@@ -1,0 +1,379 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-03",
+  "brand": "匹克",
+  "model": "态极大三角4",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:27+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "474c6c2deda5d1344c28a0e413563a380e89524cfe42d8ad5ccba8a4b04ad9d0",
+  "corpus": {
+    "sources": 5,
+    "chars": 1178,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "匹克态极大三角4汇总 5 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、回弹、颜值。短板：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "轻弹+后跟太极+前掌psume，能抗大体重",
+          "quote": "轻弹+后跟太极+前掌psume,能抗住大体重",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋楦依旧糟糕",
+          "quote": "这双鞋的鞋楦依旧糟糕",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "非常不跟脚，包裹也不好",
+          "quote": "非常不跟脚，包裹也不好",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "轻弹+后跟太极+前掌psume,能抗住大体重，启动反应性也很快。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "匹克的细节上确实不错，这个板子还是蛮让人惊喜的。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "启动反应性很快",
+          "quote": "启动反应性也很快",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋型低趴有战斗感",
+          "quote": "整体鞋型也是比较低趴有战斗感的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚平足是否选小一码存疑",
+      "quote": "请问，宽脚、平足不需要选小一码吧？",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "包裹"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1KArYYLEJW",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-01",
+      "title": "【ENZO】爆发力MAX！很强硬很纯粹：大三角4.0实战测评",
+      "chars": 567,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1xQrUYoE5P",
+      "platform": "B站",
+      "author": "高祖讲货",
+      "author_id": "327714547",
+      "published_at": "2025-01",
+      "title": "大三角4实战+拆解深度测评，国王队蒙克的暴力战靴",
+      "chars": 308,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1hvp2zsEDz",
+      "platform": "B站",
+      "author": "诺天王的传人",
+      "author_id": "14365255",
+      "published_at": "2025-09",
+      "title": "篮球鞋实战测评：态极大三角4.0，磨合过后便是真香",
+      "chars": 151,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1cTcneXEfe",
+      "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
+      "published_at": "2025-01",
+      "title": "硬派爆发流！ 大三角4.0实战测评",
+      "chars": 57,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1GrcBeWEzE",
+      "platform": "B站",
+      "author": "黑皮熊猫_",
+      "author_id": "151459664",
+      "published_at": "2025-01",
+      "title": "大三角4.0实战评测",
+      "chars": 95,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1499,
+      "completion_tokens": 688,
+      "total_tokens": 2187,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1499
+    },
+    "latency_ms": 2629,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 2277,
+        "completion_tokens": 226,
+        "total_tokens": 2503,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2277
+      },
+      "latency_ms": 1094,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说大三角4框架且肯定缓震"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说该鞋鞋楦糟糕"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "买家评论明确说该鞋不跟脚包裹差"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "仅描述尼龙板考究，非支撑性能结论"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确肯定启动反应快"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确肯定鞋型有战斗感"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 2
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2,
+    "covered_dims": 3,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
+}

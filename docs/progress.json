@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-04",
-  "current": "block-1-review-done-awaiting-user-review",
+  "current": "block-2-coverage-done-awaiting-commit",
   "overall_percent": 99,
   "milestones": [
     {
@@ -415,6 +415,46 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M11",
+      "name": "板块二 覆盖与可信度",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "Wiki 扩页 60 → 117（54 双 ≥5 证据且 ≥3 维）；ok 95 / thin 22（18.8%）",
+          "done": true
+        },
+        {
+          "name": "known 维度 79/1170（6.75%）；perf claim 622；口径按扩样后如实统计",
+          "done": true
+        },
+        {
+          "name": "补源 6 条作者原文（Ja2 / KD16 / 利刃5 / 音速10 / Curry13 / 驭帅17）+ B站专栏 6 条",
+          "done": true
+        },
+        {
+          "name": "剔除衍生款开箱与配色新闻各 1 条，重抽后按事实保持 thin",
+          "done": true
+        },
+        {
+          "name": "修复核查失败仍判 ok 的假可信路径：verified_claims 归零 + 重算 status；解释层过滤 verified=false",
+          "done": true
+        },
+        {
+          "name": "离线逐字引文审计 1185 条 miss=0；0 核查失败；862 条来源 100% 带作者",
+          "done": true
+        },
+        {
+          "name": "自检：typecheck ✓ / 45 单测 ✓ / build ✓；花费约 ¥1.12（预算 ¥2）",
+          "done": true
+        },
+        {
+          "name": "残余 22 薄页按数据事实记录（视频无正文 / AI 营销文 / 衍生款集中）",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -439,6 +479,6 @@
     "typecheck": "pass",
     "tests": "45/45 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150 shoes / 3223 evidence (1400 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 60 页 ok 55 / thin 5（8.3%），known 维度 58/600（9.7%），来源 542 条全部带作者、引用率 43.0%，767 条引文 miss=0"
+    "pipeline": "150 shoes / 3233 evidence (1410 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 117 页 ok 95 / thin 22（18.8%），known 维度 79/1170（6.75%），perf claim 622，页面来源 862 条 100% 带作者，1185 条引文 miss=0，0 核查失败 / 0 未核验 claim"
   }
 }

@@ -1,0 +1,464 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-17",
+  "brand": "安踏",
+  "model": "KT11",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:37+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "7cfb5db68449a587695060cf5754ea2f34a848d06a1964cd19c0170d01b7b8ad",
+  "corpus": {
+    "sources": 8,
+    "chars": 1905,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "安踏KT11汇总 8 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：颜值。短板：耐磨、抓地。存在分歧：缓震、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震表现好，适合吃身体的打法",
+          "quote": "感觉缓震的很好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "实战性能复古传统甚至落后",
+          "quote": "实战性能乏善可陈",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底纹路不耐磨",
+          "quote": "除了纹路不耐磨",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场容易滑",
+          "quote": "在外场容易滑",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(14赞)：我朋友觉得挺好穿的，除了纹路不耐磨和在外场容易滑，其他的他说都挺好的，他是精壮类型，无球跑动投篮，挡拆下顺吃饼 评论(11赞)：安踏篮球鞋祖传的滴血认主。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "安全性稳定，力线稳定",
+          "quote": "安全性稳定 力线稳定",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重心不低，防侧翻有隐患",
+          "quote": "重心不低防侧翻的隐患",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观和质感不错，致敬一代",
+          "quote": "外观和整双鞋的质感我觉得是不错的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "感觉缓震的很好",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "实战性能乏善可陈",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "安全性稳定 力线稳定",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "重心不低防侧翻的隐患",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚可穿，兼容性增强",
+      "quote": "安踏终于出了宽脚能穿的实战好鞋",
+      "source_id": "S2"
+    },
+    {
+      "text": "金属鞋带孔公差大易磨脚",
+      "quote": "金属鞋带孔公差太大",
+      "source_id": "S5"
+    },
+    {
+      "text": "不压脚背",
+      "quote": "国产里少有的不压脚背",
+      "source_id": "S8"
+    }
+  ],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨",
+    "抓地"
+  ],
+  "caveats": [
+    "缓震",
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1ityuBcEDf",
+      "platform": "B站",
+      "author": "小蛛分享",
+      "author_id": "1711413493",
+      "published_at": "2025-11",
+      "title": "外观设计情怀细节拉满！实战性能乏善可陈！安踏KT11实战测评！（汤普森十一代）",
+      "chars": 186,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1kvy9BPEwd",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2025-11",
+      "title": "KT11实战测评！不止是加强投射！兼容性增强的实战好鞋",
+      "chars": 209,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1pCBCB4E9m",
+      "platform": "B站",
+      "author": "我是花针",
+      "author_id": "212397930",
+      "published_at": "2025-12",
+      "title": "实测｜令人失望！汤普森系列该何去何从？安踏KT11长测拆解 久违的双人测评！",
+      "chars": 200,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1nuBCBDE1K",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2025-12",
+      "title": "【Sunzz潮课】安踏 KT11 虽然很敷衍但是真好穿！",
+      "chars": 404,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1udX5BdE21",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2026-03",
+      "title": "【灰机实战】安踏 KT11，相比鞋面，更大的“问题”在鞋底。",
+      "chars": 322,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1MS1KzAEmj",
+      "platform": "B站",
+      "author": "叫我富康就好",
+      "author_id": "3493262480377904",
+      "published_at": "2026-11",
+      "title": "年度最差！只适合养生的射手鞋——KT11上脚分享",
+      "chars": 390,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1iVUNBfEPA",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2025-11",
+      "title": "KT11 代实战测评！见证十年，射手精品！但KT系列真的是“时代的落寞”吗？",
+      "chars": 110,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1CHCrBhErr",
+      "platform": "B站",
+      "author": "洪哥爱运动",
+      "author_id": "1500409665",
+      "published_at": "2025-11",
+      "title": "安踏KT11实战测评分享，没想到稳定性上除了点问题！",
+      "chars": 84,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2048,
+      "completion_tokens": 758,
+      "total_tokens": 2806,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2048
+    },
+    "latency_ms": 2659,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 7,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2050,
+        "completion_tokens": 243,
+        "total_tokens": 2293,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2050
+      },
+      "latency_ms": 1140,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说KT11缓震好"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称实战性能落后"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称KT11纹路不耐磨"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称KT11外场易滑"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确称稳定"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出重心高防侧翻隐患"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称外观质感不错"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 1
+    },
+    "unknown_dims": 5,
+    "perf_claims": 5,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "透气",
+    "支撑",
+    "回弹"
+  ]
+}

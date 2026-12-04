@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-09",
+  "brand": "安踏",
+  "model": "轻狂4",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:07+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "f94cb6ee3b2a01714a25e6c354634b5c1073e5502d3062892198c280ebc8cc40",
+  "corpus": {
+    "sources": 2,
+    "chars": 461,
+    "rich_sources": 1
+  },
+  "status": "thin",
+  "summary": "安踏轻狂4汇总 2 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：轻量、颜值。短板：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌硬质TPU顶脚趾是硬伤",
+          "quote": "前掌硬质tpu顶脚趾",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "顶脚趾问题被用户发现",
+          "quote": "顶脚趾的问题我也发现了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "极致轻薄贴地",
+          "quote": "前所未有的极致轻薄贴地",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观不像安踏球鞋",
+          "quote": "如果捂住logo，你可能根本不会相信这是一双踏子的实战球鞋",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "轻量",
+    "颜值"
+  ],
+  "not_for": [
+    "包裹"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1dh41137SS",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-04",
+      "title": "若改一缺点，就是后卫神鞋❗️轻狂4实战测评:安踏实战球鞋的新纪元",
+      "chars": 323,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1TL411X7Kr",
+      "platform": "B站",
+      "author": "OSKU篮球",
+      "author_id": "376380714",
+      "published_at": "2023-03",
+      "title": "【OSKU篮球】安踏轻狂4实战测评",
+      "chars": 138,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 956,
+      "completion_tokens": 476,
+      "total_tokens": 1432,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 956
+    },
+    "latency_ms": 1656,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1318,
+        "completion_tokens": 137,
+        "total_tokens": 1455,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1318
+      },
+      "latency_ms": 704,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说轻狂4顶脚趾"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "用户确认顶脚趾问题"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述轻薄贴地"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "夸外观不像安踏"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 9,
+    "perf_claims": 1,
+    "covered_dims": 1,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

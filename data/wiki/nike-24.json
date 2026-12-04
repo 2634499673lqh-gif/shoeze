@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-24",
+  "brand": "耐克",
+  "model": "Book 2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:45+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "6d3c33e6bca2179c4157a45a5d6307dcdcf7fdd4dc02e22d82660ae0f494fa39",
+  "corpus": {
+    "sources": 10,
+    "chars": 2010,
+    "rich_sources": 4
+  },
+  "status": "thin",
+  "summary": "耐克Book 2汇总 10 个真实来源、3 条可核验说法（覆盖 2/10 维）。短板：耐磨。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有用户反馈已开胶",
+          "quote": "已开胶，大家的还好吗？",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "只要斜面的韧性和强度到了，根本就没什么事。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "【Sunzz潮课】不崴脚 Nike BOOK2 惊喜大于失望！",
+          "source_id": "S1",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值与质感打动测评者",
+          "quote": "布克2的颜值与质感都很打动我",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有评论认为颜值像棉鞋",
+          "quote": "有点难get到布克的颜值，感觉呆呆的像棉鞋",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "布克2的颜值与质感都很打动我",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "有点难get到布克的颜值，感觉呆呆的像棉鞋",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋头压迫感会顶脚趾",
+      "quote": "鞋头处的压迫感会顶脚趾",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1M9Fdz9EXd",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2026-02",
+      "title": "【Sunzz潮课】不崴脚 Nike BOOK2 惊喜大于失望！",
+      "chars": 417,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1PTPhz9ELc",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2026-03",
+      "title": "布克2买不买！劝一个是一个！nike布克2实战测评：颜值可以，实战堪忧",
+      "chars": 174,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1vTLe68Eaz",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2026-05",
+      "title": "#鞋会开箱 Nike BOOK2 麦当劳 & WNBA",
+      "chars": 365,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1ig4k6SEhG",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2026-08",
+      "title": "鞋会开箱 Chevrolet x Nike BOOK 2",
+      "chars": 375,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1XV6BBbEdd",
+      "platform": "B站",
+      "author": "鹄途道长爱篮球",
+      "author_id": "2554172",
+      "published_at": "2026-01",
+      "title": "PG4复刻？NIKE BOOK2 布克2“千禧”网布版本实战测评！",
+      "chars": 88,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1THzCBvEQZ",
+      "platform": "B站",
+      "author": "剁手TALKSHOES",
+      "author_id": "374030948",
+      "published_at": "2026-01",
+      "title": "布克2仅针对菲尼克斯这个配色点评｜相比布克1失去的比补强的感受更明显｜买前必看",
+      "chars": 162,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV11TA4zVEoU",
+      "platform": "B站",
+      "author": "球鞋乌托邦Utopia",
+      "author_id": "3493076574145145",
+      "published_at": "2026-02",
+      "title": "布克2最最真实十小时实战测评（无恰饭）",
+      "chars": 120,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1Dr9xBZEP5",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2026-04",
+      "title": "评价两级反转❓❗️实际感受可以和科比4代5代五五开|耐克布克2代拆解",
+      "chars": 113,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV136Lv6oELe",
+      "platform": "B站",
+      "author": "Joker_Inkkxx",
+      "author_id": "1762305468",
+      "published_at": "2026-05",
+      "title": "今天给大家带来的还是这双布克2，也是我对于这双球鞋的一个实战分享，我觉得是比之前的的配色要更加适合实战了，但是也更需要磨合，不知道兄弟们怎么看呢？",
+      "chars": 115,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1Du5G6RE51",
+      "platform": "B站",
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023",
+      "published_at": "2026-05",
+      "title": "Book2开箱：颜值很难让我形容的一款鞋！",
+      "chars": 81,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2175,
+      "completion_tokens": 521,
+      "total_tokens": 2696,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2175
+    },
+    "latency_ms": 1782,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 954,
+        "completion_tokens": 105,
+        "total_tokens": 1059,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 954
+      },
+      "latency_ms": 653,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说Book2已开胶"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值质感"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论吐槽颜值像棉鞋"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2,
+    "covered_dims": 3,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "回弹"
+  ]
+}

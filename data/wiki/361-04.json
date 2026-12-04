@@ -1,0 +1,492 @@
+{
+  "schema_version": 2,
+  "shoe_id": "361-04",
+  "brand": "361°",
+  "model": "BIG3 5.0 Pro",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "a7cf0d1e6d38439a31537ea21414019294ad35b2407790212e8acf592d7ed359",
+  "corpus": {
+    "sources": 6,
+    "chars": 1503,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "361°BIG3 5.0 Pro汇总 6 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、轻量、支撑、稳定、颜值。短板：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面（另有 2 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "缓震极限挺高",
+          "quote": "缓震极限挺高",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌软弹明显但缓震极限一般",
+          "quote": "脚感方面也是比较软弹的，特别是后掌，有明显的感觉，不过缓震极限一般",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底脚感就是韧",
+          "quote": "整个中底脚感就是韧",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹性优秀",
+          "quote": "包裹性也优秀",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "43码单只393克，表现不错",
+          "quote": "单只43码在393克左右，表现非常不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌太不耐磨",
+          "quote": "前掌太不耐磨了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "祖传橡皮擦耐磨",
+          "quote": "361祖传顶级外观+垃圾工艺+橡皮擦耐磨",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "保护性在低帮鞋里算很好",
+          "quote": "保护性在低帮鞋里算很好的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋底稳定性不错",
+          "quote": "鞋底稳定性不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "稳定性稳得一批，力线不用担心",
+          "quote": "稳定性方面也是稳得一批! 后跟到外底有加宽设计，加上前掌防侧翻到位，足弓也有上翻支撑，力线肯定不用担心了!",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "中底方面，我体重130斤，体感落差在10mm左右，重心中等偏低，而且底楦做的很棒!",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值好看，很帅很耐看",
+          "quote": "这个颜值确实好看，很帅很耐看",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "顶级外观",
+          "quote": "361祖传顶级外观",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚微高脚背可穿，瘦脚到微宽脚适配",
+      "quote": "我是宽脚微高脚背且正常足弓，这双能够兼容，瘦脚到微宽脚都可以适配到",
+      "source_id": "S3"
+    },
+    {
+      "text": "大宽脚肥脚建议试穿",
+      "quote": "大宽脚肥脚就建议试穿了",
+      "source_id": "S3"
+    },
+    {
+      "text": "有点压脚背，建议穿厚运动袜",
+      "quote": "有点压脚背，强烈建议穿厚点的运动袜",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋面卡脚，突破党可能难受",
+      "quote": "鞋面确实有点卡脚，突破党可能会难受",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1QT42167c4",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-08",
+      "title": "包帅的❗️BIG3 5.0 PRO实战测评：金玉其外，不如QUICK",
+      "chars": 467,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1kSyJYjECq",
+      "platform": "B站",
+      "author": "快乐吉米",
+      "author_id": "26812389",
+      "published_at": "2024-10",
+      "title": "361 度 big3 5.0 pro 开箱",
+      "chars": 266,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1oCwTeCEr1",
+      "platform": "B站",
+      "author": "wuli涛不是韬",
+      "author_id": "87822081",
+      "published_at": "2025-01",
+      "title": "361° BIG3 5.0 ProPE沉浸式开箱",
+      "chars": 428,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1WZY6ewE6F",
+      "platform": "B站",
+      "author": "黑皮熊猫_",
+      "author_id": "151459664",
+      "published_at": "2024-08",
+      "title": "Big3 5.0 Pro实战评测。",
+      "chars": 51,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1x9S1YMERE",
+      "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
+      "published_at": "2024-11",
+      "title": "「Big3 5.0 Pro长测拆解」用力过度的经典代表？它本该更好！",
+      "chars": 153,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1fTwyzVERv",
+      "platform": "B站",
+      "author": "我是YeayMen",
+      "author_id": "3706924574968195",
+      "published_at": "2026-03",
+      "title": "低价旗舰仅售159？361° BIG3 5.0 PRO 长测",
+      "chars": 138,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1769,
+      "completion_tokens": 1084,
+      "total_tokens": 2853,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1769
+    },
+    "latency_ms": 3577,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4219,
+        "completion_tokens": 420,
+        "total_tokens": 4639,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 4091
+      },
+      "latency_ms": 2084,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说该鞋缓震极限高"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "软弹但极限一般，中性描述"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述脚感韧，未表态好坏"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说包裹性优秀"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确给出重量并称不错"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说前掌不耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "橡皮擦耐磨指不耐磨，负面"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说保护性很好"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋底稳定性不错"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定稳定性与力线"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说目标鞋款颜值好看"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称顶级外观，正面"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 9,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 4,
+    "perf_claims": 9,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹"
+  ]
+}

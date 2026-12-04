@@ -1,0 +1,406 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-06",
+  "brand": "安踏",
+  "model": "KT9",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "448cca75a6b508176c4c16f423c3a98680efd9a65707922e98a20bed79cdb028",
+  "corpus": {
+    "sources": 4,
+    "chars": 845,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "安踏KT9汇总 4 个真实来源、8 条可核验说法（覆盖 7/10 维）。优势：包裹、支撑、稳定、颜值。短板：缓震、耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后掌脚感偏板正",
+          "quote": "感觉后掌太板正",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前后掌过渡不如KT8顺畅",
+          "quote": "前后掌过渡也没有kt8顺畅",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌包裹感相当优秀",
+          "quote": "前掌的灵活性和包裹感方面，是相当优秀的水平",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "43码单只约400g",
+          "quote": "单只43码吸了灰刚好400g",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "（我之前最喜欢5low）4.单只43码吸了灰刚好400g。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "依旧不耐磨",
+          "quote": "虽然依旧不耐磨",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "安全感十足",
+          "quote": "属于安全感十足的后卫篮球鞋",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳中求进",
+          "quote": "稳中求进",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "湾区迷雾配色红蓝对撞视觉冲击不错",
+          "quote": "湾区色彩上红蓝对撞，还镶嵌白色，视觉冲击很不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚可穿但需磨合，可能顶小拇指",
+      "quote": "宽脚能穿就是需要磨合一下，有点顶小拇指",
+      "source_id": "S2"
+    },
+    {
+      "text": "高脚背鞋带偏短",
+      "quote": "高脚背穿鞋带会有些有点短",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [
+    "缓震",
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Cw411N74s",
+      "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
+      "published_at": "2023-11",
+      "title": "安踏KT9湾区迷雾实战测评，他就是最强KT正代！",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1fDrSYjEKq",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2025-01",
+      "title": "【Sunzz潮课】安踏 KT9 顶配的射手鞋！",
+      "chars": 282,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs-share/61864288.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/61864288.html",
+      "published_at": "2023-08",
+      "title": "【叉叉】KT9实战初体验发了，大家随便问",
+      "chars": 175,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.hupu.com/bbs-share/62478338.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/62478338.html",
+      "published_at": "2023-10",
+      "title": "KT9 实战体验",
+      "chars": 172,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1226,
+      "completion_tokens": 785,
+      "total_tokens": 2011,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1226
+    },
+    "latency_ms": 3039,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2045,
+        "completion_tokens": 271,
+        "total_tokens": 2316,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2045
+      },
+      "latency_ms": 1072,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说KT9后掌板正"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称过渡不如KT8"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定前掌包裹优秀"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述重量数据"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文明确不耐磨"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称安全感十足"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳中求进为正面评价"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论肯定该配色视觉冲击"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 5,
+      "raw": 1
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3,
+    "covered_dims": 3,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-01",
+  "brand": "李宁",
+  "model": "韦德之道11",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:44+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "cd651f17abc63e83995e0a02f42c58fc72f15aaae983bf6888a6c04fbe9b7738",
+  "corpus": {
+    "sources": 4,
+    "chars": 1360,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "李宁韦德之道11汇总 4 个真实来源、4 条可核验说法（覆盖 2/10 维）。优势：轻量。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "43码单只仅380g，重量很轻",
+          "quote": "43码单只380g",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "外观复古简约",
+          "quote": "复古简约的外观",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "闪银配色比WOW10的305还好看",
+          "quote": "感觉比wow10的305还好看",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体很帅但鞋面材质掉价",
+          "quote": "整体很帅啊，但是这个鞋面太掉价了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "复古简约的外观",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "整体很帅啊，但是这个鞋面太掉价了",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "轻量"
+  ],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1nZ421s7i3",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2024-05",
+      "title": "【ENZO】韦德之道11 (WOW11) 实战初测简评+对比WOW10",
+      "chars": 698,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1FE421F7xv",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-05",
+      "title": "【讲真】实战拉了❓WOW11实战测评❗韦德之道11实战性能优缺点",
+      "chars": 358,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV14bmXYDEVC",
+      "platform": "B站",
+      "author": "想当小飞侠",
+      "author_id": "1537461956",
+      "published_at": "2024-11",
+      "title": "【飞侠球鞋】韦德之道11闪银分享：听说有人抢我305的名号？？",
+      "chars": 169,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV16km8YkEFp",
+      "platform": "B站",
+      "author": "小万小万www",
+      "author_id": "185453454",
+      "published_at": "2024-11",
+      "title": "韦德之道11 305配色 开箱加上脚分享",
+      "chars": 135,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1577,
+      "completion_tokens": 611,
+      "total_tokens": 2188,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1577
+    },
+    "latency_ms": 2078,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1554,
+        "completion_tokens": 167,
+        "total_tokens": 1721,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1554
+      },
+      "latency_ms": 941,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确WOW11重量数据"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述配置未提稳定"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述外观"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "闪银配色对比肯定"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "肯定外观但批评鞋面"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 8,
+    "perf_claims": 3,
+    "covered_dims": 2,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

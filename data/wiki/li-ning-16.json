@@ -7,7 +7,7 @@
     "利刃5",
     "利刃 5"
   ],
-  "generated_at": "2026-12-03T08:44:34+0000",
+  "generated_at": "2026-12-04T06:35:37+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,24 +15,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "45f0dfda4fa8589cf26c269499160c02faa19c80696464a83a55a9768f74f422",
+  "evidence_hash": "87aaf06fb85c0be3da8db9b11a56545a733583f859736db9557d066e2fdd14f3",
   "corpus": {
-    "sources": 7,
-    "chars": 1888,
-    "rich_sources": 6
+    "sources": 8,
+    "chars": 2086,
+    "rich_sources": 7
   },
-  "status": "thin",
-  "summary": "李宁利刃5汇总 7 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、轻量、回弹。短板：支撑。存在分歧：稳定。",
+  "status": "ok",
+  "summary": "李宁利刃5汇总 8 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：耐磨、抓地、回弹。短板：稳定。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "后掌异形Pebax䨻辅助起跳，大体重落地托底",
+          "text": "后掌缓震未完全踩穿，前掌下落时被踩穿",
+          "quote": "个人感觉148斤的后掌缓震没有完全踩穿，但在抢篮板后单脚前掌下落时，缓震被踩穿了",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌异形pebx䨻辅助起跳，大体重落地托底",
           "quote": "后掌是带异形pebx鸭舌结构的䨻，辅助起跳的感受非常好，大体重后掌落地迅速形变托底",
           "source_id": "S5",
           "polarity": "pro",
@@ -40,11 +48,11 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -55,34 +63,12 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "前掌贴地，场地感不错",
-          "quote": "前掌贴地",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "durability": {
-      "label": "耐磨",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "证据不足",
@@ -90,9 +76,31 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "7场室内实战耐磨性表现不错",
+          "quote": "经过7场室内实战，耐磨性表现不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -103,12 +111,34 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "场地感好，抓地力优秀",
+          "quote": "场地感也很好，抓地力优秀",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "证据不足",
@@ -116,76 +146,46 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
-    "support": {
-      "label": "支撑",
+    "stability": {
+      "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "1 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中足内扣可用硬质足弓支撑鞋垫解决",
+          "text": "中足内扣问题依然存在",
           "quote": "中足内扣可以拿硬质足弓支撑鞋垫解决",
           "source_id": "S4",
-          "polarity": "neutral",
+          "polarity": "con",
           "verified": true,
           "kind": "fit"
         },
         {
-          "text": "前掌也内扣且更严重，影响步态",
-          "quote": "但是tmd前掌也内扣，而且更严重，影响步态",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
-      "claims": [
-        {
           "text": "前掌有点往内侧引导，但总体还不错",
           "quote": "还行，不严重，前掌有点往内侧引导，但总体还不错",
           "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "内扣依然存在",
-          "quote": "内扣依然存在",
-          "source_id": "S4",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "辅助起跳感受非常好，有跑跳欲望",
@@ -194,21 +194,13 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
-        },
-        {
-          "text": "突破很爽，场地感不错",
-          "quote": "突破很爽，场地感不错",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -219,234 +211,228 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "stability",
-      "topic": "稳定",
+      "dim": "cushion",
+      "topic": "缓震",
       "pro": {
-        "quote": "还行，不严重，前掌有点往内侧引导，但总体还不错",
-        "source_id": "S4"
+        "quote": "后掌是带异形pebx鸭舌结构的䨻，辅助起跳的感受非常好，大体重后掌落地迅速形变托底",
+        "source_id": "S5"
       },
       "con": {
-        "quote": "内扣依然存在",
-        "source_id": "S4"
+        "quote": "个人感觉148斤的后掌缓震没有完全踩穿，但在抢篮板后单脚前掌下落时，缓震被踩穿了",
+        "source_id": "S7"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "利刃5V2偏大一码，1933窄楦，内衬薄",
-      "quote": "基本上就是偏大一码，而且还是老样子1933窄楦，内衬非常薄",
-      "source_id": "S6"
+      "text": "按正常李宁尺码选，稍微有点不跟脚",
+      "quote": "按照正常李宁尺码选择，稍微有点不跟脚",
+      "source_id": "S7"
     },
     {
-      "text": "利刃5V2偏长，不同配色尺码有差异",
-      "quote": "这鞋就是偏长，而且不同配色确实不一样",
-      "source_id": "S6"
+      "text": "鞋楦并不夹脚",
+      "quote": "鞋楦并不夹脚",
+      "source_id": "S7"
     }
   ],
   "best_for": [
-    "缓震",
-    "轻量",
+    "耐磨",
+    "抓地",
     "回弹"
   ],
   "not_for": [
-    "支撑"
+    "稳定"
   ],
   "caveats": [
-    "稳定"
+    "缓震"
   ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1rztSeBECc",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2024-09",
       "title": "【ENZO】利刃5实战测评：拒绝空窗期 高低帮一起来！",
       "chars": 396,
-      "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "rich": true
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1JgtHe9EKq",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2024-09",
       "title": "新结构❗️李宁利刃5实战测评：配置升级，舒适升级，和四代不太一样的新体验",
       "chars": 305,
-      "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "rich": true
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1KG2mYPEEJ",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2024-10",
       "title": "利刃5low实战测评",
       "chars": 146,
-      "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "rich": true
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1cywVeMEgz",
       "platform": "B站",
+      "author": "洋芋头663",
+      "author_id": "438354302",
       "published_at": "2025-01",
       "title": "依然内扣？利刃5实战测评",
       "chars": 384,
-      "rich": true,
-      "author": "洋芋头663",
-      "author_id": "438354302"
+      "rich": true
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV19fKUzZEec",
       "platform": "B站",
+      "author": "鹤说羽球",
+      "author_id": "629958897",
       "published_at": "2025-06",
       "title": "李宁利刃5能打羽毛球嘛？",
       "chars": 321,
-      "rich": true,
-      "author": "鹤说羽球",
-      "author_id": "629958897"
+      "rich": true
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV16K4g6AE8k",
       "platform": "B站",
+      "author": "名字懒得取啊",
+      "author_id": "180714636",
       "published_at": "2026-11",
       "title": "300购入李宁利刃5V2，但尺码太迷了",
       "chars": 183,
-      "rich": true,
-      "author": "名字懒得取啊",
-      "author_id": "180714636"
+      "rich": true
     },
     {
       "id": "S7",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_4929569983451860252",
+      "platform": "媒体",
+      "author": "菜鸡互啄协会",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "李宁利刃5实战测：耐磨抓地",
+      "chars": 198,
+      "rich": true
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1cgDcBAEET",
       "platform": "B站",
+      "author": "茉莉绿茶_跑鞋开箱版",
+      "author_id": "3706926420461830",
       "published_at": "2026-04",
       "title": "您是多少入的利刃5V2—— 沉浸式开箱利刃5V2 ——百元党推荐颜王球鞋系列！",
       "chars": 153,
-      "rich": false,
-      "author": "茉莉绿茶_跑鞋开箱版",
-      "author_id": "3706926420461830"
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 1,
+    "verified_claims": 7,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2023,
-      "completion_tokens": 931,
-      "total_tokens": 2954,
+      "prompt_tokens": 2193,
+      "completion_tokens": 841,
+      "total_tokens": 3034,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2023
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 913
     },
-    "latency_ms": 3047,
+    "latency_ms": 2969,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 1,
+      "claims_checked": 7,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 3002,
-        "completion_tokens": 322,
-        "total_tokens": 3324,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3002
+        "prompt_tokens": 2138,
+        "completion_tokens": 265,
+        "total_tokens": 2403,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2010
       },
-      "latency_ms": 1249,
+      "latency_ms": 1132,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确利刃5后掌䨻辅助起跳托底"
+          "polarity": "con",
+          "reason": "明确说利刃5前掌缓震被踩穿"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "薄底快靴未直接支持轻量"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说利刃5后掌辅助起跳托底"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "利刃5前掌贴地场地感好"
+          "reason": "原文直接说7场室内耐磨不错"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅提解决方案非性能评价"
+          "polarity": "pro",
+          "reason": "原文直接说抓地力优秀"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确前掌内扣更严重"
+          "reason": "评论承认中足内扣问题存在"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "总体还不错为正面"
+          "polarity": "neutral",
+          "reason": "总体还行但前掌内引导，态度中性"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "内扣存在为负面"
-        },
-        "c8": {
-          "about_target": true,
-          "entailed": true,
           "polarity": "pro",
-          "reason": "辅助起跳感受好有跑跳欲"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "突破爽场地感不错"
+          "reason": "评论说辅助起跳好有跑跳欲"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 4,
       "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 6,
+      "off_dim": 2,
       "raw": 0
     },
-    "unknown_dims": 9,
-    "perf_claims": 1,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 7,
+    "perf_claims": 4,
+    "covered_dims": 3,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
     "轻量",
-    "耐磨",
     "透气",
-    "抓地",
     "支撑",
     "稳定",
     "回弹",

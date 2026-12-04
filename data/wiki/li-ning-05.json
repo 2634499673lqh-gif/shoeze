@@ -1,0 +1,294 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-05",
+  "brand": "李宁",
+  "model": "音速11",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:35:20+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "42db79d60d6406e9f214d46db3cf0582f3811c854e092e0e9e71c981d543b13a",
+  "corpus": {
+    "sources": 4,
+    "chars": 898,
+    "rich_sources": 4
+  },
+  "status": "thin",
+  "summary": "李宁音速11汇总 4 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：缓震、抓地。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌感受比后掌更出色",
+          "quote": "前掌的感受要比后掌更出色！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "学校场地抓地均能适配",
+          "quote": "不论地面什么情况，抓地均能适配",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "缓震",
+    "抓地"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV18s4y1G7mb",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-03",
+      "title": "音速11这配置，宁子真滴会啊！！|李宁音速11拆解",
+      "chars": 161,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Zj411g7v3",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-03",
+      "title": "帅炸❗若300 将乱杀！音速11实战测评：我上学的时候咋没这鞋",
+      "chars": 322,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1cL41127sQ",
+      "platform": "B站",
+      "author": "OSKU篮球",
+      "author_id": "376380714",
+      "published_at": "2023-03",
+      "title": "【OSKU篮球】李宁音速11实战测评",
+      "chars": 165,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1Tm4y167KK",
+      "platform": "B站",
+      "author": "排雷老锅",
+      "author_id": "515161048",
+      "published_at": "2023-04",
+      "title": "【老锅测评】李宁音速11 结构缺陷 遗憾 无法拯救",
+      "chars": 250,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 438,
+      "total_tokens": 1756,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152
+      },
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 166
+    },
+    "latency_ms": 1608,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 756,
+        "completion_tokens": 80,
+        "total_tokens": 836,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 500
+      },
+      "latency_ms": 601,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说音速11前掌优于后掌"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说学校场地抓地均能适配"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 0,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 10,
+    "perf_claims": 0,
+    "covered_dims": 0,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

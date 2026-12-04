@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-06",
+  "brand": "耐克",
+  "model": "G.T. Hustle 2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:59+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0f05c8091a8bb5fb81dd118c9edca9106771dab1a795ef45132b79d29d98644b",
+  "corpus": {
+    "sources": 5,
+    "chars": 1511,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "耐克G.T. Hustle 2汇总 5 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：轻量、颜值。短板：缓震、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有体重缓震要求者不推荐",
+          "quote": "有体重缓震要求的和有支撑要求都不推荐",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "超轻重量达到复刻科8水平",
+          "quote": "超轻的重量也是我比较喜欢的甚至已经达到复刻科8的水平了",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有支撑要求者不推荐",
+          "quote": "有体重缓震要求的和有支撑要求都不推荐",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值个人觉得不错",
+          "quote": "颜值这块个人觉得也不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "轻量",
+    "颜值"
+  ],
+  "not_for": [
+    "缓震",
+    "支撑"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV15w411a7xR",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2023-10",
+      "title": "【亚当球鞋】Nike G.T. Hustle 2 实战测评：令人失望的鞋款！",
+      "chars": 348,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1g84y1m7rR",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-10",
+      "title": "【ENZO】GT RUN烂关我什么事？低重心版KD14？GT Hustle 2 实战测评",
+      "chars": 520,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1fw4m1e7jv",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-06",
+      "title": "文班的最爱、不到4折❗️ GT Hustle 2实战评测:这双篮球跑鞋有什么特殊魅力❓",
+      "chars": 382,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1ch4y1h7Kk",
+      "platform": "B站",
+      "author": "Niko-鞋评",
+      "author_id": "185993717",
+      "published_at": "2023-09",
+      "title": "Zoom G.T. Hustle 2 # Niko鞋评",
+      "chars": 85,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1iH4y1L77d",
+      "platform": "B站",
+      "author": "价格美丽好物",
+      "author_id": "3546577280960719",
+      "published_at": "2024-02",
+      "title": "109_Nike G.T. Hustle 2 实战测评：令人失望的鞋款！#亚当球鞋 #球鞋测评 #gthustle",
+      "chars": 176,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1721,
+      "completion_tokens": 574,
+      "total_tokens": 2295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1721
+    },
+    "latency_ms": 1915,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1657,
+        "completion_tokens": 137,
+        "total_tokens": 1794,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1657
+      },
+      "latency_ms": 1048,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说该鞋不推荐"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说该鞋超轻"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说支撑要求不推荐"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说颜值不错"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

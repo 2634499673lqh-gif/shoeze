@@ -1,0 +1,342 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-04",
+  "brand": "匹克",
+  "model": "态极大三角3",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:14+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b6cf04313923260acf2a543151d920a2cacaf3ced4a26e9e4af62421d01b3616",
+  "corpus": {
+    "sources": 5,
+    "chars": 1071,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "匹克态极大三角3汇总 5 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：包裹、颜值。短板：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "标题称脚感好但实战不太有",
+          "quote": "脚感你拿走，实战不太有？",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "评论称中底硬",
+          "quote": "鞋面 中底 弯折点都突出“硬”这个字",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹可以",
+          "quote": "包裹可以，重心适中",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "热评（7 赞）：一眼看成了cp3的签名鞋[doge] 热评（5 赞）：我为什么觉得有点掉根 热评（3 赞）：说匹克新鞋好的[doge]都",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "出街没有穿搭限制",
+          "quote": "出街没有穿搭限制的篮球鞋",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "包裹",
+    "颜值"
+  ],
+  "not_for": [
+    "缓震"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1bC4y1M7do",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2023-12",
+      "title": "态极大三角3实战初体验！脚感你拿走，实战不太有？定位入门休闲篮球鞋！/安踏天际2代分享",
+      "chars": 273,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Xw411G7HG",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2023-12",
+      "title": "太极大三角3.0实战测评！太好穿了！秃头结合必备！态极大三角3.0",
+      "chars": 188,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1WK411874w",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2023-12",
+      "title": "匹克态极大三角3.0实战初体验：这是一双实战没有穿着门槛，出街没有穿搭限制的篮球鞋！",
+      "chars": 200,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1HH4y1L777",
+      "platform": "B站",
+      "author": "大杰BIGJ",
+      "author_id": "2042159560",
+      "published_at": "2024-03",
+      "title": "这鞋是真不能打！纯纯一花瓶！态极大三角3开箱分享",
+      "chars": 280,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1JG411r7yW",
+      "platform": "B站",
+      "author": "奉天Manu",
+      "author_id": "435214310",
+      "published_at": "2023-12",
+      "title": "态极大三角3.0测评",
+      "chars": 130,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1493,
+      "completion_tokens": 535,
+      "total_tokens": 2028,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1493
+    },
+    "latency_ms": 2029,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1176,
+        "completion_tokens": 134,
+        "total_tokens": 1310,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1176
+      },
+      "latency_ms": 757,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题质疑实战表现"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确称中底硬"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定包裹"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题肯定出街无限制"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

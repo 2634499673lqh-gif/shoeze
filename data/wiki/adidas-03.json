@@ -1,0 +1,401 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-03",
+  "brand": "adidas",
+  "model": "Harden Vol. 6",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:17+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "f33a700ca3a4ce8555514f55c288df47ceaf8bd268c9f0a3df033bc9d7ec8911",
+  "corpus": {
+    "sources": 4,
+    "chars": 1105,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "adidasHarden Vol. 6汇总 4 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、抓地、稳定。短板：轻量。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震不错",
+          "quote": "不错的缓震",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "重量有点沉但实战无影响",
+          "quote": "虽然重量有点沉但是瑕不掩瑜，在实战中丝毫没有影响",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "换上哈登6后明显感觉重很多",
+          "quote": "换上哈登6后明显感觉重很多",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋子重点也无所谓",
+          "quote": "鞋子重点也无所谓",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地出色",
+          "quote": "出色的抓地防侧翻",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻出色",
+          "quote": "出色的抓地防侧翻",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "绿色配色丑",
+          "quote": "那个绿的配色真的丑",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "肉粉色带花配色很不错",
+          "quote": "有一双肉粉色带花的，确实很不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "有一双肉粉色带花的，确实很不错",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "那个绿的配色真的丑",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋带系紧非常勒脚背",
+      "quote": "鞋带系紧了非常勒脚背",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "稳定"
+  ],
+  "not_for": [
+    "轻量"
+  ],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1D34y1e7xX",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-04",
+      "title": "Adidas HARDEN VOL 6实战评测！哈登6代，出道即巅峰！可算不掉跟了！到底好不好穿？评测告诉你！",
+      "chars": 183,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1UB4y1v76N",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2022-07",
+      "title": "【亚当球鞋】重回实战好鞋行列 Adidas Harden VOL.6 哈登6代 实战测评",
+      "chars": 385,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV14K411Q7aV",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2022-10",
+      "title": "4折❗半年前的阿迪最强签名鞋，哈登6还值得入手吗？Harden vol.6实战测评",
+      "chars": 299,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1qH4y1G79z",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-05",
+      "title": "【Sunzz潮课】Adidas Harden Vol.6 重回实战巅峰！",
+      "chars": 238,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1426,
+      "completion_tokens": 707,
+      "total_tokens": 2133,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1426
+    },
+    "latency_ms": 2461,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2420,
+        "completion_tokens": 276,
+        "total_tokens": 2696,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2420
+      },
+      "latency_ms": 1278,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说哈登6缓震不错"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "承认沉但称实战无影响"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说哈登6重很多"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "个人称重无所谓非性能事实"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称抓地出色"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称防侧翻出色"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称绿色配色丑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称该配色很不错"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 5,
+    "perf_claims": 5,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "支撑",
+    "回弹"
+  ]
+}

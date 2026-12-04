@@ -1,0 +1,338 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-20",
+  "brand": "耐克",
+  "model": "KD 18",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:33+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "1d0b0eda57ee155854bd44d98927b02c618d07f93f3bc267724cc06658a1e9e6",
+  "corpus": {
+    "sources": 5,
+    "chars": 1258,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克KD 18汇总 5 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：缓震、支撑、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感澎湃，适合喜欢该脚感的人群",
+          "quote": "喜欢脚感澎湃",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面两侧支撑和强度比上一代更好",
+          "quote": "最大的升级就是鞋面两侧的支撑和强度更好了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面融入Terra Humara设计，复古味道拉满",
+          "quote": "鞋面融入了Terra Humara的设计风格，复古味道拉满",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "外观被形容为赛博机甲，好看",
+          "quote": "好看，赛博机甲",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "适合中小型体重、投篮多于突破的锋线或后卫",
+      "quote": "整体适合中小型体重，喜欢脚感澎湃，投篮占比多于突破的锋线或者是后卫们穿着",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "支撑",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1HWLEzCEsg",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2025-04",
+      "title": "【Sunzz潮课】Nike KD18 没活硬整的签名鞋！",
+      "chars": 278,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV19u5Tz8ERN",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-05",
+      "title": "【ENZO】KD18实战测评 + KD17 KD18对比测评",
+      "chars": 259,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1bTENzZEwX",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2025-05",
+      "title": "鞋会开箱 Nike KD18 EYBL",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1VXTTz1E7r",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2025-06",
+      "title": "Nike唯一能打的新鞋？KD18实战测评：好看，赛博机甲，依旧是nike的实战门面",
+      "chars": 437,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1VpGcz6EdZ",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2025-07",
+      "title": "kd18实战测评！打爆二全必备神器！",
+      "chars": 68,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1458,
+      "completion_tokens": 648,
+      "total_tokens": 2106,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1458
+    },
+    "latency_ms": 2287,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1282,
+        "completion_tokens": 147,
+        "total_tokens": 1429,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1282
+      },
+      "latency_ms": 765,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说KD18适合喜欢澎湃脚感"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说支撑强度升级"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说KD18鞋面复古"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题直接说好看赛博机甲"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3,
+    "covered_dims": 3,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

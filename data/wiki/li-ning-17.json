@@ -1,0 +1,483 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-17",
+  "brand": "李宁",
+  "model": "全城13",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ea35a3533a87d1587f977a84799a6643c9a2757fb1ccb49d5363e0264e134315",
+  "corpus": {
+    "sources": 9,
+    "chars": 1999,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "李宁全城13汇总 9 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：抓地、颜值。短板：耐磨、支撑、稳定。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "加厚全掌䨻叠加超临界鞋垫，脚感爽到爆炸",
+          "quote": "加厚的全掌䨻就像大蹦床，脚感爽到爆炸，还叠加了超临界鞋垫",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "有评论认为缓震极差",
+          "quote": "没有缓震可言",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "反而电商款出了几款我觉得不错的瘦脚好鞋。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "超轻2022和利刃3，利刃4。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐用性仍是硬伤",
+          "quote": "内扣和耐用性还是硬伤",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "GCU底盘不打滑",
+          "quote": "还装备了GCU底盘，不打滑啊",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟内侧支撑不足",
+          "quote": "后跟内侧依然存在支撑不足的问题",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "宽脚穿不内扣，正常和瘦脚内扣",
+          "quote": "这鞋宽脚穿了不内扣 正常和瘦脚的内扣",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "内扣是硬伤",
+          "quote": "内扣和耐用性还是硬伤",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观充满惊喜",
+          "quote": "外观充满惊喜",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "加厚的全掌䨻就像大蹦床，脚感爽到爆炸，还叠加了超临界鞋垫",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "没有缓震可言",
+        "source_id": "S4"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚穿不内扣，正常和瘦脚内扣",
+      "quote": "这鞋宽脚穿了不内扣 正常和瘦脚的内扣",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨",
+    "支撑",
+    "稳定"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1fiBiYBEZC",
+      "platform": "B站",
+      "author": "伊川同学",
+      "author_id": "177961951",
+      "published_at": "2024-11",
+      "title": "有惊喜！但是老毛病又犯了！｜【全城13实战简评】",
+      "chars": 189,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1cwkyYzEA4",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-12",
+      "title": "全城13实战测评：又更新了？鞋海战术吗？",
+      "chars": 412,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1GPkwYMEgk",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-12",
+      "title": "【Sunzz潮课】李宁 全城13 充满各种惊喜！",
+      "chars": 223,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1QZi2YjEJQ",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2024-12",
+      "title": "逮到“坑13”全城13，优缺点都给你拷问出来！",
+      "chars": 212,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1pJVBzcEUu",
+      "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
+      "published_at": "2025-05",
+      "title": "【购买不推荐】李宁 全城13 颜值脚感出色的前锋利器，后跟内侧依然存在支撑不足的问题",
+      "chars": 349,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1gXoxBAE3z",
+      "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
+      "published_at": "2026-04",
+      "title": "【开箱分享】李宁 全城13 encore/全城14 设计质感依然在线",
+      "chars": 276,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1WEk1Y2EGK",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2024-12",
+      "title": "针对欧洲步设计？！拆出板子有点意思|李宁全城13拆解",
+      "chars": 133,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1smc1eaEeJ",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2025-01",
+      "title": "全城13实战测评：到手时的兴奋和实战后的失望让我产生极大落差！实战体验后的感受就是一个词 纠结！！",
+      "chars": 152,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV13QwNehE6i",
+      "platform": "B站",
+      "author": "Shoes鞋同学",
+      "author_id": "387910090",
+      "published_at": "2025-01",
+      "title": "你被选中了吗！全城13实战测评！",
+      "chars": 53,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2124,
+      "completion_tokens": 824,
+      "total_tokens": 2948,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2124
+    },
+    "latency_ms": 2907,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 2439,
+        "completion_tokens": 303,
+        "total_tokens": 2742,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2439
+      },
+      "latency_ms": 1685,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说全城13脚感爽"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称无缓震"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称耐用性硬伤"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称不打滑"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题称支撑不足"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称正常瘦脚内扣"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称内扣硬伤"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称外观惊喜"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "仅标题，无正文支持"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 2
+    },
+    "unknown_dims": 4,
+    "perf_claims": 4,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "稳定",
+    "回弹"
+  ]
+}

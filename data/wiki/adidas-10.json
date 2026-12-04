@@ -1,0 +1,385 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-10",
+  "brand": "adidas",
+  "model": "AE 1",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:20+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b011590184b7b785a7246409058e758e653466488ce80f4f2e3f1c401f35462d",
+  "corpus": {
+    "sources": 6,
+    "chars": 1730,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "adidasAE 1汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：颜值。短板：包裹、轻量。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震减配但够用",
+          "quote": "缓震虽然是减配但是够用",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "不系紧鞋带有点掉后跟",
+          "quote": "不系紧鞋带我觉得有点掉后跟",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量特别重",
+          "quote": "重量又特别重",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "配色出街打球都没问题，帅",
+          "quote": "这配色出街打球都没问题，实在是帅",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "瘦脚穿合适但顶外小脚趾",
+      "quote": "瘦脚穿合适，不过需要大体重加持。为什么说瘦脚穿呢，因为非常顶外小脚趾头",
+      "source_id": "S4"
+    },
+    {
+      "text": "压脚背",
+      "quote": "除了压脚背以外就没有明显的缺点了",
+      "source_id": "S3"
+    },
+    {
+      "text": "拇外翻顶脚",
+      "quote": "拇外翻顶脚",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [
+    "包裹",
+    "轻量"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1L7421T7fP",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2024-01",
+      "title": "Adidas AE 1实战测评:这双鞋一经发售就引起轩然大波到底什么来路？华子一代为什么能得到球鞋博主和球员们的一致好评？",
+      "chars": 198,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV115411i7hX",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2024-01",
+      "title": "【ENZO】时隔8年 阿迪终于再次走在了前面：华子一代 (AE1) 实战测评",
+      "chars": 306,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1FT4y187A7",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-01",
+      "title": "【Sunzz潮课】未来战士！Adidas AE1 适合爱突破的后卫们！",
+      "chars": 231,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1xx5EzEEpm",
+      "platform": "B站",
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023",
+      "published_at": "2025-04",
+      "title": "就打了五分钟，AE1缺点太明显",
+      "chars": 223,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV15zyezSE7K",
+      "platform": "B站",
+      "author": "小七十霸王hadi",
+      "author_id": "3546617619679846",
+      "published_at": "2026-11",
+      "title": "“破格适配”阿迪达斯 AE 1 low实战测评",
+      "chars": 169,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/629853298.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/629853298.html",
+      "published_at": "2025-01",
+      "title": "【手工贴】手把手教你改善爱德华兹1代低帮（ae1 low）实战性能",
+      "chars": 603,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 4,
+    "dropped_claims": 4,
+    "usage": {
+      "prompt_tokens": 1926,
+      "completion_tokens": 801,
+      "total_tokens": 2727,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1926
+    },
+    "latency_ms": 2829,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 4,
+      "usage": {
+        "prompt_tokens": 3080,
+        "completion_tokens": 291,
+        "total_tokens": 3371,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3080
+      },
+      "latency_ms": 1193,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "减配但够用，中性描述"
+        },
+        "c2": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文指AE1 Low非目标款"
+        },
+        "c3": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文指AE1 Low非目标款"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称不系紧掉后跟"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说重量特别重"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文指AE1 Low非目标款"
+        },
+        "c7": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文指AE1 Low非目标款"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称帅且出街打球都行"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3,
+    "covered_dims": 3,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

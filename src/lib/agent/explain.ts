@@ -177,6 +177,8 @@ function profileBrief(profile: EngineProfile): string {
 }
 
 function isUsable(c: WikiClaim): boolean {
+  // 写入期二次核查失败的 claim 不得进入解释，避免把未核验说法当事实。
+  if (c.verified === false) return false;
   return c.quote.replace(/\s+/g, '').length >= 6;
 }
 

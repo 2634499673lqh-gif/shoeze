@@ -1,0 +1,371 @@
+{
+  "schema_version": 2,
+  "shoe_id": "361-08",
+  "brand": "361°",
+  "model": "禅4",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:59+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ada3441c43237b626b0cc66e9748f2a055dd64ffd257f25251bededfbc63c61e",
+  "corpus": {
+    "sources": 3,
+    "chars": 963,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "361°禅4汇总 3 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、支撑、稳定、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌Q弹超科技，脚感更澎湃",
+          "quote": "全掌的Q弹超科技，全新升级的中底脚感更为澎湃",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度可靠，中段绑带设计",
+          "quote": "强度与舒适性都是可靠的，包裹上有在中段做一个绑带设计",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "超大异形TPU抗扭片提供支撑保护",
+          "quote": "超大异形TPU抗扭片提供了强大的支撑与保护",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "内侧足弓TPU上翻，足弓支撑不错",
+          "quote": "内侧足弓有进行TPU上翻，足弓支撑表现不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳定性比禅三好太多",
+          "quote": "稳定性会比禅三好太多",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体扎实，大体重实战稳",
+          "quote": "一双稳的是真他奶奶离谱的大体重实战篮球鞋",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "首发配色好看",
+          "quote": "都是贼好看的配色",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "楦形偏窄，建议买大一码",
+      "quote": "整体是偏窄的，如果接受不了磨合期有任何异物感或者压脚的感受的，建议买大一码",
+      "source_id": "S3"
+    },
+    {
+      "text": "适合窄脚三号位",
+      "quote": "适合窄脚三号位",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "支撑",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1EB4y1i7YK",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2022-07",
+      "title": "【庄维】361度禅4实战测评！定位清晰很重要，这代做到了吗？",
+      "chars": 165,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Ct4y1V7h4",
+      "platform": "B站",
+      "author": "买啥都要比的copy",
+      "author_id": "1933940704",
+      "published_at": "2022-08",
+      "title": "〖361°禅4〗滚筒型肉装锋线的黄金搭档？有点问题但是问题不大",
+      "chars": 409,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/read/cv18081787",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2022-08",
+      "title": "【鞋吧SHOW】「重装升级」｜361° 禅4篮球鞋开箱简评",
+      "chars": 389,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1307,
+      "completion_tokens": 921,
+      "total_tokens": 2228,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1307
+    },
+    "latency_ms": 3261,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 3073,
+        "completion_tokens": 274,
+        "total_tokens": 3347,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3073
+      },
+      "latency_ms": 1045,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确禅4中底脚感澎湃"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面可靠且中段绑带"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅给重量未评偏大"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接称支撑保护"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓支撑表现不错"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确优于禅三"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "总结称稳且适合大体重"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称配色贼好看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 5,
+    "perf_claims": 5,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "回弹"
+  ]
+}

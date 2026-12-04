@@ -1,0 +1,438 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-11",
+  "brand": "李宁",
+  "model": "驭帅18",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:27:02+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "ef5160b5bbb5eb3435aad433007d29a89295de933b6b4cc72ad392351b76ddd2",
+  "corpus": {
+    "sources": 3,
+    "chars": 2255,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "李宁驭帅18汇总 3 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、回弹。短板：包裹、透气、支撑、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底脚感整且弹",
+          "quote": "整个中底脚感很整也很弹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "原鞋带易掉，包裹松垮",
+          "quote": "原鞋带一直掉，反而不勒脚，松松垮垮的感受不到包裹",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面压得很低",
+          "quote": "本身18的鞋面压得很低",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "选鞋目标：中低帮，不影响跑位，缓震较好，球鞋稳定，鞋面偏软，具备一定的包裹性。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "个人情况：身高187，体重197，偏宽脚，脚背稍高，双腿膝伤，脚踝有习惯性崴脚先例（程度：膝盖上下楼疼痛无力，无法做垂直缓慢下蹲，关节磨损较重。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气性一般",
+          "quote": "只是透气性一般",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧面支撑不够好",
+          "quote": "侧面支撑真的不够好",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧向运动有不安全感",
+          "quote": "担心在侧向运动怕崴脚的不安全感",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "选鞋目标：中低帮，不影响跑位，缓震较好，球鞋稳定，鞋面偏软，具备一定的包裹性。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底脚感整且弹",
+          "quote": "整个中底脚感很整也很弹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "195斤野生篮球爱好者关于驭帅18V2的使用体验分享",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "然后通过网上的各种评测视频开始对这几款球鞋进行深层对比，最终锁定了安踏KT9和驭帅18系列中。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "偏宽脚、脚背稍高可穿",
+      "quote": "偏宽脚，脚背稍高",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "回弹"
+  ],
+  "not_for": [
+    "包裹",
+    "透气",
+    "支撑",
+    "稳定"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1US42197xr",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-07",
+      "title": "真好穿❗️驭帅18V2实战测评：高帮低帮都很好，选哪双？",
+      "chars": 452,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV168tHzJE12",
+      "platform": "B站",
+      "author": "我是安择",
+      "author_id": "224320947",
+      "published_at": "2025-08",
+      "title": "［安择］的宝藏球鞋第二期。李宁驭帅18。",
+      "chars": 361,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/read/cv38054815",
+      "platform": "B站·专栏",
+      "author": "会飞的1951",
+      "author_id": "1738028",
+      "published_at": "2024-09",
+      "title": "195斤野生篮球爱好者关于驭帅18V2的使用体验分享",
+      "chars": 1442,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 5,
+    "usage": {
+      "prompt_tokens": 2158,
+      "completion_tokens": 916,
+      "total_tokens": 3074,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2158
+    },
+    "latency_ms": 3042,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 5,
+      "usage": {
+        "prompt_tokens": 7206,
+        "completion_tokens": 435,
+        "total_tokens": 7641,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 7078
+      },
+      "latency_ms": 1762,
+      "verdicts": {
+        "c1": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文指V2且未在上下文出现"
+        },
+        "c2": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文指V2且未在上下文出现"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说18中底整且弹"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原鞋带掉包裹松垮"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述鞋面压低配置"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文指V2非目标款"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "透气性一般属负面"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说侧面支撑不够好"
+        },
+        "c9": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文指V2非目标款"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "侧向运动有不安全感"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说驭帅18中底整且弹"
+        },
+        "c12": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文在说驭帅18V2非目标款"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 5
+    },
+    "unknown_dims": 2,
+    "perf_claims": 6,
+    "covered_dims": 8,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "抓地"
+  ]
+}

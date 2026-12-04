@@ -1,0 +1,455 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-27",
+  "brand": "耐克",
+  "model": "Kobe 4 Protro",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:26:29+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b00ef8f598f8264f48860748a48de521f403734bd5287640aead0d2bb4f27d33",
+  "corpus": {
+    "sources": 9,
+    "chars": 1811,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 4 Protro汇总 9 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：缓震、抓地、回弹。存在分歧：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "后掌软弹，小体重缓震够用",
+          "quote": "后掌软弹 前掌启动感很好 缓震对于我这种小体重也完全够用",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "复刻砍掉前掌lunar，保留后掌马蹄形zoom",
+          "quote": "科4protro是砍掉了前掌的lunar，保留了后掌的马蹄形zoom",
+          "source_id": "S9",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "适合对后掌缓震有要求的后卫锋线",
+          "quote": "整体适合有点体重，对后掌缓震有要求",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地没问题但断纹路没招",
+          "quote": "抓地真的没问题，但是断纹路真的没招",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "麂皮实战三场部分泛白",
+          "quote": "这个鞋子我实战了三场，麂皮就有部分泛白了",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地真的没问题",
+          "quote": "抓地真的没问题",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "1，我认为kobe4强无敌，尤其是鞋脚一体性方面，感觉不到鞋的存在，完全是脚的延伸，够用的缓震合适的重心，比aj39那种踩着高沙发一样的脚感好很多。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌启动感很好",
+          "quote": "前掌启动感很好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "抓地真的没问题，但是断纹路真的没招",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "这个鞋子我实战了三场，麂皮就有部分泛白了",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋舌偏窄，初上脚紧致，穿开后包裹足",
+      "quote": "可能是鞋舌偏窄一丢丢吧 我刚上脚是时候很紧致",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [
+    "耐磨"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV19b411872R",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2019-02",
+      "title": "Zoom Kobe4 开箱+拆解：减配实锤，这次耐克复刻的科比4，有什么资格叫Protro?",
+      "chars": 378,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV11t411j7RQ",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2019-07",
+      "title": "【ENZO】Kobe 4 Protro实战测评——十年前的设计，至今依然难以超越！",
+      "chars": 431,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1aQ3XzmEi5",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2025-07",
+      "title": "【Sunzz潮课】Nike Kobe4 曾经的白月光现在的实战真神！",
+      "chars": 190,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1GQ9RByEjW",
+      "platform": "B站",
+      "author": "我是安择",
+      "author_id": "224320947",
+      "published_at": "2026-05",
+      "title": "【安择】历史最长视频。科比4实战测评。去魅长测。",
+      "chars": 352,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1m4411P7dW",
+      "platform": "B站",
+      "author": "Jeffrey柯基",
+      "author_id": "38540364",
+      "published_at": "2019-06",
+      "title": "开箱初潮~KOBE 4 Protro\"及时行乐\"",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1x4411Z7zp",
+      "platform": "B站",
+      "author": "dddongcy",
+      "author_id": "161349260",
+      "published_at": "2019-08",
+      "title": "科比Zk4 protro 季后赛配色开箱",
+      "chars": 46,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1H4411R7XS",
+      "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
+      "published_at": "2019-08",
+      "title": "真的减配？还是十年前的味道？Nike Kobe 4 Protro实战测评",
+      "chars": 83,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1gw41177H7",
+      "platform": "B站",
+      "author": "小帅也是科比的球迷",
+      "author_id": "44435513",
+      "published_at": "2024-01",
+      "title": "兜兜转转终于满意了，科比4黑曼巴开箱～这是目前可以买到的最便宜的科比4了",
+      "chars": 123,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1rehQ6fEyx",
+      "platform": "B站",
+      "author": "洪哥爱运动",
+      "author_id": "1500409665",
+      "published_at": "2026-09",
+      "title": "科比4 Protro实战测评，耐用性是大问题，很适合投射党",
+      "chars": 135,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2006,
+      "completion_tokens": 803,
+      "total_tokens": 2809,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2006
+    },
+    "latency_ms": 2882,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 2181,
+        "completion_tokens": 299,
+        "total_tokens": 2480,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2181
+      },
+      "latency_ms": 1311,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Kobe4季后赛配色，后掌软弹缓震够用"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置，未评价性能"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说适合对后掌缓震有要求"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "标题非正文，评论未提耐用性"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地没问题，断纹路为负面但结论仅抓地"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "麂皮泛白属耐用负面"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确抓地没问题"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确前掌启动感很好"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 5,
+    "perf_claims": 5,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "透气",
+    "支撑",
+    "颜值"
+  ]
+}

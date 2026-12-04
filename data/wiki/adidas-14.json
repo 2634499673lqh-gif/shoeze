@@ -1,0 +1,343 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-14",
+  "brand": "adidas",
+  "model": "Dame X",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:38:34+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "cc3829df87f0356bff74a1885e9b13d97f103346db7fecd0ff394d58db432ad7",
+  "corpus": {
+    "sources": 5,
+    "chars": 676,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "adidasDame X汇总 5 个真实来源、3 条可核验说法（覆盖 2/10 维）。短板：耐磨、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "强度大时鞋面有开裂风险",
+          "quote": "强度大的话鞋面有开裂风险",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(35赞)：我也是最后一组鞋带穿两次[喜欢] 评论(8赞)：强度大的话鞋面有开裂风险[笑哭]",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外观被认为不好看",
+          "quote": "这是真丑",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值相比9代有所下降",
+          "quote": "刚觉得9颜值上来了，10又下去了",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "最后一个鞋带孔系两次可改善掉跟",
+      "quote": "这鞋最后一个孔系两次就不掉跟了",
+      "source_id": "S2"
+    },
+    {
+      "text": "换鞋垫可改善落差",
+      "quote": "换个鞋垫也能改善落差",
+      "source_id": "S2"
+    },
+    {
+      "text": "最后一组鞋带穿两次",
+      "quote": "我也是最后一组鞋带穿两次",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [],
+  "not_for": [
+    "耐磨",
+    "颜值"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV12g8tz5EFw",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-07",
+      "title": "【ENZO】利拉德出到了十代 我也已经毕业十年了 利拉德10实战测评",
+      "chars": 170,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1M8sr6cE2V",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2026-11",
+      "title": "【灰机实战】过于平庸，终于到阿迪达斯 利拉德10的时间！",
+      "chars": 271,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1rDNWzPEQk",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2025-06",
+      "title": "【布拉格方程】近几代最好的包裹｜利拉德10代『上脚初体验』",
+      "chars": 70,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1Jwek6rERF",
+      "platform": "B站",
+      "author": "我是安择",
+      "author_id": "224320947",
+      "published_at": "2026-09",
+      "title": "【安择】完美训练鞋，宝藏球鞋第7期--利拉德10实战长测。",
+      "chars": 98,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1vNaq6jEUt",
+      "platform": "B站",
+      "author": "麦子bro",
+      "author_id": "454269641",
+      "published_at": "2026-09",
+      "title": "利拉德10代，室外实战穿着，性价比蓝球鞋！",
+      "chars": 67,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1175,
+      "completion_tokens": 624,
+      "total_tokens": 1799,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      },
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 151
+    },
+    "latency_ms": 2008,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 779,
+        "completion_tokens": 108,
+        "total_tokens": 887,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 651
+      },
+      "latency_ms": 656,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "利拉德10长测评论，直接支持"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "利拉德10视频评论称丑"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "对比9代称10颜值下降"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2,
+    "covered_dims": 2,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "回弹"
+  ]
+}

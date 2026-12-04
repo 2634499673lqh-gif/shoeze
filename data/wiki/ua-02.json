@@ -1,0 +1,380 @@
+{
+  "schema_version": 2,
+  "shoe_id": "ua-02",
+  "brand": "UA",
+  "model": "Curry 10",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:18+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "7468b70156a67d24b796b4bde6918d3a56b0dc46aae907716f9a8fa9b0f71291",
+  "corpus": {
+    "sources": 2,
+    "chars": 705,
+    "rich_sources": 2
+  },
+  "status": "ok",
+  "summary": "UACurry 10汇总 2 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、轻量、支撑、回弹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "FLOW脚感好评，前后掌韧弹自然",
+          "quote": "FLOW的脚感还是好评的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌无场地感，材料韧弹不如气垫弹",
+          "quote": "前掌落地没有场地感，完全就是材料带来的韧弹，不如气垫那么弹",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "后掌韧弹结合，后跟补强足",
+          "quote": "后掌我踩着和前掌没区别，依旧韧和弹的结合",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "45码单只约408克，大码中较轻",
+          "quote": "我的 45 码单只 408 克左右，在我的大码鞋里算是比较轻的的了",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "大底硬度42，推荐室内穿着",
+          "quote": "大底硬度值 42 左右，依旧推荐室内穿着",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度明显升级",
+          "quote": "鞋面的强度是明显升级的地方",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "比前两代支撑更强",
+          "quote": "明显的区别是比前两代的支撑更强了",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前后掌韧弹结合",
+          "quote": "依旧韧和弹的结合",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "尺码正常不偏码，鞋楦不窄，脚型友好",
+      "quote": "尺码正常不偏码，而且鞋楦不窄，所以脚型适配度是友好的",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋帮较低，为加护踝设计",
+      "quote": "唯一需要注意的就是鞋帮比较低，为了方便加护踝所设计的",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "轻量",
+    "支撑",
+    "回弹"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1cr476pEbV",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2026-11",
+      "title": "【Sunzz潮课】UA Curry10 适合跑动频繁的后卫们！",
+      "chars": 186,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://m.hupu.com/bbs-share/643754576.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/643754576.html",
+      "published_at": "2026-11",
+      "title": "实战测评",
+      "chars": 519,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1081,
+      "completion_tokens": 958,
+      "total_tokens": 2039,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1081
+    },
+    "latency_ms": 3105,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 4074,
+        "completion_tokens": 334,
+        "total_tokens": 4408,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4074
+      },
+      "latency_ms": 1206,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Curry10且好评"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述前掌脚感配置"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后掌韧弹结合肯定"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实测重量较轻"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "硬度与场地建议"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "价格购买建议非耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面强度升级肯定"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑比前代更强"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文未提韧弹自然"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前后掌韧弹结合"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 6,
+    "perf_claims": 6,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定",
+    "颜值"
+  ]
+}

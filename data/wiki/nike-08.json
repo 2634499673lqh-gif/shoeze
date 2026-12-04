@@ -1,0 +1,500 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-08",
+  "brand": "耐克",
+  "model": "Ja 2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:35:24+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "93e53c7871b5382142527cef64d5294a28e5ceb5c109cbac3e7c32fa64d6b005",
+  "corpus": {
+    "sources": 6,
+    "chars": 1061,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "耐克Ja 2汇总 6 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：抓地、支撑、稳定。短板：缓震。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "缓震极限不高",
+          "quote": "JA2的缓震极限我觉得不是很高",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有评论嫌硬",
+          "quote": "天呐ja2我都嫌硬",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配置脚感与上一代差别不大",
+          "quote": "配置，脚感，性能都和上一代差别不大",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "虽然中底内侧没有做大面积的上翻，但是足弓贴合度很饱满，实测足弓支撑够用！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面模压面板提升包裹性",
+          "quote": "在鞋面两侧增添了模压面板，相较于前作进一步提升了包裹性和稳定性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹太紧卡脚背",
+          "quote": "ja2感觉这个鞋包裹太紧了",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "41码单只仅300克出头",
+          "quote": "41码单只重量才300出头",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "而且它真的很轻，41码单只重量才300出头。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地室内外都极其优秀",
+          "quote": "依旧是室内外都极其优秀的那一档次",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "单论抓地表现，不输一代，依旧是室内外都极其优秀的那一档次。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓支撑够用",
+          "quote": "实测足弓支撑够用",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "虽然中底内侧没有做大面积的上翻，但是足弓贴合度很饱满，实测足弓支撑够用！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧蹬时鞋面能撑住脚",
+          "quote": "在做一些侧蹬的动作时不会出现鞋面撑不住脚力的情况",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "JA2升级了鞋面，鞋头区域依旧是织物，但在鞋面两侧增添了模压面板，相较于前作进一步提升了包裹性和稳定性。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "还是泡棉+前掌zoom，整体的中底感受与前作几乎一致，重心和前后落差都很低。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "在鞋面两侧增添了模压面板，相较于前作进一步提升了包裹性和稳定性",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "ja2感觉这个鞋包裹太紧了",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "瘦脚罗马脚二代挤压感改善",
+      "quote": "我是脚型偏瘦的罗马脚，一代我穿着会有明显的脚趾被强行往内掰的感觉，但在二代上这种感受要好很多",
+      "source_id": "S3"
+    },
+    {
+      "text": "微宽脚建议选大一码",
+      "quote": "本人250/100微宽脚，穿上很有战斗感，但是卡脚背，拇外翻挤压大拇指，感觉还得再大一码",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "支撑",
+    "稳定"
+  ],
+  "not_for": [
+    "缓震"
+  ],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1eWxXetEwy",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2024-10",
+      "title": "【Sunzz潮课】没有进步 Nike JA2 全员科比！",
+      "chars": 177,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1RKdmYzEQt",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2025-04",
+      "title": "【灰机开箱】400+拿下耐克 JA 2--莫兰特2，这个配色够“清爽”吗？",
+      "chars": 275,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs/628289450.html",
+      "platform": "虎扑",
+      "author": "J1n7",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "莫兰特2代深度实战测评｜接过接力棒，2025还会是销量王吗？",
+      "chars": 351,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1LB2bYeEYh",
+      "platform": "B站",
+      "author": "鞋疯报告",
+      "author_id": "670331110",
+      "published_at": "2024-10",
+      "title": "实战党必看：Ja1和Ja2的3大不同点详解！",
+      "chars": 127,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1eFJVzbEiH",
+      "platform": "B站",
+      "author": "森哥球鞋测评",
+      "author_id": "67908707",
+      "published_at": "2025-05",
+      "title": "3开灰熊复古球衣｜Nike JA2篮球鞋开箱测评！",
+      "chars": 80,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/628270935.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/628270935.html",
+      "published_at": "2024-10",
+      "title": "莫兰特二代Ja2球鞋开箱",
+      "chars": 51,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 9,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 956,
+      "total_tokens": 2420,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1208
+    },
+    "latency_ms": 3250,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2656,
+        "completion_tokens": 261,
+        "total_tokens": 2917,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2528
+      },
+      "latency_ms": 1172,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说JA2缓震极限不高"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称ja2嫌硬"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述配置脚感与上代差别不大"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说提升包裹性"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称包裹太紧卡脚背"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说抓地极其优秀"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说足弓支撑够用"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋面能撑住脚力"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 2,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 6
+    },
+    "unknown_dims": 4,
+    "perf_claims": 3,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "回弹",
+    "颜值"
+  ]
+}

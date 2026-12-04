@@ -1,0 +1,322 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-08",
+  "brand": "安踏",
+  "model": "轻狂5",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:24:11+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "2356e7f64fb7e59d4038561a8d92e26ee1cf836e18ebc23ac9e275433db4a4a8",
+  "corpus": {
+    "sources": 3,
+    "chars": 647,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "安踏轻狂5汇总 3 个真实来源、2 条可核验说法（覆盖 2/10 维）。短板：包裹、耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "取消内衬导致包裹松垮或顶脚磨脚",
+          "quote": "工程网布鞋面取消内衬包裹感受直接烂完，不是松垮就是顶脚磨脚",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "安踏轻狂5，避雷",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "大底液态橡胶软，很不耐磨",
+          "quote": "轻狂5的大底是ltr液态橡胶，比较软，很不耐磨",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [],
+  "not_for": [
+    "包裹",
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1KcKD6TEYy",
+      "platform": "B站",
+      "author": "名字懒得取啊",
+      "author_id": "180714636",
+      "published_at": "2026-06",
+      "title": "安踏轻狂5，避雷",
+      "chars": 235,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1rkyYzZEPG",
+      "platform": "B站",
+      "author": "cc7陈醉羽毛球装备博主",
+      "author_id": "575548712",
+      "published_at": "2026-11",
+      "title": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
+      "chars": 358,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1WRwXzVEU7",
+      "platform": "B站",
+      "author": "小Q鞋狗",
+      "author_id": "1650520901",
+      "published_at": "2026-03",
+      "title": "篮球鞋跑鞋化到底行不行？安踏轻狂5篮球鞋开箱测评",
+      "chars": 54,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 2,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1132,
+      "completion_tokens": 538,
+      "total_tokens": 1670,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1132
+    },
+    "latency_ms": 1802,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1170,
+        "completion_tokens": 109,
+        "total_tokens": 1279,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1170
+      },
+      "latency_ms": 719,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说轻狂5包裹差"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说轻狂5大底软不耐磨"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题式宣传非性能事实"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 4
+    },
+    "unknown_dims": 5,
+    "perf_claims": 2,
+    "covered_dims": 5,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "透气",
+    "抓地",
+    "稳定",
+    "颜值"
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-10",
+  "brand": "匹克",
+  "model": "态极大三角2",
+  "aliases": [],
+  "generated_at": "2026-12-04T06:25:23+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "2fa7abcb48bee2b88906df10b0707437453c4ec68d28846d7de47c82b7d0b758",
+  "corpus": {
+    "sources": 5,
+    "chars": 1175,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "匹克态极大三角2汇总 5 个真实来源、3 条可核验说法（覆盖 3/10 维）。优势：缓震、轻量、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底回馈不错",
+          "quote": "中底回馈也十分的不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "相对轻质",
+          "quote": "相对轻质一些",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 0.9,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "评论(56赞)：匹克叫大三角毛病，出态极和澎湃双版本也没毛病，但是你哪怕叫态极大三角为大三角普版，澎湃大三角为大三角Pro，也不至于这么混乱 评论(13赞)：兄弟们新年快乐！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        },
+        {
+          "quote": "评论(22赞)：澎湃版本的还没有试过 去店内试过态极版本，相同尺码四三的状况，觉得比家中的一代上脚之后一体性更强，相对轻质一些，中底回馈也十分的不错。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "造型没咋变但被称为高级货",
+          "quote": "别看造型没咋变，它却是匹克难得的高级货！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "尺码偏大是问题",
+      "quote": "码数还是大问题",
+      "source_id": "S4"
+    },
+    {
+      "text": "43码上脚一体性比一代强",
+      "quote": "相同尺码四三的状况，觉得比家中的一代上脚之后一体性更强",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "轻量",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1wP4y1r7zf",
+      "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
+      "published_at": "2023-01",
+      "title": "【亚当球鞋】等降价会是不错的选择 匹克态极大三角2代 实战测评",
+      "chars": 231,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1RR4y1U7L9",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2023-01",
+      "title": "【Sunzz潮课】缺点1个！匹克态极大三角2.0终于正常了！",
+      "chars": 227,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1qu4y1S7eR",
+      "platform": "B站",
+      "author": "果子碎碎念",
+      "author_id": "3494353150413358",
+      "published_at": "2023-07",
+      "title": "「果子碎碎念」匹克最好穿的实战鞋？态极大三角2.0堪称最被忽视的百搭实战款",
+      "chars": 399,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1xj411g77j",
+      "platform": "B站",
+      "author": "旭哥不运动",
+      "author_id": "1570078928",
+      "published_at": "2023-03",
+      "title": "态极大三角2实战测评，性能确实提升很大，但码数还是大问题！",
+      "chars": 147,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1QL41187W8",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2023-05",
+      "title": "太极大三角2代 态极大三角2:实战测评！和大三角1代、闪现4谁更强？对比其他同价位球鞋，什么水平？",
+      "chars": 171,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1562,
+      "completion_tokens": 610,
+      "total_tokens": 2172,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1562
+    },
+    "latency_ms": 2578,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1684,
+        "completion_tokens": 138,
+        "total_tokens": 1822,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1684
+      },
+      "latency_ms": 716,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说态极版本回馈不错"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称相对轻质"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "鞋面破损非耐磨维度"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持结论"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2,
+    "covered_dims": 3,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
+}
