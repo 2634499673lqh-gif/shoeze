@@ -44,7 +44,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -64,7 +66,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "lightweight": {
       "label": "轻量",
@@ -74,24 +78,28 @@
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 2,
-      "single_source": false,
+      "source_count": 1,
+      "single_source": true,
       "raw_evidence": [
-        {
-          "quote": "匹克的都大一码，直接买41码就行，我李宁42，安踏12.5匹克41刚好合适。",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "verified": false
-        },
         {
           "quote": "【Sunzz潮课】惊喜！匹克维金斯 AW1 赢在了抓地和包裹但是尺码却很迷！",
           "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "实战测评：匹克维金斯 AW 1 赢在了抓地和包裹但是尺码却很迷！",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -111,7 +119,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "breathability": {
       "label": "透气",
@@ -122,7 +132,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -142,7 +154,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "support": {
       "label": "支撑",
@@ -153,7 +167,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -164,7 +180,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -182,6 +200,7 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -189,9 +208,12 @@
           "source_id": "S12",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "looks": {
       "label": "颜值",
@@ -219,7 +241,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -273,7 +297,9 @@
       "published_at": "2022-11",
       "title": "维金斯一代开箱&实战初测｜注意尺码选择，上脚非常惊喜！",
       "chars": 199,
-      "rich": true
+      "rich": true,
+      "author": "剁手TALKSHOES",
+      "author_id": "374030948"
     },
     {
       "id": "S2",
@@ -282,7 +308,9 @@
       "published_at": "2022-12",
       "title": "开发周期18个月！威金斯一代交卷能考多少分呢？维金斯1代",
       "chars": 405,
-      "rich": true
+      "rich": true,
+      "author": "高祖讲货",
+      "author_id": "327714547"
     },
     {
       "id": "S3",
@@ -291,7 +319,9 @@
       "published_at": "2022-12",
       "title": "【Sunzz潮课】惊喜！匹克维金斯 AW1 赢在了抓地和包裹但是尺码却很迷！",
       "chars": 246,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S4",
@@ -300,7 +330,9 @@
       "published_at": "2022-12",
       "title": "AW1实战党先别急❗三个严重问题你需要了解，维金斯再等等！",
       "chars": 359,
-      "rich": true
+      "rich": true,
+      "author": "屑饭馆",
+      "author_id": "3493085858236697"
     },
     {
       "id": "S5",
@@ -309,7 +341,9 @@
       "published_at": "2022-12",
       "title": "【ENZO】憋了一年多！千呼万唤始出来～维金斯1代 (AW1) & 澎湃大三角 开箱+实战初测简评",
       "chars": 321,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S6",
@@ -318,7 +352,9 @@
       "published_at": "2022-12",
       "title": "【亚当球鞋】定位精准的全能战士 匹克 维金斯1代 AW1 实战测评",
       "chars": 201,
-      "rich": true
+      "rich": true,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S7",
@@ -327,7 +363,9 @@
       "published_at": "2023-02",
       "title": "【对比测评】匹克22年最强实战鞋该怎么选？AW1 Switch VS AW1 一体式",
       "chars": 307,
-      "rich": true
+      "rich": true,
+      "author": "WEN鞋评",
+      "author_id": "358758049"
     },
     {
       "id": "S8",
@@ -336,7 +374,9 @@
       "published_at": "2023-03",
       "title": "EP939_维金斯1代长测拆解：买来实战不贵，就是缺点球星味儿！",
       "chars": 169,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S9",
@@ -345,7 +385,9 @@
       "published_at": "2022-12",
       "title": "测评正儿八经的维金斯一代！适合什么类型的球员？可更换中底穿着什么感觉？实战感受如何？铁子们听我逐一跟你们说….…",
       "chars": 128,
-      "rich": false
+      "rich": false,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     },
     {
       "id": "S10",
@@ -354,7 +396,9 @@
       "published_at": "2022-12",
       "title": "维金斯1代测评：到底什么是真正的可置换中底球鞋，看完你就明白了！",
       "chars": 73,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S11",
@@ -363,7 +407,9 @@
       "published_at": "2022-12",
       "title": "你好“渣”啊！我好喜欢！匹克维金斯1代 AW1开箱 实战初体验！",
       "chars": 149,
-      "rich": false
+      "rich": false,
+      "author": "XCin_",
+      "author_id": "107130503"
     },
     {
       "id": "S12",
@@ -372,7 +418,9 @@
       "published_at": "2023-01",
       "title": "维金斯一代澎湃系统实战测评",
       "chars": 56,
-      "rich": false
+      "rich": false,
+      "author": "旭哥不运动",
+      "author_id": "1570078928"
     },
     {
       "id": "S13",
@@ -381,7 +429,9 @@
       "published_at": "2023-03",
       "title": "【布拉格方程】匹克AW1实战初测｜耐磨我无语了！我不应该拿它打外场！",
       "chars": 154,
-      "rich": false
+      "rich": false,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S14",
@@ -390,7 +440,9 @@
       "published_at": "2025-04",
       "title": "1开捡漏匹克威金斯AW1代篮球鞋开箱测评！",
       "chars": 68,
-      "rich": false
+      "rich": false,
+      "author": "森哥球鞋测评",
+      "author_id": "67908707"
     }
   ],
   "stats": {
@@ -477,7 +529,9 @@
       "raw": 4
     },
     "unknown_dims": 4,
-    "perf_claims": 4
+    "perf_claims": 4,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "透气",

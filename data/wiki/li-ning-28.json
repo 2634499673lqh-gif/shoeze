@@ -59,7 +59,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.8
     },
     "containment": {
       "label": "包裹",
@@ -87,7 +89,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "lightweight": {
       "label": "轻量",
@@ -98,7 +102,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -109,7 +115,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -129,7 +137,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "grip": {
       "label": "抓地",
@@ -140,7 +150,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -167,9 +179,12 @@
           "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "stability": {
       "label": "稳定",
@@ -180,7 +195,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -200,7 +217,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "looks": {
       "label": "颜值",
@@ -220,7 +239,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     }
   },
   "controversies": [
@@ -270,7 +291,9 @@
       "published_at": "2023-07",
       "title": "【ENZO】利刃4实战测评：今年高性能团队鞋的版本答案！",
       "chars": 507,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -279,7 +302,9 @@
       "published_at": "2023-07",
       "title": "别说我吹❗利刃4实战测评：准满分实战鞋答案",
       "chars": 307,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S3",
@@ -288,7 +313,9 @@
       "published_at": "2023-08",
       "title": "【布拉格方程】李宁利刃4外场实战测评｜绝对的实战利器！出了深色必囤几双！",
       "chars": 260,
-      "rich": true
+      "rich": true,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S4",
@@ -297,7 +324,9 @@
       "published_at": "2024-08",
       "title": "利刃4＆利刃4V2超详细对比测评！调性截然不同！",
       "chars": 199,
-      "rich": true
+      "rich": true,
+      "author": "高胜禹Jammy",
+      "author_id": "454017630"
     },
     {
       "id": "S5",
@@ -306,7 +335,9 @@
       "published_at": "2023-07",
       "title": "金镶玉别太雍贵❗️V2真是宁子配色巅峰了",
       "chars": 158,
-      "rich": true
+      "rich": true,
+      "author": "九方_NOISAM",
+      "author_id": ""
     },
     {
       "id": "S6",
@@ -315,7 +346,9 @@
       "published_at": "2024-03",
       "title": "实战者别错过这双‼️但有几点需注意下…",
       "chars": 595,
-      "rich": true
+      "rich": true,
+      "author": "洛杉矶铁坏个篮框",
+      "author_id": ""
     },
     {
       "id": "S7",
@@ -324,7 +357,9 @@
       "published_at": "2024-11",
       "title": "利刃4职业选手反馈",
       "chars": 268,
-      "rich": true
+      "rich": true,
+      "author": "Kent_21",
+      "author_id": ""
     },
     {
       "id": "S8",
@@ -333,7 +368,9 @@
       "published_at": "2023-07",
       "title": "李宁利刃4 实战测评：这次利刃4的升级是否能给我们带来更多惊喜？",
       "chars": 99,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S9",
@@ -342,7 +379,9 @@
       "published_at": "2023-11",
       "title": "【布拉格方程】李宁利刃4『三种鞋面对比』｜双十一只囤了利刃4",
       "chars": 140,
-      "rich": false
+      "rich": false,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S10",
@@ -351,7 +390,9 @@
       "published_at": "2024-02",
       "title": "利刃 4 个人使用感受分享",
       "chars": 32,
-      "rich": false
+      "rich": false,
+      "author": "斑斑和花花",
+      "author_id": "383347308"
     },
     {
       "id": "S11",
@@ -360,7 +401,9 @@
       "published_at": "2026-10",
       "title": "进步了吗？最新之刃 vs 最强之刃",
       "chars": 104,
-      "rich": false
+      "rich": false,
+      "author": "胡鸽来啦",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -459,7 +502,9 @@
       "raw": 1
     },
     "unknown_dims": 4,
-    "perf_claims": 7
+    "perf_claims": 7,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

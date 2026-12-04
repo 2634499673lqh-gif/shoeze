@@ -10,7 +10,7 @@
     "freak 6",
     "zoom freak 6"
   ],
-  "generated_at": "2026-12-03T08:43:58+0000",
+  "generated_at": "2026-12-04T02:54:05+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,54 +18,90 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "8d32cd8babc7473fc1bc7226b38fa2a0512c469e73c0eee01ba2e98edb896c4e",
+  "evidence_hash": "a66afd13a8670693de6ab4d78606a8e08079dbd8381f56e7631f683326fe5cbd",
   "corpus": {
-    "sources": 5,
-    "chars": 941,
-    "rich_sources": 4
+    "sources": 7,
+    "chars": 1681,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "耐克Freak 6汇总 5 个真实来源、3 条可核验说法（覆盖 3/10 维）。优势：缓震、包裹、回弹。",
+  "summary": "耐克Freak 6汇总 7 个真实来源、17 条可核验说法（覆盖 9/10 维）。优势：透气、抓地、支撑、稳定、回弹。短板：耐磨。存在分歧：缓震、包裹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "中底缓震中等，正常体重落地不震脚",
+          "quote": "中底缓震属于中等水平，正常体重球员落地不震脚",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "大体重长时间实战可能缓震不足",
+          "quote": "但大体重兄弟长时间实战可能会觉得缓震不足",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "缓震可以",
           "quote": "缓震可以",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "包裹感偏紧致，前掌空间不算宽敞",
+          "quote": "包裹感偏紧致，前掌空间不算宽敞",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "长时间实战后脚趾会有点压迫感",
+          "quote": "长时间实战后脚趾会有点压迫感",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
         {
           "text": "包裹不错",
           "quote": "包裹不错",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -76,62 +112,153 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底材质偏硬，室外场耐磨性一般",
+          "quote": "外底材质偏硬，室外场耐磨性一般",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "水泥地实战容易磨损",
+          "quote": "水泥地实战容易磨损",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面网布拼接，透气性不错",
+          "quote": "鞋面是网布拼接材质，透气性不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "打满全场也没见明显捂脚",
+          "quote": "字母哥打满全场也没见明显捂脚",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底纹路抓地靠谱，室内急停变向不打滑",
+          "quote": "外底纹路抓地靠谱，室内场急停、变向基本不打滑",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "外底纹路抓地靠谱，室内场急停、变向基本不打滑，不过外底材质偏硬，室外场耐磨性一般，水泥地实战容易磨损。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抗扭转和支撑性拉满，鞋身保持稳定",
+          "quote": "抗扭转和支撑性拉满",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋帮高度适中，对脚踝支撑刚好",
+          "quote": "鞋帮高度适中，对脚踝的支撑刚好",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "突破起跳时鞋身稳定，无明显形变",
+          "quote": "鞋身始终保持稳定，没有明显形变",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -143,7 +270,7 @@
         {
           "text": "前掌有助推感",
           "quote": "前掌有助推感",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -151,40 +278,121 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "简约耐看型，鞋型偏流线型",
+          "quote": "属于简约耐看型。鞋型偏流线型",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配色相对低调，不够吸睛",
+          "quote": "配色相对低调，喜欢亮眼风格的兄弟可能会觉得不够吸睛",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "缓震可以",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "但大体重兄弟长时间实战可能会觉得缓震不足",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "包裹不错",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "长时间实战后脚趾会有点压迫感",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "属于简约耐看型。鞋型偏流线型",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "配色相对低调，喜欢亮眼风格的兄弟可能会觉得不够吸睛",
+        "source_id": "S5"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "宽脚可试穿",
-      "quote": "宽脚试穿",
+      "text": "整体偏正码，脚瘦按正常码",
+      "quote": "整体偏正码，脚瘦的兄弟按正常码入即可",
+      "source_id": "S5"
+    },
+    {
+      "text": "脚宽或高脚背建议选大半码",
+      "quote": "脚宽或高脚背的建议选大半码",
+      "source_id": "S5"
+    },
+    {
+      "text": "扁平足可能需搭配鞋垫",
+      "quote": "扁平足球员可能需要搭配鞋垫",
       "source_id": "S5"
     }
   ],
   "best_for": [
-    "缓震",
-    "包裹",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
     "回弹"
   ],
-  "not_for": [],
-  "caveats": [],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "缓震",
+    "包裹",
+    "颜值"
+  ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1vPYWePEsq",
       "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
       "published_at": "2024-08",
       "title": "鞋会开箱 Nike Giannis Freak 6",
       "chars": 249,
@@ -194,6 +402,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1jzxge7ErF",
       "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
       "published_at": "2024-09",
       "title": "【灰机开箱】简单≠普通，耐克Freak 6，字母哥6代终于开箱了。",
       "chars": 189,
@@ -203,6 +413,8 @@
       "id": "S3",
       "url": "https://m.hupu.com/bbs-share/631230682.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/631230682.html",
       "published_at": "2025-03",
       "title": "【球鞋特写】库兹马上脚黄灰色Freak6，空砍全队最高22分",
       "chars": 186,
@@ -212,6 +424,8 @@
       "id": "S4",
       "url": "https://m.hupu.com/bbs-share/632244435.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/632244435.html",
       "published_at": "2025-04",
       "title": "[流言板]阿德托昆博上脚荧光绿色Freak6，空砍30分20篮板13助攻",
       "chars": 205,
@@ -219,83 +433,185 @@
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5604170",
+      "platform": "识货",
+      "author": "球鞋疯子KICK",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "字母哥上脚的Freak 6 PE，实战党真的值得冲吗？",
+      "chars": 616,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1MZYyeUEab",
       "platform": "B站",
+      "author": "奉天Manu",
+      "author_id": "435214310",
       "published_at": "2024-08",
       "title": "字母哥新鞋！Freak6实战测评",
       "chars": 112,
       "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4420701",
+      "platform": "识货",
+      "author": "TTsy22",
+      "author_id": "",
+      "published_at": "2024-08",
+      "title": "好穿！真的好穿！Freak6",
+      "chars": 124,
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 3,
+    "verified_claims": 17,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1386,
-      "completion_tokens": 494,
-      "total_tokens": 1880,
+      "prompt_tokens": 1939,
+      "completion_tokens": 1257,
+      "total_tokens": 3196,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1386
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1299
     },
-    "latency_ms": 1628,
+    "latency_ms": 5310,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
+      "claims_checked": 17,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 690,
-        "completion_tokens": 113,
-        "total_tokens": 803,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 690
+        "prompt_tokens": 7748,
+        "completion_tokens": 589,
+        "total_tokens": 8337,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 7492
       },
-      "latency_ms": 731,
+      "latency_ms": 2340,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题明确Freak6，直接评价缓震"
+          "polarity": "neutral",
+          "reason": "明确说Freak 6 PE，中等水平"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题明确Freak6，直接评价包裹"
+          "polarity": "con",
+          "reason": "大体重可能缓震不足"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确Freak6，直接描述助推"
+          "reason": "标题Freak6，缓震可以"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述包裹偏紧前掌窄"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "脚趾压迫感负面"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题Freak6，包裹不错"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "室外耐磨性一般"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "水泥地易磨损负面"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "透气性不错正面"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "不捂脚正面"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Freak 6 PE抓地靠谱"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定支撑拉满"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定脚踝支撑刚好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称鞋身稳定无形变"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称前掌有助推感"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称简约耐看流线型"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称配色低调不够吸睛"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
-      "config": 0,
+      "perf": 12,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 0
+      "off_dim": 4,
+      "raw": 1
     },
-    "unknown_dims": 8,
-    "perf_claims": 2
+    "unknown_dims": 3,
+    "perf_claims": 12,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
-    "耐磨",
-    "透气",
-    "抓地",
-    "支撑",
-    "稳定",
     "回弹",
     "颜值"
   ]

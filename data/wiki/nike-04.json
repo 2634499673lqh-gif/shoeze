@@ -9,7 +9,7 @@
     "cut3",
     "g.t. cut 3"
   ],
-  "generated_at": "2026-12-03T08:43:41+0000",
+  "generated_at": "2026-12-04T02:46:38+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,84 +17,179 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "734406e7b7f9ded903779c19c980a7c46e4f60570afc2a34fcc294de83a5a715",
+  "evidence_hash": "af7b4c1ece1fd3c849c7f346af29680ceb92307023f1d9cfafd65ab9a495ce26",
   "corpus": {
-    "sources": 7,
-    "chars": 2722,
-    "rich_sources": 5
+    "sources": 8,
+    "chars": 2604,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "耐克G.T. Cut 3汇总 7 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：缓震。短板：包裹。",
+  "summary": "耐克G.T. Cut 3汇总 8 个真实来源、16 条可核验说法（覆盖 7/10 维）。优势：抓地、支撑、稳定、回弹。短板：缓震、耐磨。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "脚感蛮不错",
-          "quote": "gtcut3脚感是蛮不错的",
-          "source_id": "S5",
-          "polarity": "pro",
+          "text": "全掌ZOOMX加肥龙框架，中底体验暂不突出",
+          "quote": "中底：全掌ZOOMX+肥龙框架",
+          "source_id": "S3",
+          "polarity": "con",
           "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
+          "kind": "config"
+        },
         {
-          "text": "43甚至42.5码都会掉跟",
-          "quote": "gtcut3的43甚至42.5我都会掉跟",
-          "source_id": "S5",
+          "text": "zoomx耐久性一般，十次实战后仅后跟有下陷感",
+          "quote": "zoomx耐久性真一般，大概十次实战后就只剩后跟有部分下陷感了",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "买42码不掉跟但挤脚趾",
-          "quote": "买了42码，确实不掉跟了，但是非常挤大小脚趾",
+          "text": "缓震极限不算低但中底互动乐趣低",
+          "quote": "缓震极限虽然不算低但是这双鞋在中底上的互动乐趣是很低的",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "没有气垫会少一些澎湃体验",
+          "quote": "没有气垫确实会少了一些澎湃的体验",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "中底方面，zoomx耐久性真一般，大概十次实战后就只剩后跟有部分下陷感了，缓震极限虽然不算低但是这双鞋在中底上的互动乐趣是很低的。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度高，配合前掌上翻没兜不住脚",
+          "quote": "鞋面的强度是很高的，配合前掌上翻，没遇到过兜不住脚的情况",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "无动态绑缚，全场脚前冲顶脚趾",
+          "quote": "这双鞋没有任何动态绑缚的设计，加上拇外翻的鞋楦，打全场脚往前冲，脚趾会被顶到",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "43码甚至42.5码都会掉跟",
+          "quote": "gtcut3的43甚至42.5我都会掉跟",
           "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "首先是包裹锁定，鞋面的强度是很高的，配合前掌上翻，没遇到过兜不住脚的情况，好评。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "初期静态包裹看似不错，实际上这双鞋没有任何动态绑缚的设计，加上拇外翻的鞋楦，打全场脚往前冲，脚趾会被顶到。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "在新鞋原鞋垫状态下足弓支撑感觉很足，但越穿到后面这个感觉会越轻微。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场不扛磨，每次实战完有肉眼可见磨损",
+          "quote": "这双鞋打外场不太扛得住，每次实战完都有肉眼可见的磨损",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "zoomx耐久性真一般",
+          "quote": "zoomx耐久性真一般",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -105,46 +200,126 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底从头到尾没怎么打滑过",
+          "quote": "印象里从头到尾都是没有怎么打滑过的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "先说打法，176，重型后卫，七突三投，喜欢启动爆发好、韧、防侧翻好一些的低帮鞋。",
-          "source_id": "S5",
+          "quote": "外底部分，这双鞋打外场不太扛得住，每次实战完都有肉眼可见的磨损，不过好在这个材质还可以磨平了也不影响抓地，印象里从头到尾都是没有怎么打滑过的。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "新鞋原鞋垫足弓支撑感觉很足",
+          "quote": "在新鞋原鞋垫状态下足弓支撑感觉很足",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "后跟结构合理，任何角度触地丝滑",
+          "quote": "后跟的结构设计非常合理，任何角度的触地都很丝滑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "首先是包裹锁定，鞋面的强度是很高的，配合前掌上翻，没遇到过兜不住脚的情况，好评。",
+          "source_id": "S6",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "在新鞋原鞋垫状态下足弓支撑感觉很足，但越穿到后面这个感觉会越轻微。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌重心适中，刚性挺足",
+          "quote": "前掌重心适中，刚性挺足但比那种前叉碳板差点",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "泡棉框架是钩子近几年最硬的",
+          "quote": "泡棉的框架可能是钩子近几年的鞋里最硬的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "前掌重心适中，刚性挺足但比那种前叉碳板差点，蹬地是很有劲的。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -152,12 +327,31 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌刚性足，蹬地很有劲",
+          "quote": "前掌重心适中，刚性挺足但比那种前叉碳板差点，蹬地是很有劲的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌铲型TPU突破感很好",
+          "quote": "反而是抗扭片用了一个有点类似于跑鞋上使用的前掌的铲型tpu，突破感肯定是很好的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
@@ -165,6 +359,7 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -178,29 +373,68 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "鞋面的强度是很高的，配合前掌上翻，没遇到过兜不住脚的情况",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "这双鞋没有任何动态绑缚的设计，加上拇外翻的鞋楦，打全场脚往前冲，脚趾会被顶到",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "43码掉跟，42码不掉跟但挤脚趾",
-      "quote": "gtcut3的43甚至42.5我都会掉跟，所以当时买了42码，确实不掉跟了，但是非常挤大小脚趾",
+      "text": "高脚背建议线下试穿",
+      "quote": "高脚背建议去线下试一下",
+      "source_id": "S3"
+    },
+    {
+      "text": "43码甚至42.5码会掉跟",
+      "quote": "gtcut3的43甚至42.5我都会掉跟",
       "source_id": "S5"
+    },
+    {
+      "text": "买42码不掉跟但挤脚趾致拇外翻",
+      "quote": "确实不掉跟了，但是非常挤大小脚趾，也会拇外翻",
+      "source_id": "S5"
+    },
+    {
+      "text": "拇外翻鞋楦，全场脚前冲顶脚趾",
+      "quote": "加上拇外翻的鞋楦，打全场脚往前冲，脚趾会被顶到",
+      "source_id": "S6"
     }
   ],
   "best_for": [
-    "缓震"
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
   ],
   "not_for": [
+    "缓震",
+    "耐磨"
+  ],
+  "caveats": [
     "包裹"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV16u4y1h7qS",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2023-10",
       "title": "真实❗G.T.CUT3 实战测评：CUT1的神话还能复制吗",
       "chars": 481,
@@ -210,6 +444,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1dg4y1m7b4",
       "platform": "B站",
+      "author": "Webber鞋來無恙",
+      "author_id": "330263120",
       "published_at": "2024-01",
       "title": "Nike G.T Cut 3 Vapor Green: 用上了Zoom X 的跑鞋科技, 这次Cut 3 会有什麽不同呢?(鞋来无恙)",
       "chars": 320,
@@ -217,17 +453,21 @@
     },
     {
       "id": "S3",
-      "url": "https://www.bilibili.com/read/cv26835062",
+      "url": "https://www.bilibili.com/read/cv27267749",
       "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
       "published_at": "2023-10",
-      "title": "新一代实战神鞋预定？Nike ZoomX G.T. Cut 3 曝光！",
-      "chars": 985,
+      "title": "ZOOM GT CUT3开箱➕初体验分享，取消气垫换上全掌超临界！是全新的...",
+      "chars": 384,
       "rich": true
     },
     {
       "id": "S4",
       "url": "https://m.hupu.com/bbs-share/626722178.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/626722178.html",
       "published_at": "2024-06",
       "title": "闪击10，gtcut3测评",
       "chars": 145,
@@ -237,6 +477,8 @@
       "id": "S5",
       "url": "https://m.hupu.com/bbs-share/628769214.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/628769214.html",
       "published_at": "2024-11",
       "title": "近期入的耐克李宁旗舰款：科4、伽马、wow10、gtcut3、利刃4V2实战分享",
       "chars": 588,
@@ -244,17 +486,32 @@
     },
     {
       "id": "S6",
+      "url": "https://bbs.hupu.com/638267878.html",
+      "platform": "虎扑",
+      "author": "肠粉只吃肉加蛋",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "大体重GTcut3一年多穿到烂长测",
+      "chars": 483,
+      "rich": true
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1usgrzCEq5",
       "platform": "B站",
+      "author": "淮阴侯24",
+      "author_id": "265006102",
       "published_at": "2025-06",
       "title": "NBA榜眼哈珀上脚国风狠鞋！G.T. Cut 3“蛇年限定”到底有多特别？",
       "chars": 125,
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1k1bBzTEAz",
       "platform": "B站",
+      "author": "避坑鞋探",
+      "author_id": "1679075842",
       "published_at": "2025-08",
       "title": "Gt cut3 蛇年限定【橡胶底】 对比，耐高【水晶底】，谁才是最佳之选？",
       "chars": 78,
@@ -262,80 +519,158 @@
     }
   ],
   "stats": {
-    "verified_claims": 3,
-    "dropped_claims": 1,
+    "verified_claims": 16,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2496,
-      "completion_tokens": 615,
-      "total_tokens": 3111,
+      "prompt_tokens": 2586,
+      "completion_tokens": 1502,
+      "total_tokens": 4088,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2496
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 2074
     },
-    "latency_ms": 2108,
+    "latency_ms": 5394,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
-      "dropped": 1,
+      "claims_checked": 18,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 1937,
-        "completion_tokens": 140,
-        "total_tokens": 2077,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1937
+        "prompt_tokens": 7129,
+        "completion_tokens": 615,
+        "total_tokens": 7744,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6873
       },
-      "latency_ms": 778,
+      "latency_ms": 2837,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说gtcut3脚感不错"
+          "polarity": "con",
+          "reason": "初体验中底不突出"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说gtcut3掉跟"
+          "reason": "耐久差仅后跟下陷"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "42码挤脚趾负面"
+          "polarity": "neutral",
+          "reason": "极限不低但乐趣低"
         },
         "c4": {
           "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "无气垫少澎湃"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面强度高兜脚"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "无绑缚前冲顶趾"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "43/42.5掉跟"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "外场不扛磨"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "zoomx耐久一般"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "全程未打滑"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说目标鞋足弓支撑足"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述后跟结构合理"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接描述前掌刚性"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说泡棉框架硬"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文说蹬地有劲"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称突破感很好"
+        },
+        "c17": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "蛇年限定配色非目标款"
+        },
+        "c18": {
+          "about_target": false,
           "entailed": false,
           "polarity": "pro",
-          "reason": "标题式宣传非性能事实"
+          "reason": "蛇年限定配色且宣传语"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
-      "config": 0,
+      "perf": 3,
+      "config": 3,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 2
+      "off_dim": 8,
+      "raw": 9
     },
-    "unknown_dims": 7,
-    "perf_claims": 1
+    "unknown_dims": 2,
+    "perf_claims": 3,
+    "covered_dims": 8,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "耐磨",
     "透气",
-    "抓地",
-    "支撑",
     "颜值"
   ]
 }

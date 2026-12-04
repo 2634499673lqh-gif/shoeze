@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-04",
-  "current": "block-1-source-backfill-done",
+  "current": "block-1-review-done-awaiting-user-review",
   "overall_percent": 99,
   "milestones": [
     {
@@ -367,6 +367,54 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M10",
+      "name": "板块一 复核（来源与可信度深挖）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "推翻旧薄页定义：perf_claims≥3 且 covered_dims≥2（板块一实际薄页 9/60=15%）",
+          "done": true
+        },
+        {
+          "name": "可信度进入 coverage：≥2 独立作者 + 去重可信度 ≥1.4；评论席 0.45 永不为 known",
+          "done": true
+        },
+        {
+          "name": "统一来源质量闸门（假鞋/新闻/搬运/外网汇总/带货），采集·语料·鞋库·子分·抽取五处共用",
+          "done": true
+        },
+        {
+          "name": "作者溯源补齐：Wiki sources + DB evidence 带作者，详情页展示作者与可点击原文链接",
+          "done": true
+        },
+        {
+          "name": "评论改为带标签弱证据（kind=comment），解释层区分三种引文措辞",
+          "done": true
+        },
+        {
+          "name": "专栏正文修复（mobi_app=web + 退避 + 富文本 ops 解析），补回 13 条真实正文",
+          "done": true
+        },
+        {
+          "name": "前端权重徽标与 compute_subscores 对齐（src/config/source-trust.ts）",
+          "done": true
+        },
+        {
+          "name": "补源：anta-01/anta-14/anta-15/li-ning-21/nike-16 共 9 条作者原文；薄页 9 → 5（8.3%）",
+          "done": true
+        },
+        {
+          "name": "自检：errors=0 / typecheck / 45 单测 / 767 引文 miss=0 / 0 核查失败",
+          "done": true
+        },
+        {
+          "name": "花费：抽取 14 次 ≈¥0.10 + 重编译 13 页 ≈¥0.26",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -391,6 +439,6 @@
     "typecheck": "pass",
     "tests": "45/45 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150 shoes / 3183 evidence (1360 real: 视频817+热评445+专栏24+虎扑74), 位置标签 150/150, 真实鞋图 150/150, 109 条价格校准记录, LLM 逐维评分 150/150 双, 真实覆盖达标 115/150（35 双证据较薄）, offtopic 剔除149条"
+    "pipeline": "150 shoes / 3223 evidence (1400 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 60 页 ok 55 / thin 5（8.3%），known 维度 58/600（9.7%），来源 542 条全部带作者、引用率 43.0%，767 条引文 miss=0"
   }
 }

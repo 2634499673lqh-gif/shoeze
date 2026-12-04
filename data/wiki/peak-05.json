@@ -58,7 +58,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "containment": {
       "label": "包裹",
@@ -93,9 +95,12 @@
           "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "lightweight": {
       "label": "轻量",
@@ -123,7 +128,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "durability": {
       "label": "耐磨",
@@ -141,9 +148,12 @@
           "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "breathability": {
       "label": "透气",
@@ -171,7 +181,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 2.0
     },
     "grip": {
       "label": "抓地",
@@ -191,7 +203,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "support": {
       "label": "支撑",
@@ -211,7 +225,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -231,7 +247,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "bounce": {
       "label": "回弹",
@@ -242,7 +260,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -254,12 +274,15 @@
       "coverage": "weak",
       "source_count": 1,
       "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.45,
       "raw_evidence": [
         {
-          "quote": "感觉唐哥涨粉挺快的，我关注的时候才5000粉，不过有一说一唐哥的衣服好好看[星星眼]",
+          "quote": "评论(64赞)：感觉唐哥涨粉挺快的，我关注的时候才5000粉，不过有一说一唐哥的衣服好好看[星星眼]",
           "source_id": "S2",
           "polarity": "pro",
-          "kind": "raw",
+          "kind": "comment",
+          "from_comment": true,
           "verified": false
         }
       ]
@@ -325,7 +348,9 @@
       "published_at": "2022-03",
       "title": "【ENZO】当下最好的国产地板流后卫鞋？闪电9 实战测评",
       "chars": 391,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -334,7 +359,9 @@
       "published_at": "2022-03",
       "title": "不用再看其他的了，匹克闪电9，你想知道的都在这",
       "chars": 165,
-      "rich": true
+      "rich": true,
+      "author": "唐水杂货铺",
+      "author_id": "1331113168"
     },
     {
       "id": "S3",
@@ -343,7 +370,9 @@
       "published_at": "2022-04",
       "title": "匹克闪电9代真的那么好吗？一个月长测真实报告",
       "chars": 286,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S4",
@@ -352,7 +381,9 @@
       "published_at": "2022-05",
       "title": "「闪电9」虽美中有不足，但比闪现也不输",
       "chars": 193,
-      "rich": true
+      "rich": true,
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652"
     },
     {
       "id": "S5",
@@ -361,7 +392,9 @@
       "published_at": "2022-11",
       "title": "2022年度实战鞋性价比天花板|匹克闪电9",
       "chars": 200,
-      "rich": true
+      "rich": true,
+      "author": "了不起的轩铭",
+      "author_id": "480923402"
     },
     {
       "id": "S6",
@@ -370,7 +403,9 @@
       "published_at": "2025-04",
       "title": "#匹克闪电9 性价比好，但太厚太重不适合打羽毛球，200斤以上的考虑 #羽毛球",
       "chars": 202,
-      "rich": true
+      "rich": true,
+      "author": "cc7陈醉羽毛球装备博主",
+      "author_id": "575548712"
     },
     {
       "id": "S7",
@@ -379,7 +414,9 @@
       "published_at": "2022-12",
       "title": "买匹克闪电9前，你最好先看看它的问题哦~闪电9实战测评纯享版！",
       "chars": 265,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S8",
@@ -388,7 +425,9 @@
       "published_at": "2022-12",
       "title": "【亚当球鞋】迄今为止最舒适的匹克 匹克闪电9代实战测评",
       "chars": 261,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S9",
@@ -397,7 +436,9 @@
       "published_at": "2022-03",
       "title": "【给个叉评】闪电9、Big3实战打分图分享",
       "chars": 272,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/52471423.html"
     },
     {
       "id": "S10",
@@ -406,7 +447,9 @@
       "published_at": "2022-04",
       "title": "Efficient Zone 近期球鞋测评 闪击8TD Dame 8  闪电9",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/53037114.html"
     }
   ],
   "stats": {
@@ -523,7 +566,9 @@
       "raw": 3
     },
     "unknown_dims": 3,
-    "perf_claims": 5
+    "perf_claims": 5,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",

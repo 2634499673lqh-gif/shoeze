@@ -21,7 +21,7 @@
     "chars": 1888,
     "rich_sources": 6
   },
-  "status": "ok",
+  "status": "thin",
   "summary": "李宁利刃5汇总 7 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、轻量、回弹。短板：支撑。存在分歧：稳定。",
   "dimensions": {
     "cushion": {
@@ -42,7 +42,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -53,7 +55,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -73,7 +77,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -84,7 +90,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -95,7 +103,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -106,7 +116,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -134,7 +146,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -162,7 +176,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -190,7 +206,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -201,7 +219,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -250,7 +270,9 @@
       "published_at": "2024-09",
       "title": "【ENZO】利刃5实战测评：拒绝空窗期 高低帮一起来！",
       "chars": 396,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -259,7 +281,9 @@
       "published_at": "2024-09",
       "title": "新结构❗️李宁利刃5实战测评：配置升级，舒适升级，和四代不太一样的新体验",
       "chars": 305,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S3",
@@ -268,7 +292,9 @@
       "published_at": "2024-10",
       "title": "利刃5low实战测评",
       "chars": 146,
-      "rich": true
+      "rich": true,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S4",
@@ -277,7 +303,9 @@
       "published_at": "2025-01",
       "title": "依然内扣？利刃5实战测评",
       "chars": 384,
-      "rich": true
+      "rich": true,
+      "author": "洋芋头663",
+      "author_id": "438354302"
     },
     {
       "id": "S5",
@@ -286,7 +314,9 @@
       "published_at": "2025-06",
       "title": "李宁利刃5能打羽毛球嘛？",
       "chars": 321,
-      "rich": true
+      "rich": true,
+      "author": "鹤说羽球",
+      "author_id": "629958897"
     },
     {
       "id": "S6",
@@ -295,7 +325,9 @@
       "published_at": "2026-11",
       "title": "300购入李宁利刃5V2，但尺码太迷了",
       "chars": 183,
-      "rich": true
+      "rich": true,
+      "author": "名字懒得取啊",
+      "author_id": "180714636"
     },
     {
       "id": "S7",
@@ -304,7 +336,9 @@
       "published_at": "2026-04",
       "title": "您是多少入的利刃5V2—— 沉浸式开箱利刃5V2 ——百元党推荐颜王球鞋系列！",
       "chars": 153,
-      "rich": false
+      "rich": false,
+      "author": "茉莉绿茶_跑鞋开箱版",
+      "author_id": "3706926420461830"
     }
   ],
   "stats": {
@@ -403,7 +437,9 @@
       "raw": 0
     },
     "unknown_dims": 9,
-    "perf_claims": 1
+    "perf_claims": 1,
+    "covered_dims": 1,
+    "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
     "包裹",

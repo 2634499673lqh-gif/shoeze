@@ -61,7 +61,9 @@
       ],
       "coverage": "conflict",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.5
     },
     "containment": {
       "label": "包裹",
@@ -72,7 +74,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -92,7 +96,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -112,7 +118,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "breathability": {
       "label": "透气",
@@ -132,7 +140,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "grip": {
       "label": "抓地",
@@ -152,7 +162,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "support": {
       "label": "支撑",
@@ -163,7 +175,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -190,9 +204,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "bounce": {
       "label": "回弹",
@@ -212,7 +229,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "looks": {
       "label": "颜值",
@@ -248,7 +267,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 2.0
     }
   },
   "controversies": [
@@ -289,7 +310,9 @@
       "published_at": "2024-12",
       "title": "【Sunzz潮课】Adidas Harden Vol.9 更轻更薄更好穿！",
       "chars": 398,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S2",
@@ -298,7 +321,9 @@
       "published_at": "2024-12",
       "title": "大变化❗️哈登9详细实战测评：极致低趴、脚感Q弹",
       "chars": 457,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S3",
@@ -307,7 +332,9 @@
       "published_at": "2025-01",
       "title": "【ENZO】帅是真的帅！实战啥的一边儿稍稍～哈登9实战测评",
       "chars": 302,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -316,7 +343,9 @@
       "published_at": "2025-09",
       "title": "鞋会开箱 adidas Harden Vol9",
       "chars": 196,
-      "rich": true
+      "rich": true,
+      "author": "鞋会说",
+      "author_id": "431747841"
     },
     {
       "id": "S5",
@@ -325,7 +354,9 @@
       "published_at": "2026-10",
       "title": "350块捡漏哈登9！82公斤带伤后卫实战排雷，稳还是重？",
       "chars": 313,
-      "rich": true
+      "rich": true,
+      "author": "龙的鞋酷-实战测评",
+      "author_id": "3747566392969858"
     },
     {
       "id": "S6",
@@ -334,7 +365,9 @@
       "published_at": "2025-01",
       "title": "哈登9实战长测！",
       "chars": 117,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S7",
@@ -343,7 +376,9 @@
       "published_at": "2025-01",
       "title": "哈登9实战测评：之前我就说过哈登8可能是给哈登9铺路！颜值上等的同时性能如何？看完你就知道！",
       "chars": 143,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S8",
@@ -352,7 +387,9 @@
       "published_at": "2025-06",
       "title": "哈登9穿着和实战感受分享",
       "chars": 112,
-      "rich": false
+      "rich": false,
+      "author": "计算机鞋狗",
+      "author_id": "668106780"
     },
     {
       "id": "S9",
@@ -361,7 +398,9 @@
       "published_at": "2025-09",
       "title": "哈登9新配色 红色警戒",
       "chars": 103,
-      "rich": false
+      "rich": false,
+      "author": "茉莉的百宝箱",
+      "author_id": "3546970773784861"
     },
     {
       "id": "S10",
@@ -370,7 +409,9 @@
       "published_at": "2025-09",
       "title": "【灰机实战】阿迪达斯 哈登9，打一次，褶皱就很明显了！",
       "chars": 137,
-      "rich": false
+      "rich": false,
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406"
     }
   ],
   "stats": {
@@ -487,7 +528,9 @@
       "raw": 1
     },
     "unknown_dims": 2,
-    "perf_claims": 10
+    "perf_claims": 10,
+    "covered_dims": 8,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

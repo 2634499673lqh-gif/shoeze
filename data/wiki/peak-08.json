@@ -35,7 +35,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "containment": {
       "label": "包裹",
@@ -46,7 +48,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -64,9 +68,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -77,7 +84,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -88,7 +97,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -99,7 +110,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -110,7 +123,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -121,7 +136,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -132,7 +149,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -160,7 +179,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.5
     }
   },
   "controversies": [
@@ -198,7 +219,9 @@
       "published_at": "2024-08",
       "title": "【Sunzz潮课】闪现6 没翻车也不惊艳！",
       "chars": 312,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S2",
@@ -207,7 +230,9 @@
       "published_at": "2024-08",
       "title": "「果子碎碎念」开箱速评：为什么闪现6代的中底需要《拆开》来说？什么样的鞋带能被成为“自适应”",
       "chars": 199,
-      "rich": true
+      "rich": true,
+      "author": "果子碎碎念",
+      "author_id": "3494353150413358"
     },
     {
       "id": "S3",
@@ -216,7 +241,9 @@
       "published_at": "2024-10",
       "title": "实测｜不如上一代！新鞋面小问题有点多：匹克闪现6长测拆解",
       "chars": 268,
-      "rich": true
+      "rich": true,
+      "author": "我是花针",
+      "author_id": "212397930"
     },
     {
       "id": "S4",
@@ -225,7 +252,9 @@
       "published_at": "2025-05",
       "title": "篮球鞋测评：匹克闪现6超轻版——一双被市场遗忘的小体重后卫实战利器",
       "chars": 228,
-      "rich": true
+      "rich": true,
+      "author": "诺天王的传人",
+      "author_id": "14365255"
     },
     {
       "id": "S5",
@@ -234,7 +263,9 @@
       "published_at": "2024-08",
       "title": "【九方上脚】闪现6成强者口粮了？但脾气是真的倔啊…",
       "chars": 146,
-      "rich": false
+      "rich": false,
+      "author": "九方_NOISAM",
+      "author_id": "10524077"
     }
   ],
   "stats": {
@@ -291,7 +322,9 @@
       "raw": 1
     },
     "unknown_dims": 8,
-    "perf_claims": 2
+    "perf_claims": 2,
+    "covered_dims": 2,
+    "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
     "缓震",

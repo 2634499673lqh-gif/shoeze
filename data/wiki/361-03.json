@@ -43,7 +43,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "containment": {
       "label": "包裹",
@@ -63,7 +65,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -90,9 +94,12 @@
           "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.9
     },
     "durability": {
       "label": "耐磨",
@@ -103,7 +110,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -123,7 +132,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "grip": {
       "label": "抓地",
@@ -134,7 +145,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -154,7 +167,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "stability": {
       "label": "稳定",
@@ -174,7 +189,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "bounce": {
       "label": "回弹",
@@ -201,9 +218,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "looks": {
       "label": "颜值",
@@ -231,7 +251,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     }
   },
   "controversies": [],
@@ -260,7 +282,9 @@
       "published_at": "2022-09",
       "title": "【首发】AG3开箱：够帅了吧？能不能一雪前耻？能不能打？戈登3代开箱简介【无恰】",
       "chars": 416,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -269,7 +293,9 @@
       "published_at": "2022-09",
       "title": "AG3测评 依旧水桶鞋定位 适合大多数人群穿着",
       "chars": 1360,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S3",
@@ -278,7 +304,9 @@
       "published_at": "2023-04",
       "title": "[流言板]戈登今日上脚AG3 MID 红酒配色",
       "chars": 147,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/59708448.html"
     },
     {
       "id": "S4",
@@ -287,7 +315,9 @@
       "published_at": "2022-09",
       "title": "AG3 中秋配色 | 用月饼礼盒做配色还是头一次",
       "chars": 470,
-      "rich": true
+      "rich": true,
+      "author": "uglyyuyi",
+      "author_id": ""
     },
     {
       "id": "S5",
@@ -296,7 +326,9 @@
       "published_at": "2022-10",
       "title": "AG3的首发配色,\"中秋\"配色挺耐看的~",
       "chars": 489,
-      "rich": true
+      "rich": true,
+      "author": "金山区烟雨故人来",
+      "author_id": ""
     },
     {
       "id": "S6",
@@ -305,7 +337,9 @@
       "published_at": "2022-12",
       "title": "[流言板]年度扣篮战靴！戈登今日上脚AG3 Pro 碳临界",
       "chars": 149,
-      "rich": false
+      "rich": false,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/57127257.html"
     },
     {
       "id": "S7",
@@ -314,7 +348,9 @@
       "published_at": "2022-09",
       "title": "｜AG3PRO+球员版开箱！全新CQT科技解读！对比球员版有何区别？#AG3Pro #阿隆戈登#球鞋测评",
       "chars": 107,
-      "rich": false
+      "rich": false,
+      "author": "庄维老师",
+      "author_id": ""
     },
     {
       "id": "S8",
@@ -323,7 +359,9 @@
       "published_at": "2022-10",
       "title": "361° AG 3 MID '月美家圆",
       "chars": 102,
-      "rich": false
+      "rich": false,
+      "author": "闸北区残情弑天",
+      "author_id": ""
     },
     {
       "id": "S9",
@@ -332,7 +370,9 @@
       "published_at": "2023-10",
       "title": "361度戈登系列球星实战篮球鞋，AG3和AG4你更喜欢哪一个？",
       "chars": 137,
-      "rich": false
+      "rich": false,
+      "author": "波比1006",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -437,7 +477,9 @@
       "raw": 2
     },
     "unknown_dims": 3,
-    "perf_claims": 7
+    "perf_claims": 7,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

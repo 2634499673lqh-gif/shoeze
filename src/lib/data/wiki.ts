@@ -15,6 +15,8 @@ export interface WikiClaim {
   source_id: string;
   polarity: 'pro' | 'con' | 'neutral';
   kind?: WikiClaimKind;
+  /** 来自视频评论区：只能当弱证据展示，不能计入 known。 */
+  from_comment?: boolean;
   verified?: boolean;
 }
 
@@ -27,6 +29,9 @@ export interface WikiDimension {
   claims: WikiClaim[];
   coverage?: WikiCoverage;
   source_count?: number;
+  /** 独立作者数（同一作者多来源只算一次）与按来源可信度累加的权重；编译期写入。 */
+  authors?: number;
+  trust_weight?: number;
   single_source?: boolean;
   raw_evidence?: WikiClaim[];
 }
@@ -62,6 +67,9 @@ export interface WikiPage {
     id: string;
     url: string;
     platform: string;
+    /** 作者名与作者 id：编译期写入，用于展示与可信度去重；仅评论聚合来源为空。 */
+    author?: string;
+    author_id?: string;
     published_at: string;
     title: string;
     chars: number;

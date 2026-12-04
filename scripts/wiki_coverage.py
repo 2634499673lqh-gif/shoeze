@@ -30,6 +30,18 @@ sys.path.insert(0, str(ROOT / "scripts"))
 WIKI_DIR = ROOT / "data" / "wiki"
 SCHEMA_VERSION = 2
 
+# 来源可信度与排序侧共用同一套权重（compute_subscores），避免解释层与排序层口径分叉
+from compute_subscores import SOURCE_WEIGHTS, T1_AUTHORS  # noqa: E402
+
+# known 门槛：至少 2 个独立作者，且去重后的可信度之和 ≥1.4。
+# 视频 0.75 + 视频 0.75 = 1.5 通过；视频 + 热评 1.2、两条热评 0.9 都只能算 weak。
+KNOWN_MIN_AUTHORS = 2
+KNOWN_MIN_TRUST = 1.4
+COMMENT_TRUST = SOURCE_WEIGHTS.get("B站·评论", 0.45)
+# 薄页门槛：至少 3 条可用性能 claim、至少 2 个维度有据
+MIN_PERF_CLAIMS = 3
+MIN_COVERED_DIMS = 2
+
 DIMS = [
     "cushion",
     "containment",
@@ -286,15 +298,23 @@ def raw_candidates(
     want: str | None = None,
     target_terms: list[str] | None = None,
 ) -> list[dict]:
-    """从原文抽带明确褒贬的句子；只返回逐字存在的原文。"""
+    """从原文抽带明确褒贬的句子；只返回逐字存在的原文。
+
+    视频正文里混着的热评也会被收进来，但标记 kind=comment：可信度按 0.45 计，
+    只能支撑 weak（“评论提到”），永远无法把维度顶成 known。
+    """
     seen = {_norm(q) for q in existing}
     rows: list[dict] = []
     for src in sources:
         if src.get("platform") == "B站·评论":
             continue
         for sent in _split_sentences(src.get("text") or ""):
-            sent = re.sub(r"^评论[（(]\d+赞[）)]：", "", sent).strip()
-            if "？" in sent or "?" in sent or sent.startswith("总结") or "评论(" in sent:
+            from_comment = bool(re.match(r"^评论[（(]\d+赞[）)]：", sent))
+            if not from_comment:
+                sent = re.sub(r"^评论[（(]\d+赞[）)]：", "", sent).strip()
+            if "？" in sent or "?" in sent or sent.startswith("总结"):
+                continue
+            if not from_comment and "评论(" in sent:
                 continue
             if target_terms and any(m in sent for m in OTHER_MODELS) and not any(
                 t and t in sent for t in target_terms
@@ -313,13 +333,64 @@ def raw_candidates(
                     "quote": sent,
                     "source_id": src.get("id"),
                     "polarity": pol,
-                    "kind": "raw",
+                    "kind": "comment" if from_comment else "raw",
+                    "from_comment": from_comment,
                     "verified": False,
                 }
             )
-    # 先选维度关键词命中最多的
-    rows.sort(key=lambda r: _dim_score(r["quote"], dim), reverse=True)
+    # 先选维度关键词命中最多的；同等命中优先作者原文，评论垫底
+    rows.sort(key=lambda r: (_dim_score(r["quote"], dim), not r["from_comment"]), reverse=True)
     return rows
+
+
+def source_trust(src: dict) -> float:
+    """单个来源的可信度：按平台分层，T1 测评人视频按专栏级 1.0 计。"""
+    platform = src.get("platform") or ""
+    if platform == "B站" and (src.get("author") or "") in T1_AUTHORS:
+        return 1.0
+    return SOURCE_WEIGHTS.get(platform, 0.75)
+
+
+def author_key(src: dict) -> str:
+    return src.get("author_id") or src.get("author") or src.get("url") or ""
+
+
+def support_profile(by_id: dict, rows: list[dict]) -> tuple[int, float]:
+    """作者去重后的独立作者数与可信度之和。
+
+    - 同一作者跨平台只算一次，取其最高权重；
+    - 评论句子按 0.45 计，且同一视频下的评论合并成一个“评论席”，不算独立作者。
+    """
+    best: dict[str, float] = {}
+    for row in rows:
+        src = by_id.get(row.get("source_id"))
+        if not src:
+            continue
+        if row.get("from_comment"):
+            key = f"comment:{src.get('url') or row.get('source_id')}"
+            weight = COMMENT_TRUST
+        else:
+            key = author_key(src)
+            weight = source_trust(src)
+        best[key] = max(best.get(key, 0.0), weight)
+    return len(best), round(sum(best.values()), 2)
+
+
+def evidence_authors() -> dict[str, str]:
+    """url → 作者名。语料层（review-texts）没覆盖到的来源（如历史专栏证据）在这里补齐。"""
+    out: dict[str, str] = {}
+    for name in ("evidence.articles.jsonl", "evidence.hupu.jsonl", "evidence.shihuo.jsonl"):
+        path = ROOT / "data" / name
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            rec = json.loads(line)
+            author = (rec.get("author") or "").strip()
+            if rec.get("url") and author:
+                out.setdefault(rec["url"], author)
+    return out
 
 
 def annotate_page(page: dict, sources: list[dict]) -> dict:
@@ -328,6 +399,22 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
     counts = {"perf": 0, "config": 0, "advice": 0, "fit": 0, "comment": 0, "off_dim": 0, "raw": 0}
     unknown_dims: list[str] = []
     target_terms = [page.get("model") or ""] + list(page.get("aliases") or [])
+    ev_authors = evidence_authors()
+    for src in sources:
+        if not (src.get("author") or "").strip():
+            author = ev_authors.get(src.get("url") or "")
+            if author:
+                src["author"] = author
+    by_id = {s.get("id"): s for s in sources if s.get("id")}
+
+    # 作者溯源回填：老页面编译时还没有 author 字段，这里按 URL 对齐补齐（不触发重编译）
+    corpus_by_url = {s.get("url"): s for s in sources if s.get("url")}
+    for ps in page.get("sources") or []:
+        src = corpus_by_url.get(ps.get("url"))
+        if not src:
+            continue
+        ps["author"] = src.get("author", "")
+        ps["author_id"] = src.get("author_id", "")
 
     for dim in DIMS:
         d = dims.get(dim)
@@ -346,6 +433,7 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
                 perf.append(c)
 
         source_ids = {c.get("source_id") for c in perf if c.get("source_id")}
+        authors, trust = support_profile(by_id, perf)
         pro = [c for c in perf if c.get("polarity") == "pro"]
         con = [c for c in perf if c.get("polarity") == "con"]
         level = d.get("level") or "insufficient"
@@ -359,7 +447,8 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
                 extra = raw_candidates(sources, dim, [c["quote"] for c in claims], want=want, target_terms=target_terms)[:1]
                 raw = (raw + extra)[:2]
         elif perf:
-            coverage = "known" if len(source_ids) >= 2 else "weak"
+            # known 需要独立作者数与可信度同时达标，单来源/低可信来源只能算 weak
+            coverage = "known" if authors >= KNOWN_MIN_AUTHORS and trust >= KNOWN_MIN_TRUST else "weak"
             # 单来源：尝试找反向原文，避免把一家之言写成定论
             if coverage == "weak":
                 extra = raw_candidates(sources, dim, [c["quote"] for c in claims], want="con" if pro else "pro", target_terms=target_terms)[:1]
@@ -396,12 +485,15 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
         all_ids = {c.get("source_id") for c in perf if c.get("source_id")} | {
             r.get("source_id") for r in raw if r.get("source_id")
         }
-        coverage_sources = len(all_ids)
+        all_authors, all_trust = support_profile(by_id, perf + raw)
         d["coverage"] = coverage
         d["level"] = level
         d["confidence"] = round(conf, 2)
-        d["source_count"] = coverage_sources
-        d["single_source"] = coverage_sources == 1
+        d["source_count"] = len(all_ids)
+        d["authors"] = all_authors
+        d["trust_weight"] = all_trust
+        # 独立作者只有 1 个即“一家之言”，即使跨了多个平台
+        d["single_source"] = all_authors <= 1
         if raw:
             d["raw_evidence"] = raw
             counts["raw"] = counts.get("raw", 0) + len(raw)
@@ -413,6 +505,25 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
     stats["claim_kinds"] = counts
     stats["unknown_dims"] = len(unknown_dims)
     stats["perf_claims"] = counts.get("perf", 0)
+
+    # 薄页口径：只看“能用的性能 claim”。配置/建议/脚型类 claim 数量再多，
+    # 也撑不起一屏解释，所以不能再用 claim 总数把薄页判成 ok。
+    perf_total = counts.get("perf", 0)
+    covered = sum(
+        1
+        for dim in DIMS
+        if (dims.get(dim) or {}).get("coverage") in ("known", "weak", "conflict")
+    )
+    stats["covered_dims"] = covered
+    if perf_total < MIN_PERF_CLAIMS:
+        page["status"] = "thin"
+        stats["thin_reason"] = f"perf_claims<{MIN_PERF_CLAIMS}"
+    elif covered < MIN_COVERED_DIMS:
+        page["status"] = "thin"
+        stats["thin_reason"] = f"covered_dims<{MIN_COVERED_DIMS}"
+    else:
+        page["status"] = "ok"
+        stats["thin_reason"] = None
     return page
 
 

@@ -44,7 +44,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -80,7 +82,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -100,7 +104,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -128,7 +134,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "breathability": {
       "label": "透气",
@@ -139,7 +147,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -175,7 +185,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.5
     },
     "support": {
       "label": "支撑",
@@ -186,7 +198,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -198,12 +212,15 @@
       "coverage": "weak",
       "source_count": 1,
       "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.45,
       "raw_evidence": [
         {
-          "quote": "我觉得，打滑的都是实战垃圾，最基础的部分没做好，这个比防侧翻q不q弹什么的问题大多了，压马路还行，下雨天都不敢穿这种东西",
+          "quote": "评论(33赞)：我觉得，打滑的都是实战垃圾，最基础的部分没做好，这个比防侧翻q不q弹什么的问题大多了，压马路还行，下雨天都不敢穿这种东西",
           "source_id": "S4",
           "polarity": "con",
-          "kind": "raw",
+          "kind": "comment",
+          "from_comment": true,
           "verified": false
         }
       ]
@@ -226,7 +243,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "looks": {
       "label": "颜值",
@@ -246,7 +265,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     }
   },
   "controversies": [
@@ -305,7 +326,9 @@
       "published_at": "2019-12",
       "title": "驭帅13䨻实战测评：揭开面纱的䨻科技，到底有几分神奇？",
       "chars": 305,
-      "rich": true
+      "rich": true,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S2",
@@ -314,7 +337,9 @@
       "published_at": "2020-01",
       "title": "李宁驭帅13䨻拆解",
       "chars": 222,
-      "rich": true
+      "rich": true,
+      "author": "牙缝哥不懂球",
+      "author_id": "412403993"
     },
     {
       "id": "S3",
@@ -323,7 +348,9 @@
       "published_at": "2020-11",
       "title": "【ENZO】驭帅13䨻low实战测评+高低帮对比",
       "chars": 308,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -332,7 +359,9 @@
       "published_at": "2021-01",
       "title": "讲真话！李宁驭帅13䨻实战测评",
       "chars": 253,
-      "rich": true
+      "rich": true,
+      "author": "高胜禹Jammy",
+      "author_id": "454017630"
     },
     {
       "id": "S5",
@@ -341,7 +370,9 @@
       "published_at": "2023-01",
       "title": "超详细横向对比分析：李宁驭帅13䨻和14䨻到底应该怎么选！？",
       "chars": 268,
-      "rich": true
+      "rich": true,
+      "author": "Jerry张_一般鞋评",
+      "author_id": "7291421"
     },
     {
       "id": "S6",
@@ -350,7 +381,9 @@
       "published_at": "2023-04",
       "title": "李宁低帮篮球鞋一年长测对比：驭帅13䨻 vs 驭帅14䨻",
       "chars": 253,
-      "rich": true
+      "rich": true,
+      "author": "mvp_zp",
+      "author_id": "419313303"
     },
     {
       "id": "S7",
@@ -359,7 +392,9 @@
       "published_at": "2023-07",
       "title": "[球鞋测评]李宁旗舰怎么选？驭帅13䨻、驭帅14䨻、韦德之道10、JB1横向对比测评。",
       "chars": 299,
-      "rich": true
+      "rich": true,
+      "author": "大数据不要太懂我",
+      "author_id": "472987566"
     },
     {
       "id": "S8",
@@ -368,7 +403,9 @@
       "published_at": "2019-11",
       "title": "李宁驭帅13LOW测评！",
       "chars": 85,
-      "rich": false
+      "rich": false,
+      "author": "大特兰克斯-",
+      "author_id": "361486755"
     },
     {
       "id": "S9",
@@ -377,7 +414,9 @@
       "published_at": "2021-08",
       "title": "驭帅13䨻湖人配色的开箱以及测评",
       "chars": 38,
-      "rich": false
+      "rich": false,
+      "author": "福气帅气拱拱来",
+      "author_id": "441884865"
     },
     {
       "id": "S10",
@@ -386,7 +425,9 @@
       "published_at": "2021-10",
       "title": "继续冲！李宁驭帅13䨻烟火配色！",
       "chars": 125,
-      "rich": false
+      "rich": false,
+      "author": "陆家嘴老斑鸠",
+      "author_id": "1455872090"
     },
     {
       "id": "S11",
@@ -395,7 +436,9 @@
       "published_at": "2024-04",
       "title": "李宁驭帅13䨻实战长测 为什么驭帅13䨻是划时代的国产篮球鞋？大体重锋线内线能穿吗？为什么它能够适配几乎所有群题？为什么它被誉为国产实战篮球鞋巅峰？",
       "chars": 183,
-      "rich": false
+      "rich": false,
+      "author": "喷气式螺旋象拔蚌",
+      "author_id": "353817831"
     }
   ],
   "stats": {
@@ -512,7 +555,9 @@
       "raw": 1
     },
     "unknown_dims": 3,
-    "perf_claims": 8
+    "perf_claims": 8,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

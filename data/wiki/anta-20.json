@@ -66,7 +66,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 2.0
     },
     "containment": {
       "label": "包裹",
@@ -94,7 +96,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 2.0
     },
     "lightweight": {
       "label": "轻量",
@@ -121,14 +125,17 @@
           "source_id": "S3",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -141,9 +148,21 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "raw_evidence": [
+        {
+          "quote": "评论(113赞)：pro好像模具厂火灾了 延后到11月了 评论(83赞)：水泥克星没问题，橡胶底很耐磨，可问题是你这水晶底啊 评论(40赞)：怎么说168体重110感觉这鞋爽爆了",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -163,7 +182,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "grip": {
       "label": "抓地",
@@ -199,7 +220,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 2.0
     },
     "support": {
       "label": "支撑",
@@ -234,9 +257,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "stability": {
       "label": "稳定",
@@ -264,7 +290,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "bounce": {
       "label": "回弹",
@@ -284,7 +312,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "looks": {
       "label": "颜值",
@@ -304,7 +334,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     }
   },
   "controversies": [
@@ -388,7 +420,9 @@
       "published_at": "2021-05",
       "title": "EP747_安踏狂潮3开箱测评：比前作竟然轻了100克？",
       "chars": 185,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S2",
@@ -397,7 +431,9 @@
       "published_at": "2021-06",
       "title": "ANTA安踏狂潮3开箱/上脚/我第一个感觉",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "author": "MannoSports",
+      "author_id": "613836272"
     },
     {
       "id": "S3",
@@ -406,7 +442,9 @@
       "published_at": "2021-06",
       "title": "EP760_要疯5狂潮3长测+拆解：强悍抓地，持续输出",
       "chars": 388,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S4",
@@ -415,7 +453,9 @@
       "published_at": "2021-07",
       "title": "【ENZO】安踏要疯5.0 狂潮3 实战测评",
       "chars": 542,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S5",
@@ -424,7 +464,9 @@
       "published_at": "2021-12",
       "title": "【ENZO】狂潮3pro实战测评 顶级配置能带来顶级性能吗？",
       "chars": 435,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S6",
@@ -433,7 +475,9 @@
       "published_at": "2022-01",
       "title": "EP834_狂潮3Pro长测+拆解：配置大升级，实战也未必给力",
       "chars": 571,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S7",
@@ -442,7 +486,9 @@
       "published_at": "2021-06",
       "title": "你们要的安踏狂潮3评测来了！是双好鞋！但是也有一点不足，其实还可以再完美一点！",
       "chars": 84,
-      "rich": false
+      "rich": false,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     },
     {
       "id": "S8",
@@ -451,7 +497,9 @@
       "published_at": "2021-08",
       "title": "狂潮3实战测评：最具性价比实战鞋",
       "chars": 109,
-      "rich": false
+      "rich": false,
+      "author": "BZ-涅缁",
+      "author_id": "86571676"
     },
     {
       "id": "S9",
@@ -460,7 +508,9 @@
       "published_at": "2021-10",
       "title": "安踏要疯5 狂潮3代实战测评",
       "chars": 95,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S10",
@@ -469,7 +519,9 @@
       "published_at": "2022-12",
       "title": "聊聊这双狂潮3穿了半年的感受",
       "chars": 86,
-      "rich": false
+      "rich": false,
+      "author": "杂聊君",
+      "author_id": "1517281152"
     }
   ],
   "stats": {
@@ -631,12 +683,12 @@
       "fit": 1,
       "comment": 0,
       "off_dim": 3,
-      "raw": 2
+      "raw": 3
     },
-    "unknown_dims": 1,
-    "perf_claims": 12
+    "unknown_dims": 0,
+    "perf_claims": 12,
+    "covered_dims": 10,
+    "thin_reason": null
   },
-  "unknown_dimensions": [
-    "耐磨"
-  ]
+  "unknown_dimensions": []
 }

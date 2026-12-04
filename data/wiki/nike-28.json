@@ -10,7 +10,7 @@
     "kobe 5",
     "zk5"
   ],
-  "generated_at": "2026-12-03T08:43:38+0000",
+  "generated_at": "2026-12-04T02:32:51+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,30 +18,22 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "51cdc5ad4d3049556ccf845fbf0bb062ff1c925cb3112ee959756725eee41516",
+  "evidence_hash": "f2afcbdf37c6e2c4bd75e3c1ec49fe9ef6e22c15b21476038036e81ce07f4976",
   "corpus": {
-    "sources": 9,
-    "chars": 2260,
-    "rich_sources": 7
+    "sources": 8,
+    "chars": 1933,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "耐克Kobe 5 Protro汇总 9 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定。存在分歧：缓震、颜值。",
+  "summary": "耐克Kobe 5 Protro汇总 8 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定。短板：颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.4,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 3,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
-        {
-          "text": "有脚感，但被指疯狂减配",
-          "quote": "疯狂减配的zk5protro",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
         {
           "text": "有脚感，整体好穿",
           "quote": "有脚感，有抓地，有稳定性",
@@ -51,17 +43,19 @@
           "kind": "perf"
         },
         {
-          "text": "底太软有点泄力",
-          "quote": "個人覺得科5底太軟了",
-          "source_id": "S7",
+          "text": "底太软像趴睡枕，有点泄力",
+          "quote": "個人覺得科5底太軟了，像踩在嬰兒睡的趴睡枕上的那種感覺，有點洩力",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -72,7 +66,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -83,7 +79,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -94,7 +92,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -105,7 +105,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -115,7 +117,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "抓地表现好",
+          "text": "有抓地",
           "quote": "有脚感，有抓地，有稳定性",
           "source_id": "S3",
           "polarity": "pro",
@@ -125,6 +127,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "support": {
@@ -136,7 +140,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -146,7 +152,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "稳定性好",
+          "text": "有稳定性",
           "quote": "有脚感，有抓地，有稳定性",
           "source_id": "S3",
           "polarity": "pro",
@@ -156,6 +162,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "bounce": {
@@ -167,35 +175,39 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "复刻版外观显臃肿",
+          "text": "复刻版本感觉挺臃肿",
           "quote": "复刻版本感觉挺臃肿的",
-          "source_id": "S8",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "紫色鞋面有茄子喷感觉",
+          "text": "鞋面紫色有茄子喷感觉",
           "quote": "我感觉这个鞋面的紫有当年茄子喷的感觉",
           "source_id": "S3",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
   "controversies": [
@@ -207,21 +219,8 @@
         "source_id": "S3"
       },
       "con": {
-        "quote": "疯狂减配的zk5protro",
-        "source_id": "S2"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "looks",
-      "topic": "颜值",
-      "pro": {
-        "quote": "我感觉这个鞋面的紫有当年茄子喷的感觉",
-        "source_id": "S3"
-      },
-      "con": {
-        "quote": "复刻版本感觉挺臃肿的",
-        "source_id": "S8"
+        "quote": "個人覺得科5底太軟了，像踩在嬰兒睡的趴睡枕上的那種感覺，有點洩力",
+        "source_id": "S6"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -235,23 +234,26 @@
     {
       "text": "脚型不适配就别硬穿",
       "quote": "脚型适配。不适配就别硬穿",
-      "source_id": "S7"
+      "source_id": "S6"
     }
   ],
   "best_for": [
     "抓地",
     "稳定"
   ],
-  "not_for": [],
-  "caveats": [
-    "缓震",
+  "not_for": [
     "颜值"
+  ],
+  "caveats": [
+    "缓震"
   ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1ef4y1X7QK",
       "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
       "published_at": "2020-09",
       "title": "科比5 protro 实战测评-时代的符号，一双哪怕减配都想拥有的神鞋",
       "chars": 178,
@@ -261,6 +263,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1w5411E7Te",
       "platform": "B站",
+      "author": "WEN鞋评",
+      "author_id": "358758049",
       "published_at": "2021-02",
       "title": "「WEN实战」疯狂减配的zk5protro  凭什么还是年度「最强」？",
       "chars": 283,
@@ -270,6 +274,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1MtcqeVET2",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2025-01",
       "title": "【Sunzz潮课】Nike KOBE5 不能看价格的实战利器！",
       "chars": 432,
@@ -279,6 +285,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1pvrmYSE7h",
       "platform": "B站",
+      "author": "我是18爸爸",
+      "author_id": "271176426",
       "published_at": "2025-01",
       "title": "开箱｜「画蛇添足」还是「锦上添花」？NIKE KOBE 5 Protro 曼巴之年 值得入手吗？",
       "chars": 226,
@@ -286,44 +294,43 @@
     },
     {
       "id": "S5",
-      "url": "https://www.bilibili.com/video/BV1rwfABREHj",
-      "platform": "B站",
-      "published_at": "2026-02",
-      "title": "（又是需要天选之脚）美国足科医生拆解评测 nike zoom kobe 5 protro 科比 耐克 篮球鞋- 新球鞋刽子手 第377期",
-      "chars": 327,
-      "rich": true
-    },
-    {
-      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1mXoWBWEhx",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2026-04",
       "title": "【ENZO】时隔6年！用新体系再次测评 Kobe 5 Protro",
       "chars": 340,
       "rich": true
     },
     {
-      "id": "S7",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1wg4G6uEPf",
       "platform": "B站",
+      "author": "Gary0501",
+      "author_id": "294046489",
       "published_at": "2026-11",
       "title": "科比5Protro实战长测｜现如今最强的科比球鞋",
       "chars": 292,
       "rich": true
     },
     {
-      "id": "S8",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1Py4y1S7dz",
       "platform": "B站",
+      "author": "阿吴不是啊呜_",
+      "author_id": "17558067",
       "published_at": "2020-12",
       "title": "kobe 5 protro 5rings",
       "chars": 93,
       "rich": false
     },
     {
-      "id": "S9",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1eD421n7sJ",
       "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
       "published_at": "2024-04",
       "title": "【对比分享】Nike Kobe 5 Protro vs  gt cut 1 强行对比",
       "chars": 89,
@@ -331,90 +338,83 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 6,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2332,
-      "completion_tokens": 810,
-      "total_tokens": 3142,
+      "prompt_tokens": 2088,
+      "completion_tokens": 689,
+      "total_tokens": 2777,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2332
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 1192
     },
-    "latency_ms": 2543,
+    "latency_ms": 2435,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
+      "claims_checked": 6,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2342,
-        "completion_tokens": 245,
-        "total_tokens": 2587,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2342
+        "prompt_tokens": 2121,
+        "completion_tokens": 214,
+        "total_tokens": 2335,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1993
       },
-      "latency_ms": 1286,
+      "latency_ms": 1159,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "标题明确指zk5protro减配"
+          "polarity": "pro",
+          "reason": "明确说Kobe5有脚感好穿"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "正文明确说有脚感好穿"
+          "polarity": "con",
+          "reason": "科5底太软泄力"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称科5底太软泄力"
+          "polarity": "pro",
+          "reason": "明确说Kobe5有抓地"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "正文明确说有抓地"
+          "reason": "明确说Kobe5有稳定性"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "正文明确说有稳定性"
+          "polarity": "con",
+          "reason": "复刻zk5臃肿"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称复刻版臃肿"
-        },
-        "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称紫色像茄子喷"
+          "polarity": "neutral",
+          "reason": "仅描述紫色像茄子喷"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 4,
       "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
+      "off_dim": 1,
       "raw": 0
     },
     "unknown_dims": 7,
-    "perf_claims": 3
+    "perf_claims": 4,
+    "covered_dims": 3,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

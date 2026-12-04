@@ -60,7 +60,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -80,7 +82,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -100,7 +104,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -111,7 +117,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -122,7 +130,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -142,7 +152,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "support": {
       "label": "支撑",
@@ -170,7 +182,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -206,7 +220,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "bounce": {
       "label": "回弹",
@@ -241,9 +257,12 @@
           "source_id": "S1",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "looks": {
       "label": "颜值",
@@ -263,7 +282,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -346,7 +367,9 @@
       "published_at": "2026-01",
       "title": "【ENZO】独特的步态引导体验：GT CUT 4实战测评",
       "chars": 390,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -355,7 +378,9 @@
       "published_at": "2026-01",
       "title": "有被爽到！G.T.CUT4超详细实战测评：Nike近些年最惊艳的篮球鞋！",
       "chars": 177,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S3",
@@ -364,7 +389,9 @@
       "published_at": "2026-01",
       "title": "GT CUT4实战测评。只买一双，CUT1-4怎么选？",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "author": "段叉叉本叉",
+      "author_id": "170154639"
     },
     {
       "id": "S4",
@@ -373,7 +400,9 @@
       "published_at": "2026-07",
       "title": "【安择】历史级大反转！夯！GT.CUT4实战长测。",
       "chars": 537,
-      "rich": true
+      "rich": true,
+      "author": "我是安择",
+      "author_id": "224320947"
     },
     {
       "id": "S5",
@@ -382,7 +411,9 @@
       "published_at": "2026-10",
       "title": "出乎意料的体验 Nike gt cut4实战测评",
       "chars": 201,
-      "rich": true
+      "rich": true,
+      "author": "Jasper0033",
+      "author_id": "1120982557"
     },
     {
       "id": "S6",
@@ -391,7 +422,9 @@
       "published_at": "2026-11",
       "title": "给85分！GT Cut 4 真实实战优缺点排雷",
       "chars": 174,
-      "rich": true
+      "rich": true,
+      "author": "龙的鞋酷-实战测评",
+      "author_id": "3747566392969858"
     },
     {
       "id": "S7",
@@ -400,7 +433,9 @@
       "published_at": "2026-02",
       "title": "全网首双cut4外场实战！这代cut4球鞋有什么提升呢？",
       "chars": 120,
-      "rich": false
+      "rich": false,
+      "author": "川西小汉堡",
+      "author_id": "12874190"
     },
     {
       "id": "S8",
@@ -409,7 +444,9 @@
       "published_at": "2026-02",
       "title": "gtcut4开箱➕实战测评",
       "chars": 100,
-      "rich": false
+      "rich": false,
+      "author": "小帅也是科比的球迷",
+      "author_id": "44435513"
     }
   ],
   "stats": {
@@ -544,7 +581,9 @@
       "raw": 1
     },
     "unknown_dims": 6,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

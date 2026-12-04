@@ -35,7 +35,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "containment": {
       "label": "包裹",
@@ -70,9 +72,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.6
     },
     "lightweight": {
       "label": "轻量",
@@ -90,9 +95,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "durability": {
       "label": "耐磨",
@@ -112,7 +120,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "breathability": {
       "label": "透气",
@@ -123,7 +133,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -143,7 +155,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "support": {
       "label": "支撑",
@@ -163,7 +177,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "stability": {
       "label": "稳定",
@@ -174,7 +190,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -185,7 +203,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -196,7 +216,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -243,7 +265,9 @@
       "published_at": "2023-04",
       "title": "教你快如闪电❗JA1莫兰特实战评测：签名鞋的意义是什么？我快不快关球鞋什么事？",
       "chars": 343,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -252,7 +276,9 @@
       "published_at": "2023-05",
       "title": "【ENZO】初代即绝唱？莫兰特1代 (JA1) 实战测评",
       "chars": 382,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S3",
@@ -261,7 +287,9 @@
       "published_at": "2023-05",
       "title": "【Sunzz潮课】莫兰特 1 代！Nike JA 1 能打篮球的滑板鞋！",
       "chars": 166,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S4",
@@ -270,7 +298,9 @@
       "published_at": "2024-04",
       "title": "500块入手 莫兰特1代 改良版本 JA1 SE 假牙配色 性价比 B级 莫兰特一代 Ja1 ja1",
       "chars": 273,
-      "rich": true
+      "rich": true,
+      "author": "老鞋新测",
+      "author_id": "35724429"
     },
     {
       "id": "S5",
@@ -279,7 +309,9 @@
       "published_at": "2025-06",
       "title": "谈谈最近穿的几双球鞋的主观体验（lbj20、21/ja1/闪击8/闪现2/gt hustle3）",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/633074462.html"
     },
     {
       "id": "S6",
@@ -288,7 +320,9 @@
       "published_at": "2025-02",
       "title": "战损版莫兰特1 ja1 实战长测！",
       "chars": 131,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S7",
@@ -297,7 +331,9 @@
       "published_at": "2023-07",
       "title": "有jrs知道Ja1实战如何吗",
       "chars": 111,
-      "rich": false
+      "rich": false,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/61462531.html"
     }
   ],
   "stats": {
@@ -378,7 +414,9 @@
       "raw": 2
     },
     "unknown_dims": 5,
-    "perf_claims": 4
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",

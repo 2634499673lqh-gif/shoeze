@@ -9,7 +9,7 @@
     "curry8",
     "curry 8"
   ],
-  "generated_at": "2026-12-03T08:45:37+0000",
+  "generated_at": "2026-12-04T02:33:20+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,42 +17,36 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "46f159a9dc85056afc8e500b4d7522564cc0469241d95582a7ab21cc81925eb5",
+  "evidence_hash": "10e23228ff6e1cc267cea5041eb79606d0504fce129c9dd425201d705ec1317c",
   "corpus": {
-    "sources": 9,
-    "chars": 1351,
+    "sources": 7,
+    "chars": 1162,
     "rich_sources": 3
   },
   "status": "ok",
-  "summary": "UACurry 8汇总 9 个真实来源、7 条可核验说法（覆盖 3/10 维）。优势：缓震。短板：包裹、耐磨。",
+  "summary": "UACurry 8汇总 7 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震。短板：包裹、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "FLOW科技带来大幅提升的软弹脚感",
+          "text": "FLOW带来大幅提升的软弹脚感",
           "quote": "但当软弹也是大幅度的提升了",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "难得的脚感是用户持续穿它的原因",
-          "quote": "就喜欢这种编制面料和这次难得的脚感",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "known",
-      "source_count": 2,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -62,7 +56,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "变相急停时存在顶脚趾问题",
+          "text": "变相急停有顶脚趾问题",
           "quote": "变相急停确实有顶脚趾的问题",
           "source_id": "S2",
           "polarity": "con",
@@ -72,7 +66,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -83,6 +79,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
@@ -90,6 +88,7 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -97,6 +96,7 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -104,12 +104,12 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏负面",
-      "evidence_sources": 3,
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "FLOW材质导致耐磨性差",
+          "text": "FLOW鞋底不耐磨",
           "quote": "从库里8开始上了 FLOW 就慢慢不耐磨丧良心了",
           "source_id": "S3",
           "polarity": "con",
@@ -117,7 +117,7 @@
           "kind": "perf"
         },
         {
-          "text": "鞋底耐磨被形容为橡皮擦",
+          "text": "被戏称为橡皮擦",
           "quote": "写作库里八，读作橡皮擦",
           "source_id": "S3",
           "polarity": "con",
@@ -125,24 +125,18 @@
           "kind": "off_dim"
         },
         {
-          "text": "长测指出可惜不耐用",
-          "quote": "可惜不耐用",
-          "source_id": "S4",
+          "text": "压马路磨损也快",
+          "quote": "FLOW真就是那种不打球出门压马路都觉得磨损快",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "评论认为耐磨拉胯",
-          "quote": "耐摩拉夸",
-          "source_id": "S6",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -150,6 +144,7 @@
           "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -163,7 +158,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -174,6 +171,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
@@ -181,6 +180,7 @@
           "source_id": "S2",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -194,7 +194,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -205,7 +207,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -216,6 +220,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -223,6 +229,7 @@
           "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -236,23 +243,25 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "适合体重较轻的投手型球员",
+      "text": "适合体重较轻的投手",
       "quote": "体重较轻，投手，这就是神鞋",
       "source_id": "S1"
     },
     {
-      "text": "整体适合中型体重灵活射手",
+      "text": "适合中型体重灵活射手",
       "quote": "整体适合中型体重，跑动类型，灵活的射手们穿着",
       "source_id": "S3"
     },
     {
-      "text": "室内穿着很重要",
+      "text": "建议室内穿着",
       "quote": "需要注意的就是室内穿着很重要",
       "source_id": "S3"
     }
@@ -270,6 +279,8 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV16Z4y137VV",
       "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
       "published_at": "2020-11",
       "title": "库里8实战体验：只专注于像库里一样的“有钱人”？",
       "chars": 234,
@@ -279,6 +290,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1Fp4y1a7ae",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-03",
       "title": "【ENZO】库里8实战测评+打分 新一代室内后卫神鞋",
       "chars": 359,
@@ -288,6 +301,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1G7dUBhECv",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2026-04",
       "title": "【Sunzz潮课】UA Curry8 不耐磨丧良心的开端！",
       "chars": 266,
@@ -297,6 +312,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1Nh411277y",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2021-01",
       "title": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验",
       "chars": 73,
@@ -304,44 +321,32 @@
     },
     {
       "id": "S5",
-      "url": "https://www.bilibili.com/video/BV1cK4y1D7Tj",
-      "platform": "B站",
-      "published_at": "2021-03",
-      "title": "Weartester - Curry 8代 实战测评",
-      "chars": 72,
-      "rich": false
-    },
-    {
-      "id": "S6",
-      "url": "https://www.bilibili.com/video/BV1Bv41177bM",
-      "platform": "B站",
-      "published_at": "2021-04",
-      "title": "库里8球鞋测评！这双篮球鞋太厉害了，就一个缺点，打篮球的时候不能穿。",
-      "chars": 117,
-      "rich": false
-    },
-    {
-      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1hF411p7SX",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2022-01",
       "title": "curry库里8代实战测评",
       "chars": 32,
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1aF411p7V7",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2022-01",
       "title": "curry库里8代vs库里9代 实战对比测评",
       "chars": 59,
       "rich": false
     },
     {
-      "id": "S9",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1cP411L7X9",
       "platform": "B站",
+      "author": "养牛王",
+      "author_id": "595640343",
       "published_at": "2022-08",
       "title": "库里8代，这双鞋有很多优点，但是我可能不会长期穿它实战……",
       "chars": 139,
@@ -349,34 +354,31 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 5,
     "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1677,
-      "completion_tokens": 846,
-      "total_tokens": 2523,
+      "prompt_tokens": 1511,
+      "completion_tokens": 768,
+      "total_tokens": 2279,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1677
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 871
     },
-    "latency_ms": 3149,
+    "latency_ms": 2567,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
+      "claims_checked": 7,
       "dropped": 2,
       "usage": {
-        "prompt_tokens": 2225,
-        "completion_tokens": 305,
-        "total_tokens": 2530,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2225
+        "prompt_tokens": 1898,
+        "completion_tokens": 249,
+        "total_tokens": 2147,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1770
       },
-      "latency_ms": 1516,
+      "latency_ms": 1195,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -387,50 +389,38 @@
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "用户称难得脚感持续穿"
+          "polarity": "con",
+          "reason": "评论明确提库里8顶脚趾"
         },
         "c3": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "明确顶脚趾问题"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文截断未表锁定不足"
         },
         "c4": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "引文截断无实质内容"
+          "reason": "仅标题口号非性能事实"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅标题口号非事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确库里8 FLOW不耐磨"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "FLOW不耐磨明确"
+          "reason": "评论戏称库里8橡皮擦"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "橡皮擦喻耐磨差"
-        },
-        "c8": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "长测称不耐用"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "评论称耐磨拉胯"
+          "reason": "评论称FLOW压马路磨损快"
         }
       }
     },
@@ -440,11 +430,13 @@
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 4,
+      "off_dim": 2,
       "raw": 5
     },
     "unknown_dims": 5,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 5,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

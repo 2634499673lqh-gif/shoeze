@@ -8,7 +8,7 @@
     "狂潮 6",
     "shock wave 6"
   ],
-  "generated_at": "2026-12-03T08:45:25+0000",
+  "generated_at": "2026-12-04T02:32:00+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,76 +16,111 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "87bd544df660bac5ac513632dcdd1c6eaffd8523e947d6e8a0bf36e301464939",
+  "evidence_hash": "164ac2bbddb068e1db010cb97e6e52399371bb729bfc84a7fc93a49a31246801",
   "corpus": {
-    "sources": 5,
-    "chars": 1009,
-    "rich_sources": 4
+    "sources": 6,
+    "chars": 1431,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "安踏狂潮6汇总 5 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：轻量。存在分歧：颜值。",
+  "summary": "安踏狂潮6汇总 6 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：包裹、耐磨、支撑、稳定。短板：缓震、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震极限明显不够，后掌震感明显",
+          "quote": "缓震极限明显不够。后掌垂直落地的情况下，震感是非常明显的",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "体重轻对缓震要求不高可接受",
+          "quote": "我体重轻对缓震要求不高",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "lightweight": {
-      "label": "轻量",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "被描述为薄底快靴",
-          "quote": "薄底快靴新模范",
-          "source_id": "S2",
+          "text": "中段锁定非常到位，甚至过于极致",
+          "quote": "中段的锁定非常到位，甚至有些过于极致了",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "耐克欧文的延续❗️有小问题不过整体算好穿，期待Pro 版|安踏狂潮6拆解",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨表现出色，内场也不用担心",
+          "quote": "甚至在内场，它的耐磨性能也表现出色",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -96,40 +131,86 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "在抓地环节，过去的狂潮系列，定位都是以外场为主，所以在耐磨环节，基本不用担心，甚至在内场，它的耐磨性能也表现出色。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "上翻橡胶在侧移中起到中段支撑作用",
+          "quote": "上翻的橡胶刚好起到中段支撑的作用",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌加宽，不会带来过于球形体感",
+          "quote": "前掌明显做了加宽处理，不会带来过于球形的体感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "在突破状态下，前掌的重心是很低的，和极致贴地的狂潮5 Pro感受接近，但是对大体重的朋友来说，这双前后落差小，同时又极度贴地的狂潮6，缓震极限明显不够。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -140,23 +221,17 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
-        {
-          "text": "设计细节到位",
-          "quote": "设计细节到位",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
         {
           "text": "颜值不高",
           "quote": "颜值不高注定了就是400的价位",
@@ -168,37 +243,42 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     }
   },
-  "controversies": [
+  "controversies": [],
+  "fit_notes": [
     {
-      "dim": "looks",
-      "topic": "颜值",
-      "pro": {
-        "quote": "设计细节到位",
-        "source_id": "S4"
-      },
-      "con": {
-        "quote": "颜值不高注定了就是400的价位",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
+      "text": "前掌留空间，更适合宽脚",
+      "quote": "前掌留有一定的空间，更适合宽脚穿着",
+      "source_id": "S5"
+    },
+    {
+      "text": "高脚背需调整鞋带才能舒适",
+      "quote": "对于高脚背的朋友来说，鞋带需要做一定的调整，才能达到舒适的包裹体验",
+      "source_id": "S5"
     }
   ],
-  "fit_notes": [],
   "best_for": [
-    "轻量"
+    "包裹",
+    "耐磨",
+    "支撑",
+    "稳定"
   ],
-  "not_for": [],
-  "caveats": [
+  "not_for": [
+    "缓震",
     "颜值"
   ],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1sT421e7Bx",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2024-06",
       "title": "【ENZO】很干脆、很战斗、很欧文！狂潮6实战测评",
       "chars": 268,
@@ -208,6 +288,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1XS42197bb",
       "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
       "published_at": "2024-07",
       "title": "「狂潮6长测拆解」薄底快靴新模范，300+里它最狂！",
       "chars": 162,
@@ -217,6 +299,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV13W421R7de",
       "platform": "B站",
+      "author": "果子碎碎念",
+      "author_id": "3494353150413358",
       "published_at": "2024-07",
       "title": "「果子碎碎念」体验报告：狂潮6 真的会有所有脚型穿上去都会不舒服的鞋吗？",
       "chars": 170,
@@ -226,6 +310,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1AQDmY3E3a",
       "platform": "B站",
+      "author": "我是花针",
+      "author_id": "212397930",
       "published_at": "2024-11",
       "title": "鞋｜狂潮6让人又爱又恨！设计细节到位！穿着感受失望！",
       "chars": 275,
@@ -233,8 +319,21 @@
     },
     {
       "id": "S5",
+      "url": "https://m.sohu.com/a/789241723_121894852",
+      "platform": "媒体",
+      "author": "墨迹的天边",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "安踏狂潮6简评实战表现如何？",
+      "chars": 422,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1aE421w71u",
       "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
       "published_at": "2024-07",
       "title": "耐克欧文的延续❗️有小问题不过整体算好穿，期待Pro 版|安踏狂潮6拆解",
       "chars": 134,
@@ -242,75 +341,98 @@
     }
   ],
   "stats": {
-    "verified_claims": 3,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1436,
-      "completion_tokens": 482,
-      "total_tokens": 1918,
+      "prompt_tokens": 1735,
+      "completion_tokens": 891,
+      "total_tokens": 2626,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1436
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1095
     },
-    "latency_ms": 1583,
+    "latency_ms": 3084,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
-      "dropped": 0,
+      "claims_checked": 8,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 957,
-        "completion_tokens": 121,
-        "total_tokens": 1078,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 957
+        "prompt_tokens": 2737,
+        "completion_tokens": 277,
+        "total_tokens": 3014,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2609
       },
-      "latency_ms": 696,
+      "latency_ms": 1392,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题明确指狂潮6，薄底快靴为正面描述"
+          "polarity": "con",
+          "reason": "明确说狂潮6缓震极限不够"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题明确指狂潮6，细节到位为肯定"
+          "polarity": "neutral",
+          "reason": "个人主观感受非性能事实"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定中段锁定"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定耐磨出色"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述支撑作用"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述加宽效果"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题感叹式非正文事实"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "评论明确指狂潮6，颜值不高为否定"
+          "reason": "评论明确说颜值不高"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
-      "config": 1,
+      "perf": 6,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 1,
-      "raw": 1
+      "raw": 3
     },
-    "unknown_dims": 8,
-    "perf_claims": 1
+    "unknown_dims": 2,
+    "perf_claims": 6,
+    "covered_dims": 8,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "耐磨",
     "透气",
-    "抓地",
-    "支撑",
-    "稳定",
     "回弹"
   ]
 }

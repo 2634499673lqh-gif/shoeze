@@ -44,7 +44,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -55,7 +57,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -73,9 +77,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -95,7 +102,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "breathability": {
       "label": "透气",
@@ -106,7 +115,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -126,7 +137,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "support": {
       "label": "支撑",
@@ -137,7 +150,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -172,9 +187,12 @@
           "source_id": "S1",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "bounce": {
       "label": "回弹",
@@ -192,9 +210,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "looks": {
       "label": "颜值",
@@ -205,7 +226,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -252,7 +275,9 @@
       "published_at": "2023-09",
       "title": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
       "chars": 248,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -261,7 +286,9 @@
       "published_at": "2023-10",
       "title": "闪现5 实战测评！确实好穿，但只值200！",
       "chars": 148,
-      "rich": true
+      "rich": true,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S3",
@@ -270,7 +297,9 @@
       "published_at": "2024-02",
       "title": "【购买不推荐】匹克闪现5实战分享 步态引导不错，但内扣+压脚背很难磨合解决",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "author": "猫炳聊鞋",
+      "author_id": "11041374"
     },
     {
       "id": "S4",
@@ -279,7 +308,9 @@
       "published_at": "2023-09",
       "title": "闪现5测评",
       "chars": 64,
-      "rich": false
+      "rich": false,
+      "author": "奉天Manu",
+      "author_id": "435214310"
     },
     {
       "id": "S5",
@@ -288,7 +319,9 @@
       "published_at": "2023-10",
       "title": "【布拉格方程】匹克闪现5『开箱+上脚初体验』｜真的是最强一代？",
       "chars": 85,
-      "rich": false
+      "rich": false,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S6",
@@ -297,7 +330,9 @@
       "published_at": "2023-11",
       "title": "EP1015_闪现5长测拆解：脱胎换骨！变相狂魔欧文不考虑一下？",
       "chars": 122,
-      "rich": false
+      "rich": false,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     }
   ],
   "stats": {
@@ -372,7 +407,9 @@
       "raw": 3
     },
     "unknown_dims": 4,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

@@ -16,7 +16,7 @@ from __future__ import annotations
 import json
 from collections import defaultdict
 
-from models import DATA_DIR, load_json, save_json
+from models import DATA_DIR, is_low_quality_source, load_json, save_json
 
 DIM_MAP = {
     "缓震": "cushion",
@@ -75,7 +75,8 @@ def llm_subscores() -> dict[str, dict[str, float]]:
         for line in path.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 r = json.loads(line)
-                if r.get("ok"):
+                # 来源质量闸门与采集/语料侧一致：被剔除的来源不参与子分投票
+                if r.get("ok") and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or ""):
                     meta[r["url"]] = r
     by_shoe: dict[str, dict[str, dict]] = defaultdict(dict)  # shoe -> url -> source
     for line in ext_path.read_text(encoding="utf-8").splitlines():

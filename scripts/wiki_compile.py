@@ -31,6 +31,8 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
+from models import is_low_quality_source
+
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "shooze.db"
 WIKI_DIR = ROOT / "data" / "wiki"
@@ -257,10 +259,16 @@ def build_corpus(shoe_id: str) -> list[dict]:
         if extra and len(body) < 120:
             body += "\n" + "\n".join(clean_text(x)[:160] for x in extra[:4])
         text = f"标题：{title}\n{body}".strip()
+        # 来源质量闸门（与采集侧共用）：假鞋广告 / 谍照新闻 / 外网搬运 / 带货 一律不进语料。
+        # 只看作者自己的正文；作者没正文时才退而看评论（避免评论里贴的购买链接误伤真实长测）。
+        if is_low_quality_source(title, desc if desc.strip() else body, (rv.get("up_name") or "")):
+            continue
         sources.append(
             {
                 "url": url,
                 "platform": platform,
+                "author": (rv.get("up_name") or "").strip(),
+                "author_id": str(rv.get("up_mid") or ""),
                 "published_at": r["published_at"] or "",
                 "title": title,
                 "text": text[:MAX_SOURCE_CHARS],
@@ -271,11 +279,15 @@ def build_corpus(shoe_id: str) -> list[dict]:
     for url, snippets in comment_only.items():
         if url in seen or not snippets:
             continue
+        rv = review.get(url) or {}
         text = "标题：视频评论\n" + "\n".join(clean_text(x)[:160] for x in snippets[:6])
         sources.append(
             {
                 "url": url,
                 "platform": "B站·评论",
+                # 评论席的作者 = 该视频 UP 主（仅用于展示；评论席在 coverage 里仍按 0.45 单列）
+                "author": (rv.get("up_name") or "").strip(),
+                "author_id": str(rv.get("up_mid") or ""),
                 "published_at": "",
                 "title": "视频评论",
                 "text": text[:MAX_SOURCE_CHARS],
@@ -534,6 +546,8 @@ def validate_page(
                 "id": s["id"],
                 "url": s["url"],
                 "platform": s["platform"],
+                "author": s.get("author", ""),
+                "author_id": s.get("author_id", ""),
                 "published_at": s["published_at"],
                 "title": s["title"],
                 "chars": len(s["text"]),
@@ -875,6 +889,8 @@ def deterministic_page(shoe: dict, sources: list[dict], note: str = "no-llm") ->
                 "id": s["id"],
                 "url": s["url"],
                 "platform": s["platform"],
+                "author": s.get("author", ""),
+                "author_id": s.get("author_id", ""),
                 "published_at": s["published_at"],
                 "title": s["title"],
                 "chars": len(s["text"]),

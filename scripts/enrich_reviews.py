@@ -98,10 +98,25 @@ def fetch_video(s: Session, url: str, shoe_id: str) -> dict:
     }
 
 
+def article_body(content: str) -> str:
+    """专栏正文：可能是 HTML，也可能是富文本编辑器导出的 {"ops":[{"insert":...}]} JSON。"""
+    raw = content or ""
+    if raw.lstrip().startswith("{"):
+        try:
+            ops = json.loads(raw).get("ops") or []
+            raw = "".join(o.get("insert") for o in ops if isinstance(o.get("insert"), str))
+        except json.JSONDecodeError:
+            pass
+    return strip_tags(raw)
+
+
 def fetch_article(s: Session, url: str, shoe_id: str) -> dict:
     cvid = url.rstrip("/").split("/")[-1].lstrip("cv")
-    d = s.get_json(f"https://api.bilibili.com/x/article/view?id={cvid}")
-    body = strip_tags(d.get("content") or "")[:2500]
+    d = s.get_json(f"https://api.bilibili.com/x/article/view?id={cvid}&mobi_app=web")
+    body = article_body(d.get("content") or "")[:2500]
+    if not body:
+        # 频率限制/风控会返回 code=0 但没有正文；标记为失败以便下次重试，而不是留一条空记录
+        raise RuntimeError("empty article body")
     return {
         "url": url, "shoe_id": shoe_id, "kind": "article", "ok": True,
         "title": d.get("title", ""), "desc": body,
@@ -130,12 +145,21 @@ def main() -> None:
         raise SystemExit("需要 --shoes 或 --all")
 
     done: set[str] = set()
+    latest: dict[str, dict] = {}
     if OUT.exists():
         for line in OUT.read_text(encoding="utf-8").splitlines():
             if line.strip():
                 r = json.loads(line)
-                if r.get("ok"):
-                    done.add(r["url"])
+                if r.get("url"):
+                    latest[r["url"]] = r
+        for url, r in latest.items():
+            if not r.get("ok"):
+                continue
+            # 专栏空正文（风控残留）或未解析的富文本 JSON 都视为未完成，下次重试
+            desc = (r.get("desc") or "").strip()
+            if r.get("kind") == "article" and (not desc or desc.startswith('{"ops"')):
+                continue
+            done.add(url)
     todo = [u for u in dict.fromkeys(t[0] for t in tasks) if u not in done]
     meta = {t[0]: t for t in tasks}
     print(f"tasks={len(tasks)} cached={len(done)} todo={len(todo)}")

@@ -9,7 +9,7 @@
     "fox1",
     "fox 1"
   ],
-  "generated_at": "2026-12-03T08:45:33+0000",
+  "generated_at": "2026-12-04T02:33:09+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,14 +17,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "3d010909197c062a6c792f789a12e01da782000310b94a3b0b88404ed0102a18",
+  "evidence_hash": "d5f159dcc671efe2fd1c1296438af0e9642560a170688398e4ac7c8360c73d51",
   "corpus": {
-    "sources": 5,
-    "chars": 1603,
-    "rich_sources": 5
+    "sources": 4,
+    "chars": 1319,
+    "rich_sources": 4
   },
   "status": "ok",
-  "summary": "UAFox 1汇总 5 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地、颜值。存在分歧：耐磨。",
+  "summary": "UAFox 1汇总 4 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地、颜值。存在分歧：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -36,7 +36,7 @@
         {
           "text": "中底材料调教得比较韧",
           "quote": "中底材料调教的比较韧了",
-          "source_id": "S2",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -44,6 +44,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "containment": {
@@ -56,7 +58,7 @@
         {
           "text": "魔术贴增加包裹，提高脚背贴合度",
           "quote": "魔术贴的加持既能增加球鞋包裹，提高脚背贴合度",
-          "source_id": "S5",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
@@ -64,13 +66,16 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "再来看看整双球鞋的颜值，整个鞋型非常流畅简约，速度感很强，魔术贴的加持既能增加球鞋包裹，提高脚背贴合度，也有一定的装饰性，一举两得。",
-          "source_id": "S5",
+          "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -84,13 +89,16 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "狐狸的图案正好呼应了福克斯的名字Fox，同时整个logo也是一个大写英文字母D，也是和福克斯的名字呼应，De'Aaron Fox。",
-          "source_id": "S5",
+          "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -98,30 +106,32 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
           "text": "耐磨太差",
           "quote": "毕竟耐磨太差了",
-          "source_id": "S2",
+          "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
           "text": "外场半个月无明显磨穿，磨损在预期内",
-          "quote": "打外场塑料拼接地板，目前已经半个月了，没有很明显的磨穿的现象",
-          "source_id": "S3",
+          "quote": "目前已经半个月了，没有很明显的磨穿的现象",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -132,7 +142,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -143,8 +155,8 @@
       "claims": [
         {
           "text": "抓地性依旧是超高水平",
-          "quote": "灵活性和抓地性依旧是超高的水平",
-          "source_id": "S2",
+          "quote": "抓地性依旧是超高的水平",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -152,6 +164,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "support": {
@@ -163,7 +177,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -174,7 +190,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -185,7 +203,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -197,15 +217,15 @@
         {
           "text": "鞋型流畅简约，速度感强",
           "quote": "整个鞋型非常流畅简约，速度感很强",
-          "source_id": "S5",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "蓝色鞋身橙色魔术贴对比鲜明",
-          "quote": "蓝色的鞋身，橙色的魔术贴很醒目，对比很鲜明",
-          "source_id": "S5",
+          "text": "魔术贴尾端尖头似狐狸尾巴，细节好评",
+          "quote": "整个魔术贴的尾端是尖头的，特别像狐狸的尾巴",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -213,20 +233,24 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "Fox1 & 2上脚对比丨颜值高的性能更差❓",
-          "source_id": "S4",
+          "source_id": "S3",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
           "quote": "综合来讲Fox1更偏实战，Fox2更偏穿搭，当然性能也不会差很多，🤏🏻主要是一些细节上的差异。",
-          "source_id": "S4",
+          "source_id": "S3",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -237,12 +261,12 @@
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "打外场塑料拼接地板，目前已经半个月了，没有很明显的磨穿的现象",
-        "source_id": "S3"
+        "quote": "目前已经半个月了，没有很明显的磨穿的现象",
+        "source_id": "S2"
       },
       "con": {
         "quote": "毕竟耐磨太差了",
-        "source_id": "S2"
+        "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -261,44 +285,43 @@
   "sources": [
     {
       "id": "S1",
-      "url": "https://www.bilibili.com/video/BV1CABgYKEsi",
-      "platform": "B站",
-      "published_at": "2024-12",
-      "title": "美国足科医生拆解评测 curry fox 1 福克斯 安德玛 篮球鞋- 新球鞋刽子手 第285期",
-      "chars": 284,
-      "rich": true
-    },
-    {
-      "id": "S2",
       "url": "https://www.bilibili.com/video/BV13ropYYEy1",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2025-04",
       "title": "【Sunzz潮课】这对吗 UA Curry Fox1 你礼貌吗？",
       "chars": 386,
       "rich": true
     },
     {
-      "id": "S3",
+      "id": "S2",
       "url": "https://www.bilibili.com/video/BV1jQyyBaE1N",
       "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
       "published_at": "2025-10",
       "title": "UA 福克斯一代 FOX1实战测评，低性价比训练鞋",
       "chars": 169,
       "rich": true
     },
     {
-      "id": "S4",
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV12MjC6yE11",
       "platform": "B站",
+      "author": "永远的斯蒂芬_STX",
+      "author_id": "182025232",
       "published_at": "2026-06",
       "title": "Fox1 & 2上脚对比丨颜值高的性能更差❓",
       "chars": 161,
       "rich": true
     },
     {
-      "id": "S5",
+      "id": "S4",
       "url": "https://m.hupu.com/bbs-share/629318758.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/629318758.html",
       "published_at": "2024-12",
       "title": "达龙·福克斯第1代签名鞋Curry Brand D.Fox1『实战测评』动如灵狐",
       "chars": 603,
@@ -309,31 +332,28 @@
     "verified_claims": 7,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1725,
-      "completion_tokens": 744,
-      "total_tokens": 2469,
+      "prompt_tokens": 1516,
+      "completion_tokens": 725,
+      "total_tokens": 2241,
       "prompt_tokens_details": {
         "cached_tokens": 0
       },
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1725
+      "prompt_cache_miss_tokens": 1516
     },
-    "latency_ms": 2419,
+    "latency_ms": 2360,
     "verifier": {
       "ok": true,
       "claims_checked": 7,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2670,
-        "completion_tokens": 199,
-        "total_tokens": 2869,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2670
+        "prompt_tokens": 2665,
+        "completion_tokens": 242,
+        "total_tokens": 2907,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2537
       },
-      "latency_ms": 884,
+      "latency_ms": 1811,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -357,7 +377,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "外场半月无明显磨穿"
+          "reason": "外场半月磨损在预期内"
         },
         "c5": {
           "about_target": true,
@@ -375,21 +395,23 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说蓝橙对比鲜明"
+          "reason": "细节好评，作者大爱"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 3,
       "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 2,
+      "off_dim": 3,
       "raw": 4
     },
     "unknown_dims": 4,
-    "perf_claims": 4
+    "perf_claims": 3,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "透气",

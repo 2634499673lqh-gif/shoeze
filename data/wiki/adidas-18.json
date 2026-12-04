@@ -52,7 +52,9 @@
       ],
       "coverage": "conflict",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "containment": {
       "label": "包裹",
@@ -80,7 +82,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "lightweight": {
       "label": "轻量",
@@ -91,7 +95,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -111,7 +117,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "breathability": {
       "label": "透气",
@@ -122,7 +130,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -142,7 +152,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "support": {
       "label": "支撑",
@@ -162,7 +174,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "stability": {
       "label": "稳定",
@@ -182,7 +196,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "bounce": {
       "label": "回弹",
@@ -200,9 +216,12 @@
           "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "looks": {
       "label": "颜值",
@@ -213,7 +232,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -251,7 +272,9 @@
       "published_at": "2021-06",
       "title": "EP761_米切尔3开箱实战：不用心的鞋，不用心的测",
       "chars": 219,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S2",
@@ -260,7 +283,9 @@
       "published_at": "2021-07",
       "title": "adidas 米切尔3代实战：性能在线 稳定有余 惊喜不足",
       "chars": 245,
-      "rich": true
+      "rich": true,
+      "author": "WEN鞋评",
+      "author_id": "358758049"
     },
     {
       "id": "S3",
@@ -269,7 +294,9 @@
       "published_at": "2021-08",
       "title": "【ENZO】米切尔3实战测评——在下滑的路上越滑越远",
       "chars": 354,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -278,7 +305,9 @@
       "published_at": "2022-10",
       "title": "你花过钱买过教训么？米切尔3代4代对比",
       "chars": 239,
-      "rich": true
+      "rich": true,
+      "author": "唐水杂货铺",
+      "author_id": "1331113168"
     },
     {
       "id": "S5",
@@ -287,7 +316,9 @@
       "published_at": "2021-07",
       "title": "【亚当球鞋】Vol.98 阿迪达斯米切尔3代 D.O.N Issue #3实战测评 没有惊喜没有意外",
       "chars": 161,
-      "rich": false
+      "rich": false,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S6",
@@ -296,7 +327,9 @@
       "published_at": "2021-11",
       "title": "米切尔3代实战测评：小钢炮推荐",
       "chars": 36,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S7",
@@ -305,7 +338,9 @@
       "published_at": "2023-02",
       "title": "【灰机聊鞋】阿迪达斯米切尔3实战感受来了，250，就值250。",
       "chars": 128,
-      "rich": false
+      "rich": false,
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406"
     }
   ],
   "stats": {
@@ -404,7 +439,9 @@
       "raw": 1
     },
     "unknown_dims": 3,
-    "perf_claims": 7
+    "perf_claims": 7,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

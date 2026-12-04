@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import sqlite3
 
-from models import DATA_DIR, load_json
+from models import DATA_DIR, is_low_quality_source, load_json
 
 DB_PATH = DATA_DIR / "shooze.db"
 
@@ -23,6 +23,45 @@ DIM_MAP = {
 }
 
 
+def review_by_url() -> dict[str, dict]:
+    """url → 最新一条抓取记录（同 url 多次抓取时后写入的覆盖先写入的）。"""
+    out: dict[str, dict] = {}
+    for name in ("review-texts.jsonl", "shihuo-notes.jsonl"):
+        path = DATA_DIR / name
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            rec = json.loads(line)
+            if rec.get("url"):
+                out[rec["url"]] = rec
+    return out
+
+
+def author_by_url(reviews: dict[str, dict]) -> dict[str, str]:
+    """url → 作者名。证据行本身不带作者，作者只在抓取层（review-texts / shihuo-notes）里。"""
+    out: dict[str, str] = {}
+    for url, rec in reviews.items():
+        author = (rec.get("up_name") or rec.get("author") or "").strip()
+        if author:
+            out.setdefault(url, author)
+    return out
+
+
+def gate_reason(e: dict, reviews: dict[str, dict]) -> str | None:
+    """来源质量闸门（与采集侧、语料侧共用同一套规则）。
+
+    评论席（B站·评论）按视频 URL 聚合，评论本身不是作者原文，不参与闸门。
+    """
+    if e.get("mock") or e.get("platform") == "B站·评论":
+        return None
+    rv = reviews.get(e["url"]) or {}
+    title = (rv.get("title") or e["snippet"].split("｜")[0])[:120]
+    text = " ".join((rv.get("desc") or "").split()) or e["snippet"]
+    return is_low_quality_source(title, text, (rv.get("up_name") or e.get("author") or ""))
+
+
 def llm_dim_signals() -> dict[str, dict[str, int]]:
     """逐维信号数来自实际参与评分的 LLM 抽取来源（排除 offtopic），与子分口径一致。"""
     ext_path = DATA_DIR / "llm-extracts.jsonl"
@@ -38,7 +77,7 @@ def llm_dim_signals() -> dict[str, dict[str, int]]:
             for line in (DATA_DIR / name).read_text(encoding="utf-8").splitlines()
             if line.strip()
         )
-        if r.get("ok")
+        if r.get("ok") and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or "")
     }
     out: dict[str, dict[str, int]] = {}
     for line in ext_path.read_text(encoding="utf-8").splitlines():
@@ -63,6 +102,21 @@ def main() -> None:
         path = DATA_DIR / name
         if path.exists():
             evidence += [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+    reviews = review_by_url()
+    # 来源质量闸门：假鞋广告 / 谍照发售新闻 / 外网搬运 / 外网汇总 / 带货 不进鞋库，
+    # 与采集侧（collect_articles）和语料侧（wiki_compile）共用同一套规则。
+    gated: dict[str, int] = {}
+    kept: list[dict] = []
+    for e in evidence:
+        reason = gate_reason(e, reviews)
+        if reason:
+            gated[reason] = gated.get(reason, 0) + 1
+            continue
+        kept.append(e)
+    evidence = kept
+    if gated:
+        print("来源质量闸门剔除：" + "，".join(f"{k}×{v}" for k, v in sorted(gated.items())))
 
     # 逐维真实来源数：优先使用实际参与评分的 LLM 抽取来源（排除 offtopic）；
     # 没有 LLM 抽取的鞋退回证据维度标签。供 UI 标注「暂无/无维源」。
@@ -112,6 +166,7 @@ def main() -> None:
             shoe_id TEXT NOT NULL REFERENCES shoes(id),
             platform TEXT NOT NULL,
             url TEXT NOT NULL,
+            author TEXT NOT NULL DEFAULT '',
             published_at TEXT NOT NULL,
             snippet TEXT NOT NULL,
             dimensions TEXT NOT NULL,
@@ -155,12 +210,15 @@ def main() -> None:
             for s in shoes
         ],
     )
+    authors = author_by_url(reviews)
     conn.executemany(
-        "INSERT INTO evidence (id, shoe_id, platform, url, published_at, snippet, dimensions, sentiment, mock) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO evidence (id, shoe_id, platform, url, author, published_at, snippet, dimensions, sentiment, mock) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         [
             (
-                e["id"], e["shoe_id"], e["platform"], e["url"], e["published_at"],
+                e["id"], e["shoe_id"], e["platform"], e["url"],
+                ((e.get("author") or "").strip() or authors.get(e["url"], "")) if not e.get("mock") else "",
+                e["published_at"],
                 e["snippet"], json.dumps(e["dimensions"], ensure_ascii=False), e["sentiment"],
                 1 if e.get("mock") else 0,
             )
@@ -179,8 +237,11 @@ def main() -> None:
     n_shoes = conn.execute("SELECT COUNT(*) FROM shoes").fetchone()[0]
     n_ev = conn.execute("SELECT COUNT(*) FROM evidence").fetchone()[0]
     n_fts = conn.execute("SELECT COUNT(*) FROM evidence_fts").fetchone()[0]
+    n_real, n_authored = conn.execute(
+        "SELECT SUM(mock = 0), SUM(mock = 0 AND author <> '') FROM evidence"
+    ).fetchone()
     conn.close()
-    print(f"built {DB_PATH.name}: shoes={n_shoes} evidence={n_ev} fts={n_fts}")
+    print(f"built {DB_PATH.name}: shoes={n_shoes} evidence={n_ev} fts={n_fts} 真实证据带作者={n_authored}/{n_real}")
 
 
 if __name__ == "__main__":

@@ -53,7 +53,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.6
     },
     "containment": {
       "label": "包裹",
@@ -71,9 +73,12 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "lightweight": {
       "label": "轻量",
@@ -84,7 +89,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -112,7 +119,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.6
     },
     "breathability": {
       "label": "透气",
@@ -123,7 +132,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -141,9 +152,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "support": {
       "label": "支撑",
@@ -163,7 +177,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "stability": {
       "label": "稳定",
@@ -183,7 +199,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "bounce": {
       "label": "回弹",
@@ -201,9 +219,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "looks": {
       "label": "颜值",
@@ -214,7 +235,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [],
@@ -241,7 +264,9 @@
       "published_at": "2020-08",
       "title": "【亚当球鞋】Vol.52 UA 恩比德1代 embiid #1 实战测评 大帝的新装",
       "chars": 228,
-      "rich": true
+      "rich": true,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S2",
@@ -250,7 +275,9 @@
       "published_at": "2020-10",
       "title": "【ENZO】恩比德1代 Embiid One 实战测评 老MicroG的感觉又回来了",
       "chars": 370,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S3",
@@ -259,7 +286,9 @@
       "published_at": "2026-02",
       "title": "【老鞋机测】“中锋不卖鞋”谁都不例外，UA 恩比德1代。",
       "chars": 235,
-      "rich": true
+      "rich": true,
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406"
     },
     {
       "id": "S4",
@@ -268,7 +297,9 @@
       "published_at": "2020-09",
       "title": "L7 测评｜绝不接受定义的 UA Embiid One",
       "chars": 274,
-      "rich": true
+      "rich": true,
+      "author": "L7",
+      "author_id": ""
     },
     {
       "id": "S5",
@@ -277,7 +308,9 @@
       "published_at": "2020-09",
       "title": "高端礼盒带编号！这双「签名鞋」初代就顶配！",
       "chars": 204,
-      "rich": true
+      "rich": true,
+      "author": "FLIGHTCLUB",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -358,7 +391,9 @@
       "raw": 3
     },
     "unknown_dims": 3,
-    "perf_claims": 6
+    "perf_claims": 6,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

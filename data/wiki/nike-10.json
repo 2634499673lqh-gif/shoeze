@@ -59,9 +59,12 @@
           "source_id": "S2",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "containment": {
       "label": "包裹",
@@ -72,7 +75,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -83,7 +88,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -94,7 +101,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -105,7 +114,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -116,7 +127,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -127,7 +140,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -138,7 +153,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -158,7 +175,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -186,7 +205,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     }
   },
   "controversies": [],
@@ -222,7 +243,9 @@
       "published_at": "2024-05",
       "title": "意外好穿❗KD17实战评测：12之后最好的KD，预定一个top10？性能均衡，脚感澎湃",
       "chars": 322,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -231,7 +254,9 @@
       "published_at": "2024-06",
       "title": "【Sunzz潮课】夹子球鞋！Nike KD17 失望大于期待！",
       "chars": 315,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S3",
@@ -240,7 +265,9 @@
       "published_at": "2024-06",
       "title": "「KD17长测拆解」近期最强耐克？跳投确实舒服，但也有许多不足！",
       "chars": 188,
-      "rich": true
+      "rich": true,
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652"
     },
     {
       "id": "S4",
@@ -249,7 +276,9 @@
       "published_at": "2024-07",
       "title": "KD17实战测评：兄弟们催更已久的KD17测评终于来了！！你说为啥作为一双正代签名鞋，后掌气垫用的竟然是Air Sole？！",
       "chars": 294,
-      "rich": true
+      "rich": true,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S5",
@@ -258,7 +287,9 @@
       "published_at": "2024-08",
       "title": "【实战测评】是软弹 还是泄力？| Nike KD17代 颜值有所回暖 实战表现乏善可陈",
       "chars": 162,
-      "rich": false
+      "rich": false,
+      "author": "Lil-Fundy",
+      "author_id": "355791346"
     },
     {
       "id": "S6",
@@ -267,7 +298,9 @@
       "published_at": "2024-09",
       "title": "KD17目前最好看的配色～为什么我试呢？",
       "chars": 136,
-      "rich": false
+      "rich": false,
+      "author": "鞋不压正的阿歪",
+      "author_id": "170205855"
     }
   ],
   "stats": {
@@ -360,7 +393,9 @@
       "raw": 1
     },
     "unknown_dims": 8,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 2,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

@@ -61,7 +61,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "containment": {
       "label": "包裹",
@@ -72,7 +74,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "lightweight": {
       "label": "轻量",
@@ -90,9 +94,12 @@
           "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "durability": {
       "label": "耐磨",
@@ -120,7 +127,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "breathability": {
       "label": "透气",
@@ -131,7 +140,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -142,7 +153,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -153,7 +166,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -173,7 +188,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -184,7 +201,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -212,7 +231,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     }
   },
   "controversies": [
@@ -262,7 +283,9 @@
       "published_at": "2024-08",
       "title": "【首发】实战测评！科比9低帮复刻VS元年！造型被完爆，实战也略输！What can I say？（zoom kobe9 elite low protro）",
       "chars": 228,
-      "rich": true
+      "rich": true,
+      "author": "庄维老师",
+      "author_id": "541345162"
     },
     {
       "id": "S2",
@@ -271,7 +294,9 @@
       "published_at": "2024-09",
       "title": "Kobe 9 Elite Protro实战短测：2分钟告诉你这双鞋的实战感受！如果你也喜欢科比球鞋那这双纯白复刻你真别错过！",
       "chars": 196,
-      "rich": true
+      "rich": true,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S3",
@@ -280,7 +305,9 @@
       "published_at": "2024-09",
       "title": "【ENZO】Kobe 9 Protro高帮版 实战测评",
       "chars": 396,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -289,7 +316,9 @@
       "published_at": "2024-10",
       "title": "【Sunzz潮课】两个缺点 Nike KOBE9 ELITE Low 别太冲动！",
       "chars": 510,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S5",
@@ -298,7 +327,9 @@
       "published_at": "2026-11",
       "title": "科比9精英实战长测｜可以奖励自己一双科比9",
       "chars": 328,
-      "rich": true
+      "rich": true,
+      "author": "Gary0501",
+      "author_id": "294046489"
     },
     {
       "id": "S6",
@@ -307,7 +338,9 @@
       "published_at": "2026-02",
       "title": "把科比9的鞋底磨平，需要多少场球？丨NIKE Kobe IX Protro EM（战损版）静态测评",
       "chars": 141,
-      "rich": false
+      "rich": false,
+      "author": "塞巴斯蒂安陀螺王",
+      "author_id": "495379568"
     },
     {
       "id": "S7",
@@ -316,7 +349,9 @@
       "published_at": "2026-04",
       "title": "实战测评 科比9 ELITE：可以，但是没必要",
       "chars": 63,
-      "rich": false
+      "rich": false,
+      "author": "天真无鞋的小马过河",
+      "author_id": "48713428"
     }
   ],
   "stats": {
@@ -409,7 +444,9 @@
       "raw": 1
     },
     "unknown_dims": 6,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

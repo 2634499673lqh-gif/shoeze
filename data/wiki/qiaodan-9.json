@@ -51,7 +51,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.5
     },
     "containment": {
       "label": "包裹",
@@ -69,9 +71,12 @@
           "source_id": "S1",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "lightweight": {
       "label": "轻量",
@@ -82,7 +87,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -93,7 +100,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -104,7 +113,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -124,7 +135,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -142,9 +155,12 @@
           "source_id": "S1",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.75
     },
     "stability": {
       "label": "稳定",
@@ -155,7 +171,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -166,7 +184,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -194,7 +214,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     }
   },
   "controversies": [
@@ -229,7 +251,9 @@
       "published_at": "2023-11",
       "title": "毒牙3.0实战测评！宽脚后卫实战口粮好鞋！",
       "chars": 321,
-      "rich": true
+      "rich": true,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S2",
@@ -238,7 +262,9 @@
       "published_at": "2024-07",
       "title": "【布拉格方程】中乔毒牙3.0『实战体验分享』｜吹爆它！近几个月最给我惊喜的球鞋！",
       "chars": 222,
-      "rich": true
+      "rich": true,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S3",
@@ -247,7 +273,9 @@
       "published_at": "2024-10",
       "title": "毒牙3这双实战篮球鞋是我之前错过的“小宝藏”鞋款！这个性价比可以冲了！",
       "chars": 209,
-      "rich": true
+      "rich": true,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     },
     {
       "id": "S4",
@@ -256,7 +284,9 @@
       "published_at": "2024-11",
       "title": "毒牙3&PRO3对比测评｜究竟是什么造成销量的差距",
       "chars": 223,
-      "rich": true
+      "rich": true,
+      "author": "高胜禹Jammy",
+      "author_id": "454017630"
     },
     {
       "id": "S5",
@@ -265,7 +295,9 @@
       "published_at": "2024-07",
       "title": "毒牙3实战分享，穿第二场就已经脱胶了",
       "chars": 109,
-      "rich": false
+      "rich": false,
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023"
     },
     {
       "id": "S6",
@@ -274,7 +306,9 @@
       "published_at": "2025-03",
       "title": "【布拉格方程】中乔毒牙3.5｜3.0对比｜耐磨依旧是问题！",
       "chars": 111,
-      "rich": false
+      "rich": false,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     }
   ],
   "stats": {
@@ -355,7 +389,9 @@
       "raw": 2
     },
     "unknown_dims": 6,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

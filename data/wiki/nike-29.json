@@ -10,7 +10,7 @@
     "kobe 6",
     "zk6"
   ],
-  "generated_at": "2026-12-03T08:43:31+0000",
+  "generated_at": "2026-12-04T02:48:24+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,24 +18,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a1e8b49f652ceec4ffa4ca666df0acd1ae2559d6f2ece6cf000abbd2c6084906",
+  "evidence_hash": "b2180ebc0df33c183ef190f51a91467756b4b6c2bde3e87ef23bd51e6a3fd0f9",
   "corpus": {
-    "sources": 12,
-    "chars": 1846,
+    "sources": 5,
+    "chars": 1100,
     "rich_sources": 4
   },
-  "status": "ok",
-  "summary": "耐克Kobe 6 Protro汇总 12 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：缓震、稳定。",
+  "status": "thin",
+  "summary": "耐克Kobe 6 Protro汇总 5 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：稳定。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "复刻后跟泡棉软，几场强度就塌陷",
+          "text": "复刻后跟泡棉软，强度几场就塌陷",
           "quote": "5.6复刻后跟泡棉软，几场强度就塌陷前高后低",
           "source_id": "S3",
           "polarity": "con",
@@ -43,17 +43,19 @@
           "kind": "off_dim"
         },
         {
-          "text": "前高后低很严重，影响跟腱小腿",
-          "quote": "听来听去就是前高后低很严重，会影响跟腱小腿",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "泡棉衰减慢，十场才将将磨合开",
+          "quote": "十场左右泡棉衰减都得有一半了，zk6才将将磨合开",
+          "source_id": "S3",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -64,7 +66,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -75,7 +79,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -86,7 +92,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -97,7 +105,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -108,7 +118,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
@@ -119,19 +131,29 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前高后低影响跟腱小腿",
+          "text": "前高后低严重，影响跟腱小腿",
           "quote": "听来听去就是前高后低很严重，会影响跟腱小腿",
           "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前高后低致小腿跟腱酸",
+          "quote": "几场强度就塌陷前高后低，小腿跟腱贼酸",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -139,7 +161,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -150,17 +174,19 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值确实是很不错",
+          "text": "颜值确实很不错",
           "quote": "不过颜值确实是很不错",
           "source_id": "S4",
           "polarity": "pro",
@@ -170,24 +196,43 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "十场左右泡棉衰减都得有一半了，zk6才将将磨合开",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "5.6复刻后跟泡棉软，几场强度就塌陷前高后低",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
   "fit_notes": [],
   "best_for": [
     "颜值"
   ],
   "not_for": [
-    "缓震",
     "稳定"
   ],
-  "caveats": [],
+  "caveats": [
+    "缓震"
+  ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1Kz4y127Uf",
       "platform": "B站",
+      "author": "爱德华鞋评",
+      "author_id": "390044565",
       "published_at": "2021-03",
       "title": "Kobe 6 Protro和元年科比6代对比测评",
       "chars": 170,
@@ -197,6 +242,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1aL4y187DF",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-09",
       "title": "【ENZO】跟腱杀手？Kobe 6 Protro实战测评 对比Hyperattack",
       "chars": 425,
@@ -206,6 +253,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1xhRnYyECR",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2025-03",
       "title": "zk6全明星深度实战测评！是不是韭菜鞋？和zk4、zk5怎么选？",
       "chars": 263,
@@ -215,6 +264,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1rPK56tEui",
       "platform": "B站",
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023",
       "published_at": "2026-07",
       "title": "都说科比6实战强，我穿它怎么就不得劲儿",
       "chars": 182,
@@ -222,106 +273,42 @@
     },
     {
       "id": "S5",
-      "url": "https://www.bilibili.com/video/BV1V34y1H7G7",
-      "platform": "B站",
-      "published_at": "2022-07",
-      "title": "真是开箱 莆田灭世实战版本 zk6 科比6 季后赛,所见即所得。实在是太完美了",
-      "chars": 110,
-      "rich": false
-    },
-    {
-      "id": "S6",
-      "url": "https://www.bilibili.com/video/BV1Cs5NzrEfq",
-      "platform": "B站",
-      "published_at": "2025-05",
-      "title": "H12 Kobe 6 Protro 3.0 “ALL-STAR”科比6全明星黑红开箱",
-      "chars": 116,
-      "rich": false
-    },
-    {
-      "id": "S7",
-      "url": "https://www.bilibili.com/video/BV1CFtuzHEkT",
-      "platform": "B站",
-      "published_at": "2025-08",
-      "title": "Nike Kobe 6 Protro 科比6代！青峰侠【Star版本】实战首选！",
-      "chars": 89,
-      "rich": false
-    },
-    {
-      "id": "S8",
-      "url": "https://www.bilibili.com/video/BV1vYxy6UEEy",
-      "platform": "B站",
-      "published_at": "2026-10",
-      "title": "【全新升级】ZK6@Star.S 全新模具 双气垫大底全方位解析 Protro的中底外观➕元年的实战脚感",
-      "chars": 175,
-      "rich": false
-    },
-    {
-      "id": "S9",
-      "url": "https://www.bilibili.com/video/BV1WAyxzGERa",
-      "platform": "B站",
-      "published_at": "2026-11",
-      "title": "VF科比6对比Star科比6 市面两家中流砥柱 究竟该选择谁？",
-      "chars": 70,
-      "rich": false
-    },
-    {
-      "id": "S10",
-      "url": "https://www.bilibili.com/video/BV11x1czVEHB",
-      "platform": "B站",
-      "published_at": "2026-11",
-      "title": "科比6暴力橙实战测评",
-      "chars": 26,
-      "rich": false
-    },
-    {
-      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1vqsk65EZL",
       "platform": "B站",
+      "author": "温水字世瑜",
+      "author_id": "3546855092783443",
       "published_at": "2026-11",
       "title": "科比6测评 star 双气垫 全网唯一真实客观测评",
       "chars": 60,
       "rich": false
-    },
-    {
-      "id": "S12",
-      "url": "https://www.bilibili.com/video/BV11t4P69EVH",
-      "platform": "B站",
-      "published_at": "2026-11",
-      "title": "【DK made】Zoom Kobe 6 Protro Dodgers PE 圆头系带 减震防滑 蓝白道奇队 实战篮球鞋 科比6代 馒头不够的兄弟可以看看",
-      "chars": 160,
-      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 1,
+    "verified_claims": 5,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2196,
-      "completion_tokens": 590,
-      "total_tokens": 2786,
+      "prompt_tokens": 1463,
+      "completion_tokens": 582,
+      "total_tokens": 2045,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2196
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 695
     },
-    "latency_ms": 1907,
+    "latency_ms": 2106,
     "verifier": {
       "ok": true,
       "claims_checked": 5,
-      "dropped": 1,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 1714,
-        "completion_tokens": 178,
-        "total_tokens": 1892,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1714
+        "prompt_tokens": 1635,
+        "completion_tokens": 181,
+        "total_tokens": 1816,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1507
       },
-      "latency_ms": 905,
+      "latency_ms": 821,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -332,20 +319,20 @@
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称前高后低影响跟腱"
+          "polarity": "pro",
+          "reason": "称zk6十场才磨合开"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "泡棉塌陷非耐磨"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称前高后低影响跟腱"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "前高后低影响跟腱小腿"
+          "reason": "称前高后低致跟腱酸"
         },
         "c5": {
           "about_target": true,
@@ -357,7 +344,7 @@
     },
     "claim_kinds": {
       "perf": 1,
-      "config": 0,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
@@ -365,7 +352,9 @@
       "raw": 0
     },
     "unknown_dims": 9,
-    "perf_claims": 1
+    "perf_claims": 1,
+    "covered_dims": 1,
+    "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
     "缓震",

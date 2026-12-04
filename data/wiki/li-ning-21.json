@@ -8,7 +8,7 @@
     "利刃 6",
     "利刃六"
   ],
-  "generated_at": "2026-12-03T07:50:03+0000",
+  "generated_at": "2026-12-04T02:52:49+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,67 +16,121 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ea0c6e19674e8f9f59afbb0411524ec344277cd60b1b747573a7a5ec0a6a7928",
+  "evidence_hash": "0909e0abdd72acaa3b0eb6606f99e3f828acdc0dcded34ab1d82f9fe1d596b57",
   "corpus": {
-    "sources": 19,
-    "chars": 2532,
+    "sources": 20,
+    "chars": 2653,
     "rich_sources": 7
   },
   "status": "ok",
-  "summary": "李宁利刃6汇总 19 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：回弹、颜值。短板：包裹。存在分歧：支撑。",
+  "summary": "李宁利刃6汇总 20 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、轻量、支撑、回弹、颜值。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "宽脚穿脱费劲",
-          "quote": "静态上脚挺好，就是宽脚穿脱太费劲了",
-          "source_id": "S17",
-          "polarity": "con",
+          "text": "全掌䨻科技脚感反馈灵敏",
+          "quote": "全掌䨻科技脚感反馈灵敏",
+          "source_id": "S19",
+          "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "config"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "全掌䨻科技脚感反馈灵敏，鞋身轻质，突破变向的时候很灵活，支撑到位。",
+          "source_id": "S19",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "编织鞋面包裹贴合",
+          "quote": "编织鞋面包裹贴合",
+          "source_id": "S19",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "最上面鞋带孔系紧后勒脚腕",
+          "quote": "最上面鞋带孔系紧之后勒脚腕",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋身轻质",
+          "quote": "鞋身轻质",
+          "source_id": "S19",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "编织鞋面包裹贴合，打外场、内场都适配，正常脚选常规尺码。",
+          "source_id": "S19",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -87,7 +141,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -98,95 +154,21 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "配合护踝才是完全体",
-          "quote": "利刃6配合护踝才是完全体",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "系紧最上鞋带孔勒脚腕",
-          "quote": "最上面鞋带孔系紧之后勒脚腕",
-          "source_id": "S6",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "评论反问篮球鞋不该内扣吗",
-          "quote": "篮球鞋不就应该内扣吗？又不是通勤穿的",
-          "source_id": "S5",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "总结称更快更弹",
-          "quote": "更快更弹的加强版利刃4",
-          "source_id": "S11",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "comment"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "齐天配色小细节多",
-          "quote": "既然叫齐天那必然和齐天大圣有关，小细节还是蛮多的",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "简洁外观藏华丽细节",
-          "quote": "全新配色的利刃六简洁的外观，藏着华丽的细节",
-          "source_id": "S7",
+          "text": "突破变向时支撑到位",
+          "quote": "支撑到位",
+          "source_id": "S19",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -194,51 +176,121 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "更快更弹的加强版利刃4",
+          "quote": "更快更弹的加强版利刃4",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "整体浅白素雅外观，颜值很耐看",
+          "quote": "整体浅白素雅外观，颜值很耐看",
+          "source_id": "S19",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "简洁的外观，藏着华丽的细节",
+          "quote": "简洁的外观，藏着华丽的细节",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "support",
-      "topic": "支撑",
+      "dim": "containment",
+      "topic": "包裹",
       "pro": {
-        "quote": "利刃6配合护踝才是完全体",
-        "source_id": "S6"
+        "quote": "编织鞋面包裹贴合",
+        "source_id": "S19"
       },
       "con": {
         "quote": "最上面鞋带孔系紧之后勒脚腕",
         "source_id": "S6"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "宽脚穿脱费劲",
-      "quote": "静态上脚挺好，就是宽脚穿脱太费劲了",
-      "source_id": "S17"
+      "text": "正常脚选常规尺码",
+      "quote": "正常脚选常规尺码",
+      "source_id": "S19"
     },
     {
-      "text": "系紧最上鞋带孔勒脚腕",
-      "quote": "最上面鞋带孔系紧之后勒脚腕",
-      "source_id": "S6"
+      "text": "宽脚穿脱太费劲",
+      "quote": "宽脚穿脱太费劲了",
+      "source_id": "S17"
     }
   ],
   "best_for": [
+    "缓震",
+    "轻量",
+    "支撑",
     "回弹",
     "颜值"
   ],
-  "not_for": [
-    "包裹"
-  ],
+  "not_for": [],
   "caveats": [
-    "支撑"
+    "包裹"
   ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV15oJ9zkEwK",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2025-09",
       "title": "【布拉格方程】利刃6上脚初体验|这是利刃4Pro?",
       "chars": 217,
@@ -248,6 +300,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV12NabzsEsn",
       "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
       "published_at": "2025-09",
       "title": "这么多团队鞋，为什么只有利刃持续霸榜？利刃6 开箱+实战简评",
       "chars": 279,
@@ -257,6 +311,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1bAn4zZE1y",
       "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
       "published_at": "2025-09",
       "title": "鞋会开箱 李宁 利刃6 齐天",
       "chars": 189,
@@ -266,6 +322,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1qsHkzQETv",
       "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
       "published_at": "2025-09",
       "title": "实战团队鞋标杆❗️会是实战党的期盼？｜李宁利刃6拆解",
       "chars": 164,
@@ -275,6 +333,8 @@
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV1kEnBzjEy9",
       "platform": "B站",
+      "author": "流星的百宝箱",
+      "author_id": "3546970704579394",
       "published_at": "2025-09",
       "title": "利刃6力线内扣？不实战的测评你敢看吗？",
       "chars": 145,
@@ -284,6 +344,8 @@
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV12m1LBvE3f",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2025-11",
       "title": "【布拉格方程】给利刃6泼泼冷水！不是我的实战神鞋了！",
       "chars": 192,
@@ -293,6 +355,8 @@
       "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5503717",
       "platform": "识货",
+      "author": "鹄途道长",
+      "author_id": "",
       "published_at": "2025-09",
       "title": "用实战说话！利刃6到底好不好穿？",
       "chars": 254,
@@ -302,6 +366,8 @@
       "id": "S8",
       "url": "https://www.bilibili.com/video/BV1CXYGz3E28",
       "platform": "B站",
+      "author": "鹄途道长爱篮球",
+      "author_id": "2554172",
       "published_at": "2025-09",
       "title": "优缺点详解，利刃6长测！买前必看！",
       "chars": 136,
@@ -311,6 +377,8 @@
       "id": "S9",
       "url": "https://www.bilibili.com/video/BV1zYngzAEdM",
       "platform": "B站",
+      "author": "希德-SID",
+      "author_id": "111563245",
       "published_at": "2025-09",
       "title": "利刃6实战表现很满意！",
       "chars": 28,
@@ -320,6 +388,8 @@
       "id": "S10",
       "url": "https://www.bilibili.com/video/BV1DCHYzmESu",
       "platform": "B站",
+      "author": "黑皮熊猫_",
+      "author_id": "151459664",
       "published_at": "2025-09",
       "title": "利刃6实战评测",
       "chars": 88,
@@ -329,6 +399,8 @@
       "id": "S11",
       "url": "https://www.bilibili.com/video/BV1PjYTzhE2C",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2025-09",
       "title": "利刃6实战测评：结构再优化！卷出来的实战神装！",
       "chars": 102,
@@ -338,6 +410,8 @@
       "id": "S12",
       "url": "https://www.bilibili.com/video/BV1wmp9z8Ect",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2025-09",
       "title": "【布拉格方程】历代最强耐磨？！利刃6双配色开箱",
       "chars": 93,
@@ -347,6 +421,8 @@
       "id": "S13",
       "url": "https://www.bilibili.com/video/BV1BkJQz5ERK",
       "platform": "B站",
+      "author": "温水字世瑜",
+      "author_id": "3546855092783443",
       "published_at": "2025-09",
       "title": "利刃6测评",
       "chars": 16,
@@ -356,6 +432,8 @@
       "id": "S14",
       "url": "https://www.bilibili.com/video/BV1pQraBAEDA",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2026-01",
       "title": "【布拉格方程】利刃6V2黑曜石『上脚初体验』",
       "chars": 120,
@@ -365,6 +443,8 @@
       "id": "S15",
       "url": "https://www.bilibili.com/video/BV1GDkjBrEEC",
       "platform": "B站",
+      "author": "JeffFive_",
+      "author_id": "277670732",
       "published_at": "2026-01",
       "title": "玩配色还得是利刃！李宁利刃6V2李小龙配色开箱",
       "chars": 128,
@@ -374,6 +454,8 @@
       "id": "S16",
       "url": "https://www.bilibili.com/video/BV1ZH1VzeEhY",
       "platform": "B站",
+      "author": "bili_3706949545757432",
+      "author_id": "3706949545757432",
       "published_at": "2026-11",
       "title": "LiNing李宁 利刃6V2 实战篮球鞋",
       "chars": 73,
@@ -383,6 +465,8 @@
       "id": "S17",
       "url": "https://www.bilibili.com/video/BV1SJ4b6KE22",
       "platform": "B站",
+      "author": "名字懒得取啊",
+      "author_id": "180714636",
       "published_at": "2026-11",
       "title": "趁双十一真实测评李宁利刃6的硬伤！",
       "chars": 120,
@@ -392,6 +476,8 @@
       "id": "S18",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5573143",
       "platform": "识货",
+      "author": "小蛛分享",
+      "author_id": "",
       "published_at": "2025-11",
       "title": "利刃系列对比！利刃5low 利刃5v2 利刃6基本信息数据对比！",
       "chars": 108,
@@ -399,8 +485,21 @@
     },
     {
       "id": "S19",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6117742",
+      "platform": "识货",
+      "author": "土龙弟弟c3Y0",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "李宁利刃6万花筒配色上脚分享✨",
+      "chars": 121,
+      "rich": false
+    },
+    {
+      "id": "S20",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6155030",
       "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
       "published_at": "2026-11",
       "title": "利刃5v2🆚利刃6❗有很大升级吗❓❗",
       "chars": 80,
@@ -408,118 +507,99 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 3,
+    "verified_claims": 8,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2883,
-      "completion_tokens": 991,
-      "total_tokens": 3874,
+      "prompt_tokens": 3003,
+      "completion_tokens": 782,
+      "total_tokens": 3785,
       "prompt_tokens_details": {
-        "cached_tokens": 896
+        "cached_tokens": 2176
       },
-      "prompt_cache_hit_tokens": 896,
-      "prompt_cache_miss_tokens": 1987
+      "prompt_cache_hit_tokens": 2176,
+      "prompt_cache_miss_tokens": 827
     },
-    "latency_ms": 2949,
+    "latency_ms": 2969,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 3,
+      "claims_checked": 8,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2039,
-        "completion_tokens": 336,
-        "total_tokens": 2375,
-        "prompt_tokens_details": {
-          "cached_tokens": 128
-        },
+        "prompt_tokens": 1642,
+        "completion_tokens": 288,
+        "total_tokens": 1930,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1911
+        "prompt_cache_miss_tokens": 1514
       },
-      "latency_ms": 1833,
+      "latency_ms": 1687,
       "verdicts": {
         "c1": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "说的是利刃6V2非目标款"
+          "reason": "明确说利刃6且直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "宽脚穿脱费劲属实"
+          "polarity": "pro",
+          "reason": "明确说利刃6且直接支持"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "疑问标题非事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说利刃6勒脚腕"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "配护踝才完全体"
+          "reason": "明确说利刃6且直接支持"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "系紧勒脚腕属实"
+          "polarity": "pro",
+          "reason": "明确说利刃6且直接支持"
         },
         "c6": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "疑问标题非结论"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "总结直接评价利刃6"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "反问非肯定内扣"
+          "polarity": "pro",
+          "reason": "明确说利刃6且直接支持"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "总结称更快更弹"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "齐天细节多属实"
-        },
-        "c10": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "简洁外观华丽细节"
+          "reason": "明确说利刃6且直接支持"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
-      "config": 0,
+      "perf": 6,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
-      "comment": 1,
-      "off_dim": 4,
-      "raw": 0
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 2
     },
-    "unknown_dims": 9,
-    "perf_claims": 1
+    "unknown_dims": 3,
+    "perf_claims": 6,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
-    "耐磨",
     "透气",
     "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ]
 }

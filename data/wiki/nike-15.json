@@ -9,7 +9,7 @@
     "sabrina1",
     "sabrina 1"
   ],
-  "generated_at": "2026-12-03T08:43:28+0000",
+  "generated_at": "2026-12-04T02:32:41+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,42 +17,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7916b7d2d1e0fd0bb4526a682c46e74642a842e4f4d60f07a448c23dc736d828",
+  "evidence_hash": "6d96f1dc85b5a137c509ea6f9618fa742270fd3878892a22d8ea5cc70bfad580",
   "corpus": {
     "sources": 9,
-    "chars": 1804,
-    "rich_sources": 6
+    "chars": 1612,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "耐克Sabrina 1汇总 9 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：稳定、颜值。短板：缓震、支撑。",
+  "summary": "耐克Sabrina 1汇总 9 个真实来源、9 条可核验说法（覆盖 5/10 维）。优势：透气、颜值。短板：缓震、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌React泡棉加前掌气垫，配置合理",
-          "quote": "中底：采用全掌react泡棉+前掌气垫",
-          "source_id": "S6",
+          "text": "全掌React加前掌气垫，但Zoom很薄",
+          "quote": "采用全掌react泡棉+前掌气垫",
+          "source_id": "S5",
           "polarity": "neutral",
           "verified": true,
           "kind": "config"
         },
         {
-          "text": "中底强度不高，足弓支撑拉垮",
-          "quote": "足弓支撑拉垮，中底强度也不高",
-          "source_id": "S6",
+          "text": "气垫偏薄，缓震感受有限",
+          "quote": "这Zoom可真够薄的！",
+          "source_id": "S9",
           "polarity": "con",
           "verified": true,
-          "kind": "fit"
+          "kind": "config"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -63,7 +65,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -74,7 +78,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -85,27 +91,31 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源提及，仅描述/不表态",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面采用多种透气网布材料拼接",
+          "text": "鞋面采用透气网布材料",
           "quote": "多种透气且强度高的网布材料拼接而成",
-          "source_id": "S6",
-          "polarity": "neutral",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -116,63 +126,78 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "足弓支撑为0，刚性强度不高",
-          "quote": "刚性强度不高、足弓支撑为0",
-          "source_id": "S6",
+          "text": "足弓支撑拉垮，高足弓需换鞋垫",
+          "quote": "足弓支撑拉垮",
+          "source_id": "S5",
           "polarity": "con",
           "verified": true,
-          "kind": "fit"
+          "kind": "advice"
         },
         {
-          "text": "高足弓需要支撑鞋垫",
-          "quote": "高足弓需要支撑鞋垫的一款偏向大众化的签名鞋",
-          "source_id": "S6",
+          "text": "刚性强度不高，抗扭较差",
+          "quote": "刚性强度不高",
+          "source_id": "S5",
           "polarity": "con",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "NIKE Sabrina1 实战测评！刚性强度不高、足弓支撑为0！不过对于...",
-          "source_id": "S6",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "中底强度不高但稳定性够用",
           "quote": "中底强度也不高，但是稳定性居然还够用",
-          "source_id": "S6",
-          "polarity": "pro",
+          "source_id": "S5",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "perf"
+          "kind": "config"
+        },
+        {
+          "text": "没有强度可言，大体重慎选",
+          "quote": "这双鞋没有强度可言，大体重或者力量型选手慎选",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "bounce": {
@@ -184,35 +209,39 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "颜值很帅，元素丰富",
-          "quote": "颜值我觉得真的好帅啊！真的能看出很多元素",
-          "source_id": "S6",
+          "text": "颜值很帅，外观好看",
+          "quote": "颜值我觉得真的好帅啊",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "外观好看",
-          "quote": "但外观真的好好看",
-          "source_id": "S6",
-          "polarity": "pro",
+          "text": "外观依旧很科比",
+          "quote": "外观依旧很科比",
+          "source_id": "S3",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -220,206 +249,229 @@
     {
       "text": "鞋面需要磨合",
       "quote": "鞋面需要磨合",
-      "source_id": "S6"
+      "source_id": "S5"
+    },
+    {
+      "text": "高足弓建议更换支撑鞋垫",
+      "quote": "高足弓需要支撑鞋垫",
+      "source_id": "S5"
     }
   ],
   "best_for": [
-    "稳定",
+    "透气",
     "颜值"
   ],
   "not_for": [
     "缓震",
-    "支撑"
+    "支撑",
+    "稳定"
   ],
   "caveats": [],
   "sources": [
     {
       "id": "S1",
-      "url": "https://www.bilibili.com/video/BV1Bh4y1V7hv",
-      "platform": "B站",
-      "published_at": "2023-07",
-      "title": "（罕见nike女篮球员签名鞋）美国足科医生拆解评测 Nike Sabrina 1 耐克 篮球鞋- 新球鞋刽子手 第164期",
-      "chars": 278,
-      "rich": true
-    },
-    {
-      "id": "S2",
       "url": "https://www.bilibili.com/video/BV1RG411S7fu",
       "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
       "published_at": "2023-11",
       "title": "NIKE Sabrina1实战测评：有人说它是科比鞋和G.T. CUT 1的平替？草率了兄弟，这双鞋跟你们想象的可能不太一样！",
       "chars": 194,
       "rich": true
     },
     {
-      "id": "S3",
+      "id": "S2",
       "url": "https://www.bilibili.com/video/BV19J4m1p73b",
       "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
       "published_at": "2024-04",
       "title": "NIKE Sabrina1 萨布丽娜一代实战测评，短时间实战神器",
       "chars": 161,
       "rich": true
     },
     {
-      "id": "S4",
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV15S411w7HS",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2024-07",
       "title": "【Sunzz潮课】对比测评 Nike Sabrina1 和 2 有什么不同？",
       "chars": 336,
       "rich": true
     },
     {
-      "id": "S5",
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1u3GR6qEJz",
       "platform": "B站",
+      "author": "Jerry张_一般鞋评",
+      "author_id": "7291421",
       "published_at": "2026-05",
       "title": "别等 4 代了！先搞懂 Sabrina123 哪代才是你的菜",
       "chars": 166,
       "rich": true
     },
     {
-      "id": "S6",
+      "id": "S5",
       "url": "https://www.bilibili.com/read/cv25498351",
       "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
       "published_at": "2023-08",
       "title": "NIKE Sabrina1 实战测评！刚性强度不高、足弓支撑为0！不过对于...",
       "chars": 370,
       "rich": true
     },
     {
-      "id": "S7",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1Fp4y1G7ME",
       "platform": "B站",
+      "author": "千宇ACL",
+      "author_id": "3461569771998021",
       "published_at": "2023-08",
       "title": "Sabrina1代实战测评——灵动版的詹20+增强版的莫兰特一代❗",
       "chars": 140,
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1xz4y1L79W",
       "platform": "B站",
+      "author": "伊川同学",
+      "author_id": "177961951",
       "published_at": "2023-09",
       "title": "【Sabrina1实战测评】换一副鞋垫，就是双后卫“神鞋”！",
       "chars": 127,
       "rich": false
     },
     {
-      "id": "S9",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1RiXhBCEFx",
       "platform": "B站",
+      "author": "椰子只吃肉",
+      "author_id": "1929473215",
       "published_at": "2026-03",
       "title": "Sabrina1 一年体验",
       "chars": 32,
       "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1Bh4y1V7hv",
+      "platform": "B站·评论",
+      "author": "tubob",
+      "author_id": "7134492",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 86,
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 1,
+    "verified_claims": 9,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2070,
-      "completion_tokens": 815,
-      "total_tokens": 2885,
+      "prompt_tokens": 1915,
+      "completion_tokens": 830,
+      "total_tokens": 2745,
       "prompt_tokens_details": {
         "cached_tokens": 0
       },
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2070
+      "prompt_cache_miss_tokens": 1915
     },
-    "latency_ms": 2556,
+    "latency_ms": 3315,
     "verifier": {
       "ok": true,
       "claims_checked": 9,
-      "dropped": 1,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2904,
-        "completion_tokens": 292,
-        "total_tokens": 3196,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2904
+        "prompt_tokens": 2648,
+        "completion_tokens": 301,
+        "total_tokens": 2949,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2520
       },
-      "latency_ms": 1480,
+      "latency_ms": 1522,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述配置未评价"
+          "reason": "描述配置，未评价好坏"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文明确负面"
+          "reason": "评论指气垫薄"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述鞋面材料"
+          "polarity": "pro",
+          "reason": "明确说透气网布"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文明确负面"
+          "reason": "足弓支撑拉垮"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "需支撑鞋垫属负面"
+          "reason": "刚性不高抗扭差"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "稳定性够用为肯定"
+          "polarity": "neutral",
+          "reason": "强度低但稳定够用"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确夸颜值"
+          "polarity": "con",
+          "reason": "无强度大体重慎选"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确夸外观"
+          "reason": "颜值帅外观好看"
         },
         "c9": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "评论非测评事实"
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "外观像科比，中性描述"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 2,
-      "advice": 0,
-      "fit": 3,
+      "perf": 4,
+      "config": 3,
+      "advice": 2,
+      "fit": 0,
       "comment": 0,
       "off_dim": 0,
       "raw": 1
     },
     "unknown_dims": 7,
-    "perf_claims": 3
+    "perf_claims": 4,
+    "covered_dims": 3,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",
     "包裹",
     "轻量",
     "耐磨",
-    "透气",
     "抓地",
+    "稳定",
     "回弹"
   ]
 }

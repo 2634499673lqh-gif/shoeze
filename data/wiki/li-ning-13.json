@@ -58,7 +58,9 @@
       ],
       "coverage": "known",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.85
     },
     "containment": {
       "label": "包裹",
@@ -94,7 +96,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "lightweight": {
       "label": "轻量",
@@ -122,7 +126,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "durability": {
       "label": "耐磨",
@@ -150,7 +156,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "breathability": {
       "label": "透气",
@@ -161,7 +169,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -197,7 +207,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "support": {
       "label": "支撑",
@@ -225,7 +237,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "stability": {
       "label": "稳定",
@@ -245,7 +259,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "bounce": {
       "label": "回弹",
@@ -265,7 +281,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -301,7 +319,9 @@
       ],
       "coverage": "conflict",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.7
     }
   },
   "controversies": [
@@ -358,7 +378,9 @@
       "published_at": "2022-06",
       "title": "驭帅16开箱实战分享：这很安踏！",
       "chars": 256,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -367,7 +389,9 @@
       "published_at": "2022-06",
       "title": "李宁驭帅16实战评测！驭帅16悄么声儿上市了，“驭帅买单不买双”这个说法到底对不对？今天来带铁子们看一看！",
       "chars": 233,
-      "rich": true
+      "rich": true,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     },
     {
       "id": "S3",
@@ -376,7 +400,9 @@
       "published_at": "2022-08",
       "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
       "chars": 322,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -385,7 +411,9 @@
       "published_at": "2022-08",
       "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
       "chars": 381,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S5",
@@ -394,7 +422,9 @@
       "published_at": "2022-08",
       "title": "【无恰】驭帅16实战测评｜性能跟颜值一样拉跨？鞋楦改回宽脚",
       "chars": 410,
-      "rich": true
+      "rich": true,
+      "author": "啥都不会的路西法",
+      "author_id": "652554603"
     },
     {
       "id": "S6",
@@ -403,7 +433,9 @@
       "published_at": "2022-06",
       "title": "【球鞋日记】李宁 驭帅16 实战测评——比驭帅15还要水桶的全位置实战鞋",
       "chars": 601,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/54213960.html"
     },
     {
       "id": "S7",
@@ -412,7 +444,9 @@
       "published_at": "2022-09",
       "title": "驭帅16半个月外场实战体验",
       "chars": 555,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/55413738.html"
     }
   ],
   "stats": {
@@ -577,7 +611,9 @@
       "raw": 0
     },
     "unknown_dims": 3,
-    "perf_claims": 16
+    "perf_claims": 16,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "透气",

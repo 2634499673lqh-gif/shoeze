@@ -10,7 +10,7 @@
     "trae1",
     "trae young 1"
   ],
-  "generated_at": "2026-12-04T02:09:21+0000",
+  "generated_at": "2026-12-04T02:31:38+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,14 +18,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "cfd37d4cfafed740048d41fe97354a8993d5a87a0c4d9e3cb8d12ea3e64030b1",
+  "evidence_hash": "1eeadf22bc8350847db6d79c1c3c5df3e4ff07bd5fed4c0ef6142d7bd9f66b1f",
   "corpus": {
-    "sources": 8,
-    "chars": 2286,
+    "sources": 7,
+    "chars": 2169,
     "rich_sources": 5
   },
   "status": "ok",
-  "summary": "adidasTrae Young 1汇总 8 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、回弹。短板：耐磨。存在分歧：包裹、抓地、支撑、稳定。",
+  "summary": "adidasTrae Young 1汇总 7 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、回弹。短板：耐磨。存在分歧：包裹、抓地、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -35,7 +35,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "后跟Boost缓震好，落地不震腿不震脑",
+          "text": "后跟BOOST缓震好，落地不震脑",
           "quote": "后跟的BOOST大幅提升了缓震性能，脚感非常舒适，跑跳落地不会震脑壳",
           "source_id": "S4",
           "polarity": "pro",
@@ -43,7 +43,7 @@
           "kind": "perf"
         },
         {
-          "text": "后掌Boost缓震稳定，表现很好",
+          "text": "后掌boost缓震表现很好",
           "quote": "中底的优点都在这双鞋的后跟，boost一如既往的稳定。缓震表现很好不震腿不震脑",
           "source_id": "S5",
           "polarity": "pro",
@@ -53,6 +53,8 @@
       ],
       "coverage": "known",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
       "single_source": false
     },
     "containment": {
@@ -63,7 +65,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面织物厚实，包裹和锁定感没问题",
+          "text": "鞋面织物厚实，包裹锁定没问题",
           "quote": "鞋面织物比想象中更厚更坚韧，包裹性和锁定感都没毛病",
           "source_id": "S4",
           "polarity": "pro",
@@ -71,7 +73,7 @@
           "kind": "perf"
         },
         {
-          "text": "鞋带毫无卵用，鞋面热身二十分钟就散",
+          "text": "鞋带装饰，鞋面热身即散",
           "quote": "鞋带只能说: 毫无卵用，纯属装饰。然后就是这个鞋面的包裹。过去一直都是国产的中低端鞋款会出现穿久了鞋面散掉没强度，但是这",
           "source_id": "S5",
           "polarity": "con",
@@ -81,6 +83,8 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
       "single_source": false
     },
     "lightweight": {
@@ -92,7 +96,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -102,7 +108,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋底纹路细密橡胶硬度不高，外场磨损快",
+          "text": "橡胶硬度不高，外场磨损快",
           "quote": "由于鞋底的纹路较为细密，而且橡胶硬度不高，高强度外场实战应该磨损还是会比较快",
           "source_id": "S4",
           "polarity": "con",
@@ -112,6 +118,8 @@
       ],
       "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true,
       "raw_evidence": [
         {
@@ -119,6 +127,7 @@
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -132,7 +141,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -142,7 +153,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外底防滑抓地非常出色，满足变相需求",
+          "text": "外底防滑抓地非常出色",
           "quote": "外底的防滑抓地性能非常出色，两侧都设计了上翻纹路，能够满足地板流球员的变相需求",
           "source_id": "S4",
           "polarity": "pro",
@@ -150,7 +161,7 @@
           "kind": "perf"
         },
         {
-          "text": "内侧三道杠位置抓地打滑",
+          "text": "内侧三道杠处抓地打滑",
           "quote": "整双鞋的抓地哪里都没问题 除了这内侧的三道杠 让我录制素材的时候打滑好几次",
           "source_id": "S5",
           "polarity": "con",
@@ -160,6 +171,8 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
       "single_source": false
     },
     "support": {
@@ -170,7 +183,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "中底分区上翻强化侧墙支撑，蹬地有保护",
+          "text": "中底上翻结构强化侧墙支撑",
           "quote": "中底的分区设计和上翻结构强化了侧墙的支撑力，能够在蹬地时提供额外的保护",
           "source_id": "S4",
           "polarity": "pro",
@@ -188,6 +201,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "stability": {
@@ -198,7 +213,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防侧翻没问题，重心低大底加宽",
+          "text": "防侧翻没问题，重心低大底宽",
           "quote": "这双鞋的防侧翻没有什么太大问题，超低的重心、加宽的大底，ls的上包",
           "source_id": "S5",
           "polarity": "pro",
@@ -206,7 +221,7 @@
           "kind": "perf"
         },
         {
-          "text": "抗扭有问题，足弓位置易弯折",
+          "text": "抗扭有问题，足弓易弯折",
           "quote": "开箱我们就说了这双鞋抗扭有点问题，不只是左右抗扭容易，同时在足弓的位置是弯折的点",
           "source_id": "S5",
           "polarity": "con",
@@ -216,6 +231,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "bounce": {
@@ -226,7 +243,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌LIGHTSTRIKE回弹干脆，场地感好",
+          "text": "前掌LIGHTSTRIKE回弹干脆",
           "quote": "前掌也保留了LIGHTSTRIKE的干脆回弹和场地感，更有利于灵活发挥",
           "source_id": "S4",
           "polarity": "pro",
@@ -236,6 +253,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "looks": {
@@ -247,7 +266,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
   "controversies": [
@@ -306,7 +327,7 @@
   ],
   "fit_notes": [
     {
-      "text": "建议买大一码起，尽量试穿",
+      "text": "建议买大一码并试穿",
       "quote": "建议买大一码起，并且尽量去试穿一下吧",
       "source_id": "S3"
     }
@@ -329,6 +350,8 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1aF411a7mp",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-10",
       "title": "【ENZO】穿上它就能百步吹羊吗？特雷杨1代 实战测评",
       "chars": 257,
@@ -338,6 +361,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1aL411G7xw",
       "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
       "published_at": "2021-10",
       "title": "特雷杨1代 开箱/拆解/实战测评/众测 X都让你一个人装完了！",
       "chars": 283,
@@ -347,6 +372,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/read/cv18733106",
       "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
       "published_at": "2022-09",
       "title": "特雷杨1-2代基本对比｜重点再聊聊二代实战几场后的体验",
       "chars": 505,
@@ -356,6 +383,8 @@
       "id": "S4",
       "url": "https://www.baicaio.com/article/199314.html",
       "platform": "媒体",
+      "author": "阿奎罗（白菜哦）",
+      "author_id": "",
       "published_at": "2021-10",
       "title": "特雷杨一代Adidas Trae Young 1签名球鞋开箱上脚评测",
       "chars": 471,
@@ -365,6 +394,8 @@
       "id": "S5",
       "url": "https://m.163.com/dy/article_cambrian/GOAAFBH70529EN9B.html",
       "platform": "媒体",
+      "author": "WEN鞋评",
+      "author_id": "",
       "published_at": "2021-11",
       "title": "WEN鞋评｜第一代签名鞋就翻车？特雷杨一代实战测评",
       "chars": 419,
@@ -374,6 +405,8 @@
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV1DU4y1A73q",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2021-10",
       "title": "特雷杨1代实战测评",
       "chars": 131,
@@ -383,47 +416,40 @@
       "id": "S7",
       "url": "https://www.bilibili.com/video/BV14T4y1f7DG",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2021-10",
       "title": "EP799_特雷杨1代开箱初体验：只有2个鞋带孔，这鞋能行吗？",
       "chars": 103,
-      "rich": false
-    },
-    {
-      "id": "S8",
-      "url": "https://www.bilibili.com/video/BV1Cb4y1W7cQ",
-      "platform": "B站",
-      "published_at": "2022-03",
-      "title": "拆解评测 阿迪达斯 adidas Trae Young 1 特雷杨 篮球鞋- 新球鞋刽子手 第90期",
-      "chars": 117,
       "rich": false
     }
   ],
   "stats": {
     "verified_claims": 12,
-    "dropped_claims": 1,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2377,
-      "completion_tokens": 1213,
-      "total_tokens": 3590,
+      "prompt_tokens": 2257,
+      "completion_tokens": 1142,
+      "total_tokens": 3399,
       "prompt_tokens_details": {
-        "cached_tokens": 2176
+        "cached_tokens": 1664
       },
-      "prompt_cache_hit_tokens": 2176,
-      "prompt_cache_miss_tokens": 201
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 593
     },
-    "latency_ms": 4107,
+    "latency_ms": 3955,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
-      "dropped": 1,
+      "claims_checked": 12,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 5453,
-        "completion_tokens": 478,
-        "total_tokens": 5931,
+        "prompt_tokens": 5195,
+        "completion_tokens": 436,
+        "total_tokens": 5631,
         "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 5197
+        "prompt_cache_miss_tokens": 4939
       },
-      "latency_ms": 2772,
+      "latency_ms": 2664,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -435,19 +461,19 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确目标鞋款，直接肯定后掌缓震"
+          "reason": "明确目标鞋款，直接肯定缓震"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确目标鞋款，直接肯定包裹锁定"
+          "reason": "明确目标鞋款，直接肯定包裹"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确目标鞋款，直接否定包裹"
+          "reason": "明确目标鞋款，否定鞋带包裹"
         },
         "c5": {
           "about_target": true,
@@ -459,25 +485,25 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确目标鞋款，直接肯定抓地"
+          "reason": "明确目标鞋款，肯定抓地"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确目标鞋款，指出局部打滑"
+          "reason": "明确目标鞋款，指出打滑"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确目标鞋款，直接肯定侧墙支撑"
+          "reason": "明确目标鞋款，肯定侧墙支撑"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确目标鞋款，直接否定足弓支撑"
+          "reason": "明确目标鞋款，否定足弓支撑"
         },
         "c10": {
           "about_target": true,
@@ -495,13 +521,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述前掌回弹场地感"
-        },
-        "c13": {
-          "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "引文出自评论区非测评结论"
+          "reason": "直接描述前掌回弹干脆"
         }
       }
     },
@@ -515,7 +535,9 @@
       "raw": 1
     },
     "unknown_dims": 3,
-    "perf_claims": 10
+    "perf_claims": 10,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

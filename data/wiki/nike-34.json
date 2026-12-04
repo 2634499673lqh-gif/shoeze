@@ -13,7 +13,7 @@
     "kyrie infinity 8",
     "infinity"
   ],
-  "generated_at": "2026-12-03T08:43:24+0000",
+  "generated_at": "2026-12-04T02:32:59+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -21,26 +21,26 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "d1e9381721676231d9cdfe58999329bb4cd681a92a2bea6d40cb63aee25f0366",
+  "evidence_hash": "9326ab3af97b8a3c8a70f62b410f77e6fe4703b82caf0024ba745f74197432c8",
   "corpus": {
-    "sources": 12,
-    "chars": 2915,
-    "rich_sources": 9
+    "sources": 11,
+    "chars": 2534,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克Kyrie 8汇总 12 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：抓地。短板：稳定。存在分歧：缓震、支撑。",
+  "summary": "耐克Kyrie 8汇总 11 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震、抓地。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "中底软弹脚感是突出优点",
           "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-          "source_id": "S9",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -48,22 +48,16 @@
         {
           "text": "气垫爽歪歪",
           "quote": "气垫爽歪歪",
-          "source_id": "S9",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
-        },
-        {
-          "text": "强度一高就足底酸",
-          "quote": "强度一高就足底酸",
-          "source_id": "S10",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "containment": {
@@ -75,7 +69,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -86,13 +82,16 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "国产轻武器，手机，电脑，电动车） 当up讲国产细节:设计师都没有想到。",
-          "source_id": "S6",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -106,7 +105,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -117,7 +118,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -129,7 +132,7 @@
         {
           "text": "抓地性是突出优点",
           "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-          "source_id": "S9",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -137,6 +140,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "support": {
@@ -149,15 +154,15 @@
         {
           "text": "鞋面软但支撑其实挺强",
           "quote": "鞋面软，但是支撑其实还是挺强的",
-          "source_id": "S9",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
           "text": "鞋面太软不好穿",
-          "quote": "鞋面太软",
-          "source_id": "S9",
+          "quote": "鞋面太软！Nike Kyrie 8 Infinity 不好穿",
+          "source_id": "S8",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -165,27 +170,22 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "实战感觉快飞了，脚踝疼",
-          "quote": "一实战我人感觉都快飞了",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -196,7 +196,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -207,46 +209,33 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
   "controversies": [
-    {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-        "source_id": "S9"
-      },
-      "con": {
-        "quote": "强度一高就足底酸",
-        "source_id": "S10"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
     {
       "dim": "support",
       "topic": "支撑",
       "pro": {
         "quote": "鞋面软，但是支撑其实还是挺强的",
-        "source_id": "S9"
+        "source_id": "S8"
       },
       "con": {
-        "quote": "鞋面太软",
-        "source_id": "S9"
+        "quote": "鞋面太软！Nike Kyrie 8 Infinity 不好穿",
+        "source_id": "S8"
       },
       "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [],
   "best_for": [
+    "缓震",
     "抓地"
   ],
-  "not_for": [
-    "稳定"
-  ],
+  "not_for": [],
   "caveats": [
-    "缓震",
     "支撑"
   ],
   "sources": [
@@ -254,6 +243,8 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1ur4y1C7T9",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-11",
       "title": "【ENZO】连主人都看不下去了！最差欧文签名鞋？欧文8实战测评(Kyrie Infinity)",
       "chars": 409,
@@ -263,6 +254,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1Yg411N7WA",
       "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
       "published_at": "2021-11",
       "title": "欧文8实战评测！来看看欧文8到底是不是像其他球鞋博主说的那么差？",
       "chars": 244,
@@ -270,89 +263,98 @@
     },
     {
       "id": "S3",
-      "url": "https://www.bilibili.com/video/BV1EF411T7Mt",
-      "platform": "B站",
-      "published_at": "2022-04",
-      "title": "欧文8真假对比测评！正品VS灭世纯原VS普通纯原，到底有什么区别？进来一起看看！",
-      "chars": 381,
-      "rich": true
-    },
-    {
-      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1WZ4y147af",
       "platform": "B站",
+      "author": "-司空千夜-",
+      "author_id": "282826608",
       "published_at": "2022-05",
       "title": "真的垃圾！NIKE KYRIE INFINITY 欧文8一个月实战之后疯狂吐槽！",
       "chars": 209,
       "rich": true
     },
     {
-      "id": "S5",
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1eW4y177Kc",
       "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
       "published_at": "2022-11",
       "title": "最后的签名鞋？深度解析 测评 欧文8 / 欧文9",
       "chars": 201,
       "rich": true
     },
     {
-      "id": "S6",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV17g411E7Wn",
       "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
       "published_at": "2022-12",
       "title": "【亚当球鞋】耐克与欧文的绝唱之作 Nike Kyrie 8 欧文8代 实战测评",
       "chars": 213,
       "rich": true
     },
     {
-      "id": "S7",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1km4y1r7F4",
       "platform": "B站",
+      "author": "秋天叶子ja",
+      "author_id": "3461577684552151",
       "published_at": "2023-03",
       "title": "Kyrie 8 Infinity CY实战版本 欧文8 原声拆解 欣赏",
       "chars": 170,
       "rich": true
     },
     {
-      "id": "S8",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV17m4y1B7gZ",
       "platform": "B站",
+      "author": "国泰民安io",
+      "author_id": "3493091241626178",
       "published_at": "2023-04",
       "title": "实战篮球鞋欧文8白冰蓝对比测评！注意了，这款非常容易被混发！避坑干货来了",
       "chars": 414,
       "rich": true
     },
     {
-      "id": "S9",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV17g4y1m7dQ",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2024-01",
       "title": "【Sunzz潮课】欧文8 鞋面太软！Nike Kyrie 8 Infinity 不好穿！",
       "chars": 380,
       "rich": true
     },
     {
-      "id": "S10",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1uU4y1d7VL",
       "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
       "published_at": "2022-03",
       "title": "欧文8实战测评：欧文本人都在吐槽的欧文8，真的有那么拉？场外实战来帮你排雷！",
       "chars": 109,
       "rich": false
     },
     {
-      "id": "S11",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1j44y1S7TC",
       "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
       "published_at": "2022-12",
       "title": "Kyrie8实战测评：这是目前为止最好的欧文签名鞋？耐心看完这7分钟，你会发现我俩对这双鞋是有一个两种不同的感受！",
       "chars": 117,
       "rich": false
     },
     {
-      "id": "S12",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1Z5y7YaEhW",
       "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
       "published_at": "2024-10",
       "title": "【购买推荐】nike Kyrie8 欧文九 又水桶又欧文的体验",
       "chars": 68,
@@ -360,76 +362,61 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 5,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2910,
-      "completion_tokens": 672,
-      "total_tokens": 3582,
+      "prompt_tokens": 2630,
+      "completion_tokens": 593,
+      "total_tokens": 3223,
       "prompt_tokens_details": {
-        "cached_tokens": 2688
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 2688,
-      "prompt_cache_miss_tokens": 222
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 2118
     },
-    "latency_ms": 2238,
+    "latency_ms": 2415,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
+      "claims_checked": 5,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2193,
-        "completion_tokens": 260,
-        "total_tokens": 2453,
-        "prompt_tokens_details": {
-          "cached_tokens": 512
-        },
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 1681
+        "prompt_tokens": 1848,
+        "completion_tokens": 185,
+        "total_tokens": 2033,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1720
       },
-      "latency_ms": 1054,
+      "latency_ms": 1268,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说欧文8中底软弹是优点"
+          "reason": "正文明确说欧文8中底软弹是优点"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确指欧文8气垫爽"
+          "reason": "评论明确说欧文8气垫爽"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论说欧文8高强度足底酸"
+          "polarity": "pro",
+          "reason": "正文明确说抓地是突出优点"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确抓地是突出优点"
+          "reason": "评论明确说支撑挺强"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称欧文8支撑挺强"
-        },
-        "c6": {
-          "about_target": true,
-          "entailed": true,
           "polarity": "con",
-          "reason": "标题称鞋面太软不好穿"
-        },
-        "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "评论称实战快飞脚踝疼"
+          "reason": "标题明确说鞋面太软不好穿"
         }
       }
     },
@@ -439,11 +426,13 @@
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
+      "off_dim": 1,
       "raw": 1
     },
     "unknown_dims": 6,
-    "perf_claims": 3
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",

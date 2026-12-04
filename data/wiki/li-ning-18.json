@@ -58,7 +58,9 @@
       ],
       "coverage": "known",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.65
     },
     "containment": {
       "label": "包裹",
@@ -86,7 +88,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.9
     },
     "lightweight": {
       "label": "轻量",
@@ -106,7 +110,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "durability": {
       "label": "耐磨",
@@ -142,7 +148,9 @@
       ],
       "coverage": "known",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.8
     },
     "breathability": {
       "label": "透气",
@@ -170,7 +178,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.8
     },
     "grip": {
       "label": "抓地",
@@ -206,7 +216,9 @@
       ],
       "coverage": "known",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.8
     },
     "support": {
       "label": "支撑",
@@ -242,7 +254,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.9
     },
     "stability": {
       "label": "稳定",
@@ -270,7 +284,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "bounce": {
       "label": "回弹",
@@ -298,7 +314,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.8
     },
     "looks": {
       "label": "颜值",
@@ -326,7 +344,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.75
     }
   },
   "controversies": [],
@@ -379,7 +399,9 @@
       "published_at": "2025-03",
       "title": "【Sunzz潮课】李宁音速13 快速犀利且灵活！",
       "chars": 259,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S2",
@@ -388,7 +410,9 @@
       "published_at": "2025-03",
       "title": "又是版本答案！李宁音速13实战测评：真帅啊，我的哥",
       "chars": 361,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S3",
@@ -397,7 +421,9 @@
       "published_at": "2025-04",
       "title": "【ENZO】音速13实战测评：篮球鞋一定要有跑鞋属性！但没必要用力过猛！",
       "chars": 370,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S4",
@@ -406,7 +432,9 @@
       "published_at": "2025-04",
       "title": "【李宁音速13 | 疾速战靴 稳赢全场】",
       "chars": 454,
-      "rich": true
+      "rich": true,
+      "author": "俊逸分享",
+      "author_id": ""
     },
     {
       "id": "S5",
@@ -415,7 +443,9 @@
       "published_at": "2025-05",
       "title": "李宁 音速13 篮球鞋",
       "chars": 137,
-      "rich": true
+      "rich": true,
+      "author": "南派悟",
+      "author_id": ""
     },
     {
       "id": "S6",
@@ -424,7 +454,9 @@
       "published_at": "2026-04",
       "title": "｜音速13｜轻战破局，贴地飞行的速度利器",
       "chars": 636,
-      "rich": true
+      "rich": true,
+      "author": "胖丁U5w8",
+      "author_id": ""
     },
     {
       "id": "S7",
@@ -433,7 +465,9 @@
       "published_at": "2025-03",
       "title": "【布拉格方程】颜值是真能打！李宁音速13上脚初体验",
       "chars": 96,
-      "rich": false
+      "rich": false,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S8",
@@ -442,7 +476,9 @@
       "published_at": "2025-03",
       "title": "音速13实战测评❗25年迄今为止T0宽脚实战鞋❗好跑好突好投，还支持更多脚步❗",
       "chars": 151,
-      "rich": false
+      "rich": false,
+      "author": "庄维老师",
+      "author_id": "541345162"
     },
     {
       "id": "S9",
@@ -451,7 +487,9 @@
       "published_at": "2025-03",
       "title": "音速13、12实战感受对比",
       "chars": 32,
-      "rich": false
+      "rich": false,
+      "author": "小阿甜-",
+      "author_id": "445683872"
     },
     {
       "id": "S10",
@@ -460,7 +498,9 @@
       "published_at": "2025-03",
       "title": "用实战说话🫵🏻关于音速13的三个痛点反馈",
       "chars": 136,
-      "rich": false
+      "rich": false,
+      "author": "不爱后撤步13",
+      "author_id": "447745225"
     },
     {
       "id": "S11",
@@ -469,7 +509,9 @@
       "published_at": "2025-09",
       "title": "新配色戳中我！这双球鞋内外场都能打🏀",
       "chars": 89,
-      "rich": false
+      "rich": false,
+      "author": "永恒梦魇麻了",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -652,7 +694,9 @@
       "raw": 0
     },
     "unknown_dims": 0,
-    "perf_claims": 20
+    "perf_claims": 20,
+    "covered_dims": 10,
+    "thin_reason": null
   },
   "unknown_dimensions": []
 }

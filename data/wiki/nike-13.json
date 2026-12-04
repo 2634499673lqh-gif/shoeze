@@ -69,7 +69,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.8
     },
     "containment": {
       "label": "包裹",
@@ -97,7 +99,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "lightweight": {
       "label": "轻量",
@@ -125,7 +129,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "durability": {
       "label": "耐磨",
@@ -153,7 +159,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "breathability": {
       "label": "透气",
@@ -171,9 +179,12 @@
           "source_id": "S6",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "grip": {
       "label": "抓地",
@@ -209,7 +220,9 @@
       ],
       "coverage": "known",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.65
     },
     "support": {
       "label": "支撑",
@@ -237,7 +250,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "stability": {
       "label": "稳定",
@@ -273,7 +288,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "bounce": {
       "label": "回弹",
@@ -293,7 +310,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.9
     },
     "looks": {
       "label": "颜值",
@@ -336,9 +355,12 @@
           "source_id": "S3",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.75
     }
   },
   "controversies": [],
@@ -375,7 +397,9 @@
       "published_at": "2024-01",
       "title": "【ENZO】能打现代篮球的Air Force 1？布克一代 (Book 1) 实战测评",
       "chars": 270,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S2",
@@ -384,7 +408,9 @@
       "published_at": "2025-05",
       "title": "谈一谈book1实战感受",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/632331689.html"
     },
     {
       "id": "S3",
@@ -393,7 +419,9 @@
       "published_at": "2025-07",
       "title": "新入三双实战鞋：book1，nxxt，驭帅ultralow",
       "chars": 465,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/633517008.html"
     },
     {
       "id": "S4",
@@ -402,7 +430,9 @@
       "published_at": "2025-09",
       "title": "布克首双战靴！Nike Book 1 实战&穿搭双修天花板",
       "chars": 484,
-      "rich": true
+      "rich": true,
+      "author": "握德玛日记888",
+      "author_id": ""
     },
     {
       "id": "S5",
@@ -411,7 +441,9 @@
       "published_at": "2025-10",
       "title": "果断避雷⁉️颜值好看但这用料真一言难尽⁉️",
       "chars": 199,
-      "rich": true
+      "rich": true,
+      "author": "金州_curry",
+      "author_id": ""
     },
     {
       "id": "S6",
@@ -420,7 +452,9 @@
       "published_at": "2025-12",
       "title": "｜2025 年度鞋王｜又是穿搭属性>实战的⁉️ 那我今年的年度鞋王榜中啊肯定要有布克一代了！尤其是众多白色系的啊，基本上都入了个遍！不过这个耐高配色是这种珠光皮的，就非常容易褶皱！鞋面强度透气还是舒适程度，也都没有布料荔枝皮那么好，我是感觉",
       "chars": 280,
-      "rich": true
+      "rich": true,
+      "author": "做你的一半E2z4",
+      "author_id": ""
     },
     {
       "id": "S7",
@@ -429,7 +463,9 @@
       "published_at": "2026-01",
       "title": "「实战党必看！布克一代测评：3招解锁球场霸主模式」",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "author": "i驰小天才",
+      "author_id": ""
     },
     {
       "id": "S8",
@@ -438,7 +474,9 @@
       "published_at": "2024-05",
       "title": "这布克一代的气垫气压真是杠杠的，前后双气垫，实战性能直接拉满#原声拆解 #球鞋测评 #实战篮球鞋",
       "chars": 100,
-      "rich": false
+      "rich": false,
+      "author": "e鞋评",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -615,7 +653,9 @@
       "raw": 2
     },
     "unknown_dims": 0,
-    "perf_claims": 16
+    "perf_claims": 16,
+    "covered_dims": 10,
+    "thin_reason": null
   },
   "unknown_dimensions": []
 }

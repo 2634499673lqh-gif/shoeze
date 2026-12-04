@@ -60,7 +60,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.7
     },
     "containment": {
       "label": "包裹",
@@ -95,9 +97,12 @@
           "source_id": "S9",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "lightweight": {
       "label": "轻量",
@@ -117,7 +122,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "durability": {
       "label": "耐磨",
@@ -135,9 +142,12 @@
           "source_id": "S10",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "breathability": {
       "label": "透气",
@@ -148,7 +158,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -159,7 +171,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "support": {
       "label": "支撑",
@@ -187,7 +201,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -214,9 +230,12 @@
           "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "bounce": {
       "label": "回弹",
@@ -234,6 +253,7 @@
           "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -241,9 +261,12 @@
           "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "looks": {
       "label": "颜值",
@@ -279,7 +302,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.7
     }
   },
   "controversies": [
@@ -347,7 +372,9 @@
       "published_at": "2020-09",
       "title": "【高祖讲鞋】安踏KT6实战测评，适用人群，穿搭",
       "chars": 413,
-      "rich": true
+      "rich": true,
+      "author": "高祖讲货",
+      "author_id": "327714547"
     },
     {
       "id": "S2",
@@ -356,7 +383,9 @@
       "published_at": "2020-10",
       "title": "【ENZO】KT6实战测评——稳若泰山的又一国产佳作！",
       "chars": 328,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S3",
@@ -365,7 +394,9 @@
       "published_at": "2020-11",
       "title": "EP682_KT6长测+拆解：球鞋实战到位，静待汤普森满血回归",
       "chars": 478,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S4",
@@ -374,7 +405,9 @@
       "published_at": "2021-05",
       "title": "【亚当球鞋】Vol.85 安踏KT6 LOW 实战测评 中庸才是王道？",
       "chars": 260,
-      "rich": true
+      "rich": true,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S5",
@@ -383,7 +416,9 @@
       "published_at": "2021-10",
       "title": "安踏KT6高山流水开箱测评，不是射手的我也想穿射手鞋",
       "chars": 341,
-      "rich": true
+      "rich": true,
+      "author": "瑰来之日",
+      "author_id": "284063962"
     },
     {
       "id": "S6",
@@ -392,7 +427,9 @@
       "published_at": "2024-11",
       "title": "【Sunzz潮课】安踏 KT6 堆料怪不好穿！",
       "chars": 269,
-      "rich": true
+      "rich": true,
+      "author": "Sunzz潮课",
+      "author_id": "307146265"
     },
     {
       "id": "S7",
@@ -401,7 +438,9 @@
       "published_at": "2020-09",
       "title": "【元气装备】KT6实战测评——总体很棒，纯射手的福音，瑕疵需注意",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/38284686.html"
     },
     {
       "id": "S8",
@@ -410,7 +449,9 @@
       "published_at": "2020-09",
       "title": "【安踏KT6】开箱&实战测评",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/38286508.html"
     },
     {
       "id": "S9",
@@ -419,7 +460,9 @@
       "published_at": "2020-11",
       "title": "KT6实战测评——射手的不二之选",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/39008512.html"
     },
     {
       "id": "S10",
@@ -428,7 +471,9 @@
       "published_at": "2020-11",
       "title": "KT6首发配色长篇实战测评——体验顶级射手的脚感",
       "chars": 602,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/38990163.html"
     },
     {
       "id": "S11",
@@ -437,7 +482,9 @@
       "published_at": "2021-04",
       "title": "KT6实战简评",
       "chars": 287,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/42497063.html"
     },
     {
       "id": "S12",
@@ -446,7 +493,9 @@
       "published_at": "2020-09",
       "title": "KT6实战测评：华丽变身的颜值与实战兼备的球星战靴？",
       "chars": 114,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S13",
@@ -455,7 +504,9 @@
       "published_at": "2020-10",
       "title": "【亚当球鞋】Vol.57 安踏KT6 克莱汤普森6代实战测评",
       "chars": 143,
-      "rich": false
+      "rich": false,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S14",
@@ -464,7 +515,9 @@
       "published_at": "2020-11",
       "title": "舍友宿舍开箱kt6",
       "chars": 81,
-      "rich": false
+      "rich": false,
+      "author": "法国玄宗齐达内",
+      "author_id": "385625573"
     },
     {
       "id": "S15",
@@ -473,7 +526,9 @@
       "published_at": "2021-02",
       "title": "安踏ANTA KT6实战测评",
       "chars": 125,
-      "rich": false
+      "rich": false,
+      "author": "MannoSports",
+      "author_id": "613836272"
     },
     {
       "id": "S16",
@@ -482,7 +537,9 @@
       "published_at": "2021-04",
       "title": "kt6山水觉 淡雅的配色中透露着实战的力量！",
       "chars": 50,
-      "rich": false
+      "rich": false,
+      "author": "球鞋线报",
+      "author_id": "1549729423"
     },
     {
       "id": "S17",
@@ -491,7 +548,9 @@
       "published_at": "2021-05",
       "title": "安踏kt6不动如山测评",
       "chars": 65,
-      "rich": false
+      "rich": false,
+      "author": "不想学习上班",
+      "author_id": "2025737280"
     },
     {
       "id": "S18",
@@ -500,7 +559,9 @@
       "published_at": "2020-04",
       "title": "年度实战神鞋预定? 安踏KT6",
       "chars": 50,
-      "rich": false
+      "rich": false,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/34758536.html"
     }
   ],
   "stats": {
@@ -629,7 +690,9 @@
       "raw": 5
     },
     "unknown_dims": 4,
-    "perf_claims": 4
+    "perf_claims": 4,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

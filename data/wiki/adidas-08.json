@@ -53,7 +53,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "containment": {
       "label": "包裹",
@@ -81,7 +83,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75
     },
     "lightweight": {
       "label": "轻量",
@@ -109,7 +113,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "durability": {
       "label": "耐磨",
@@ -120,7 +126,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "breathability": {
       "label": "透气",
@@ -131,7 +139,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
@@ -151,7 +161,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "support": {
       "label": "支撑",
@@ -162,7 +174,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -182,7 +196,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     },
     "bounce": {
       "label": "回弹",
@@ -193,7 +209,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -213,7 +231,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     }
   },
   "controversies": [
@@ -273,7 +293,9 @@
       "published_at": "2022-09",
       "title": "特雷杨2代实战测评：极致稳定且异常灵活，两类球员的福音。非典型后卫好鞋！trae2意外之喜！",
       "chars": 230,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -282,7 +304,9 @@
       "published_at": "2022-10",
       "title": "【亚当球鞋】变化并不明显 Adidas Trae Young 2 阿迪达斯 特雷杨2代 实战测评",
       "chars": 227,
-      "rich": true
+      "rich": true,
+      "author": "亚当球鞋",
+      "author_id": "293724370"
     },
     {
       "id": "S3",
@@ -291,7 +315,9 @@
       "published_at": "2022-10",
       "title": "EP900_特雷杨2代实战体验：适合宽脚，但是宽脚穿不进去",
       "chars": 286,
-      "rich": true
+      "rich": true,
+      "author": "极客鞋谈",
+      "author_id": "15047978"
     },
     {
       "id": "S4",
@@ -300,7 +326,9 @@
       "published_at": "2022-11",
       "title": "【ENZO】特雷杨2代 (Trae Young 2) 实战测评：阿迪今年第二好的实战鞋 但你不一定穿得进去",
       "chars": 348,
-      "rich": true
+      "rich": true,
+      "author": "ENZO1204",
+      "author_id": "177699597"
     },
     {
       "id": "S5",
@@ -309,7 +337,9 @@
       "published_at": "2023-01",
       "title": "【九方上脚】脚背杀手特雷杨!尺码&清洗&脚感一分钟解答 | Adidas 吹杨2",
       "chars": 185,
-      "rich": true
+      "rich": true,
+      "author": "九方_NOISAM",
+      "author_id": "10524077"
     },
     {
       "id": "S6",
@@ -318,7 +348,9 @@
       "published_at": "2022-09",
       "title": "特雷杨2代！最逆天的穿脱体验…阿迪定位最高的签名鞋！/吹羊2代",
       "chars": 142,
-      "rich": false
+      "rich": false,
+      "author": "庄维老师",
+      "author_id": "541345162"
     },
     {
       "id": "S7",
@@ -327,7 +359,9 @@
       "published_at": "2022-10",
       "title": "Adidas 特雷杨2代 Trae Young2实战初体验",
       "chars": 132,
-      "rich": false
+      "rich": false,
+      "author": "MannoSports",
+      "author_id": "613836272"
     },
     {
       "id": "S8",
@@ -336,7 +370,9 @@
       "published_at": "2022-10",
       "title": "adidas Trae Young 2实战测评！特雷杨2代有点当年老天足的味道！实战能比一代好么？看测评！",
       "chars": 136,
-      "rich": false
+      "rich": false,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     }
   ],
   "stats": {
@@ -435,7 +471,9 @@
       "raw": 0
     },
     "unknown_dims": 4,
-    "perf_claims": 8
+    "perf_claims": 8,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "耐磨",

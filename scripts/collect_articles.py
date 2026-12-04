@@ -14,7 +14,7 @@ import time
 import urllib.parse
 
 from collect import UA, rule_extract, strip_tags
-from models import DATA_DIR, load_json
+from models import DATA_DIR, is_low_quality_source, load_json
 
 import http.cookiejar
 import urllib.request
@@ -28,21 +28,72 @@ def make_opener():
     return op
 
 
-def article_text(op, cv: str) -> str:
-    """专栏正文：优先 __INITIAL_STATE__，回退 <p> 段落。"""
+def article_fetch(op, cv: str) -> tuple[str, str]:
+    """专栏正文 + 作者名：优先 __INITIAL_STATE__，回退 <p> 段落。"""
     with op.open(f"https://www.bilibili.com/read/cv{cv}/", timeout=15) as r:
         page = r.read().decode("utf-8", "ignore")
     m = re.search(r"window\.__INITIAL_STATE__=(\{.*?\});\(function", page, re.S)
+    text = ""
+    author = ""
     if m:
         try:
             state = json.loads(m.group(1))
-            content = (state.get("readInfo") or {}).get("content") or ""
+            info = state.get("readInfo") or {}
+            content = info.get("content") or ""
             if content:
-                return html.unescape(strip_tags(content))
+                text = html.unescape(strip_tags(content))
+            author = ((info.get("author") or {}).get("name") or "").strip()
         except json.JSONDecodeError:
             pass
-    paras = re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)
-    return html.unescape(" ".join(strip_tags(p) for p in paras))
+    if not text:
+        paras = re.findall(r"<p[^>]*>(.*?)</p>", page, re.S)
+        text = html.unescape(" ".join(strip_tags(p) for p in paras))
+    return text, author
+
+
+def article_text(op, cv: str) -> str:
+    return article_fetch(op, cv)[0]
+
+
+def article_author(op, cv: str) -> str:
+    """专栏作者名。专栏页已改前端渲染，__INITIAL_STATE__ 取不到，改用 viewinfo 接口。"""
+    for attempt in range(4):
+        try:
+            with op.open(f"https://api.bilibili.com/x/article/viewinfo?id={cv}", timeout=15) as r:
+                payload = json.load(r)
+        except Exception:
+            return ""
+        if payload.get("code") == 0:
+            return (payload.get("data", {}).get("author_name") or "").strip()
+        if payload.get("code") != -509:
+            return ""
+        time.sleep(4 + attempt * 4)  # 频率限制，退避重试
+    return ""
+
+
+def backfill_authors() -> None:
+    """给历史专栏证据补作者名（只补字段，不改正文与口径）。"""
+    path = DATA_DIR / "evidence.articles.jsonl"
+    rows = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
+    todo = [r for r in rows if not (r.get("author") or "").strip()]
+    if not todo:
+        print("no article rows missing author")
+        return
+    op = make_opener()
+    filled = 0
+    for r in todo:
+        m = re.search(r"/read/cv(\d+)", r["url"])
+        if not m:
+            continue
+        author = article_author(op, m.group(1))
+        if author:
+            r["author"] = author
+            filled += 1
+        else:
+            print(f"  no author for {r['url']}")
+        time.sleep(1.5)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    print(f"backfilled author for {filled}/{len(todo)} article rows")
 
 
 def load_aliases() -> dict:
@@ -62,7 +113,12 @@ def main() -> None:
     ap.add_argument("--max-shoes", type=int, default=0)
     ap.add_argument("--shoes", default="", help="只采指定鞋 id（逗号分隔）")
     ap.add_argument("--per-shoe", type=int, default=3)
+    ap.add_argument("--backfill-authors", action="store_true", help="只给历史专栏证据补作者名")
     args = ap.parse_args()
+
+    if args.backfill_authors:
+        backfill_authors()
+        return
 
     shoes = load_json(DATA_DIR / "shoes.seed.json")["shoes"]
     if args.shoes:
@@ -117,15 +173,22 @@ def main() -> None:
             if aurl in known:
                 continue
             try:
-                text = article_text(op, cv)
+                text, author = article_fetch(op, cv)
             except Exception:
-                text = strip_tags(a.get("desc", ""))
+                text, author = strip_tags(a.get("desc", "")), ""
+            if not author:
+                author = article_author(op, cv)
             text = re.sub(r"\s+", " ", text).strip()
             if len(text) < 40:
                 text = strip_tags(a.get("desc", "")) or strip_tags(a.get("title", ""))
             # 标题已过滤新闻稿；正文再验证：含本型号（或别名）+ 测评动词
             flat = re.sub(r"[\s.\-·—]", "", text).lower()
             if not any(k in flat for k in keys) or not any(w in text for w in REVIEW_WORDS):
+                continue
+            # 质量闸门：假鞋广告 / 谍照新闻 / 外网搬运总结 / 带货 一律不收
+            reason = is_low_quality_source(strip_tags(a.get("title", "")), text, author)
+            if reason:
+                print(f"    skip {aurl}: {reason}")
                 continue
             known.add(aurl)
             dims, sentiment = rule_extract(text)
@@ -135,6 +198,7 @@ def main() -> None:
                     "shoe_id": shoe["id"],
                     "platform": "B站·专栏",
                     "url": aurl,
+                    "author": author,
                     "published_at": time.strftime("%Y-%m", time.gmtime(a.get("pub_time", 0) or 0)),
                     "snippet": f"{strip_tags(a.get('title', ''))}｜{text}"[:600],
                     "dimensions": dims,

@@ -7,7 +7,7 @@
     "狂潮5",
     "shock wave 5"
   ],
-  "generated_at": "2026-12-03T07:50:52+0000",
+  "generated_at": "2026-12-04T02:50:30+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,34 +15,26 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "4003c2adf571c517460c3efff00eac68af430ebb26f7991bfb9bbdc7c13e526c",
+  "evidence_hash": "24d8d3ec299a425ee99d900a7d73b2ea11f44ad0b790cb06d1c2b1a9deb7000b",
   "corpus": {
-    "sources": 9,
-    "chars": 2646,
-    "rich_sources": 5
+    "sources": 10,
+    "chars": 3183,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "安踏狂潮5汇总 9 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、耐磨、透气、稳定。存在分歧：颜值。",
+  "summary": "安踏狂潮5汇总 10 个真实来源、11 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、耐磨、透气、抓地、支撑、稳定、回弹。存在分歧：颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
-        {
-          "text": "全掌氮气加氮气鞋垫，配置拉满",
-          "quote": "全掌氮气+氮气鞋垫+碳板+TPU抗扭片+前掌弹射片",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
         {
           "text": "氮科技能量回归率82.6%，脚感不错",
           "quote": "能量回归率达到了82.6%，在实战中的脚感还是相当不错的",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -50,13 +42,16 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
       "single_source": false,
       "raw_evidence": [
         {
           "quote": "缺点：1. 缓震局限性：氮科技偏硬，对大体重球员不够友好；",
-          "source_id": "S9",
+          "source_id": "S10",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
@@ -69,17 +64,29 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "动型线组鞋面科技提升包裹性能",
-          "quote": "极大地提升球鞋整体的包裹性能",
+          "text": "鞋面强度高，支撑优秀，完全兜得住脚",
+          "quote": "整体强度较高，支撑性也优秀，配合TPU的上翻完全兜得住脚",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面材质部分 这双安踏狂潮5“传承”配色的鞋面部分，加入了安踏旗下全新的动型线组鞋面科技，不仅可以保证球鞋的基础透气表现，而且极大地提升球鞋整体的包裹性能。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -89,7 +96,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "44.5码单只441克",
+          "text": "44.5码单只441g",
           "quote": "44.5码441g",
           "source_id": "S1",
           "polarity": "neutral",
@@ -99,7 +106,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -109,8 +118,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "水泥克星大底，可外场实战",
-          "quote": "采用了安踏经典的水泥克星大底科技，从而赋予了这双球鞋在外场进行实战的可能性",
+          "text": "水泥克星大底，抓地耐磨可靠",
+          "quote": "一如既往的水泥克星大底，抓地耐磨我不想多说",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
@@ -119,6 +128,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "breathability": {
@@ -129,8 +140,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面科技保证基础透气表现",
-          "quote": "不仅可以保证球鞋的基础透气表现",
+          "text": "大网孔网布适合夏天，鞋舌也尽量透气",
+          "quote": "大网孔的网布对于夏天来说十分使用，鞋舌在保证不压脚的同时也尽量的做到透气",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
@@ -139,38 +150,53 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源提及，仅描述/不表态",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "三硬度一体成型支撑设计",
-          "quote": "采用了三种硬度一体成型的特殊设计",
+          "text": "三角形组合纹路抓地可靠",
+          "quote": "三角形的组合纹路也十分可靠",
           "source_id": "S5",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓处抗扭片上翻提供良好足弓支撑",
+          "quote": "内侧抗扭片有在足弓处做出上翻以提供良好的足弓支撑",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -180,8 +206,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "后跟85A硬度提升落地稳定性",
-          "quote": "后跟部位以85A邵氏硬度为主，适中的硬度在不影响缓震性能的基础上，进一步提升了球鞋落地后的稳定性",
+          "text": "后跟环抱TPU使材料控制和稳定性优秀",
+          "quote": "配合后跟的环抱TPU材料使得后跟的材料控制和稳定性都非常优秀",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
@@ -190,18 +216,31 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": false
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌弹射片使启动感十分强烈",
+          "quote": "再加上前掌的弹射片使得其启动感十分强烈",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -211,15 +250,15 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "传承配色颜值表现不错",
-          "quote": "每一次带来的颜值颜值表现都相当不错",
-          "source_id": "S5",
+          "text": "传承配色珍珠白加炫彩，整体耐看",
+          "quote": "以珍珠白作为基础配色，另外再辅以大面积的炫彩工艺",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         },
         {
-          "text": "不喜欢狂潮系列外观",
+          "text": "依旧不喜欢狂潮系列的外观",
           "quote": "虽然我依旧不喜欢狂潮系列的外观",
           "source_id": "S3",
           "polarity": "con",
@@ -229,7 +268,19 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "｜【布拉格方程】 热评（49 赞）：Td可比正代好看不少 热评（30 赞）：感觉td比正代帅[笑哭] 热评（8 赞）：td版本太像pg5了",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -237,8 +288,8 @@
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "每一次带来的颜值颜值表现都相当不错",
-        "source_id": "S5"
+        "quote": "以珍珠白作为基础配色，另外再辅以大面积的炫彩工艺",
+        "source_id": "S6"
       },
       "con": {
         "quote": "虽然我依旧不喜欢狂潮系列的外观",
@@ -249,9 +300,9 @@
   ],
   "fit_notes": [
     {
-      "text": "宽脚也可以尝试",
-      "quote": "宽脚也能尝试了",
-      "source_id": "S3"
+      "text": "中段动态飞线提高脚型适配性",
+      "quote": "中段的多组动态飞线提高了脚型适配性和鞋脚一体性",
+      "source_id": "S5"
     }
   ],
   "best_for": [
@@ -259,7 +310,10 @@
     "包裹",
     "耐磨",
     "透气",
-    "稳定"
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
   ],
   "not_for": [],
   "caveats": [
@@ -270,6 +324,8 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1w8411f7BL",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2023-05",
       "title": "【ENZO】外场变向狂魔！狂潮5实战测评",
       "chars": 255,
@@ -279,6 +335,8 @@
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV15g4y1c7iq",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2023-05",
       "title": "【布拉格方程】安踏狂潮5正代与TD版本『超详细开箱+上脚初体验』｜大哥小弟我都爱啊，让我对安踏充实信心的球鞋！",
       "chars": 183,
@@ -288,6 +346,8 @@
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1Wh4y1d7PT",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2023-06",
       "title": "有啥说啥：狂潮5代实战测评：优缺点❓实战党值的买❗️配置党值的试！实战最强的狂潮，宽脚也可以尝试",
       "chars": 349,
@@ -297,6 +357,8 @@
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1Zj411L7uh",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2023-11",
       "title": "【ENZO】安踏欧文0代！狂潮5 Pro实战测评：目前国产最好的极致后卫鞋！",
       "chars": 409,
@@ -304,44 +366,65 @@
     },
     {
       "id": "S5",
+      "url": "https://www.bilibili.com/read/cv24023791",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2023-05",
+      "title": "【ENZO】外场变向狂魔！狂潮5实战测评",
+      "chars": 537,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/read/cv24341823",
       "platform": "B站·专栏",
+      "author": "菜鸟找鞋",
+      "author_id": "19788473",
       "published_at": "2023-06",
       "title": "安踏狂潮5“传承”配色曝光！欧文上脚之后，热度呈指数式上升",
       "chars": 926,
       "rich": true
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1Ng4y1w7hG",
       "platform": "B站",
+      "author": "波比1006",
+      "author_id": "516161788",
       "published_at": "2023-07",
       "title": "安踏狂潮系列最新实战篮球鞋，狂潮5和狂潮5Team配置脚感对比。",
       "chars": 155,
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1nP411a7PP",
       "platform": "B站",
+      "author": "小蟹说鞋",
+      "author_id": "648607690",
       "published_at": "2023-09",
       "title": "开箱上脚实测狂潮5team，这配置还是配不上这价位啊",
       "chars": 103,
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV182Z8B1ELz",
       "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
       "published_at": "2026-02",
       "title": "【购买推荐】安踏 狂潮5td v2 脚感舒适，鞋面宽松，适配度最广的狂潮5",
       "chars": 139,
       "rich": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://post.smzdm.com/p/al9de34p/",
       "platform": "媒体",
+      "author": "什么值得买",
+      "author_id": "",
       "published_at": "2024-08",
       "title": "实战天花板！安踏狂潮系列深度测评",
       "chars": 127,
@@ -349,58 +432,55 @@
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 4,
+    "verified_claims": 11,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 2687,
-      "completion_tokens": 1056,
-      "total_tokens": 3743,
+      "prompt_tokens": 3094,
+      "completion_tokens": 1186,
+      "total_tokens": 4280,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2687
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 2198
     },
-    "latency_ms": 3466,
+    "latency_ms": 4043,
     "verifier": {
       "ok": true,
       "claims_checked": 14,
-      "dropped": 4,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 6588,
-        "completion_tokens": 471,
-        "total_tokens": 7059,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 6588
+        "prompt_tokens": 6260,
+        "completion_tokens": 470,
+        "total_tokens": 6730,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6004
       },
-      "latency_ms": 1510,
+      "latency_ms": 2267,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确狂潮5配置描述"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅列配置未提二次调教"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "传承配色氮科技脚感好"
+          "reason": "引文直接支持"
         },
         "c3": {
           "about_target": false,
           "entailed": false,
           "polarity": "con",
-          "reason": "系列测评非特指狂潮5"
+          "reason": "系列测评未明确狂潮5"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "鞋面科技提升包裹"
+          "reason": "引文直接支持"
         },
         "c5": {
           "about_target": true,
@@ -412,74 +492,75 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "水泥克星可外场"
+          "reason": "引文肯定耐磨"
         },
         "c7": {
           "about_target": false,
           "entailed": false,
           "polarity": "pro",
-          "reason": "系列测评非特指狂潮5"
+          "reason": "系列测评未明确狂潮5"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "保证基础透气"
+          "reason": "引文直接支持"
         },
         "c9": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "系列测评非特指狂潮5"
+          "reason": "引文直接支持"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述支撑配置"
+          "polarity": "pro",
+          "reason": "引文直接支持"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "后跟硬度提升稳定"
+          "reason": "明确狂潮5且直接支持"
         },
         "c12": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅配置名未提弹射感"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮5且直接支持"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "传承配色颜值不错"
+          "reason": "配色描述且称耐看"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确不喜欢外观"
+          "reason": "明确狂潮5且表负面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
-      "config": 2,
+      "perf": 6,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 1
+      "off_dim": 3,
+      "raw": 3
     },
-    "unknown_dims": 4,
-    "perf_claims": 7
+    "unknown_dims": 3,
+    "perf_claims": 6,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
     "抓地",
-    "支撑",
-    "回弹"
+    "支撑"
   ]
 }

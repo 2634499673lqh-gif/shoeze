@@ -28,7 +28,7 @@
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.6,
+      "confidence": 0.4,
       "consensus": "2 个来源说法不一（2 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -57,9 +57,11 @@
           "kind": "advice"
         }
       ],
-      "coverage": "known",
+      "coverage": "weak",
       "source_count": 2,
-      "single_source": false
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "containment": {
       "label": "包裹",
@@ -86,9 +88,12 @@
           "source_id": "S2",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "lightweight": {
       "label": "轻量",
@@ -116,7 +121,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.7
     },
     "durability": {
       "label": "耐磨",
@@ -144,7 +151,9 @@
       ],
       "coverage": "conflict",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "breathability": {
       "label": "透气",
@@ -155,11 +164,13 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "grip": {
       "label": "抓地",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
@@ -181,9 +192,21 @@
           "kind": "perf"
         }
       ],
-      "coverage": "known",
+      "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "raw_evidence": [
+        {
+          "quote": "抓地表现还是挺给力的，复杂且层次分明的纹路设计，让我在实战过程中从来没出现过打滑的情况。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
@@ -203,7 +226,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "stability": {
       "label": "稳定",
@@ -230,9 +255,12 @@
           "source_id": "S2",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "bounce": {
       "label": "回弹",
@@ -260,7 +288,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.8
     },
     "looks": {
       "label": "颜值",
@@ -271,7 +301,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     }
   },
   "controversies": [
@@ -334,7 +366,9 @@
       "published_at": "2023-08",
       "title": "意外❗️AG4实战测评：除耐磨没明显短板，均衡的锋线水桶鞋",
       "chars": 382,
-      "rich": true
+      "rich": true,
+      "author": "鞋道馆",
+      "author_id": "12572013"
     },
     {
       "id": "S2",
@@ -343,7 +377,9 @@
       "published_at": "2023-10",
       "title": "361°AG4外场实战利器！",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "author": "百度号",
+      "author_id": ""
     },
     {
       "id": "S3",
@@ -352,7 +388,9 @@
       "published_at": "2023-10",
       "title": "361°AG4实战体验：中底舒适",
       "chars": 216,
-      "rich": true
+      "rich": true,
+      "author": "百度号",
+      "author_id": ""
     },
     {
       "id": "S4",
@@ -361,7 +399,9 @@
       "published_at": "2023-11",
       "title": "AG4 SOAR实战测评 | 锋线球鞋 全新的打开方式",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/623137046.html"
     },
     {
       "id": "S5",
@@ -370,7 +410,9 @@
       "published_at": "2024-05",
       "title": "[球鞋资讯]偏爱熊猫？戈登季后赛以来仅一场未上脚AG4熊猫配色",
       "chars": 254,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/626358855.html"
     },
     {
       "id": "S6",
@@ -379,7 +421,9 @@
       "published_at": "2023-08",
       "title": "AG4 实战测评：这双AG4真的跟过往的AG系列很不一样！？直接颠覆了我对于阿隆戈登签名鞋的认知！！",
       "chars": 106,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S7",
@@ -388,7 +432,9 @@
       "published_at": "2024-01",
       "title": "[流言板]穿国产的就是__！约基奇上脚361° Big 3 Future，戈登为AG4",
       "chars": 152,
-      "rich": false
+      "rich": false,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/624073369.html"
     },
     {
       "id": "S8",
@@ -397,7 +443,9 @@
       "published_at": "2024-04",
       "title": "[流言板]禁区战神！今日戈登上脚AG4，18中12狂砍29分15篮板",
       "chars": 140,
-      "rich": false
+      "rich": false,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/625993993.html"
     },
     {
       "id": "S9",
@@ -406,7 +454,9 @@
       "published_at": "2023-10",
       "title": "361度戈登系列球星实战篮球鞋，AG3和AG4你更喜欢哪一个？",
       "chars": 137,
-      "rich": false
+      "rich": false,
+      "author": "波比1006",
+      "author_id": ""
     }
   ],
   "stats": {
@@ -556,10 +606,12 @@
       "fit": 0,
       "comment": 0,
       "off_dim": 2,
-      "raw": 2
+      "raw": 3
     },
     "unknown_dims": 3,
-    "perf_claims": 10
+    "perf_claims": 10,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "透气",

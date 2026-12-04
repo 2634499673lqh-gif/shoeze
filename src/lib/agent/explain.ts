@@ -198,6 +198,10 @@ function claimCoverage(page: WikiPage, dim: string): WikiCoverage {
   const claims = perfClaims(page, dim);
   if (claims.length === 0) return 'unknown';
   if (d.level === 'mixed') return 'conflict';
+  // 旧页（无编译期 coverage）回退：按独立作者数 + 可信度判断，而不是“来源条数≥2”
+  if (typeof d.authors === 'number' && typeof d.trust_weight === 'number') {
+    return d.authors >= 2 && d.trust_weight >= 1.4 ? 'known' : 'weak';
+  }
   const sources = new Set(claims.map((c) => c.source_id));
   return sources.size >= 2 ? 'known' : 'weak';
 }
@@ -209,11 +213,19 @@ function claimScore(c: WikiClaim): number {
   let score = 0;
   if ((c.kind ?? 'perf') === 'perf') score += 2;
   if (c.kind === 'raw') score -= 1;
+  if (c.kind === 'comment') score -= 2;
   if (q.length >= 12) score += 1;
   if (HYPE_WORDS.some((h) => q.includes(h))) score -= 2;
   const dimHits = Object.values(DIM_LABELS).filter((label) => q.includes(label)).length;
   if (dimHits >= 3) score -= 2;
   return score;
+}
+
+/** 引文出处措辞：已核验测评 / 未核验原文 / 评论区弱证据，三者不能混为一谈。 */
+function noteFor(c: WikiClaim): string {
+  if (c.kind === 'comment' || c.from_comment) return '有评论提到';
+  if ((c.kind ?? 'perf') === 'raw') return '另有原文提到';
+  return '有测评提到';
 }
 
 function pickClaim(claims: WikiClaim[], want: 'pro' | 'con'): WikiClaim | null {
@@ -299,16 +311,13 @@ function wikiReason(s: RankedShoe, page: WikiPage): string | null {
     if (!want) continue;
 
     const match = pickClaim(all, want);
-    const hedge = '有测评提到';
     if (match) {
-      const rawNote = (match.kind ?? 'perf') === 'raw' ? '另有原文提到' : hedge;
-      points.push(`${label}${want === 'pro' ? '' : '偏弱'}：${rawNote}「${shortQuote(match.quote)}」`);
+      points.push(`${label}${want === 'pro' ? '' : '偏弱'}：${noteFor(match)}「${shortQuote(match.quote)}」`);
     } else {
       // 分数方向与 Wiki 证据相反时，不硬拗，明确给出反向证据作为提醒
       const opposite = pickClaim(all, want === 'pro' ? 'con' : 'pro');
       if (opposite) {
-        const rawNote = (opposite.kind ?? 'perf') === 'raw' ? '另有原文提到' : hedge;
-        caveats.push(`${label}${rawNote}「${shortQuote(opposite.quote)}」`);
+        caveats.push(`${label}${noteFor(opposite)}「${shortQuote(opposite.quote)}」`);
       }
     }
     if (points.length >= 2) break;
@@ -364,7 +373,7 @@ function wikiBlock(s: RankedShoe, page: WikiPage, index: number): string {
         (c) =>
           `${c.polarity === 'pro' ? '正' : c.polarity === 'con' ? '负' : '中'}：「${shortQuote(c.quote)}」`
       ),
-      ...raws.slice(0, 1).map((c) => `原文补充(未核验·${c.polarity})：「${shortQuote(c.quote)}」`),
+      ...raws.slice(0, 1).map((c) => `${c.kind === 'comment' ? '评论补充(未核验·弱证据' : '原文补充(未核验'}·${c.polarity})：「${shortQuote(c.quote)}」`),
     ];
     const flags = [
       `coverage=${coverage}`,
@@ -412,7 +421,7 @@ async function explainWikiLlm(
 硬性要求：
 1. 只能使用给定说法，不得补充页面未出现的信息；
 2. 必须用「」原样引用 1-2 条说法（可截取但必须连续），并点明它对应画像中的哪个需求（如包裹、缓震、耐磨）；
-3. 标注「中」的说法只是中性描述，配置名词（中底材料、碳板、TPU）不等于性能好，不能当优点推荐；只有「正/负」说法才能作为理由；
+3. 标注「中」的说法只是中性描述，配置名词（中底材料、碳板、TPU）不等于性能好，不能当优点推荐；只有「正/负」说法才能作为理由；标注「评论补充(未核验·弱证据)」的句子只能写「有评论提到」，不得当作已核验结论；
 4. 不要因为页面没提预算、体重、场地就写「证据不足」；但页面确实没有画像相关的「正/负」说法时，直接说明证据不足；
 5. 不要下「适合某位置/场地」的整体结论，只说明引文对应的维度；
 6. 不要输出适配度、分数、来源数量等系统元数据，也不要罗列页面缺什么。

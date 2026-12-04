@@ -4,11 +4,13 @@ import Link from "next/link";
 import { use, useEffect, useState } from "react";
 import { Chip, Radar, ScoreRing, shoeImage } from "@/components/ui";
 import { RADAR_KEYS, type Prefs } from "@/lib/types";
+import { sourceTrust } from "@/config/source-trust";
 
 interface Evidence {
   id: string;
   platform: string;
   url: string;
+  author: string;
   published_at: string;
   snippet: string;
   dimensions: string[];
@@ -241,7 +243,12 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                   <span className="text-fog">{e.platform}</span>
                   {!e.mock && (
                     <span className="rounded-full border border-accent/25 px-1.5 py-0.5 font-mono text-[9px] text-accent/70">
-                      w={e.platform === 'B站·专栏' ? '1.0' : e.platform === 'B站·评论' ? '0.4' : e.platform === '虎扑' ? '0.7' : '0.8'}
+                      w={sourceTrust(e.platform, e.author).toFixed(2)}
+                    </span>
+                  )}
+                  {e.author && (
+                    <span className="text-fog/80">
+                      · {e.platform === 'B站·评论' ? `视频作者 ${e.author} 的评论区` : e.author}
                     </span>
                   )}
                   <span className="text-fog/60">· {e.published_at}</span>
@@ -253,7 +260,18 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                   )}
                 </div>
                 <p className="mt-2 text-sm leading-relaxed text-snow/80">{e.snippet}</p>
-                <div className="mt-1.5 font-mono text-[10px] text-fog/50">{e.url}</div>
+                {e.mock ? (
+                  <div className="mt-1.5 font-mono text-[10px] text-fog/50">{e.url}</div>
+                ) : (
+                  <a
+                    href={e.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1.5 inline-block font-mono text-[10px] text-fog/60 underline underline-offset-2 hover:text-accent"
+                  >
+                    原文链接 ↗
+                  </a>
+                )}
               </div>
             );
           })}

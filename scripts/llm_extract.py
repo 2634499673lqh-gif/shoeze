@@ -14,6 +14,8 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
+from models import is_low_quality_source
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 OUT = DATA / "llm-extracts.jsonl"
 DIMS = ["缓震", "包裹", "轻量", "耐磨", "透气", "支撑", "抓地", "稳定", "回弹", "颜值"]
@@ -87,7 +89,12 @@ def main() -> None:
             if not line.strip():
                 continue
             r = json.loads(line)
-            if r.get("ok") and (not args.hupu_only or r.get("kind") == "hupu"):
+            # 来源质量闸门与采集/语料/子分侧一致：被剔除的来源不送 LLM、不进抽取结果
+            if (
+                r.get("ok")
+                and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or "")
+                and (not args.hupu_only or r.get("kind") == "hupu")
+            ):
                 by_shoe[r["shoe_id"]].append(r)
     # 专栏排前面（权重高，LLM 先看长文）；识货/虎扑长文次之
     rank = {"article": 0, "shihuo": 1, "web": 1, "hupu": 2, "video": 3}

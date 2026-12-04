@@ -116,13 +116,14 @@ export function getShoe(id: string): ShoeRow | null {
 export function evidenceFor(shoeId: string, limit = 30) {
   return getDb()
     .prepare(
-      `SELECT id, platform, url, published_at, snippet, dimensions, sentiment, mock FROM evidence WHERE shoe_id = ?
+      `SELECT id, platform, url, author, published_at, snippet, dimensions, sentiment, mock FROM evidence WHERE shoe_id = ?
        ORDER BY mock ASC, CASE platform WHEN 'B站·专栏' THEN 0 WHEN 'B站' THEN 1 WHEN '虎扑' THEN 2 WHEN 'B站·评论' THEN 3 ELSE 4 END, id LIMIT ?`
     )
     .all(shoeId, limit) as {
     id: string;
     platform: string;
     url: string;
+    author: string;
     published_at: string;
     snippet: string;
     dimensions: string;

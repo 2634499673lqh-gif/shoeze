@@ -51,7 +51,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "containment": {
       "label": "包裹",
@@ -79,7 +81,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "lightweight": {
       "label": "轻量",
@@ -106,9 +110,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "durability": {
       "label": "耐磨",
@@ -151,9 +158,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "breathability": {
       "label": "透气",
@@ -181,7 +191,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "grip": {
       "label": "抓地",
@@ -201,7 +213,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "support": {
       "label": "支撑",
@@ -229,7 +243,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "stability": {
       "label": "稳定",
@@ -257,7 +273,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.85
     },
     "bounce": {
       "label": "回弹",
@@ -292,9 +310,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "looks": {
       "label": "颜值",
@@ -314,7 +335,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 1.0
     }
   },
   "controversies": [
@@ -372,7 +395,9 @@
       "published_at": "2024-03",
       "title": "【灰机实战】鞋底碎裂是通病？！AJ38实战体验来了！欢迎穿过的朋友分享感受。",
       "chars": 286,
-      "rich": true
+      "rich": true,
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406"
     },
     {
       "id": "S2",
@@ -381,7 +406,9 @@
       "published_at": "2024-05",
       "title": "【布拉格方程】AJ38低帮『实战体验分享』｜一小时就开胶，失望！",
       "chars": 270,
-      "rich": true
+      "rich": true,
+      "author": "布拉格方程0",
+      "author_id": "226360766"
     },
     {
       "id": "S3",
@@ -390,7 +417,9 @@
       "published_at": "2023-05",
       "title": "AJ38开箱+实战初体验分享！乔34以来最好的正代？今年啥配置？",
       "chars": 304,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S4",
@@ -399,7 +428,9 @@
       "published_at": "2023-05",
       "title": "Air Jordan 38开箱：AJ正代的魅力消失了？",
       "chars": 327,
-      "rich": true
+      "rich": true,
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187"
     },
     {
       "id": "S5",
@@ -408,7 +439,9 @@
       "published_at": "2026-02",
       "title": "AJ38分享",
       "chars": 485,
-      "rich": true
+      "rich": true,
+      "author": "WhyNotZero001",
+      "author_id": ""
     },
     {
       "id": "S6",
@@ -417,7 +450,9 @@
       "published_at": "2023-08",
       "title": "AJ38外场防滑测评抢先看！和AJ8到底哪家强？魔鬼主场抓地测评见真章！",
       "chars": 78,
-      "rich": false
+      "rich": false,
+      "author": "周凡Fan",
+      "author_id": "295528370"
     },
     {
       "id": "S7",
@@ -426,7 +461,9 @@
       "published_at": "2023-08",
       "title": "AJ38实战测评！中底结构值得嚼碎了研究！",
       "chars": 124,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S8",
@@ -435,7 +472,9 @@
       "published_at": "2023-08",
       "title": "AJ38实战测评：对于我个人而言，它是一代合格的转型之作，那它对于你而言，会是那双“梦中情鞋”吗？",
       "chars": 146,
-      "rich": false
+      "rich": false,
+      "author": "沸才FC",
+      "author_id": "387223182"
     },
     {
       "id": "S9",
@@ -444,7 +483,9 @@
       "published_at": "2024-01",
       "title": "AJ38低帮实战初体验！优化后确实是比高帮更可靠的实战鞋！/Jordan38 low",
       "chars": 105,
-      "rich": false
+      "rich": false,
+      "author": "庄维老师",
+      "author_id": "541345162"
     },
     {
       "id": "S10",
@@ -453,7 +494,9 @@
       "published_at": "2024-02",
       "title": "aj38low实战测评！低帮结构脚感都不变，还更灵活！喜欢aj32的选手不容错过！",
       "chars": 88,
-      "rich": false
+      "rich": false,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S11",
@@ -462,7 +505,9 @@
       "published_at": "2024-04",
       "title": "Aj38low郭艾伦测评",
       "chars": 75,
-      "rich": false
+      "rich": false,
+      "author": "奉天Manu",
+      "author_id": "435214310"
     }
   ],
   "stats": {
@@ -636,7 +681,9 @@
       "raw": 3
     },
     "unknown_dims": 1,
-    "perf_claims": 10
+    "perf_claims": 10,
+    "covered_dims": 9,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震"

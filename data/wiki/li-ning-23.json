@@ -52,7 +52,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "containment": {
       "label": "包裹",
@@ -88,7 +90,9 @@
       ],
       "coverage": "conflict",
       "source_count": 3,
-      "single_source": false
+      "single_source": false,
+      "authors": 3,
+      "trust_weight": 2.45
     },
     "lightweight": {
       "label": "轻量",
@@ -106,6 +110,7 @@
           "source_id": "S6",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -113,9 +118,12 @@
           "source_id": "S8",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.7
     },
     "durability": {
       "label": "耐磨",
@@ -150,6 +158,7 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -157,9 +166,12 @@
           "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.7
     },
     "breathability": {
       "label": "透气",
@@ -179,7 +191,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true
+      "single_source": true,
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "grip": {
       "label": "抓地",
@@ -222,9 +236,12 @@
           "source_id": "S10",
           "polarity": "con",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 1,
+      "trust_weight": 0.85
     },
     "support": {
       "label": "支撑",
@@ -259,6 +276,7 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -266,9 +284,12 @@
           "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.7
     },
     "stability": {
       "label": "稳定",
@@ -296,7 +317,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false
+      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.6
     },
     "bounce": {
       "label": "回弹",
@@ -324,7 +347,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": false
+      "single_source": true,
+      "authors": 0,
+      "trust_weight": 0
     },
     "looks": {
       "label": "颜值",
@@ -359,6 +384,7 @@
           "source_id": "S14",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         },
         {
@@ -366,9 +392,12 @@
           "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
-      ]
+      ],
+      "authors": 2,
+      "trust_weight": 1.6
     }
   },
   "controversies": [
@@ -452,7 +481,9 @@
       "published_at": "2021-05",
       "title": "李宁驭帅14䨻高低帮对比评测！你们更喜欢哪个?评论区告诉我！",
       "chars": 243,
-      "rich": true
+      "rich": true,
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014"
     },
     {
       "id": "S2",
@@ -461,7 +492,9 @@
       "published_at": "2022-07",
       "title": "驭帅14䨻 莫吉托配色开箱上脚，养生实战",
       "chars": 222,
-      "rich": true
+      "rich": true,
+      "author": "凌幕-",
+      "author_id": "172208290"
     },
     {
       "id": "S3",
@@ -470,7 +503,9 @@
       "published_at": "2022-12",
       "title": "《窄鞋楦的危害》-以驭帅14普通版的实战测评为例！",
       "chars": 316,
-      "rich": true
+      "rich": true,
+      "author": "S凹麦",
+      "author_id": "67258294"
     },
     {
       "id": "S4",
@@ -479,7 +514,9 @@
       "published_at": "2023-02",
       "title": "二十多场的感受——驭帅14䨻实战长测❗",
       "chars": 168,
-      "rich": true
+      "rich": true,
+      "author": "千宇ACL",
+      "author_id": "3461569771998021"
     },
     {
       "id": "S5",
@@ -488,7 +525,9 @@
       "published_at": "2020-12",
       "title": "#Piki实战# 李宁驭帅14䨻详细介绍 & 360度无死角图片",
       "chars": 593,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/39681458.html"
     },
     {
       "id": "S6",
@@ -497,7 +536,9 @@
       "published_at": "2021-01",
       "title": "WOW9 驭帅14四雷   今年鞋圈实战之王的双响炮",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/40684931.html"
     },
     {
       "id": "S7",
@@ -506,7 +547,9 @@
       "published_at": "2021-03",
       "title": "AJ35和驭帅14䨻的实战对比测评",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/41810057.html"
     },
     {
       "id": "S8",
@@ -515,7 +558,9 @@
       "published_at": "2021-12",
       "title": "驭帅14䨻实战体验，给想买的人一些参考",
       "chars": 590,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/46540709.html"
     },
     {
       "id": "S9",
@@ -524,7 +569,9 @@
       "published_at": "2022-05",
       "title": "第一届-全民测评大赛 驭帅14䨻low实战测评",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/53996656.html"
     },
     {
       "id": "S10",
@@ -533,7 +580,9 @@
       "published_at": "2022-10",
       "title": "驭帅14䨻环保配色实战测评",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/56211896.html"
     },
     {
       "id": "S11",
@@ -542,7 +591,9 @@
       "published_at": "2021-10",
       "title": "「开箱」李宁驭帅14䨻  aape配色  高帮",
       "chars": 50,
-      "rich": false
+      "rich": false,
+      "author": "一刻钟gay倾向",
+      "author_id": "9213498"
     },
     {
       "id": "S12",
@@ -551,7 +602,9 @@
       "published_at": "2022-03",
       "title": "【拾肆开箱】巴特勒同款 李宁驭帅14䨻家乡配色—目前为止最不一样的驭帅14䨻",
       "chars": 105,
-      "rich": false
+      "rich": false,
+      "author": "拾肆开箱",
+      "author_id": "605104085"
     },
     {
       "id": "S13",
@@ -560,7 +613,9 @@
       "published_at": "2022-04",
       "title": "「4K首发开箱！最冷门驭帅14？」李宁驭帅14䨻低帮Low致敬 九度灰配色亮点",
       "chars": 75,
-      "rich": false
+      "rich": false,
+      "author": "卡基诺",
+      "author_id": "35130631"
     },
     {
       "id": "S14",
@@ -569,7 +624,9 @@
       "published_at": "2022-07",
       "title": "今日上脚一款驭帅14䨻果酸绿，也被大家称为莫吉托，配置方面搭载了全掌䨻，异形碳板。性能强悍，颜值出众！",
       "chars": 125,
-      "rich": false
+      "rich": false,
+      "author": "HWJ99九",
+      "author_id": "1366928700"
     },
     {
       "id": "S15",
@@ -578,7 +635,9 @@
       "published_at": "2023-04",
       "title": "驭帅14崩实战测评！",
       "chars": 26,
-      "rich": false
+      "rich": false,
+      "author": "敎練我想打篮球",
+      "author_id": "1834893331"
     }
   ],
   "stats": {
@@ -737,7 +796,9 @@
       "raw": 9
     },
     "unknown_dims": 1,
-    "perf_claims": 8
+    "perf_claims": 8,
+    "covered_dims": 9,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "回弹"
