@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "全城12",
   "aliases": [],
-  "generated_at": "2026-12-04T06:23:44+0000",
+  "generated_at": "2026-12-04T08:54:43+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,36 +12,37 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "5059c44dc7724359b1a7de734f6085e62e218beddb0211f08585abb41dd76b3c",
+  "evidence_hash": "9e9aafd466361dd339b1cc9300360ec77c672ec9c2dc7046f04976a36824f7d4",
   "corpus": {
-    "sources": 4,
-    "chars": 489,
-    "rich_sources": 2
+    "sources": 5,
+    "chars": 725,
+    "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "李宁全城12汇总 4 个真实来源、2 条可核验说法（覆盖 1/10 维）。存在分歧：颜值。",
+  "status": "ok",
+  "summary": "李宁全城12汇总 5 个真实来源、9 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、耐磨、透气、抓地、支撑、稳定、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
         {
-          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
-          "source_id": "S2",
+          "text": "全掌䨻厚实调教得当，脚感韧弹不泄力",
+          "quote": "全掌䨻材料非常厚实，调教得当，脚感韧弹，不发软，不泄力",
+          "source_id": "S3",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
+      "raw_evidence": [
         {
           "quote": "希望脚感不要太硬[打call][呲牙]",
           "source_id": "S2",
@@ -54,15 +55,24 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中后段锁定到位，后跟小枕头不掉跟",
+          "quote": "中后段的锁定非常到位。后跟的小枕头设计不会掉跟",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "lightweight": {
@@ -91,19 +101,94 @@
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体硬度较高，一场室内全场无磨损",
+          "quote": "整体硬度较高，一场室内全场比赛下来，没有出现磨损",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面透气孔集中，透气性不错",
+          "quote": "鞋面上方和两侧的透气孔较为集中，不错的透气性",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "人字纹纹路较深，抓地力良好",
+          "quote": "人字纹为基础，纹路较深，良好的抓地力",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓CST系统提供刚性和抗扭",
+          "quote": "足弓下方的CST创新系统提供了刚性和抗扭",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
-          "source_id": "S2",
+          "quote": "稳定性9分，半包围式的tpu设计将䨻材料包裹得更加稳固，限制了形变，足弓下方的CST创新系统提供了刚性和抗扭；",
+          "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -111,21 +196,48 @@
         }
       ]
     },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "半包围TPU包裹䨻材料，限制形变更稳固",
+          "quote": "半包围式的tpu设计将䨻材料包裹得更加稳固，限制了形变",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "全城12实战测评：缓震9.5分，稳定性9分",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "稳定性9分，半包围式的tpu设计将䨻材料包裹得更加稳固，限制了形变，足弓下方的CST创新系统提供了刚性和抗扭；",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
-    "grip": {
-      "label": "抓地",
+    "bounce": {
+      "label": "回弹",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -134,12 +246,12 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.8,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "脚感，缓震，抓地，重量，耐磨，清洁五大方面。",
-          "source_id": "S2",
+          "quote": "全掌䨻材料非常厚实，调教得当，脚感韧弹，不发软，不泄力；",
+          "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -147,97 +259,51 @@
         }
       ]
     },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "评论认为全城12比全城11好看",
-          "quote": "我觉得比全城11好看",
+          "text": "鞋型见仁见智，比全城11好看",
+          "quote": "鞋型见仁见智 我觉得比全城11好看",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "评论认为颜值不如全城11V2",
-          "quote": "我觉得颜值不如11V2",
+          "text": "颜值不如11V2，但绝对比11好看",
+          "quote": "我觉得颜值不如11V2，但是绝对比11好看",
           "source_id": "S1",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 1.0,
       "single_source": true
     }
   },
-  "controversies": [
-    {
-      "dim": "looks",
-      "topic": "颜值",
-      "pro": {
-        "quote": "我觉得比全城11好看",
-        "source_id": "S1"
-      },
-      "con": {
-        "quote": "我觉得颜值不如11V2",
-        "source_id": "S1"
-      },
-      "note": "同一来源前后说法不一"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [],
-  "best_for": [],
-  "not_for": [],
-  "caveats": [
+  "best_for": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
     "颜值"
   ],
+  "not_for": [],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -263,6 +329,17 @@
     },
     {
       "id": "S3",
+      "url": "https://mbd.baidu.com/newspage/data/dtlandingsuper?from=2001k&nid=dt_5344741086075158179",
+      "platform": "媒体",
+      "author": "心向晴空不问归期",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "全城12实战测评：缓震9.5分，稳定性9分",
+      "chars": 236,
+      "rich": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1DF2mY3EoX",
       "platform": "B站",
       "author": "HiZZCARE球鞋护理",
@@ -273,7 +350,7 @@
       "rich": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV12KdNYzEmN",
       "platform": "B站",
       "author": "名字懒得取啊",
@@ -285,65 +362,101 @@
     }
   ],
   "stats": {
-    "verified_claims": 2,
+    "verified_claims": 9,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1021,
-      "completion_tokens": 461,
-      "total_tokens": 1482,
+      "prompt_tokens": 1226,
+      "completion_tokens": 859,
+      "total_tokens": 2085,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1021
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 970
     },
-    "latency_ms": 2017,
+    "latency_ms": 2618,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
+      "claims_checked": 9,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 773,
-        "completion_tokens": 73,
-        "total_tokens": 846,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 773
+        "prompt_tokens": 2549,
+        "completion_tokens": 291,
+        "total_tokens": 2840,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2421
       },
-      "latency_ms": 498,
+      "latency_ms": 1185,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确比较全城12与11颜值"
+          "reason": "明确全城12缓震正面评价"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论认为颜值不如11V2"
+          "polarity": "pro",
+          "reason": "包裹锁定正面描述"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "耐磨正面描述"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "透气正面描述"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地正面描述"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑配置正面描述"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳定正面描述"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "颜值正面评价"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "褒贬并存，态度中性"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
+      "perf": 7,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 5
+      "off_dim": 1,
+      "raw": 6
     },
-    "unknown_dims": 5,
-    "perf_claims": 2,
-    "covered_dims": 5,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 0,
+    "perf_claims": 7,
+    "covered_dims": 10,
+    "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "透气",
-    "支撑",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

@@ -1,10 +1,23 @@
 # STATUS
 
-- 当前里程碑：板块二（覆盖与可信度）完成，117 页 Wiki / 95 ok，等待提交与发布确认
+- 当前里程碑：板块二 ok 率攻坚完成，117 页 Wiki / 114 ok（97.4%）、thin 3；60 页子集 thin 2，等待提交与推送确认
 - 更新时间：2026-12-04
 - 总进度：99%（剩价格语义专项 + 公网发布）
 
 ## 已完成
+
+## 2026-12-04 板块二 ok 率攻坚（117 页 thin 22 → 3，97.4%；60 子集 thin 4 → 2）
+
+- **目标与结果**：两个口径同时达标——117 页 ok 114 / thin 3（97.4%，目标 thin ≤5）；原 60 页子集 ok 58 / thin 2（3.3%，目标 thin ≤3）。注：用户口径记「60 子集当前 5 薄（含 li-ning-16）」，实测 li-ning-16 已是 ok，本轮前实为 4 薄（361-09、nike-07、nike-29、peak-08），已如实修正。
+- **补源（作者原文，可回溯，0 采集 API）**：新增并录入 19 条来源（媒体 11 / 虎扑 4 / 识货 2 / B站 2），覆盖 adidas-06、peak-10、peak-08、anta-09、nike-18、nike-07、adidas-02、anta-12、li-ning-05、nike-24、li-ning-06、nike-19、adidas-14、li-ning-03、li-ning-15、xtep-04、anta-04、nike-21、anta-08 共 19 页，全部由 thin 转 ok。
+- **口径不变**：评论仍为弱证据（0.45，永不升 known）；拒绝衍生款（Pro/Quick/TD/Low）串味、平台 AI 摘要/聚合改写、带货/新闻/搬运；引文必须逐字落在已存来源文本。
+- **仍薄 3 页（数据事实）**：
+  - `361-09` BIG3 6.0：公开长测几乎全是 6.0 Pro / Quick Pro 衍生款，按不串味全部拒收 → perf 0 / covered 1。
+  - `nike-29` Kobe 6 Protro：仅短 B站简介 + 聚合改写（「源自 N 位作者」），无作者原文 → perf 1 / covered 1。
+  - `peak-03` 态极大三角4：仅短 B站简介；唯一识货长文为 AI/营销话术（「实验室数据显示…职业联赛外场鞋标准」）按规则拒收 → perf 2 / covered 3（差第 3 条 perf）。
+- **审计**：`wiki_coverage --all` → 117 页 ok 114 / thin 3，known 80 / weak 483 / conflict 112 / unknown 495，perf claim 707、claim 合计 1098；60 子集 thin 2（361-09、nike-29）。离线逐字引文审计 `pages=117 quotes=1764 miss=0 unverified=0 verifier_fail=0`。
+- **自检**：`npx tsc --noEmit` ✓ · `npm test` 45/45 ✓ · `npm run build` ✓。
+- **花费**：本轮抽取 ≈¥0.09 + 重编译 ≈¥0.33 ≈ **¥0.42**（硬上限 ¥5，用量按 cache-hit ¥0.5/M · miss ¥2/M · output ¥8/M 计量）。
 
 ## 2026-12-04 板块二 覆盖与可信度
 

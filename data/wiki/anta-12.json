@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "水泥泡泡4",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:01+0000",
+  "generated_at": "2026-12-04T08:54:28+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,56 +12,103 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "e12dfbd3e8a4092dfc290206e623c5f2bd458a83254236842a50a5c1568f392f",
+  "evidence_hash": "f9fcaf2c0a2c93a6de60f3f91fc751aa3d55545178f4d96d882e94f74baf1675",
   "corpus": {
-    "sources": 2,
-    "chars": 377,
-    "rich_sources": 2
+    "sources": 3,
+    "chars": 590,
+    "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "安踏水泥泡泡4汇总 2 个真实来源、2 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "status": "ok",
+  "summary": "安踏水泥泡泡4汇总 3 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：耐磨、抓地、支撑、回弹、颜值。短板：稳定。存在分歧：缓震、包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震韧弹且极限较高",
+          "quote": "缓震韧弹且极限比较高",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "轻体重可能踩不动",
+          "quote": "轻体重可能踩不动",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌重心偏高",
+          "quote": "后掌重心有点高",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "正常鞋楦且包裹感不错",
+          "quote": "正常的鞋楦和不错的包裹感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "鞋脚一体性对瘦脚不友好",
+          "quote": "鞋脚一体性对瘦脚不友好",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "优点：优秀的鞋面强度+抓地防滑在有灰外场表现的比较优秀+正常的鞋楦和不错的包裹感+水泥克星耐磨还算不错+缓震极限比较高+前掌重心合理+启动和响应速度不错。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "正常鞋楦，抓地防滑还算优秀；",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -70,18 +117,48 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.45,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "评论(43赞)：水泥泡泡几更好，就现在的性价比而言 评论(9赞)：这个弯折点足底筋膜炎很难选它啊",
-          "source_id": "S2",
+          "quote": "缓震韧弹且极限比较高，轻体重可能踩不动；",
+          "source_id": "S3",
           "polarity": "pro",
-          "kind": "comment",
-          "from_comment": true,
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "外底使用水泥克星耐磨总体不错。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "水泥克星外底耐磨总体不错",
+          "quote": "外底使用水泥克星耐磨总体不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -98,76 +175,146 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地防滑还算优秀",
+          "quote": "抓地防滑还算优秀",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有灰外场抓地防滑表现优秀",
+          "quote": "抓地防滑在有灰外场表现的比较优秀",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度优秀",
+          "quote": "优秀的鞋面强度",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底前低后高结构",
+          "quote": "中底结构呈前低后高",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "后掌重心偏高",
+          "quote": "后掌重心有点高",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "可能卡外脚踝",
+          "quote": "可能会出现卡外脚踝现象",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "优点：优秀的鞋面强度+抓地防滑在有灰外场表现的比较优秀+正常的鞋楦和不错的包裹感+水泥克星耐磨还算不错+缓震极限比较高+前掌重心合理+启动和响应速度不错。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌贴地感不错",
+          "quote": "前掌贴地感不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "启动和响应速度不错",
+          "quote": "启动和响应速度不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "经典复古鞋型，外观有特色",
-          "quote": "经典复古的鞋型是把双刃剑",
+          "text": "经典复古鞋型",
+          "quote": "经典复古的鞋型",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "外观风格被指像ZoomFlight95",
-          "quote": "更像ZoomFlight95，风格180°大转弯了",
-          "source_id": "S2",
-          "polarity": "neutral",
           "verified": true,
           "kind": "off_dim"
         }
@@ -179,13 +326,55 @@
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "缓震韧弹且极限比较高",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "轻体重可能踩不动",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "正常的鞋楦和不错的包裹感",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "鞋脚一体性对瘦脚不友好",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "正常鞋楦，瘦脚可能鞋脚一体性不佳",
+      "quote": "鞋脚一体性对瘦脚不友好",
+      "source_id": "S3"
+    }
+  ],
   "best_for": [
+    "耐磨",
+    "抓地",
+    "支撑",
+    "回弹",
     "颜值"
   ],
-  "not_for": [],
-  "caveats": [],
+  "not_for": [
+    "稳定"
+  ],
+  "caveats": [
+    "缓震",
+    "包裹"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -208,84 +397,154 @@
       "title": "【九方上脚】踏子的喷泡水泥泡泡4？软弹耐造！",
       "chars": 146,
       "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs/623894556.html",
+      "platform": "虎扑",
+      "author": "一云说知解一",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "水泥泡泡4实战测评：缓震韧弹，外场耐磨不错",
+      "chars": 213,
+      "rich": true
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 2,
+    "verified_claims": 15,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 885,
-      "completion_tokens": 631,
-      "total_tokens": 1516,
+      "prompt_tokens": 1068,
+      "completion_tokens": 1001,
+      "total_tokens": 2069,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 885
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 812
     },
-    "latency_ms": 2267,
+    "latency_ms": 3009,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
-      "dropped": 2,
+      "claims_checked": 15,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 998,
-        "completion_tokens": 141,
-        "total_tokens": 1139,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 998
+        "prompt_tokens": 3798,
+        "completion_tokens": 527,
+        "total_tokens": 4325,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3542
       },
-      "latency_ms": 1223,
+      "latency_ms": 2172,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "标题称软弹但非性能实测"
+          "reason": "引文直接评价缓震韧弹极限高"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "标题称耐造但非实测"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文指出轻体重踩不动"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说经典复古鞋型"
+          "polarity": "con",
+          "reason": "引文列为缺点后掌偏高"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定鞋楦与包裹"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文列为缺点瘦脚不友好"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定水泥克星耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定抓地防滑优秀"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定有灰外场抓地"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定鞋面强度优秀"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述外观风格像"
+          "reason": "仅描述中底结构不表态"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说后掌重心高"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "缺点列卡外脚踝"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌贴地感正面"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "启动响应列为优点"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称经典复古鞋型"
         }
       }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 0,
+      "perf": 8,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 1
+      "off_dim": 4,
+      "raw": 5
     },
-    "unknown_dims": 9,
-    "perf_claims": 0,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 2,
+    "perf_claims": 8,
+    "covered_dims": 8,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
     "透气",
-    "抓地",
-    "支撑",
-    "稳定",
-    "回弹",
     "颜值"
   ]
 }

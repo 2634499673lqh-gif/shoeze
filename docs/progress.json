@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-04",
-  "current": "block-2-coverage-done-awaiting-commit",
+  "current": "block-2-ok-rate-95-done-awaiting-push",
   "overall_percent": 99,
   "milestones": [
     {
@@ -455,6 +455,42 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M12",
+      "name": "板块二 ok 率攻坚（thin 22 → 3）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "117 页 ok 114 / thin 3（97.4%，目标 thin ≤5）",
+          "done": true
+        },
+        {
+          "name": "60 子集 ok 58 / thin 2（361-09、nike-29；目标 thin ≤3）",
+          "done": true
+        },
+        {
+          "name": "19 页补作者原文（媒体 11 / 虎扑 4 / 识货 2 / B站 2）全部 thin→ok",
+          "done": true
+        },
+        {
+          "name": "口径不变：评论弱证据、拒衍生款串味/AI 摘要/带货新闻",
+          "done": true
+        },
+        {
+          "name": "审计：known 80 / perf 707 / claim 1098；1764 引文 miss=0、0 未核验、0 核查失败",
+          "done": true
+        },
+        {
+          "name": "仍薄 3 页按数据事实记录（361-09 衍生款集中 / nike-29 聚合改写 / peak-03 AI 营销文）",
+          "done": true
+        },
+        {
+          "name": "自检：typecheck ✓ / 45 单测 ✓ / build ✓；花费约 ¥0.42（硬上限 ¥5）",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -479,6 +515,6 @@
     "typecheck": "pass",
     "tests": "45/45 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150 shoes / 3233 evidence (1410 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 117 页 ok 95 / thin 22（18.8%），known 维度 79/1170（6.75%），perf claim 622，页面来源 862 条 100% 带作者，1185 条引文 miss=0，0 核查失败 / 0 未核验 claim"
+    "pipeline": "150 shoes / 3252 evidence (1429 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 117 页 ok 114 / thin 3（97.4%），60 子集 thin 2，known 维度 80/1170，perf claim 707，claim 合计 1098，1764 条引文 miss=0，0 核查失败 / 0 未核验 claim；本轮花费约 ¥0.42（硬上限 ¥5）"
   }
 }

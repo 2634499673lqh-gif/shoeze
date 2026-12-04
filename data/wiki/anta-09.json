@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "轻狂4",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:07+0000",
+  "generated_at": "2026-12-04T08:54:12+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,48 +12,57 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f94cb6ee3b2a01714a25e6c354634b5c1073e5502d3062892198c280ebc8cc40",
+  "evidence_hash": "8cabca2730b6dffb966965c88b02a5075b0ae68ed233d468760a80e54efcd009",
   "corpus": {
-    "sources": 2,
-    "chars": 461,
-    "rich_sources": 1
+    "sources": 3,
+    "chars": 775,
+    "rich_sources": 2
   },
-  "status": "thin",
-  "summary": "安踏轻狂4汇总 2 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：轻量、颜值。短板：包裹。",
+  "status": "ok",
+  "summary": "安踏轻狂4汇总 3 个真实来源、9 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、轻量、支撑、稳定、颜值。存在分歧：回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌氮脚感韧弹，前后掌不过软",
+          "quote": "全掌氮的脚感对于后卫来说，也调教的相当舒服，前后掌都不会过于软，而是带点韧弹的感觉",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌硬质TPU顶脚趾是硬伤",
-          "quote": "前掌硬质tpu顶脚趾",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "鞋脚一体性出色，前掌包裹紧致",
+          "quote": "它的鞋脚一体性相当出色。鞋面压的很紧，前掌没有留出一点多余空间",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
         },
         {
-          "text": "顶脚趾问题被用户发现",
-          "quote": "顶脚趾的问题我也发现了",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "后跟非常跟脚",
+          "quote": "后跟方面也是非常跟脚",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
@@ -72,8 +81,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "极致轻薄贴地",
-          "quote": "前所未有的极致轻薄贴地",
+          "text": "重量非常轻，4码单只约330g",
+          "quote": "首先它重量非常轻，4码单只330g左右",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -83,7 +92,7 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "durability": {
@@ -127,54 +136,47 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧墙TPU延伸，上脚不感不稳",
+          "quote": "搭配上从后掌延伸到前掌的侧墙TPU，它上脚并不会感到不稳",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面是一种全新的梭织面，它的内里有多加一层鞋面，去提高它的支撑强度。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观不像安踏球鞋",
-          "quote": "如果捂住logo，你可能根本不会相信这是一双踏子的实战球鞋",
-          "source_id": "S1",
+          "text": "侧墙TPU提供稳定感",
+          "quote": "搭配上从后掌延伸到前掌的侧墙TPU，它上脚并不会感到不稳",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -185,18 +187,104 @@
       "authors": 0,
       "trust_weight": 0,
       "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有助推模块但弹性表现一般",
+          "quote": "而且加了一块助推模块。不过虽然如此，它在弹性方面的表现却很一般",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌氮薄且贴地，突破响应直接",
+          "quote": "前掌的氮很薄很贴地，突破起来响应非常直接",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "不过虽然如此，它在弹性方面的表现却很一般，但是好在它足够的灵活。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观细节拿捏出色，不像安踏球鞋",
+          "quote": "不论是外观，性能取向还是各种细节拿捏 真的，很难想象这是安踏的球鞋",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "前掌的氮很薄很贴地，突破起来响应非常直接",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "而且加了一块助推模块。不过虽然如此，它在弹性方面的表现却很一般",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "前掌无多余空间，包裹紧致",
+      "quote": "前掌没有留出一点多余空间",
+      "source_id": "S2"
+    }
+  ],
   "best_for": [
+    "缓震",
+    "包裹",
     "轻量",
+    "支撑",
+    "稳定",
     "颜值"
   ],
-  "not_for": [
-    "包裹"
+  "not_for": [],
+  "caveats": [
+    "回弹"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -211,6 +299,17 @@
     },
     {
       "id": "S2",
+      "url": "https://m.toutiao.com/w/1761995865673740/",
+      "platform": "媒体",
+      "author": "动感光哥",
+      "author_id": "",
+      "published_at": "2023-04",
+      "title": "轻狂4实战测评：目前为止安踏最好的一双后卫鞋",
+      "chars": 314,
+      "rich": true
+    },
+    {
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV1TL411X7Kr",
       "platform": "B站",
       "author": "OSKU篮球",
@@ -222,81 +321,107 @@
     }
   ],
   "stats": {
-    "verified_claims": 4,
+    "verified_claims": 9,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 956,
-      "completion_tokens": 476,
-      "total_tokens": 1432,
+      "prompt_tokens": 1195,
+      "completion_tokens": 900,
+      "total_tokens": 2095,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 956
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 939
     },
-    "latency_ms": 1656,
+    "latency_ms": 2922,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
+      "claims_checked": 9,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1318,
-        "completion_tokens": 137,
-        "total_tokens": 1455,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1318
+        "prompt_tokens": 2876,
+        "completion_tokens": 314,
+        "total_tokens": 3190,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2748
       },
-      "latency_ms": 704,
+      "latency_ms": 1267,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说轻狂4顶脚趾"
+          "polarity": "pro",
+          "reason": "明确说轻狂4全掌氮韧弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "用户确认顶脚趾问题"
+          "polarity": "pro",
+          "reason": "直接描述鞋脚一体与前掌包裹"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述轻薄贴地"
+          "reason": "直接说后跟跟脚"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "夸外观不像安踏"
+          "reason": "直接给出重量数据"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "侧墙TPU且上脚不感不稳"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确上脚不感不稳"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说弹性表现一般"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌贴地响应直接"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正面评价外观细节"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
-      "config": 0,
+      "perf": 4,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 3,
-      "raw": 0
+      "raw": 2
     },
-    "unknown_dims": 9,
-    "perf_claims": 1,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
     "包裹",
     "耐磨",
     "透气",
     "抓地",
-    "支撑",
-    "稳定",
-    "回弹",
-    "颜值"
+    "稳定"
   ]
 }

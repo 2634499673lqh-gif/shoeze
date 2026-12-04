@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Dame 7",
   "aliases": [],
-  "generated_at": "2026-12-04T06:35:17+0000",
+  "generated_at": "2026-12-04T08:53:56+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,57 +12,67 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "3817deb02ae3599e0734e4c2c434dbe3f049bc8035f54621721c764a9c6ffc21",
+  "evidence_hash": "b8fe36d72a0a7bf31f965db772bbece65f761b78d0b32dfbe557494b6598d36c",
   "corpus": {
-    "sources": 2,
-    "chars": 424,
-    "rich_sources": 1
+    "sources": 3,
+    "chars": 736,
+    "rich_sources": 2
   },
-  "status": "thin",
-  "summary": "adidasDame 7汇总 2 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：缓震、回弹。",
+  "status": "ok",
+  "summary": "adidasDame 7汇总 3 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、稳定。存在分歧：抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "整体稳中带弹，有脚感",
-          "quote": "依旧稳中带弹",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "想要点脚感又怕太泄力",
-          "quote": "想要点脚感又怕太泄力",
-          "source_id": "S1",
+          "text": "后掌用料增加，脚感更明显且缓震极限提升",
+          "quote": "增加了后掌用料之后确实可以感受到脚感更加明显，同时缓震极限也相应的有所增加",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌薄贴地，场地感好但无反馈",
+          "quote": "前掌还是很薄很贴地，场地感不错，但是相应得，并没有什么反馈性",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "因为最后一组鞋带扣的位置相对比较靠后了，这次对于脚踝的锁定可以说是阿迪今年实战鞋最为舒适的一双了。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -79,16 +89,26 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -105,37 +125,72 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "保养一般内场抓地不优秀，偶有打滑",
+          "quote": "对于保养一般的内场来说，这双鞋的抓地力并不能说优秀，偶尔还是会有一些打滑的情况出现",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "厚实纹路在塑胶地及外场很好用",
+          "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "支撑一贯中规中矩",
+          "quote": "支撑方面，还是一贯的中规中矩",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抗扭左右角度刚性还算过关",
+          "quote": "抗扭方面，球鞋左右角度的刚性也还算过关",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -144,24 +199,15 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "整体稳中带弹，有弹感",
-          "quote": "稳中带弹",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "looks": {
@@ -178,14 +224,36 @@
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "对于保养一般的内场来说，这双鞋的抓地力并不能说优秀，偶尔还是会有一些打滑的情况出现",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "最后一组鞋带扣靠后，脚踝锁定舒适",
+      "quote": "因为最后一组鞋带扣的位置相对比较靠后了，这次对于脚踝的锁定可以说是阿迪今年实战鞋最为舒适的一双了",
+      "source_id": "S2"
+    }
+  ],
   "best_for": [
     "缓震",
-    "回弹"
+    "稳定"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "抓地"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -200,6 +268,17 @@
     },
     {
       "id": "S2",
+      "url": "https://new.qq.com/rain/a/20201029A0FFDM00",
+      "platform": "媒体",
+      "author": "WEN鞋评",
+      "author_id": "",
+      "published_at": "2020-10",
+      "title": "WEN鞋评｜对比6代全面进步！Dame 7实战测评",
+      "chars": 312,
+      "rich": true
+    },
+    {
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV1RM4m1Z78j",
       "platform": "B站",
       "author": "球鞋說",
@@ -211,80 +290,101 @@
     }
   ],
   "stats": {
-    "verified_claims": 3,
-    "dropped_claims": 1,
+    "verified_claims": 6,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 920,
-      "completion_tokens": 541,
-      "total_tokens": 1461,
+      "prompt_tokens": 1155,
+      "completion_tokens": 893,
+      "total_tokens": 2048,
       "prompt_tokens_details": {
-        "cached_tokens": 768
+        "cached_tokens": 128
       },
-      "prompt_cache_hit_tokens": 768,
-      "prompt_cache_miss_tokens": 152
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1027
     },
-    "latency_ms": 2132,
+    "latency_ms": 2980,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
-      "dropped": 1,
+      "claims_checked": 8,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 1301,
-        "completion_tokens": 149,
-        "total_tokens": 1450,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 661
+        "prompt_tokens": 2553,
+        "completion_tokens": 288,
+        "total_tokens": 2841,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2425
       },
-      "latency_ms": 1037,
+      "latency_ms": 1181,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Dame7稳中带弹有脚感"
+          "reason": "明确说Dame7后掌脚感缓震提升"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文直接描述该鞋脚感"
+          "polarity": "neutral",
+          "reason": "描述前掌薄贴地无反馈"
         },
         "c3": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "稳中带弹非稳定性能评价"
+          "reason": "结论含适合人群属购买建议"
         },
         "c4": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文说防侧翻非包裹"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说内场抓地不优秀"
+        },
+        "c6": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "稳中带弹直接支持有弹感"
+          "reason": "明确说外场纹路好用"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "支撑中规中矩中性描述"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭刚性过关正面肯定"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
+      "perf": 4,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 0
+      "off_dim": 2,
+      "raw": 2
     },
-    "unknown_dims": 8,
-    "perf_claims": 2,
-    "covered_dims": 2,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
     "轻量",
-    "耐磨",
     "透气",
-    "抓地",
-    "支撑",
     "稳定",
+    "回弹",
     "颜值"
   ]
 }

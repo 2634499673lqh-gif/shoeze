@@ -9,7 +9,7 @@
     "flash6",
     "flash 6"
   ],
-  "generated_at": "2026-12-04T02:07:22+0000",
+  "generated_at": "2026-12-04T08:54:07+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,51 +17,96 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "11b3af7b7b75119448a566a9022aa269170f4c7cc5a6b8e2031002dd35f79303",
+  "evidence_hash": "4bf5f33a91e0bee924130621ddb88bce7bad1c05bace78105436ba583ed2c3f0",
   "corpus": {
-    "sources": 5,
-    "chars": 1153,
-    "rich_sources": 4
+    "sources": 6,
+    "chars": 1386,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "匹克态极闪现6汇总 5 个真实来源、2 条可核验说法（覆盖 1/10 维）。存在分歧：颜值。",
+  "status": "ok",
+  "summary": "匹克态极闪现6汇总 6 个真实来源、13 条可核验说法（覆盖 8/10 维）。优势：耐磨、支撑。短板：包裹、轻量、透气。存在分歧：缓震、抓地、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟软弹明显，落地不震膝",
+          "quote": "后跟软弹明显，落地不震膝",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌反馈偏钝，变向启动有点陷",
+          "quote": "前掌反馈偏钝，变向启动有点陷",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚背包裹靠系带",
+          "quote": "脚背包裹靠系带",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "后跟内衬泡棉薄，急停偶尔微滑",
+          "quote": "后跟内衬泡棉薄，急停偶尔微滑",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "单只380g出头，比同价鞋重",
+          "quote": "单只380g出头，比同价鞋重",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "篮球鞋测评：匹克闪现6超轻版——一双被市场遗忘的小体重后卫实战利器",
@@ -71,87 +116,157 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场抗造完胜",
+          "quote": "外场抗造完胜",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "28场后跟外侧磨平约2mm，还能继续造",
+          "quote": "大底28场后跟外侧磨平约2mm，还能继续造",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气一般，夏天打40分钟袜底湿透",
+          "quote": "透气一般，夏天打40分钟袜底湿透",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场水泥地抓地给好评",
+          "quote": "外场水泥地抓地给好评",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "室内木地板有点过抓，转身略涩",
+          "quote": "室内木地板有点过抓，转身略涩",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外侧TPU支撑够，28场没崴脚",
+          "quote": "外侧TPU支撑够，28场没崴脚",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "外侧TPU支撑够，28场没崴脚。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "中底全掌态极，后跟软弹明显，落地不震膝，但前掌反馈偏钝，变向启动有点陷。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -169,7 +284,7 @@
           "kind": "perf"
         },
         {
-          "text": "外观挺帅，流线感强",
+          "text": "外观挺帅，流线感不肿",
           "quote": "这个闪现的外观还挺帅的",
           "source_id": "S2",
           "polarity": "pro",
@@ -179,12 +294,38 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.5
+      "trust_weight": 1.5,
+      "single_source": false
     }
   },
   "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "后跟软弹明显，落地不震膝",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "前掌反馈偏钝，变向启动有点陷",
+        "source_id": "S5"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "外场水泥地抓地给好评",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "室内木地板有点过抓，转身略涩",
+        "source_id": "S5"
+      },
+      "note": "同一来源前后说法不一"
+    },
     {
       "dim": "looks",
       "topic": "颜值",
@@ -201,14 +342,33 @@
   ],
   "fit_notes": [
     {
-      "text": "匹克调整了尺码，44码约等于45码",
-      "quote": "这次匹克偷偷调整尺码了 原来匹克的44码等于其他45码 这次改成了44码约等于45码",
+      "text": "尺码调整后44码约等于45码",
+      "quote": "这次改成了44码约等于45码",
       "source_id": "S1"
+    },
+    {
+      "text": "适合所有脚型",
+      "quote": "一双适合所有脚型的实战鞋",
+      "source_id": "S2"
+    },
+    {
+      "text": "非宽脚的小体重后卫推荐",
+      "quote": "只要是非宽脚的小体重后卫球员，我都很推荐这双球鞋",
+      "source_id": "S4"
     }
   ],
-  "best_for": [],
-  "not_for": [],
+  "best_for": [
+    "耐磨",
+    "支撑"
+  ],
+  "not_for": [
+    "包裹",
+    "轻量",
+    "透气"
+  ],
   "caveats": [
+    "缓震",
+    "抓地",
     "颜值"
   ],
   "sources": [
@@ -216,124 +376,197 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV11i42167um",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2024-08",
       "title": "【Sunzz潮课】闪现6 没翻车也不惊艳！",
       "chars": 312,
-      "rich": true,
-      "author": "Sunzz潮课",
-      "author_id": "307146265"
+      "rich": true
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV16veEehE3F",
       "platform": "B站",
+      "author": "果子碎碎念",
+      "author_id": "3494353150413358",
       "published_at": "2024-08",
       "title": "「果子碎碎念」开箱速评：为什么闪现6代的中底需要《拆开》来说？什么样的鞋带能被成为“自适应”",
       "chars": 199,
-      "rich": true,
-      "author": "果子碎碎念",
-      "author_id": "3494353150413358"
+      "rich": true
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1NDxseTEFD",
       "platform": "B站",
+      "author": "我是花针",
+      "author_id": "212397930",
       "published_at": "2024-10",
       "title": "实测｜不如上一代！新鞋面小问题有点多：匹克闪现6长测拆解",
       "chars": 268,
-      "rich": true,
-      "author": "我是花针",
-      "author_id": "212397930"
+      "rich": true
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1hDVhzdEYi",
       "platform": "B站",
+      "author": "诺天王的传人",
+      "author_id": "14365255",
       "published_at": "2025-05",
       "title": "篮球鞋测评：匹克闪现6超轻版——一双被市场遗忘的小体重后卫实战利器",
       "chars": 228,
-      "rich": true,
-      "author": "诺天王的传人",
-      "author_id": "14365255"
+      "rich": true
     },
     {
       "id": "S5",
+      "url": "https://post.m.smzdm.com/talk/p/ak8xg6r9/",
+      "platform": "媒体",
+      "author": "超级搬砖王",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "闪现6实战长测：28场室外水泥地后的真实体验",
+      "chars": 233,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1rS411w7ER",
       "platform": "B站",
+      "author": "九方_NOISAM",
+      "author_id": "10524077",
       "published_at": "2024-08",
       "title": "【九方上脚】闪现6成强者口粮了？但脾气是真的倔啊…",
       "chars": 146,
-      "rich": false,
-      "author": "九方_NOISAM",
-      "author_id": "10524077"
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 0,
+    "verified_claims": 13,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1548,
-      "completion_tokens": 521,
-      "total_tokens": 2069,
+      "prompt_tokens": 1761,
+      "completion_tokens": 1135,
+      "total_tokens": 2896,
       "prompt_tokens_details": {
-        "cached_tokens": 1408
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 1408,
-      "prompt_cache_miss_tokens": 140
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 993
     },
-    "latency_ms": 1883,
+    "latency_ms": 3290,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
-      "dropped": 0,
+      "claims_checked": 14,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 774,
-        "completion_tokens": 75,
-        "total_tokens": 849,
-        "prompt_tokens_details": {
-          "cached_tokens": 384
-        },
-        "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 390
+        "prompt_tokens": 4094,
+        "completion_tokens": 481,
+        "total_tokens": 4575,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3838
       },
-      "latency_ms": 580,
+      "latency_ms": 2037,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说外观陌生，负面"
+          "polarity": "pro",
+          "reason": "明确说闪现6后跟软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确说前掌反馈偏钝"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述包裹方式"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出泡棉薄微滑"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "说比同价鞋重"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "引文说外观帅、流线感强"
+          "reason": "超轻版非目标鞋款"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "肯定外场抗造"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "客观描述磨损程度"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "透气一般袜底湿透"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外场抓地给好评"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说闪现6室内过抓略涩"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定外侧TPU支撑"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "外观陌生属负面评价"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称外观帅流线不肿"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
-      "config": 0,
+      "perf": 8,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 1
+      "off_dim": 3,
+      "raw": 3
     },
-    "unknown_dims": 8,
-    "perf_claims": 2,
-    "covered_dims": 2,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 1,
+    "perf_claims": 8,
+    "covered_dims": 9,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "耐磨",
-    "透气",
-    "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
+    "包裹"
   ]
 }

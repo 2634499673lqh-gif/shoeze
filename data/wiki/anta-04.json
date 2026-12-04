@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "狂潮4 Pro",
   "aliases": [],
-  "generated_at": "2026-12-04T06:32:38+0000",
+  "generated_at": "2026-12-04T08:55:07+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,40 +12,76 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "04e6d7dde2268c86468e3664702ca771cc1a9229f532cc6cd589cf10e19430f1",
+  "evidence_hash": "9cace9161e4f6797a0ec9e09c3354e3d91f75bdba79516e466cb41711ce0f46c",
   "corpus": {
-    "sources": 5,
-    "chars": 1290,
-    "rich_sources": 4
+    "sources": 6,
+    "chars": 1573,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "安踏狂潮4 Pro汇总 5 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：支撑、颜值。",
+  "status": "ok",
+  "summary": "安踏狂潮4 Pro汇总 6 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌氮气缓震非常OK",
+          "quote": "中底的全掌氮气脚感没有什么特殊之处，缓震非常的ok",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度高，侧向动作兜得住",
+          "quote": "鞋面强度非常高，侧向动作鞋面非常小，兜得住",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "Pro版未出现普通版卷边问题",
+          "quote": "普通版上诟病的这个卷边，我是没有在这双pro上出现过了",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "而且尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -62,16 +98,26 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "抓地在外场亲测过，非常稳，内场也没差多少，很不错。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -88,28 +134,77 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场抓地非常稳，内场也不错",
+          "quote": "抓地在外场亲测过，非常稳，内场也没差多少，很不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "超大碳板又厚又硬，抗扭没问题",
-          "quote": "超大面积的碳板又厚又硬，抗扭肯定木有问题了",
-          "source_id": "S1",
+          "text": "足弓支撑还可以",
+          "quote": "足弓的支撑也还可以",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面强度非常高，侧向动作鞋面非常小，兜得住。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "而且尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧向加强很硬，整体安全感足",
+          "quote": "尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -118,24 +213,33 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "碳板带来明显抗扭和蹬地弹射感",
+          "quote": "碳板的存在让抗扭和蹬地的弹射感非常的明显",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "证据不足",
@@ -145,50 +249,34 @@
       "source_count": 0,
       "authors": 0,
       "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "质感和颜值很不错",
-          "quote": "在质感和颜值这一块确实很不错",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "鞋身设计细节非常丰富",
-          "quote": "鞋身设计细节更是非常丰富",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
       "single_source": true
     }
   },
   "controversies": [],
   "fit_notes": [
     {
+      "text": "正码选择，后跟稍有滑动",
+      "quote": "包裹方面还是正码选择后跟稍微有滑动情况",
+      "source_id": "S5"
+    },
+    {
       "text": "有驾驭门槛，挑脚型",
       "quote": "但有驾驭门槛，而且挑脚型",
+      "source_id": "S3"
+    },
+    {
+      "text": "对腿部力量有要求，力量不足会板脚",
+      "quote": "对腿部力量有要求就像14䨻和CJ1力量不敢就会感觉板脚",
       "source_id": "S3"
     }
   ],
   "best_for": [
+    "缓震",
+    "包裹",
+    "抓地",
     "支撑",
-    "颜值"
+    "稳定",
+    "回弹"
   ],
   "not_for": [],
   "caveats": [],
@@ -239,6 +327,17 @@
     },
     {
       "id": "S5",
+      "url": "https://www.douyin.com/shipin/7279310128494020648",
+      "platform": "媒体",
+      "author": "高祖讲货",
+      "author_id": "",
+      "published_at": "2023-10",
+      "title": "狂潮4 Pro实战测评：侧向很硬，缓震OK",
+      "chars": 283,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1w84y1e7Yq",
       "platform": "B站",
       "author": "旭哥不运动",
@@ -250,74 +349,99 @@
     }
   ],
   "stats": {
-    "verified_claims": 3,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1657,
-      "completion_tokens": 545,
-      "total_tokens": 2202,
+      "prompt_tokens": 1877,
+      "completion_tokens": 888,
+      "total_tokens": 2765,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 1145
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 981
     },
-    "latency_ms": 1832,
+    "latency_ms": 2648,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
-      "dropped": 0,
+      "claims_checked": 8,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 1215,
-        "completion_tokens": 111,
-        "total_tokens": 1326,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 575
+        "prompt_tokens": 2347,
+        "completion_tokens": 260,
+        "total_tokens": 2607,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2219
       },
-      "latency_ms": 793,
+      "latency_ms": 1140,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确狂潮4Pro，碳板抗扭肯定"
+          "reason": "引文明确说缓震OK"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论指该鞋质感和颜值不错"
+          "reason": "引文直接支持"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "联名款细节丰富，正面"
+          "reason": "引文直接支持"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论非测评正文"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
-      "config": 1,
+      "perf": 4,
+      "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 2,
+      "raw": 4
     },
-    "unknown_dims": 8,
-    "perf_claims": 2,
-    "covered_dims": 2,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 3,
+    "perf_claims": 4,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
     "轻量",
-    "耐磨",
     "透气",
-    "抓地",
-    "稳定",
-    "回弹"
+    "颜值"
   ]
 }

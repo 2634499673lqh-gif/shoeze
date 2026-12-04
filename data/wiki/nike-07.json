@@ -9,7 +9,7 @@
     "jump2",
     "g.t. jump 2"
   ],
-  "generated_at": "2026-12-04T02:46:42+0000",
+  "generated_at": "2026-12-04T08:54:21+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,54 +17,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "e0189bc460a872450d130c904e85672455ff763343b49c6fe8bcd92275bf4a11",
+  "evidence_hash": "af64d3b5e5bd812fb0b03b155cbd97deb91a6e6a76998e56348fa5baced052df",
   "corpus": {
-    "sources": 6,
-    "chars": 936,
-    "rich_sources": 2
+    "sources": 7,
+    "chars": 1089,
+    "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "耐克G.T. Jump 2汇总 6 个真实来源、2 条可核验说法（覆盖 1/10 维）。短板：缓震。",
+  "status": "ok",
+  "summary": "耐克G.T. Jump 2汇总 7 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、轻量、回弹。短板：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌硬弹后掌软弹",
-          "quote": "前掌硬弹后掌软弹",
-          "source_id": "S5",
-          "polarity": "neutral",
+          "text": "缓震最牛逼，脚感澎湃",
+          "quote": "这可能是我穿过的缓震最牛逼的一双鞋",
+          "source_id": "S3",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "重心确实高",
-          "quote": "重心确实高",
+          "text": "前掌硬弹后掌软弹",
+          "quote": "前掌硬弹后掌软弹",
           "source_id": "S6",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 2.0,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "【ENZO】今年脚感最炸裂的实战鞋！名副其实！真的很好飞！GT JUMP 2 实战测评",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -81,15 +71,24 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量比一代轻了不少",
+          "quote": "重量比一代轻了不少",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "durability": {
@@ -146,57 +145,55 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "我的cut2两只脚气垫都漏气了，还有就是稳定性怎么样",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "text": "重心偏高，场地感欠佳",
+          "quote": "重心确实偏高，场地感欠佳",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重心确实高",
+          "quote": "重心确实高",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "弧形上翘便于直线启动",
+          "quote": "弧形上翘便于直线启动",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 2,
+      "source_count": 1,
       "authors": 1,
       "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "试过后的感觉和JUMP1没一处相像，其实就是RUN2- -b..前掌硬弹后掌软弹，前段切槽弧形上翘，完全就是锋线启动加速的思路。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "这双JUMP2我的感觉其实它就是RUN2，前掌硬弹后掌软弹，弧形上翘便于直线启动，妥妥的钩子标准锋线配置。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -214,9 +211,13 @@
   },
   "controversies": [],
   "fit_notes": [],
-  "best_for": [],
+  "best_for": [
+    "缓震",
+    "轻量",
+    "回弹"
+  ],
   "not_for": [
-    "缓震"
+    "稳定"
   ],
   "caveats": [],
   "sources": [
@@ -244,6 +245,17 @@
     },
     {
       "id": "S3",
+      "url": "https://m.hupu.com/bbs/62182091.html",
+      "platform": "虎扑",
+      "author": "山鸡丶卖可乐",
+      "author_id": "",
+      "published_at": "2023-09",
+      "title": "GT Jump 2首次实战：缓震最牛逼，但重心偏高",
+      "chars": 153,
+      "rich": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV13x4y1Y7VE",
       "platform": "B站",
       "author": "Shoes鞋同学",
@@ -254,7 +266,7 @@
       "rich": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1aK3TzQEqg",
       "platform": "B站",
       "author": "Yi碗紫薯",
@@ -265,7 +277,7 @@
       "rich": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/read/cv25190548",
       "platform": "B站·专栏",
       "author": "风车五",
@@ -276,7 +288,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/read/cv25227368",
       "platform": "B站·专栏",
       "author": "风车五",
@@ -288,63 +300,98 @@
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 0,
+    "verified_claims": 6,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1416,
-      "completion_tokens": 427,
-      "total_tokens": 1843,
+      "prompt_tokens": 1541,
+      "completion_tokens": 740,
+      "total_tokens": 2281,
       "prompt_tokens_details": {
         "cached_tokens": 384
       },
       "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 1032
+      "prompt_cache_miss_tokens": 1157
     },
-    "latency_ms": 1552,
+    "latency_ms": 2144,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
-      "dropped": 0,
+      "claims_checked": 8,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 588,
-        "completion_tokens": 68,
-        "total_tokens": 656,
+        "prompt_tokens": 1585,
+        "completion_tokens": 278,
+        "total_tokens": 1863,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 460
+        "prompt_cache_miss_tokens": 1457
       },
-      "latency_ms": 531,
+      "latency_ms": 1134,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "引文直接描述脚感"
+          "polarity": "pro",
+          "reason": "明确说GT Jump 2缓震最牛逼"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "直接描述前后掌脚感"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说比一代轻"
+        },
+        "c4": {
+          "about_target": false,
+          "entailed": false,
           "polarity": "con",
-          "reason": "引文承认重心高"
+          "reason": "评论疑问他人说法，非实测"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说重心高场地感差"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说重心确实高"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题感叹式，非正文事实"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述弧形上翘作用"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 6,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 4
+      "off_dim": 0,
+      "raw": 0
     },
-    "unknown_dims": 7,
-    "perf_claims": 1,
-    "covered_dims": 3,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 6,
+    "perf_claims": 6,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
-    "轻量",
     "耐磨",
     "透气",
     "抓地",

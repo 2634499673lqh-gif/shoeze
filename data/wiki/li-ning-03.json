@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "韦德之道12",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:02+0000",
+  "generated_at": "2026-12-04T08:54:54+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,52 +12,105 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "020d4bc687e7b588ee2647bdb0a198b82355392c1e3361e7f166ec4a6b901496",
+  "evidence_hash": "ae00ce554b3188c7a86d575147cf20ddf79efa23f7590022ae5fb3c080cb54e3",
   "corpus": {
-    "sources": 5,
-    "chars": 966,
-    "rich_sources": 4
+    "sources": 6,
+    "chars": 1221,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "李宁韦德之道12汇总 5 个真实来源、2 条可核验说法（覆盖 1/10 维）。存在分歧：颜值。",
+  "status": "ok",
+  "summary": "李宁韦德之道12汇总 6 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、轻量、抓地。短板：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "双层超䨻加碳板与超临界鞋垫，脚感爽炸裂",
+          "quote": "中底首次应用的双层超䨻，中间还夹了一块全掌均衡形的碳板。再加上超临界鞋垫带来的三重缓冲",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌软弹突出，有点气垫感觉",
+          "quote": "前掌软弹的够突出，有点气垫的感觉",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "再加上超临界鞋垫带来的三重缓冲，不用怎么磨合，上脚后的脚感的确很爽很炸裂。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹和鞋脚一体性系列最佳有力竞争者",
+          "quote": "韦德之道12的包裹和鞋脚一体性，绝对是系列最佳的有力竞争者",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "润而不涩精准锁定",
+          "quote": "那种润而不涩精准锁定的脚感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体轻量化表现市场独一档",
+          "quote": "整体的轻量化表现和有声噪音版GCU的抓地，都是目前市场上独一档的水平",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "durability": {
@@ -88,15 +141,24 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有声噪音版GCU抓地市场独一档",
+          "quote": "有声噪音版GCU的抓地，都是目前市场上独一档的水平",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "support": {
@@ -114,82 +176,75 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值不如前代11",
-          "quote": "单论颜值 感觉真不如11啊",
-          "source_id": "S1",
+          "text": "稍高重心和偏肉后掌可能让部分人失望",
+          "quote": "稍高的重心和偏肉的后掌，配合触地边缘略直挺的设计，可能会让部分追求WOW10那种极致灵活响应的兄弟们有点失望",
+          "source_id": "S5",
           "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "蛇纹配色外观很帅",
-          "quote": "这是真帅沃日",
-          "source_id": "S4",
-          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "前掌软弹的够突出，有点气垫的感觉。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
-  "controversies": [
-    {
-      "dim": "looks",
-      "topic": "颜值",
-      "pro": {
-        "quote": "这是真帅沃日",
-        "source_id": "S4"
-      },
-      "con": {
-        "quote": "单论颜值 感觉真不如11啊",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [],
-  "best_for": [],
-  "not_for": [],
-  "caveats": [
-    "颜值"
+  "best_for": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "抓地"
   ],
+  "not_for": [
+    "稳定"
+  ],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -237,6 +292,17 @@
     },
     {
       "id": "S5",
+      "url": "https://m.toutiao.com/w/1864229234599936/",
+      "platform": "媒体",
+      "author": "SolerBros球鞋兄弟",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "韦德之道12实战：好穿，但没有吹的那么神",
+      "chars": 255,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV13enR6cEDV",
       "platform": "B站",
       "author": "Niko-鞋评",
@@ -248,69 +314,106 @@
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1377,
-      "completion_tokens": 392,
-      "total_tokens": 1769,
+      "prompt_tokens": 1577,
+      "completion_tokens": 859,
+      "total_tokens": 2436,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1377
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 937
     },
-    "latency_ms": 1789,
+    "latency_ms": 2847,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
-      "dropped": 0,
+      "claims_checked": 9,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 704,
-        "completion_tokens": 69,
-        "total_tokens": 773,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 704
+        "prompt_tokens": 2449,
+        "completion_tokens": 304,
+        "total_tokens": 2753,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2321
       },
-      "latency_ms": 574,
+      "latency_ms": 1139,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说不如11，负面"
+          "polarity": "pro",
+          "reason": "明确说脚感爽炸裂"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "蛇纹配色评论称帅"
+          "reason": "直接描述前掌软弹"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定包裹"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接描述锁定"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称独一档"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抓地独一档"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出重心偏高偏肉"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "指LUX版本且为评论"
+        },
+        "c9": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "蛇纹配色非目标款"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
+      "perf": 7,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 0
+      "raw": 2
     },
-    "unknown_dims": 9,
-    "perf_claims": 2,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 4,
+    "perf_claims": 7,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
     "耐磨",
     "透气",
-    "抓地",
     "支撑",
-    "稳定",
-    "回弹"
+    "颜值"
   ]
 }

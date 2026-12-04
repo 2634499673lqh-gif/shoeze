@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Ja 3",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:58+0000",
+  "generated_at": "2026-12-04T08:55:11+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,46 +12,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "33d7d2d4a514538e8c0bb4e99f5e217289c907cb475de461b1060d037a8dac60",
+  "evidence_hash": "e85a693ae6946ba64edda27afe1168399426425beeb232d36905e88f6d55a6ca",
   "corpus": {
-    "sources": 11,
-    "chars": 2192,
-    "rich_sources": 4
+    "sources": 12,
+    "chars": 2478,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "耐克Ja 3汇总 11 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、颜值。存在分歧：支撑、稳定。",
+  "status": "ok",
+  "summary": "耐克Ja 3汇总 12 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定、颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "脚感是系列最强",
-          "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双",
-          "source_id": "S4",
+          "text": "前掌ZoomX较薄，触地感不错，软弹兼顾",
+          "quote": "前掌的这块ZoomX区域做的比较薄，所以触地的感受相对来说还是比较不错的。软弹兼顾。",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
+        },
+        {
+          "text": "后跟缓震阈值不如气垫足",
+          "quote": "后跟的话，因为它的缓震阈值没有气垫那么足。",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "实战测评：Nike JA3 总的来说和前两代的实战风格完全不同，甚至两个方向，类似于简版 AJ39 的体验，这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双！",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -117,20 +115,37 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "negative",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地力好得可怕，湿滑室内仍可急停加速",
+          "quote": "这双鞋子的抓地力好的可怕。在我们打的这个室内场地，这几天还是有下雨的情况下，水汽非常重，依然可以满足我在实战当中去进行急",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地比一二代人字纹更好",
+          "quote": "我感觉它甚至比一二代的人字纹抓地更好一些。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "新袜子打滑那段太真实，下次测评记得换双旧的。",
-          "source_id": "S11",
+          "source_id": "S12",
           "polarity": "con",
           "kind": "raw",
           "from_comment": false,
@@ -141,36 +156,27 @@
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "稳定性是系列最强",
-          "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "fit"
-        },
-        {
-          "text": "后跟不稳有崴脚风险",
-          "quote": "多个UP主评测都表示后跟不稳，有一定的崴脚风险",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "打高强度比赛，我都用LUKA 4这种确实稳很多，敢发力，猛冲对抗，横移碎步也更稳，提供了对抗稳定性。",
           "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "鞋面就是工程网布，加上类似于科六的那种蛇鳞压纹的那种材质的压胶，高强度的对抗也兜得住脚。",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -180,37 +186,37 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "稳定性是系列最强",
-          "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双",
+          "text": "稳定性是该系列最强的一双",
+          "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双！",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
-        },
-        {
-          "text": "后跟不稳有崴脚风险",
-          "quote": "多个UP主评测都表示后跟不稳，有一定的崴脚风险",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "打高强度比赛，我都用LUKA 4这种确实稳很多，敢发力，猛冲对抗，横移碎步也更稳，提供了对抗稳定性。",
           "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "实战测评：Nike JA3 总的来说和前两代的实战风格完全不同，甚至两个方向，类似于简版 AJ39 的体验，这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双！",
+          "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -239,7 +245,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观设计可以",
+          "text": "外观设计其实可以的",
           "quote": "这双鞋外观设计其实可以的",
           "source_id": "S3",
           "polarity": "pro",
@@ -256,57 +262,44 @@
   },
   "controversies": [
     {
-      "dim": "support",
-      "topic": "支撑",
+      "dim": "cushion",
+      "topic": "缓震",
       "pro": {
-        "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双",
-        "source_id": "S4"
+        "quote": "前掌的这块ZoomX区域做的比较薄，所以触地的感受相对来说还是比较不错的。软弹兼顾。",
+        "source_id": "S5"
       },
       "con": {
-        "quote": "多个UP主评测都表示后跟不稳，有一定的崴脚风险",
-        "source_id": "S1"
+        "quote": "后跟的话，因为它的缓震阈值没有气垫那么足。",
+        "source_id": "S5"
       },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "stability",
-      "topic": "稳定",
-      "pro": {
-        "quote": "这次不管是鞋楦，还是脚感，再到稳定性以及实战性能都是该系列里最强的一双",
-        "source_id": "S4"
-      },
-      "con": {
-        "quote": "多个UP主评测都表示后跟不稳，有一定的崴脚风险",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [
     {
-      "text": "中段偏窄，适合瘦脚",
-      "quote": "中段偏窄",
+      "text": "适合瘦脚，前脚掌宽者不要选",
+      "quote": "还有适合瘦脚，前脚掌宽的千万不要选。",
       "source_id": "S1"
     },
     {
-      "text": "前脚掌宽不要选",
-      "quote": "前脚掌宽的千万不要选",
-      "source_id": "S1"
+      "text": "高脚背大宽脚可能挤，中足宽穿不了",
+      "quote": "但是高脚背大宽脚，可能穿它会有点挤，中足宽的基本上穿不了。",
+      "source_id": "S5"
     },
     {
-      "text": "42码挤脚建议买大半码",
+      "text": "42码挤脚，建议买大半码",
       "quote": "42码挤脚、建议买大半码",
-      "source_id": "S11"
+      "source_id": "S12"
     }
   ],
   "best_for": [
-    "缓震",
+    "抓地",
+    "稳定",
     "颜值"
   ],
   "not_for": [],
   "caveats": [
-    "支撑",
-    "稳定"
+    "缓震"
   ],
   "sources": [
     {
@@ -355,6 +348,17 @@
     },
     {
       "id": "S5",
+      "url": "https://tv.sohu.com/v/dXMvNDM5NDEzODYxLzcwMjM5MDQyMi5zaHRtbA==.html?vid=702390422",
+      "platform": "媒体",
+      "author": "小狐狸439413861",
+      "author_id": "",
+      "published_at": "2025-06",
+      "title": "莫兰特3代 JA3实战测评：抓地力好得可怕",
+      "chars": 286,
+      "rich": true
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1knWszEESD",
       "platform": "B站",
       "author": "小蛛分享",
@@ -365,7 +369,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1uBHJzyEeX",
       "platform": "B站",
       "author": "晨光的百宝箱",
@@ -376,7 +380,7 @@
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1ywzKBXEzh",
       "platform": "B站",
       "author": "南乔总汇",
@@ -387,7 +391,7 @@
       "rich": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1pirGBrEbi",
       "platform": "B站",
       "author": "三点一四一五九二",
@@ -398,7 +402,7 @@
       "rich": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1cPcbzTEeG",
       "platform": "B站",
       "author": "蜻蜓球鞋",
@@ -409,7 +413,7 @@
       "rich": false
     },
     {
-      "id": "S10",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1aTbv64Ery",
       "platform": "B站",
       "author": "臭鑫鑫小屁精",
@@ -420,7 +424,7 @@
       "rich": false
     },
     {
-      "id": "S11",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1LR1UzfEJ4",
       "platform": "B站",
       "author": "SLAM实战球鞋社",
@@ -433,82 +437,100 @@
   ],
   "stats": {
     "verified_claims": 6,
-    "dropped_claims": 0,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 2332,
-      "completion_tokens": 772,
-      "total_tokens": 3104,
+      "prompt_tokens": 2547,
+      "completion_tokens": 1001,
+      "total_tokens": 3548,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1024
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2332
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 1523
     },
-    "latency_ms": 2360,
+    "latency_ms": 3171,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
-      "dropped": 0,
+      "claims_checked": 9,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 2071,
-        "completion_tokens": 208,
-        "total_tokens": 2279,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2071
+        "prompt_tokens": 2989,
+        "completion_tokens": 329,
+        "total_tokens": 3318,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2861
       },
-      "latency_ms": 805,
+      "latency_ms": 1563,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说脚感系列最强"
+          "reason": "明确说JA3前掌ZoomX薄触地好软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说稳定性系列最强"
+          "polarity": "con",
+          "reason": "明确说JA3后跟缓震阈值不足"
         },
         "c3": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论称后跟不稳崴脚风险"
+          "reason": "评论者观点非正文实测"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说稳定性系列最强"
+          "reason": "明确说JA3抓地好湿滑可急停"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称后跟不稳崴脚风险"
+          "polarity": "pro",
+          "reason": "明确说比一二代抓地更好"
         },
         "c6": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "转述评论非正文实测"
+        },
+        "c7": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称外观设计可以"
+          "reason": "明确说JA3系列最强稳定性"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论说外观可以但非正文"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论者观点非正文实测"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 4,
       "config": 1,
       "advice": 0,
-      "fit": 3,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 5
+      "off_dim": 0,
+      "raw": 6
     },
     "unknown_dims": 5,
-    "perf_claims": 1,
+    "perf_claims": 4,
     "covered_dims": 5,
-    "thin_reason": "perf_claims<3"
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",

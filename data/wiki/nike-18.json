@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Tatum 2",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:09+0000",
+  "generated_at": "2026-12-04T08:54:16+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,48 +12,57 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "56d101e85bb9adf284924dc1f557761d58b39c23d50db1807044a91032030b10",
+  "evidence_hash": "1f3e7708cf2b39bb07f157feeda4e96da303138c52aaae7120c2ad82cca6f032",
   "corpus": {
-    "sources": 2,
-    "chars": 604,
-    "rich_sources": 2
+    "sources": 3,
+    "chars": 814,
+    "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "耐克Tatum 2汇总 2 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：耐磨。短板：缓震。",
+  "status": "ok",
+  "summary": "耐克Tatum 2汇总 3 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：颜值。短板：缓震、抓地。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "跑动感受超级板脚",
-          "quote": "超级板脚的跑动感受",
-          "source_id": "S1",
+          "text": "缓震偏闷，吸震为主，缺乏zoom互动感",
+          "quote": "缓震比较闷，没有zoom那种强互动，更多得是吸震",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹一般般，80分水平",
+          "quote": "包裹一般般，80分水平",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "lightweight": {
@@ -71,21 +80,12 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "改掉了不耐磨的缺点",
-          "quote": "改掉了不耐磨的缺点",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
@@ -116,28 +116,54 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地不行，无橡胶部分非常滑",
+          "quote": "抓地不行，外底采用模块橡胶的方式算是对一代的继承，但是没有橡胶的部分非常的滑",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中足抗扭刚性非常强，像钢板",
+          "quote": "刚性非常强，中足抗扭像一个钢板一样",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "侧面支撑部件直接给你晃倒",
+          "quote": "侧面的支撑部件直接给你晃倒",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "stability": {
@@ -168,27 +194,59 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值非常的高",
+          "quote": "颜值非常的高",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "刚性非常强，中足抗扭像一个钢板一样",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "侧面的支撑部件直接给你晃倒",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "需要一段时间磨合",
+      "quote": "需要一段时间的磨合",
+      "source_id": "S3"
+    }
+  ],
   "best_for": [
-    "耐磨"
+    "颜值"
   ],
   "not_for": [
-    "缓震"
+    "缓震",
+    "抓地"
   ],
-  "caveats": [],
+  "caveats": [
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -211,72 +269,132 @@
       "title": "【ENZO】塔图姆2代 (Tatum2) 实战测评：原本期待细节优化 结果变成推倒重来",
       "chars": 314,
       "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.hupu.com/bbs/629832178.html",
+      "platform": "虎扑",
+      "author": "用户0690974628",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "塔图姆2实战测评：颜值很高，但抓地拉胯",
+      "chars": 210,
+      "rich": true
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 0,
+    "verified_claims": 6,
+    "dropped_claims": 5,
     "usage": {
-      "prompt_tokens": 1017,
-      "completion_tokens": 460,
-      "total_tokens": 1477,
+      "prompt_tokens": 1183,
+      "completion_tokens": 990,
+      "total_tokens": 2173,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 384
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1017
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 799
     },
-    "latency_ms": 1836,
+    "latency_ms": 3197,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
-      "dropped": 0,
+      "claims_checked": 11,
+      "dropped": 5,
       "usage": {
-        "prompt_tokens": 755,
-        "completion_tokens": 72,
-        "total_tokens": 827,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 755
+        "prompt_tokens": 2926,
+        "completion_tokens": 378,
+        "total_tokens": 3304,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 2670
       },
-      "latency_ms": 515,
+      "latency_ms": 1890,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说Tatum 2板脚"
+          "reason": "明确说缓震闷缺互动"
         },
         "c2": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "结论混入配置升级非缓震"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "保护性非包裹维度"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "直接描述包裹一般"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论非正文且非耐磨"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说抓地不行"
+        },
+        "c7": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说改掉不耐磨缺点"
+          "reason": "抗扭刚性直接描述"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "侧面支撑负面描述"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论非正文且非稳定"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "支撑部件非稳定维度"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题与引文明确指塔图姆2且肯定颜值"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 6,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 0,
       "raw": 1
     },
-    "unknown_dims": 9,
-    "perf_claims": 1,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 4,
+    "perf_claims": 6,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
     "轻量",
     "透气",
-    "抓地",
-    "支撑",
     "稳定",
-    "回弹",
-    "颜值"
+    "回弹"
   ]
 }

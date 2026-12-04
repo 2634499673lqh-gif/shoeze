@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Tatum 1",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:04+0000",
+  "generated_at": "2026-12-04T08:54:46+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,69 +12,70 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "1e417dd2108d5602947f0dc9e9fa2f944e821c0936843cd175d8944d4cfaec26",
+  "evidence_hash": "fd9fa14d28fdad3fa7d7211a1a62fa76dc00ed87985466aa60cb1e557a99170a",
   "corpus": {
-    "sources": 3,
-    "chars": 987,
-    "rich_sources": 3
+    "sources": 4,
+    "chars": 1152,
+    "rich_sources": 4
   },
-  "status": "thin",
-  "summary": "耐克Tatum 1汇总 3 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：轻量。存在分歧：缓震。",
+  "status": "ok",
+  "summary": "耐克Tatum 1汇总 4 个真实来源、7 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、轻量、支撑、回弹。短板：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中底配置好但被指不再沿用",
-          "quote": "这么好的中底配置说不用就不用了",
-          "source_id": "S1",
+          "text": "前掌巨大长方形zoom气垫，脚感澎湃软弹回弹快",
+          "quote": "前掌采用了一块巨大的长方形zoom气垫，脚感十分澎湃，软弹明显，回弹非常快",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "前掌重心高且前高后低",
-          "quote": "把前掌重心调那么高，到你们口中这种超低落差还成了优点",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度足够，整体包裹性非常强，不掉跟不压脚面",
+          "quote": "鞋面的强度足够，鞋子整体包裹性非常强，不会掉跟，也不会压脚面",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "实战者反馈鞋子轻",
-          "quote": "他们就说轻而且内场木地板快攻爽",
-          "source_id": "S3",
+          "text": "鞋子整体重量很轻",
+          "quote": "鞋子整体重量很轻",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -83,20 +84,29 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "xdr大底纹路较薄，耐磨性较差，不建议打外场",
+          "quote": "xdr大底防滑效果还行，但纹路较薄，耐磨性较差，不建议打外场",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
@@ -116,9 +126,18 @@
       "label": "抓地",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "xdr大底防滑效果还行",
+          "quote": "xdr大底防滑效果还行",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -127,16 +146,35 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底镂空设计加异形tpu包裹，支撑性良好",
+          "quote": "鞋底采用了镂空的设计还有异性tpu的包裹，使他的支撑性良好",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面的强度足够，鞋子整体包裹性非常强，不会掉跟，也不会压脚面。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -153,15 +191,24 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌zoom气垫回弹非常快",
+          "quote": "回弹非常快",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
@@ -188,29 +235,19 @@
       ]
     }
   },
-  "controversies": [
-    {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "这么好的中底配置说不用就不用了",
-        "source_id": "S1"
-      },
-      "con": {
-        "quote": "把前掌重心调那么高，到你们口中这种超低落差还成了优点",
-        "source_id": "S1"
-      },
-      "note": "同一来源前后说法不一"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [],
   "best_for": [
-    "轻量"
+    "缓震",
+    "包裹",
+    "轻量",
+    "支撑",
+    "回弹"
   ],
-  "not_for": [],
-  "caveats": [
-    "缓震"
+  "not_for": [
+    "耐磨"
   ],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -244,76 +281,107 @@
       "title": "【亚当球鞋】对于你来说，这双鞋足够用了！Jordan Tatum 1 塔图姆1代 实战测评",
       "chars": 235,
       "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4386057",
+      "platform": "识货",
+      "author": "新毅",
+      "author_id": "",
+      "published_at": "2024-08",
+      "title": "塔图姆1实战测评：包裹强，前掌澎湃，耐磨较差",
+      "chars": 165,
+      "rich": true
     }
   ],
   "stats": {
-    "verified_claims": 3,
+    "verified_claims": 7,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1303,
-      "completion_tokens": 522,
-      "total_tokens": 1825,
+      "prompt_tokens": 1447,
+      "completion_tokens": 749,
+      "total_tokens": 2196,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1303
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 807
     },
-    "latency_ms": 1864,
+    "latency_ms": 2377,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
+      "claims_checked": 7,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 947,
-        "completion_tokens": 109,
-        "total_tokens": 1056,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 947
+        "prompt_tokens": 1624,
+        "completion_tokens": 239,
+        "total_tokens": 1863,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1496
       },
-      "latency_ms": 1105,
+      "latency_ms": 915,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论指塔图姆1中底配置好"
+          "reason": "明确说塔图姆1前掌气垫"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论批评前掌重心高"
+          "polarity": "pro",
+          "reason": "直接描述包裹性"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实战者反馈轻且快攻爽"
+          "reason": "直接说重量很轻"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说耐磨较差"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "还行属中性偏弱"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说支撑性良好"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "上下文指前掌气垫回弹快"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
-      "config": 0,
+      "perf": 6,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 1
+      "off_dim": 0,
+      "raw": 2
     },
-    "unknown_dims": 7,
-    "perf_claims": 2,
-    "covered_dims": 3,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 3,
+    "perf_claims": 6,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "耐磨",
     "透气",
     "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ]
 }

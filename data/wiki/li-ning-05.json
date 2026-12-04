@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "音速11",
   "aliases": [],
-  "generated_at": "2026-12-04T06:35:20+0000",
+  "generated_at": "2026-12-04T08:54:33+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,44 +12,61 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "42db79d60d6406e9f214d46db3cf0582f3811c854e092e0e9e71c981d543b13a",
+  "evidence_hash": "50c7ce7c7150ec142ec75173ab565e9902ee0189be337d93e73b58d70f730c03",
   "corpus": {
-    "sources": 4,
-    "chars": 898,
-    "rich_sources": 4
+    "sources": 5,
+    "chars": 1140,
+    "rich_sources": 5
   },
-  "status": "thin",
-  "summary": "李宁音速11汇总 4 个真实来源、2 条可核验说法（覆盖 2/10 维）。优势：缓震、抓地。",
+  "status": "ok",
+  "summary": "李宁音速11汇总 5 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地、支撑、回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌感受比后掌更出色",
-          "quote": "前掌的感受要比后掌更出色！",
-          "source_id": "S3",
+          "text": "后掌䨻略厚，缓震极限很不错",
+          "quote": "后掌䨻给人感觉略厚再结合后跟加厚凸起的PU鞋垫，缓震极限很不错",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "前掌䨻偏薄，启动软弹但场地感一般",
+          "quote": "前掌䨻偏薄给予启动软弹触底反馈，但是场地感不会太好",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "正常脚型包裹鞋脚一体型很NICE",
+          "quote": "对于正常脚型包裹鞋脚一体型很NICE",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -97,37 +114,54 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "学校场地抓地均能适配",
-          "quote": "不论地面什么情况，抓地均能适配",
-          "source_id": "S2",
+          "text": "有灰地胶场地抓地很稳无打滑",
+          "quote": "在有灰地胶场地上，没有任何打滑很稳",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓支撑很强",
+          "quote": "足弓支撑很强",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "鞋面支撑强度对一般选手过关",
+          "quote": "整体的鞋面支撑强度对于一般选手来说都是过关的",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "stability": {
@@ -145,15 +179,24 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌启动软弹",
+          "quote": "前掌䨻偏薄给予启动软弹触底反馈",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "looks": {
@@ -171,10 +214,19 @@
     }
   },
   "controversies": [],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "鞋楦中等偏瘦，正常脚型包裹好",
+      "quote": "鞋楦属于中等偏瘦，对于正常脚型包裹鞋脚一体型很NICE",
+      "source_id": "S5"
+    }
+  ],
   "best_for": [
     "缓震",
-    "抓地"
+    "包裹",
+    "抓地",
+    "支撑",
+    "回弹"
   ],
   "not_for": [],
   "caveats": [],
@@ -222,73 +274,116 @@
       "title": "【老锅测评】李宁音速11 结构缺陷 遗憾 无法拯救",
       "chars": 250,
       "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.toutiao.com/article/7255133411227058746/",
+      "platform": "媒体",
+      "author": "积极的鞋狗",
+      "author_id": "",
+      "published_at": "2023-07",
+      "title": "音速11实战测评：启动软弹，抓地很稳",
+      "chars": 242,
+      "rich": true
     }
   ],
   "stats": {
-    "verified_claims": 2,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1318,
-      "completion_tokens": 438,
-      "total_tokens": 1756,
+      "prompt_tokens": 1515,
+      "completion_tokens": 844,
+      "total_tokens": 2359,
       "prompt_tokens_details": {
-        "cached_tokens": 1152
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 166
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 875
     },
-    "latency_ms": 1608,
+    "latency_ms": 2790,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
-      "dropped": 0,
+      "claims_checked": 8,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 756,
-        "completion_tokens": 80,
-        "total_tokens": 836,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 500
+        "prompt_tokens": 2257,
+        "completion_tokens": 276,
+        "total_tokens": 2533,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2129
       },
-      "latency_ms": 601,
+      "latency_ms": 1221,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说音速11前掌优于后掌"
+          "reason": "明确说音速11后掌缓震"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述前掌配置与场地感"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说学校场地抓地均能适配"
+          "reason": "明确肯定包裹一体"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说抓地稳无打滑"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "仅学校场地，非所有地面"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定足弓支撑"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋面支撑过关"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说启动软弹"
         }
       }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 0,
+      "perf": 4,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 0,
       "raw": 0
     },
-    "unknown_dims": 10,
-    "perf_claims": 0,
-    "covered_dims": 0,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
     "包裹",
     "轻量",
     "耐磨",
     "透气",
-    "抓地",
-    "支撑",
     "稳定",
-    "回弹",
     "颜值"
   ]
 }

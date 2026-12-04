@@ -498,3 +498,58 @@ B 站 CC 字幕已确认不可用（`view 0 / player 0 / subtitles 0`，20 个�
 | 性能 claim 够 3 条但只覆盖 1 维 | li-ning-15 反伍4（3 条集中在重量/灵活；识货长文为带货文，未收） |
 
 其中 361-09 BIG3 6.0 为数据事实：公开测评几乎全是 Pro/Quick Pro 衍生款，模型全部拒绝，claim 归零，保持 thin。
+
+## 2026-12-04 板块二 ok 率攻坚（thin 22 → 3）
+
+目标：117 页 ok 率 ≥95%，60 页子集 thin ≤3。结果两口径均达标。
+
+| 指标 | 本轮前 | 本轮后 | 目标 |
+|---|---|---|---|
+| 117 页 ok / thin | 95 / 22（81.2%） | **114 / 3（97.4%）** | thin ≤5 ✓ |
+| 60 子集 ok / thin | 56 / 4（注） | **58 / 2（96.7%）** | thin ≤3 ✓ |
+| known 维度 | 79 | **80 / 1170** | — |
+| weak / conflict / unknown | — | 483 / 112 / 495 | — |
+| perf claim | 622 | **707** | — |
+| 经核查 claim 合计 | 988 | **1098** | — |
+| 逐字引文审计 | 1185 miss=0 | **1764 miss=0** | miss=0 ✓ |
+| 核查失败 / 未核验 claim | 0 / 0 | **0 / 0** | 0 ✓ |
+
+> 注：用户侧记「60 子集当前 5 薄（361-09、peak-08、li-ning-16、nike-07、nike-29）」。实测 li-ning-16 在上一轮已为 ok，故本轮前子集实为 4 薄（361-09、nike-07、nike-29、peak-08）；本轮后仅剩 361-09、nike-29。
+
+### 补源（19 页，作者原文，可回溯）
+
+| 鞋 | 平台 | 作者 | 来源 |
+|---|---|---|---|
+| adidas-06 | 媒体 | WEN鞋评 | new.qq.com/rain/a/20201029A0FFDM00 |
+| peak-10 | 媒体 | 积极的鞋狗 | m.toutiao.com/article/7198762991872328229 |
+| peak-08 | 媒体 | 超级搬砖王 | post.m.smzdm.com/talk/p/ak8xg6r9 |
+| anta-09 | 媒体 | 动感光哥 | m.toutiao.com/w/1761995865673740 |
+| nike-18 | 虎扑 | 用户0690974628 | m.hupu.com/bbs/629832178.html |
+| nike-07 | 虎扑 | 山鸡丶卖可乐 | m.hupu.com/bbs/62182091.html |
+| adidas-02 | 虎扑 | Sunzz潮课 | m.hupu.com/bbs/627340724.html |
+| anta-12 | 虎扑 | 一云说知解一 | m.hupu.com/bbs/623894556.html |
+| li-ning-05 | 媒体 | 积极的鞋狗 | m.toutiao.com/article/7255133411227058746 |
+| nike-24 | 媒体 | 鲜芋味的猫 | m.toutiao.com/article/7639207440751378984 |
+| li-ning-06 | 媒体 | 心向晴空不问归期 | mbd.baidu.com/newspage/...nid=dt_5344741086075158179 |
+| nike-19 | 识货 | 新毅 | m.shihuo.cn/page/findCommunityDetail?id=4386057 |
+| adidas-14 | 识货 | 小心O_O | m.shihuo.cn/page/findCommunityDetail?id=5592735 |
+| li-ning-03 | 媒体 | SolerBros球鞋兄弟 | m.toutiao.com/w/1864229234599936 |
+| li-ning-15 | 媒体 | 在看世界的苏小姐 | mbd.baidu.com/newspage/...nid=dt_4296317213706643780 |
+| xtep-04 | 媒体 | 头条实战测评 | m.toutiao.com/a1824664608876809 |
+| anta-04 | 媒体 | 高祖讲货 | douyin.com/shipin/7279310128494020648 |
+| nike-21 | 媒体 | 小狐狸439413861 | tv.sohu.com/v/dXMv...702390422 |
+| anta-08 | B站 | 川西小汉堡 | bilibili.com/video/BV1bmQpBgEwP |
+
+逐页重编译后 perf/covered：adidas-06 4/5、peak-10 7/9、peak-08 8/9、anta-09 4/5、nike-18 6/6、nike-07 6/4、adidas-02 5/6、anta-12 8/8、li-ning-05 4/4、nike-24 7/9、li-ning-06 7/10、nike-19 6/7、adidas-14 6/6、li-ning-03 7/6、li-ning-15 9/8、xtep-04 7/10、anta-04 4/7、nike-21 4/5、anta-08 4/6。
+
+### 仍薄 3 页（数据事实，不硬凑）
+
+| 鞋 | perf / covered | 原因 |
+|---|---|---|
+| 361-09 BIG3 6.0 | 0 / 1 | 公开长测几乎全是 6.0 Pro / Quick Pro 衍生款，按「不串味」全部拒收 |
+| nike-29 Kobe 6 Protro | 1 / 1 | 仅短 B站简介 + 聚合改写（「源自 N 位作者」），无作者原文 |
+| peak-03 态极大三角4 | 2 / 3 | 仅短 B站简介；唯一识货长文为 AI/营销话术（「实验室数据显示…职业联赛外场鞋标准」）按规则拒收，差第 3 条 perf |
+
+### 花费
+
+本轮逐维抽取 ≈¥0.09 + 重编译 19 页 ≈¥0.33 ≈ **¥0.42**（硬上限 ¥5）。计量口径：cache-hit ¥0.5/M · miss ¥2/M · output ¥8/M。

@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "桀骜2",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:07+0000",
+  "generated_at": "2026-12-04T08:55:03+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,50 +12,58 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "dea5fcec1fa960811ad0fc10e9ef2bc2f68e8f185865c20d6487f3bb2458f412",
+  "evidence_hash": "09e826cb4bd3661d1c6f5fe0568663889d1cdfedf60a9fc03fa92b2a1b2505e3",
   "corpus": {
-    "sources": 7,
-    "chars": 1054,
-    "rich_sources": 3
+    "sources": 8,
+    "chars": 1266,
+    "rich_sources": 4
   },
-  "status": "thin",
-  "summary": "李宁桀骜2汇总 7 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "status": "ok",
+  "summary": "李宁桀骜2汇总 8 个真实来源、8 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌䨻科技中底，缓震回弹更进一步",
+          "quote": "升级成了全掌的䨻科技中底，缓震以及回弹表现上要更进一步",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "上脚贴合包裹感很好，有人鞋合一感",
+          "quote": "刚一上脚感觉它的贴合包裹感就很好，静态有一种人鞋合一的感觉",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "桀骜2low实战测评！宽脚好鞋！比反伍2好穿！",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.8,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -103,7 +111,7 @@
         },
         {
           "quote": "篮球鞋外场极限防滑抓地测评｜-",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -113,32 +121,94 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "TPU纱线鞋面透气还不错",
+          "quote": "鞋面这类TPU纱线的透气也还不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "人字纹抓地OK，触地丝滑流畅",
+          "quote": "人字纹抓地表现真的很OK，变向切入或者急停后撤步，它的触地都很丝滑流畅",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外侧贯穿TPU提供侧向稳定支撑",
+          "quote": "外侧的这一个一体式贯穿的TPU，侧向的稳定支撑",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓尼龙抗扭片，整体刚性强",
+          "quote": "足弓这里搭载了尼龙抗扭片，整个鞋款的刚性还是很足的",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.8,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "篮球鞋外场极限防滑抓地测评｜-",
+          "quote": "外侧的这一个一体式贯穿的TPU，侧向的稳定支撑。",
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
@@ -147,53 +217,26 @@
         }
       ]
     },
-    "support": {
-      "label": "支撑",
+    "bounce": {
+      "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌䨻科技，回弹表现更进一步",
+          "quote": "升级成了全掌的䨻科技中底，缓震以及回弹表现上要更进一步",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "大体重强度党、室外党的实战利器——桀骜2代！",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.8,
       "single_source": true
     },
     "looks": {
@@ -204,7 +247,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "整体颜值和配色丰富度不错",
+          "text": "整体颜值和配色丰富度相当不错",
           "quote": "整体颜值和配色丰富度也相当不错",
           "source_id": "S3",
           "polarity": "pro",
@@ -220,8 +263,21 @@
     }
   },
   "controversies": [],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "楦型相比初代更宽一点",
+      "quote": "楦型相比初代要更宽一点",
+      "source_id": "S4"
+    }
+  ],
   "best_for": [
+    "缓震",
+    "包裹",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [],
@@ -262,6 +318,17 @@
     },
     {
       "id": "S4",
+      "url": "https://m.toutiao.com/a1824664608876809/",
+      "platform": "媒体",
+      "author": "头条实战测评",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "外场实战天花板？李宁桀骜2代实战测评",
+      "chars": 212,
+      "rich": true
+    },
+    {
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1CvrsYnEYb",
       "platform": "B站",
       "author": "周凡Fan",
@@ -272,7 +339,7 @@
       "rich": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1dJNVeNEiM",
       "platform": "B站",
       "author": "叶全错_球鞋显V镜",
@@ -283,7 +350,7 @@
       "rich": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1BQovY5EjY",
       "platform": "B站",
       "author": "SolerBros球鞋兄弟",
@@ -294,7 +361,7 @@
       "rich": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1F1o5YZEbj",
       "platform": "B站",
       "author": "祖祖祖權",
@@ -306,70 +373,101 @@
     }
   ],
   "stats": {
-    "verified_claims": 1,
-    "dropped_claims": 2,
+    "verified_claims": 8,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1520,
-      "completion_tokens": 515,
-      "total_tokens": 2035,
+      "prompt_tokens": 1698,
+      "completion_tokens": 971,
+      "total_tokens": 2669,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1520
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1186
     },
-    "latency_ms": 1994,
+    "latency_ms": 2856,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
-      "dropped": 2,
+      "claims_checked": 9,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 898,
-        "completion_tokens": 113,
-        "total_tokens": 1011,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 898
+        "prompt_tokens": 2310,
+        "completion_tokens": 310,
+        "total_tokens": 2620,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2182
       },
-      "latency_ms": 694,
+      "latency_ms": 961,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "标题仅提及耐磨，未直接支持适合外场"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说桀骜2缓震回弹更进一步"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "标题为疑问式测评预告，非抓地事实"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述上脚包裹好"
         },
         "c3": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅说沿用TUFFOS，未提耐磨"
+        },
+        "c4": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定颜值配色"
+          "reason": "直接说透气还不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定抓地表现"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说TPU侧向稳定支撑"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说刚性强"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说回弹更进一步"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定颜值配色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
+      "perf": 7,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
       "off_dim": 0,
-      "raw": 6
+      "raw": 4
     },
-    "unknown_dims": 4,
-    "perf_claims": 1,
-    "covered_dims": 6,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 0,
+    "perf_claims": 7,
+    "covered_dims": 10,
+    "thin_reason": null
   },
-  "unknown_dimensions": [
-    "缓震",
-    "透气",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

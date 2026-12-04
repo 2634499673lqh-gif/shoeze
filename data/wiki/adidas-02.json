@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Harden Vol. 7",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:37+0000",
+  "generated_at": "2026-12-04T08:54:24+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,35 +12,53 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "eda2f2cc8bb02215d57243520c4ae6f1d1f77f592c780036ff35915d1786ab39",
+  "evidence_hash": "832c8953d3569cc8bc99e16b8ca798bfd12cf268e87950ed6d9fab336a256add",
   "corpus": {
-    "sources": 3,
-    "chars": 841,
-    "rich_sources": 2
+    "sources": 4,
+    "chars": 1052,
+    "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "adidasHarden Vol. 7汇总 3 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "status": "ok",
+  "summary": "adidasHarden Vol. 7汇总 4 个真实来源、7 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、抓地、稳定、回弹、颜值。短板：透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后掌外弹内软，缓震极限乐观不震脑仁",
+          "quote": "后掌踩起来外弹内软，缓震极限很乐观，不震脑仁",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋楦较宽，两侧有富裕，不掉跟",
+          "quote": "鞋楦较宽的哈登7我穿起来两侧有富裕，内侧不顶足弓，扁平足穿着没问题。两双鞋都不掉跟",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -85,28 +103,46 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "毫无透气性，超级闷脚",
+          "quote": "都毫无透气性可言，超级闷脚",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地粗犷，急停急起没问题",
+          "quote": "哈登7更粗狂，抓地完全没问题，急停急起也不在话下",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "support": {
@@ -124,28 +160,46 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重心更低，几乎崴不了脚",
+          "quote": "哈登7重心更低，几乎崴不了脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌场地感中夹杂韧弹",
+          "quote": "哈登7 的前掌就是场地感中夹杂了一些韧弹",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true
     },
     "looks": {
@@ -156,7 +210,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观设计极具概念感",
+          "text": "外观设计极具概念",
           "quote": "除了极具概念的外观设计",
           "source_id": "S1",
           "polarity": "pro",
@@ -174,15 +228,22 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "适合宽脚型",
-      "quote": "哈登7 更适合宽脚型",
-      "source_id": "S2"
+      "text": "鞋楦较宽，宽脚型可穿，扁平足没问题",
+      "quote": "鞋楦较宽的哈登7我穿起来两侧有富裕，内侧不顶足弓，扁平足穿着没问题",
+      "source_id": "S3"
     }
   ],
   "best_for": [
+    "缓震",
+    "包裹",
+    "抓地",
+    "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "透气"
+  ],
   "caveats": [],
   "sources": [
     {
@@ -209,6 +270,17 @@
     },
     {
       "id": "S3",
+      "url": "https://m.hupu.com/bbs/627340724.html",
+      "platform": "虎扑",
+      "author": "Sunzz潮课",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "哈登7与哈登8实战对比：前掌贴地，后掌外弹内软",
+      "chars": 211,
+      "rich": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1Dw4m1f7kv",
       "platform": "B站",
       "author": "乐福遥",
@@ -220,63 +292,94 @@
     }
   ],
   "stats": {
-    "verified_claims": 1,
+    "verified_claims": 7,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1279,
-      "completion_tokens": 438,
-      "total_tokens": 1717,
+      "prompt_tokens": 1485,
+      "completion_tokens": 852,
+      "total_tokens": 2337,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1279
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 973
     },
-    "latency_ms": 1483,
+    "latency_ms": 2618,
     "verifier": {
       "ok": true,
-      "claims_checked": 1,
+      "claims_checked": 7,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 571,
-        "completion_tokens": 39,
-        "total_tokens": 610,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 571
+        "prompt_tokens": 2083,
+        "completion_tokens": 248,
+        "total_tokens": 2331,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1955
       },
-      "latency_ms": 521,
+      "latency_ms": 1144,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说哈登7外观极具概念"
+          "reason": "明确哈登7后掌缓震正面"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7包裹正面"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确哈登7透气负面"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7抓地正面"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7防侧翻正面"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7前掌韧弹"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确哈登7外观正面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 0,
+      "perf": 5,
       "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
       "off_dim": 0,
       "raw": 1
     },
-    "unknown_dims": 9,
-    "perf_claims": 0,
-    "covered_dims": 1,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 4,
+    "perf_claims": 5,
+    "covered_dims": 6,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
     "包裹",
     "耐磨",
-    "透气",
-    "抓地",
     "支撑",
-    "稳定",
-    "回弹",
     "颜值"
   ]
 }
