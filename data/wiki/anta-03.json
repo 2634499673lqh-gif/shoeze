@@ -1,0 +1,532 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-03",
+  "brand": "安踏",
+  "model": "狂潮4",
+  "aliases": [
+    "狂潮4",
+    "狂潮 4",
+    "shock wave 4"
+  ],
+  "generated_at": "2026-12-08T02:16:59+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b53e6003c623698694fe02f8947e5cbec15244792bf95c5a1a51a0797cde6662",
+  "corpus": {
+    "sources": 9,
+    "chars": 3013,
+    "rich_sources": 9
+  },
+  "status": "ok",
+  "summary": "安踏狂潮4汇总 9 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、抓地、稳定、颜值。存在分歧：支撑、回弹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌氮科技脚感软弹，缓震极限够",
+          "quote": "全掌氮科技厚度不小，脚感十分软弹，缓震极限绝对够",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹锁定不错，中段包裹极强",
+          "quote": "锁定和包裹做的是真的不错，这次包裹特别舒适，鞋身中段包裹极强",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "接下来来给大家深度测评这双安踏狂潮4：狂潮4配置：高强度纱线动形线组鞋面科技、弹性内靴设计、后跟锁定结构、侧向TPU支撑机构、热固异形碳板、全掌氮科技中底、水泥克星大底 。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "实战环节：抓地力方面：外底采用了不同方向的人字纹，最稳妥的纹路，加上传统的水泥克星大底，摸起来很黏地，能做到急停急起，很不错。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "实战环节：抓地力方面：外底采用了不同方向的人字纹，最稳妥的纹路，加上传统的水泥克星大底，摸起来很黏地，能做到急停急起，很不错。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "在经过内场外场多次实战体验后，颜值，舒适，配置是这双狂潮4让我最满意的点。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气与强度大幅提升",
+          "quote": "让透气和强度都大幅提升",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "人字纹水泥克星大底抓地好",
+          "quote": "外底采用了不同方向的人字纹，最稳妥的纹路，加上传统的水泥克星大底，摸起来很黏地，能做到急停急起，很不错",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "侧向支撑有包边，不用担心",
+          "quote": "搭载全掌氮科技，而且有包边，不用担心侧向支撑",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻角存在卷边隐患",
+          "quote": "防侧翻角确实会卷",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "异形碳板使抗扭再次升级",
+          "quote": "再到这一次的异形碳板，抗扭再一次升级",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌氮科技脚感软弹",
+          "quote": "全掌氮科技厚度不小，脚感十分软弹",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌启动拖沓泄力明显",
+          "quote": "带来的问题就是前掌启动拖沓，材料有点厚实带来泄力感明显",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "夜赛配色颜值高，鞋型凌厉",
+          "quote": "全身荧光绿有夜光效果，配上这凌厉的鞋型，感觉是安踏近些年最帅的鞋款了",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "搭载全掌氮科技，而且有包边，不用担心侧向支撑",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "防侧翻角确实会卷",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "全掌氮科技厚度不小，脚感十分软弹",
+        "source_id": "S9"
+      },
+      "con": {
+        "quote": "带来的问题就是前掌启动拖沓，材料有点厚实带来泄力感明显",
+        "source_id": "S9"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "透气",
+    "抓地",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "支撑",
+    "回弹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1RY4y137wi",
+      "platform": "B站",
+      "author": "鹄途道长爱篮球",
+      "author_id": "2554172",
+      "published_at": "2022-06",
+      "title": "狂潮4.0实战报告，和解决通病的方法！",
+      "chars": 187,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Wa411L7XM",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2022-06",
+      "title": "【ENZO】狂潮4 实战测评",
+      "chars": 449,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV12v4y1u7v2",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2022-06",
+      "title": "说三件事，狂潮4，要疯和安踏｜狂潮4 实战分享",
+      "chars": 157,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1QY4y1F7eT",
+      "platform": "B站",
+      "author": "伊川同学",
+      "author_id": "177961951",
+      "published_at": "2022-08",
+      "title": "想入手狂潮4？这3个缺点，你必须知道！",
+      "chars": 231,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/read/cv18343197",
+      "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
+      "published_at": "2022-08",
+      "title": "【ENZO】狂潮4 实战测评",
+      "chars": 254,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/read/cv18343207",
+      "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
+      "published_at": "2022-08",
+      "title": "安踏狂潮4实战测评！如果你已经买了，建议别点这个视频",
+      "chars": 266,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/read/cv18343252",
+      "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
+      "published_at": "2022-08",
+      "title": "狂潮4实战测评：可以说是近一年来我穿过Z舒服的低帮鞋之一，但缺点同样也很明...",
+      "chars": 280,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.hupu.com/bbs-share/54144192.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/54144192.html",
+      "published_at": "2022-06",
+      "title": "狂潮4——国产夏季性价比实战利器分享",
+      "chars": 603,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://m.hupu.com/bbs-share/54574282.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/54574282.html",
+      "published_at": "2022-07",
+      "title": "狂潮4深度测评——高性价比的实战好鞋",
+      "chars": 586,
+      "rich": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 10,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2827,
+      "completion_tokens": 896,
+      "total_tokens": 3723,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2827
+    },
+    "latency_ms": 3020,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4164,
+        "completion_tokens": 352,
+        "total_tokens": 4516,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4164
+      },
+      "latency_ms": 1411,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4缓震正面"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4包裹正面"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4透气正面"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4抓地正面"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4侧向支撑正面"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指出防侧翻角卷边"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4抗扭正面"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮4脚感软弹"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出前掌启动拖沓泄力"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确夜赛配色颜值正面"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 8,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 4
+    },
+    "unknown_dims": 1,
+    "perf_claims": 8,
+    "covered_dims": 9,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "稳定"
+  ]
+}

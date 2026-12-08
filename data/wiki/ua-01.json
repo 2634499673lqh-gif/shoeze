@@ -1,0 +1,451 @@
+{
+  "schema_version": 2,
+  "shoe_id": "ua-01",
+  "brand": "UA",
+  "model": "Curry 11",
+  "aliases": [
+    "curry 11",
+    "curry11",
+    "库里11"
+  ],
+  "generated_at": "2026-12-08T02:17:59+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0e5e34a4086a9904e479d7d18f7d68255094c721c6d005eb756a55aa75188a38",
+  "corpus": {
+    "sources": 6,
+    "chars": 1349,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "UACurry 11汇总 6 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：支撑、回弹。短板：颜值。存在分歧：缓震、抓地。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震配置升级",
+          "quote": "缓震配置升级",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "flow中底体验最拉",
+          "quote": "算是4代正代flow中底最拉的",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "curry11实战测评！室内抓地还是那么可靠！宽脚、高足弓、投射型后卫必备！",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "室内抓地可靠",
+          "quote": "室内抓地还是那么可靠",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有灰即溜冰",
+          "quote": "室内木地板有一点灰就开始溜冰",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "支撑结构升级",
+          "quote": "支撑结构升级",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "非常好跳",
+          "quote": "非常好跳",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面拼接设计",
+          "quote": "鞋面采用拼接形式",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "作者不喜欢拼接设计",
+          "quote": "作者个人不太喜欢这种设计",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "缓震配置升级",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "算是4代正代flow中底最拉的",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "室内抓地还是那么可靠",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "室内木地板有一点灰就开始溜冰",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚、高足弓、投射型后卫必备",
+      "quote": "宽脚、高足弓、投射型后卫必备",
+      "source_id": "S5"
+    }
+  ],
+  "best_for": [
+    "支撑",
+    "回弹"
+  ],
+  "not_for": [
+    "颜值"
+  ],
+  "caveats": [
+    "缓震",
+    "抓地"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1gp4y1j7Jb",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-09",
+      "title": "库里11首发实战测评❗扣篮好鞋，非常好跳！curry11实战优缺点明显",
+      "chars": 263,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1ih4y1v7nf",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2023-09",
+      "title": "EP995_库里11代开箱实战：看似变化不大，实则悬念也不多",
+      "chars": 272,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1ku4y1L7Nt",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-11",
+      "title": "双密也没新意？！用料和设计有新东西，体验不错，不过总结还是老问题！|安德玛UA库里Curry11拆解",
+      "chars": 250,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV13w411K7Na",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-11",
+      "title": "【ENZO】库里11 (Curry11) 实战测评：逐渐失去Flow的意义？",
+      "chars": 253,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1vm411Q7k3",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2024-02",
+      "title": "curry11实战测评！室内抓地还是那么可靠！宽脚、高足弓、投射型后卫必备！",
+      "chars": 184,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1BKhZzpEdZ",
+      "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
+      "published_at": "2025-08",
+      "title": "UA 库里11 Curry Flow 11实战测评，更灵活不代表更好穿",
+      "chars": 127,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1645,
+      "completion_tokens": 761,
+      "total_tokens": 2406,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1645
+    },
+    "latency_ms": 2594,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2039,
+        "completion_tokens": 272,
+        "total_tokens": 2311,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2039
+      },
+      "latency_ms": 1525,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说库里11缓震升级"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称11代flow最拉"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称室内抓地可靠"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称有灰即溜冰"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说支撑结构升级"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题称非常好跳"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述鞋面拼接配置"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "作者个人不喜欢该设计"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 3,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

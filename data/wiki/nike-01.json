@@ -1,0 +1,389 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-01",
+  "brand": "耐克",
+  "model": "LeBron 21",
+  "aliases": [
+    "lebron 21",
+    "lebron21",
+    "lbj 21",
+    "lbj21",
+    "詹姆斯21",
+    "勒布朗21"
+  ],
+  "generated_at": "2026-12-08T02:19:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "55ab06073df6efabc54419f98eca7033990308a8ed0718def9a48506ad8e07c2",
+  "corpus": {
+    "sources": 9,
+    "chars": 1716,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "耐克LeBron 21汇总 9 个真实来源、3 条可核验说法（覆盖 1/10 维）。短板：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面红线位置夹脚，磨合后或缓解",
+          "quote": "一上脚红线位置那里就会很夹，考虑到鞋面材质，打几场磨合变软也许会有缓解",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋舌硬包边卡脚脖子，走路都疼",
+          "quote": "真正让我跟这鞋完全无缘的是鞋舌一圈很硬的包边，系上鞋带脚脖子就卡，走路都疼的那种",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "宽脚直接劝退，静态就掰大脚趾",
+          "quote": "静态就感觉有一个力一直在掰我的大脚趾，跑跳更难受，只能说宽脚直接劝退",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚直接劝退，拇外翻可入",
+      "quote": "宽脚直接劝退，拇外翻的兄弟只要预算足就可以无脑入",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋面夹脚，建议磨合",
+      "quote": "一上脚红线位置那里就会很夹，考虑到鞋面材质，打几场磨合变软也许会有缓解",
+      "source_id": "S8"
+    },
+    {
+      "text": "鞋舌硬包边卡脚脖子",
+      "quote": "鞋舌一圈很硬的包边，系上鞋带脚脖子就卡，走路都疼的那种",
+      "source_id": "S8"
+    },
+    {
+      "text": "大脚趾被掰得生疼",
+      "quote": "我大脚趾比较大掰的生疼",
+      "source_id": "S9"
+    }
+  ],
+  "best_for": [],
+  "not_for": [
+    "包裹"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1dN41147Va",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-10",
+      "title": "【ENZO】本该成为神鞋！LeBron21实战测评+关于拇外翻的讨论",
+      "chars": 497,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Ep4y1u7xC",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2023-10",
+      "title": "LBJ21实战测评：未退役就拥有21代签名鞋，除了詹姆斯还能有谁？看完了就知道上脚20后还有没有必要买21！？",
+      "chars": 293,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1u84y1o7sg",
+      "platform": "B站",
+      "author": "MannoSports",
+      "author_id": "613836272",
+      "published_at": "2023-10",
+      "title": "Nike Lebron 勒布朗詹姆斯LBJ 21实战感受！",
+      "chars": 304,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1G84y1S7mQ",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-10",
+      "title": "拇外翻神器?!实战体验相当科系,表现有实力,宽脚不建议!|Nike 詹姆斯LeBron 21代拆解",
+      "chars": 169,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1qfqxBbECs",
+      "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
+      "published_at": "2025-12",
+      "title": "NIKE LBJ21 Lebron21 詹姆斯21代复活节实战测评 需要磨合，建议皮面",
+      "chars": 97,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1tva16ZEyh",
+      "platform": "B站",
+      "author": "椰子只吃肉",
+      "author_id": "1929473215",
+      "published_at": "2026-10",
+      "title": "LeBron21 体验测评",
+      "chars": 32,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1aYytz8E4U",
+      "platform": "B站",
+      "author": "库拉丽丝",
+      "author_id": "7022147",
+      "published_at": "2026-11",
+      "title": "耐克詹姆斯21 Nike Lebron 21 Prime 93上脚",
+      "chars": 72,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/read/cv27198505",
+      "platform": "B站·专栏",
+      "author": "风车五",
+      "author_id": "2833841",
+      "published_at": "2023-10",
+      "title": "Nike Lebron 勒布朗詹姆斯LBJ 21实战感受！",
+      "chars": 152,
+      "rich": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1NL5WzhEbq",
+      "platform": "B站·评论",
+      "author": "SNEAKERTALK",
+      "author_id": "693161626",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 100,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1945,
+      "completion_tokens": 781,
+      "total_tokens": 2726,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 153
+    },
+    "latency_ms": 2951,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 998,
+        "completion_tokens": 109,
+        "total_tokens": 1107,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 486
+      },
+      "latency_ms": 819,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说LBJ21红线夹脚"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说鞋舌包边卡脚"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论说詹21宽脚劝退"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 0,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 10,
+    "perf_claims": 0,
+    "covered_dims": 0,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

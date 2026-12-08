@@ -1,0 +1,452 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-05",
+  "brand": "中乔体育",
+  "model": "战戟5",
+  "aliases": [
+    "战戟5",
+    "战戟 5"
+  ],
+  "generated_at": "2026-12-08T02:17:51+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "653b36128fc2272828327ec788538fbf1b0e920b0e9eaf4fce1e1dac0a32f245",
+  "corpus": {
+    "sources": 6,
+    "chars": 1930,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "中乔体育战戟5汇总 6 个真实来源、10 条可核验说法（覆盖 4/10 维）。优势：包裹、抓地、支撑。短板：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋带系紧后静态包裹非常紧致",
+          "quote": "整体的静态体验的包裹性是非常的紧致的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外侧飞翼加强包裹",
+          "quote": "外侧的飞翼也起到了一定的包裹加强作用",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "记忆海绵领口提升锁定",
+          "quote": "后跟领口的填充材质采用了记忆海绵材料，也使得它的锁定会更加的优秀",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "而且外场抓地非常非常给力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外场抓地非常给力",
+          "quote": "外场抓地非常非常给力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "人字纹抓地优秀，适合外场",
+          "quote": "人字纹的抓地也非常的优秀，更加适合外场实战",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度和支撑超高",
+          "quote": "初上手就可以体验到他的超高强度和支撑",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外侧fuse材料支撑性强",
+          "quote": "外侧较多的fuse材料也使得其支撑性强的离谱",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "足弓内侧上翻TPU提供足弓支撑",
+          "quote": "超大的tpu板在足弓内侧也有明显的上翻，并且他内侧的隆起也使得其足弓支撑性更好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "初期弯折点不稳定",
+          "quote": "弯折点有点不稳定",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "刚性还算可以",
+          "quote": "刚性还算可以",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "脚型适配中等",
+      "quote": "脚型适配 中等",
+      "source_id": "S2"
+    },
+    {
+      "text": "不喜欢前掌压太紧者基本可选",
+      "quote": "如果你不喜欢前头压的太紧的话，那基本都是可以选的",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "抓地",
+    "支撑"
+  ],
+  "not_for": [
+    "稳定"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1K14y187aj",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2022-09",
+      "title": "战戟5实战评测：新结构新鞋楦，全能适配，抓地超神",
+      "chars": 306,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/read/cv18887744",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2022-10",
+      "title": "战戟5实战评测：新结构新鞋楦，全能适配，抓地超神",
+      "chars": 508,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/read/cv18887775",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2022-10",
+      "title": "【亚当球鞋】诚意结合创新之作 乔丹体育 战戟5代 实战测评",
+      "chars": 481,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/read/cv18887782",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2022-10",
+      "title": "国乔体育战戟5开箱！",
+      "chars": 462,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1De4y1S7Sm",
+      "platform": "B站",
+      "author": "Niko-鞋评",
+      "author_id": "185993717",
+      "published_at": "2022-10",
+      "title": "乔丹战戟5 # 球鞋测评",
+      "chars": 30,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/read/cv18887751",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "EP899_战戟5开箱实战：全能战靴，还能持续进化？｜课代表来啦",
+      "chars": 143,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 10,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2032,
+      "completion_tokens": 978,
+      "total_tokens": 3010,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2032
+    },
+    "latency_ms": 3290,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 10,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4176,
+        "completion_tokens": 357,
+        "total_tokens": 4533,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4176
+      },
+      "latency_ms": 1526,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说战戟5静态包裹紧致"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "飞翼加强包裹直接支持"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "记忆海绵提升锁定直接支持"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确战戟5外场抓地给力"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "人字纹抓地优秀适合外场"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面强度支撑超高直接支持"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "fuse材料支撑性强直接支持"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU上翻提供足弓支撑"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "弯折点不稳定为负面"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "刚性还算可以属中性偏弱"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 8,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 1
+    },
+    "unknown_dims": 5,
+    "perf_claims": 8,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "轻量",
+    "透气",
+    "回弹",
+    "颜值"
+  ]
+}

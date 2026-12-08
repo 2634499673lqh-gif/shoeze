@@ -3,8 +3,12 @@
   "shoe_id": "peak-03",
   "brand": "匹克",
   "model": "态极大三角4",
-  "aliases": [],
-  "generated_at": "2026-12-04T06:25:27+0000",
+  "aliases": [
+    "大三角4",
+    "态极大三角4",
+    "大三角 4"
+  ],
+  "generated_at": "2026-12-08T02:19:52+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,21 +16,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "474c6c2deda5d1344c28a0e413563a380e89524cfe42d8ad5ccba8a4b04ad9d0",
+  "evidence_hash": "1b1330e3a4e72b4c6c37059a964146ea441dfab82deee8804f27cdee437fc512",
   "corpus": {
-    "sources": 5,
-    "chars": 1178,
+    "sources": 6,
+    "chars": 1313,
     "rich_sources": 3
   },
-  "status": "thin",
-  "summary": "匹克态极大三角4汇总 5 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、回弹、颜值。短板：包裹。",
+  "status": "ok",
+  "summary": "匹克态极大三角4汇总 6 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、支撑、回弹、颜值。短板：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "轻弹+后跟太极+前掌psume，能抗大体重",
@@ -35,29 +39,39 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "P-soon和态极组合脚感大差不差",
+          "quote": "P-soon和态极的搭配组合在匹克的各类实战鞋上层出不穷，其实脚感都大差不差",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "大三角4代 & 5代对比丨颜值强了，脚感腻了",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
       "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
-        {
-          "text": "鞋楦依旧糟糕",
-          "quote": "这双鞋的鞋楦依旧糟糕",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "fit"
-        },
         {
           "text": "非常不跟脚，包裹也不好",
           "quote": "非常不跟脚，包裹也不好",
@@ -147,9 +161,26 @@
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "异形注碳尼龙板考究，功能性强",
+          "quote": "异形的注碳尼龙板做的都是挺考究的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "板子比一般碳板功能性强，驾驭门槛低",
+          "quote": "我觉得这种板子比一般的碳板功能性强，驾驭门槛低",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -193,37 +224,46 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋型低趴有战斗感",
-          "quote": "整体鞋型也是比较低趴有战斗感的",
+          "text": "设计简洁，鞋型低趴有战斗感",
+          "quote": "整体设计的是比较简洁的，鞋头Logo感觉很对，整体鞋型也是比较低趴有战斗感的",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
+        },
+        {
+          "text": "史上最大三角，颜值有看头",
+          "quote": "唯一有看头的是这个颜值，史上最大三角了吧应该是",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚平足是否选小一码存疑",
+      "text": "宽脚、平足是否选小一码存疑",
       "quote": "请问，宽脚、平足不需要选小一码吧？",
       "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
+    "支撑",
     "回弹",
     "颜值"
   ],
@@ -286,94 +326,115 @@
       "title": "大三角4.0实战评测",
       "chars": 95,
       "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1ji2jBdEg3",
+      "platform": "B站",
+      "author": "永远的斯蒂芬_STX",
+      "author_id": "182025232",
+      "published_at": "2025-12",
+      "title": "大三角4代 & 5代对比丨颜值强了，脚感腻了",
+      "chars": 135,
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 1,
+    "verified_claims": 8,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1499,
-      "completion_tokens": 688,
-      "total_tokens": 2187,
+      "prompt_tokens": 1639,
+      "completion_tokens": 894,
+      "total_tokens": 2533,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1499
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 231
     },
-    "latency_ms": 2629,
+    "latency_ms": 3200,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
-      "dropped": 1,
+      "claims_checked": 8,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2277,
-        "completion_tokens": 226,
-        "total_tokens": 2503,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2277
+        "prompt_tokens": 2673,
+        "completion_tokens": 299,
+        "total_tokens": 2972,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2545
       },
-      "latency_ms": 1094,
+      "latency_ms": 1274,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说大三角4框架且肯定缓震"
+          "reason": "评论明确说大三角4框架能抗大体重"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确说该鞋鞋楦糟糕"
+          "polarity": "neutral",
+          "reason": "指匹克通用组合脚感趋同，非单鞋评价"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "买家评论明确说该鞋不跟脚包裹差"
+          "reason": "用户实穿反馈不跟脚包裹差"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "仅描述尼龙板考究，非支撑性能结论"
+          "reason": "评论称注碳尼龙板考究"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确肯定启动反应快"
+          "reason": "评论称板子功能性强门槛低"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确肯定鞋型有战斗感"
+          "reason": "评论称启动反应性很快"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称设计简洁低趴有战斗感"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称颜值有看头史上最大三角"
         }
       }
     },
     "claim_kinds": {
-      "perf": 2,
-      "config": 0,
+      "perf": 4,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 2
+      "off_dim": 3,
+      "raw": 3
     },
-    "unknown_dims": 7,
-    "perf_claims": 2,
-    "covered_dims": 3,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
     "耐磨",
     "透气",
     "抓地",
     "支撑",
-    "稳定",
-    "颜值"
+    "稳定"
   ]
 }

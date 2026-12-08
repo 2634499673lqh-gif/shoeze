@@ -1,0 +1,317 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-19",
+  "brand": "李宁",
+  "model": "闪击12",
+  "aliases": [
+    "闪击12",
+    "闪击 12"
+  ],
+  "generated_at": "2026-12-08T02:20:38+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "382feb6ae6fd9fb8070224faa994fecb999bc59b0c6a6ca664f31fbb0cbd0586",
+  "corpus": {
+    "sources": 6,
+    "chars": 1045,
+    "rich_sources": 4
+  },
+  "status": "thin",
+  "summary": "李宁闪击12汇总 6 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "闪击12不愧是每年我最期待的战靴！魔鬼主场抓地防滑实战测评！",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "评论称细节刻画到位且帅气",
+          "quote": "细节也刻画到位，真的有点帅到我了。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1miaizjEZu",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2025-09",
+      "title": "依旧年度Top的延续❓❗️是实战党超爱的薄底|李宁闪击12拆解",
+      "chars": 161,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1sQpUzHEQk",
+      "platform": "B站",
+      "author": "鹄途道长爱篮球",
+      "author_id": "2554172",
+      "published_at": "2025-09",
+      "title": "为什么是最强闪击？江西首席后卫实战闪击12！",
+      "chars": 316,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5498164",
+      "platform": "识货",
+      "author": "芝加哥的天",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "闪击12的外骨骼TPU‼️有什么作用❓",
+      "chars": 186,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6066358",
+      "platform": "识货",
+      "author": "阿涛ATX",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "啊哈哈中秋的素材现在发｜阿涛分享",
+      "chars": 172,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1UxmQBVEYi",
+      "platform": "B站",
+      "author": "周凡Fan",
+      "author_id": "295528370",
+      "published_at": "2025-12",
+      "title": "闪击12不愧是每年我最期待的战靴！魔鬼主场抓地防滑实战测评！",
+      "chars": 82,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1WnWV6zE3v",
+      "platform": "B站",
+      "author": "永远的斯蒂芬_STX",
+      "author_id": "182025232",
+      "published_at": "2026-11",
+      "title": "居然还能更薄丨闪击12 & 13对比",
+      "chars": 128,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 1,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1438,
+      "completion_tokens": 455,
+      "total_tokens": 1893,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 1054
+    },
+    "latency_ms": 2270,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 2,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 601,
+        "completion_tokens": 73,
+        "total_tokens": 674,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 473
+      },
+      "latency_ms": 755,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题仅提及测评，未给抓地结论"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确称细节到位帅气"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 1,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 8,
+    "perf_claims": 1,
+    "covered_dims": 2,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

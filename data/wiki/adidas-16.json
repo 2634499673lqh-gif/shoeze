@@ -3,8 +3,13 @@
   "shoe_id": "adidas-16",
   "brand": "adidas",
   "model": "Dame 6",
-  "aliases": [],
-  "generated_at": "2026-12-04T06:23:48+0000",
+  "aliases": [
+    "dame 6",
+    "dame6",
+    "利拉德6",
+    "利拉德 6"
+  ],
+  "generated_at": "2026-12-08T02:18:28+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,34 +17,42 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "fd42322a07d08496124dc5759836bf856f3b9c802018c4275d13780282f12168",
+  "evidence_hash": "1fff0a5692d7a58e698cf63e634367a6b0e6e032f90b076195fb38e4c4a3b228",
   "corpus": {
-    "sources": 4,
-    "chars": 1196,
-    "rich_sources": 3
+    "sources": 10,
+    "chars": 4615,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "adidasDame 6汇总 4 个真实来源、10 条可核验说法（覆盖 6/10 维）。优势：轻量、抓地、颜值。短板：稳定。存在分歧：缓震、包裹。",
+  "summary": "adidasDame 6汇总 10 个真实来源、25 条可核验说法（覆盖 10/10 维）。优势：轻量、耐磨、透气、抓地、支撑、回弹、颜值。存在分歧：缓震、包裹、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "中底缓震比AIR SOLE要好",
-          "quote": "中底缓震比AIR SOLE要好！",
-          "source_id": "S1",
+          "text": "Lightstrike初上脚软弹，脚感好于多数boost",
+          "quote": "软中带弹的中底感受真的不错，脚感好于大部分boost鞋款",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "lightstrike衰减速度极快",
+          "text": "Lightstrike衰减快，耐久性差",
           "quote": "lightstrike衰减速度=老牛头发衰减速度",
-          "source_id": "S2",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌偏硬后掌偏软，上脚脚感一般",
+          "quote": "前掌偏硬后掌偏软，前低后高",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -53,197 +66,99 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "静态下前掌防侧翻挺可以",
-          "quote": "静态下前掌防侧翻挺可以的",
-          "source_id": "S1",
+          "text": "前掌较宽，工程网面欠缺弹性，包裹不足",
+          "quote": "前掌较宽，且工程网面欠缺弹性，鞋面并不能很好地贴合脚面，导致前掌包裹不足",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋带孔少且易松，包裹感一般",
+          "quote": "鞋带孔不够就是不够包裹依旧感一般",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟海绵填充包裹极致，非常跟脚",
+          "quote": "后跟处有两个海绵蛋仔填充刚刚好卡在后跟凹陷处，包裹极致，非常跟脚",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "防侧翻不太行",
-          "quote": "防侧翻不太行！",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "鞋面包裹中等偏上水准",
+          "quote": "鞋面包裹在一个中等偏上的水准",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "脚后跟防侧翻真的很一般",
-          "quote": "脚后跟的部分，防侧翻真的很一般",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "最好是宽脚型的后卫们！",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "掉跟、鞋面包裹差，就是祖传了。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "最大感受就是轻",
-          "quote": "最大感受就是轻",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "全鞋最出色的就是抓地效果",
-          "quote": "全鞋最出色的就是抓地效果",
-          "source_id": "S3",
+          "text": "Lightstrike轻量化中底减轻鞋身重量",
+          "quote": "采用阿迪达斯最新的LIGHTSTRIKE轻量化中底科技。优点是减轻了鞋身重量",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "抓地无敌",
-          "quote": "抓地无敌",
-          "source_id": "S3",
+          "text": "最大感受就是轻",
+          "quote": "最大感受就是轻、抓地好",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "下盘不稳易翻船",
-          "quote": "下盘不稳易翻船",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
+    "durability": {
+      "label": "耐磨",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "上脚出街帅气",
-          "quote": "利拉德6上脚出街帅气！",
-          "source_id": "S1",
+          "text": "鞋底材料较软但纹路深，耐磨还过得去",
+          "quote": "鞋底材料较软，但纹路还是比较深的，耐磨性能应该还过得去",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "全掌人字纹又宽又厚保证耐磨",
+          "quote": "全掌人字纹又宽又厚既保证了抓地又保证了耐磨",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -254,6 +169,212 @@
       "authors": 1,
       "trust_weight": 1.0,
       "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "内衬较薄，实战无闷脚感，透气平均以上",
+          "quote": "鞋的内衬较薄，且实战时并无闷脚的感觉，透气性应当是在平均水准以上的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但鞋的内衬较薄，且实战时并无闷脚的感觉，透气性应当是在平均水准以上的。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.75,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "抓地稳得一批，性能优异",
+          "quote": "这双dame6的抓地稳得一批",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "全鞋最出色的是抓地效果",
+          "quote": "全鞋最出色的就是抓地效果，确实没得说",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "分区人字纹保证良好抓地",
+          "quote": "分区的人字纹保证了良好的抓地",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.75,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌异形TPU抗扭片强度非常不错",
+          "quote": "抗扭方面使用的是全掌异形TPU抗扭片强度时非常不错的",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟内置TPU加强锁定感不错",
+          "quote": "后跟有一大块内置TPU做加强锁定感非常不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "下盘不稳易翻船，防侧翻不太行",
+          "quote": "下盘不稳易翻船，入手需谨慎",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "脚后跟防侧翻很一般，脚随时可能偏转",
+          "quote": "脚后跟的部分，防侧翻真的很一般，感觉脚随时都有可能偏转",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "接近60度防侧翻角，防侧翻水准不错",
+          "quote": "接近60度的防侧翻角",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌兼具启动感与缓震，蹬地反应迅捷",
+          "quote": "dame6的前掌兼具启动感与缓震，算得上是很适合后场球员的前掌",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋头上翘带来推进感",
+          "quote": "鞋头有上翘一定的弧度，模拟人体跑动时的滚动造型让你在突破时会有一定的推进感",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "风骚外形，颜值较高",
+          "quote": "加上风骚的外形和利指导冷血加成",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "细节处理到位，颜值较高",
+          "quote": "细节处理到位，没有硬伤，价格合理，颜值较高",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上脚出街帅气",
+          "quote": "利拉德6上脚出街帅气",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     }
   },
   "controversies": [
@@ -261,12 +382,12 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "中底缓震比AIR SOLE要好！",
-        "source_id": "S1"
+        "quote": "软中带弹的中底感受真的不错，脚感好于大部分boost鞋款",
+        "source_id": "S6"
       },
       "con": {
         "quote": "lightstrike衰减速度=老牛头发衰减速度",
-        "source_id": "S2"
+        "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -274,43 +395,75 @@
       "dim": "containment",
       "topic": "包裹",
       "pro": {
-        "quote": "静态下前掌防侧翻挺可以的",
-        "source_id": "S1"
+        "quote": "后跟处有两个海绵蛋仔填充刚刚好卡在后跟凹陷处，包裹极致，非常跟脚",
+        "source_id": "S7"
       },
       "con": {
-        "quote": "防侧翻不太行！",
-        "source_id": "S1"
+        "quote": "前掌较宽，且工程网面欠缺弹性，鞋面并不能很好地贴合脚面，导致前掌包裹不足",
+        "source_id": "S6"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "接近60度的防侧翻角",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "下盘不稳易翻船，入手需谨慎",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "适合宽脚型",
-      "quote": "适合宽脚！",
-      "source_id": "S3"
+      "text": "正常脚型建议买小半码到一码",
+      "quote": "或许得通过买小半码（正常脚型）到一码（偏瘦脚型）来改善",
+      "source_id": "S6"
     },
     {
-      "text": "Nike44码对应利拉德6 43码",
+      "text": "Nike44码穿利拉德6 43码正好",
       "quote": "我穿nike44，穿利拉德6买43码正好",
-      "source_id": "S1"
+      "source_id": "S2"
+    },
+    {
+      "text": "适合宽脚型后卫",
+      "quote": "最好是宽脚型的后卫们",
+      "source_id": "S5"
     }
   ],
   "best_for": [
     "轻量",
+    "耐磨",
+    "透气",
     "抓地",
+    "支撑",
+    "回弹",
     "颜值"
   ],
-  "not_for": [
-    "稳定"
-  ],
+  "not_for": [],
   "caveats": [
     "缓震",
-    "包裹"
+    "包裹",
+    "稳定"
   ],
   "sources": [
     {
       "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1oJ411B7Hz",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2019-12",
+      "title": "【ENZO】全网首发！利拉德6实战测评 (初测简评)adidas Dame 6",
+      "chars": 373,
+      "rich": true
+    },
+    {
+      "id": "S2",
       "url": "https://www.bilibili.com/video/BV1X7411N75G",
       "platform": "B站",
       "author": "ENZO1204",
@@ -321,7 +474,18 @@
       "rich": true
     },
     {
-      "id": "S2",
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1pE411W78n",
+      "platform": "B站",
+      "author": "半吨测评-Halfton",
+      "author_id": "310881304",
+      "published_at": "2020-03",
+      "title": "【半吨测评】利拉德6实战长测，一句话别玩花活，简简单单的就行。",
+      "chars": 187,
+      "rich": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1oK4y1x7V1",
       "platform": "B站",
       "author": "极客鞋谈",
@@ -332,7 +496,7 @@
       "rich": true
     },
     {
-      "id": "S3",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1pp42127AG",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -343,7 +507,40 @@
       "rich": true
     },
     {
-      "id": "S4",
+      "id": "S6",
+      "url": "https://www.bilibili.com/read/cv4356053",
+      "platform": "B站·专栏",
+      "author": "hhhtttyyyu",
+      "author_id": "457490402",
+      "published_at": "2020-01",
+      "title": "DAME6实战测评",
+      "chars": 1800,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/read/cv9769816",
+      "platform": "B站·专栏",
+      "author": "克里斯泡泡罗",
+      "author_id": "141869578",
+      "published_at": "2021-02",
+      "title": "DAME6开箱初体验",
+      "chars": 876,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV127411d7FS",
+      "platform": "B站",
+      "author": "无畏天爱民",
+      "author_id": "22792133",
+      "published_at": "2020-03",
+      "title": "利拉德6（Dame 6）开箱",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1ed4y1K7Ew",
       "platform": "B站",
       "author": "S凹麦",
@@ -352,116 +549,229 @@
       "title": "利拉德6代:实战测评",
       "chars": 26,
       "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.hupu.com/bbs-share/32603412.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/32603412.html",
+      "published_at": "2020-02",
+      "title": "利拉德6(Dame6)实战测评+打分！利拉德dame6测评",
+      "chars": 110,
+      "rich": false
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 1,
+    "verified_claims": 25,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 1439,
-      "completion_tokens": 964,
-      "total_tokens": 2403,
+      "prompt_tokens": 3783,
+      "completion_tokens": 1920,
+      "total_tokens": 5703,
       "prompt_tokens_details": {
         "cached_tokens": 0
       },
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1439
+      "prompt_cache_miss_tokens": 3783
     },
-    "latency_ms": 3050,
+    "latency_ms": 6538,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 0,
+      "claims_checked": 28,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 3998,
-        "completion_tokens": 364,
-        "total_tokens": 4362,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3998
+        "prompt_tokens": 16920,
+        "completion_tokens": 997,
+        "total_tokens": 17917,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 16664
       },
-      "latency_ms": 1108,
+      "latency_ms": 4747,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利拉德6缓震更好"
+          "reason": "引文明确说Dame6脚感好于多数boost"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确指利拉德6衰减快"
+          "reason": "评论指LS衰减快，负面"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说利拉德6前掌防侧翻"
+          "polarity": "con",
+          "reason": "引文称上脚脚感一般"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说利拉德6防侧翻差"
+          "reason": "引文明确前掌包裹不足"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说利拉德6后跟防侧翻差"
+          "reason": "引文称包裹感一般"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利拉德6轻"
+          "reason": "引文称后跟包裹极致跟脚"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利拉德6抓地出色"
+          "reason": "引文称包裹中等偏上"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利拉德6抓地无敌"
+          "reason": "引文称LS减轻鞋身重量"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说利拉德6下盘不稳"
+          "polarity": "pro",
+          "reason": "评论称最大感受就是轻"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "推测耐磨还过得去，中性"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利拉德6上脚帅气"
+          "reason": "明确说Dame6外底耐磨"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论调侃非直接支持耐久差"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称透气平均以上"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抓地稳"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抓地最出色"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论非正文，去陌生场地未直接支持"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称人字纹保证抓地"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现该句"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称TPU抗扭不错"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称后跟TPU锁定不错"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确说利拉德6下盘不稳"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说利拉德6后跟防侧翻一般"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称防侧翻不错"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持前掌启动缓震"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说推进感"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称风骚外形"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说颜值较高"
+        },
+        "c28": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称上脚出街帅气"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 0,
+      "perf": 18,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 5,
-      "raw": 2
+      "off_dim": 6,
+      "raw": 1
     },
-    "unknown_dims": 5,
-    "perf_claims": 5,
-    "covered_dims": 5,
+    "unknown_dims": 0,
+    "perf_claims": 18,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "耐磨",
-    "透气",
-    "支撑",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

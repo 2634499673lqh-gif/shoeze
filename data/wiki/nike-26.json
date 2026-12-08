@@ -1,0 +1,378 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-26",
+  "brand": "耐克",
+  "model": "Kobe 3 Low Protro",
+  "aliases": [
+    "kobe 3 low protro",
+    "kobe3 low protro",
+    "zk3 low protro",
+    "科比3 low protro"
+  ],
+  "generated_at": "2026-12-08T02:17:36+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b5d78099b009d425e2e02d64d6dd14f6743042fbf06a4d8fe22724289b0f09e4",
+  "corpus": {
+    "sources": 6,
+    "chars": 1411,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 3 Low Protro汇总 6 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：包裹、轻量、透气。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚踝内衬增加填充提升包裹",
+          "quote": "脚踝内衬增加填充 提升包裹",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "网格状鞋身面料更轻质透气",
+          "quote": "网格状鞋身面料更加轻质透气",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "网格状鞋身面料更轻质透气",
+          "quote": "网格状鞋身面料更加轻质透气",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "黑银配色低调金属灰点缀有反差",
+          "quote": "黑武士配色风格低调 金属灰色点缀带来视觉反差",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配色灰紫粉不讨喜",
+          "quote": "这颜色好看？灰不灰，紫不紫，粉不粉的",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "黑武士配色风格低调 金属灰色点缀带来视觉反差",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "这颜色好看？灰不灰，紫不紫，粉不粉的",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "包裹",
+    "轻量",
+    "透气"
+  ],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1X7egznE17",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-08",
+      "title": "【ENZO】全网首发！Kobe 3 Protro实战测评",
+      "chars": 334,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV14Ym9BjE8R",
+      "platform": "B站",
+      "author": "鞋不压正的阿歪",
+      "author_id": "170205855",
+      "published_at": "2025-12",
+      "title": "Kobe3Protro竖屏开箱！",
+      "chars": 141,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV13nwdzPER5",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2026-03",
+      "title": "鞋会开箱 Nike Kobe 3 LowProtro",
+      "chars": 256,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1fY19zEEa7",
+      "platform": "B站",
+      "author": "Sai-2026",
+      "author_id": "3747584277483133",
+      "published_at": "2026-11",
+      "title": "遗憾·错过 科比Kobe 3 Low Protro 黑银黑武士",
+      "chars": 432,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1kqsU6BELw",
+      "platform": "B站",
+      "author": "Gary0501",
+      "author_id": "294046489",
+      "published_at": "2026-11",
+      "title": "科比3低帮实战长测｜体验反而超出预期？",
+      "chars": 162,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1JPQZB4Er2",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2026-03",
+      "title": "科比3低帮的复刻和元年相比有什么不同？有什么不足？是一双合格的团队实战篮球鞋么？",
+      "chars": 86,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1670,
+      "completion_tokens": 651,
+      "total_tokens": 2321,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1670
+    },
+    "latency_ms": 2357,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1948,
+        "completion_tokens": 175,
+        "total_tokens": 2123,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1948
+      },
+      "latency_ms": 973,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Kobe 3 Low Protro配置"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述该鞋面料轻质"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述该鞋面料透气"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述该配色外观"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论吐槽配色不讨喜"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 1,
+      "raw": 0
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "耐磨",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

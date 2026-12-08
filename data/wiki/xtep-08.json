@@ -1,0 +1,388 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-08",
+  "brand": "特步",
+  "model": "游云7",
+  "aliases": [
+    "游云7",
+    "游云 7"
+  ],
+  "generated_at": "2026-12-08T02:19:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "5451e540e77c5e408e1275fa11f6cbd260f091e2ef756fdbcfb8cdc5778e737e",
+  "corpus": {
+    "sources": 7,
+    "chars": 959,
+    "rich_sources": 2
+  },
+  "status": "thin",
+  "summary": "特步游云7汇总 7 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震、颜值。短板：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌回弹有zoom感",
+          "quote": "x道馆评价这双鞋前掌回弹是zoom感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "实战表现稳中提升，楦型进一步优化，脚感拿捏适配人群的需求。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "扁平足和低足弓慎选",
+          "quote": "扁平足和低足弓的兄弟慎选",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        },
+        {
+          "text": "变相时容易崴脚",
+          "quote": "只要你敢做变相，它就敢崴脚",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值非常好",
+          "quote": "颜值非常好",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外形令人满意",
+          "quote": "外形最满意的游云7",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "扁平足和低足弓慎选",
+      "quote": "扁平足和低足弓的兄弟慎选",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "颜值"
+  ],
+  "not_for": [
+    "稳定"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1mT41117xL",
+      "platform": "B站",
+      "author": "千宇ACL",
+      "author_id": "3461569771998021",
+      "published_at": "2023-01",
+      "title": "扁平足和低足弓的兄弟慎选！——游云7实战测评❗",
+      "chars": 209,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1k3411o7KY",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2023-01",
+      "title": "脚感棒❗️游云7实战评测：适合学生党，在意前掌脚感的锋卫球员",
+      "chars": 386,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV123411o7EL",
+      "platform": "B站",
+      "author": "重返球场的老刘",
+      "author_id": "109685743",
+      "published_at": "2023-01",
+      "title": "特步游云7代测评 爱并痛苦着",
+      "chars": 47,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1kD4y1H7tf",
+      "platform": "B站",
+      "author": "打球三年哥球服定制",
+      "author_id": "1087921843",
+      "published_at": "2023-01",
+      "title": "游云7实战测评：颜值非常好，适合速度型后卫",
+      "chars": 48,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1P14y1F7PW",
+      "platform": "B站",
+      "author": "篮人球服定制",
+      "author_id": "3493112861165692",
+      "published_at": "2023-02",
+      "title": "游云7算得上是突破党实战好鞋了",
+      "chars": 36,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1mj411U7e9",
+      "platform": "B站",
+      "author": "唐水杂货铺",
+      "author_id": "1331113168",
+      "published_at": "2023-06",
+      "title": "【唐水杂货铺】特步-游云7实战测评",
+      "chars": 97,
+      "rich": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV13e411k7T4",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2023-12",
+      "title": "游云7实战测评！上点心吧！又是飞线！好鞋又被毁！！！",
+      "chars": 136,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1432,
+      "completion_tokens": 641,
+      "total_tokens": 2073,
+      "prompt_tokens_details": {
+        "cached_tokens": 1280
+      },
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 152
+    },
+    "latency_ms": 1997,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1239,
+        "completion_tokens": 184,
+        "total_tokens": 1423,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 855
+      },
+      "latency_ms": 1150,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说游云7前掌回弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确游云7慎选"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说游云7变相崴脚"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确游云7颜值好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文明确游云7外形满意"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 0,
+      "advice": 1,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 1
+    },
+    "unknown_dims": 7,
+    "perf_claims": 2,
+    "covered_dims": 3,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹"
+  ]
+}

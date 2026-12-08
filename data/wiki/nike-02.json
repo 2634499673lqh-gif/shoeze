@@ -1,0 +1,420 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-02",
+  "brand": "耐克",
+  "model": "LeBron 22",
+  "aliases": [
+    "lebron 22",
+    "lebron22",
+    "lbj 22",
+    "lbj22",
+    "詹姆斯22",
+    "勒布朗22"
+  ],
+  "generated_at": "2026-12-08T02:19:44+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "36c4ca49b19a6312b452f2dce088d2961d3f00e0fa5fba72436bbd84d4656c36",
+  "corpus": {
+    "sources": 8,
+    "chars": 1906,
+    "rich_sources": 6
+  },
+  "status": "thin",
+  "summary": "耐克LeBron 22汇总 8 个真实来源、6 条可核验说法（覆盖 2/10 维）。优势：缓震。存在分歧：颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后掌球形踩起来很爽，比21代明显更舒适",
+          "quote": "后掌是个球形 踩起来很爽 比21代明显更舒适",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌zoom脚感更清晰",
+          "quote": "前掌不知道是不是外底切槽的原因 zoom的脚感更清晰",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（2 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "回归前几代设计感觉，比20和21更好",
+          "quote": "回归前几代的设计感觉了，比20和21更好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "logo设计像科比ad nxt",
+          "quote": "我倒是觉得这logo设计像科比ad nxt",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "22配色都有点奇葩，这双唯一能看",
+          "quote": "其实22的配色都有点奇葩 这双唯一能看的目前",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鸳鸯配色真香，细节足",
+          "quote": "这个配色真的帅爆了，本来就喜欢这种阴阳的设定，两边还是不对称的鸳鸯，细节也很足",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "回归前几代的设计感觉了，比20和21更好",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "其实22的配色都有点奇葩 这双唯一能看的目前",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "拇外翻没上一代严重，能打球",
+      "quote": "主要拇外翻没有上一代那么严重，能打球啦",
+      "source_id": "S7"
+    }
+  ],
+  "best_for": [
+    "缓震"
+  ],
+  "not_for": [],
+  "caveats": [
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1iZ421N7Gf",
+      "platform": "B站",
+      "author": "木木说鞋",
+      "author_id": "420412073",
+      "published_at": "2024-07",
+      "title": "Nike LeBron 22詹姆斯22来了，大家觉得怎么样",
+      "chars": 171,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1shyeYdEtL",
+      "platform": "B站",
+      "author": "ULSUM官方",
+      "author_id": "70340136",
+      "published_at": "2024-10",
+      "title": "首发：LeBron 22「大富翁」联名其实有两双｜ULSUM",
+      "chars": 185,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1iDUPYNEhx",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2024-11",
+      "title": "【ENZO】彻底Soldier化：LeBron22 (詹姆斯22) 实战测评",
+      "chars": 577,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV15FA3eWEBC",
+      "platform": "B站",
+      "author": "Webber鞋來無恙",
+      "author_id": "330263120",
+      "published_at": "2025-02",
+      "title": "Nike Lebron 22 Mogul : 这大亨配色~~ 根本就是为了地方先生这种装备党准备的啦(鞋来无恙)",
+      "chars": 329,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://m.hupu.com/bbs-share/630440608.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/630440608.html",
+      "published_at": "2025-02",
+      "title": "【球鞋特写】质感高级！詹姆斯上脚黑白金鸳鸯配色Nike Lebron22",
+      "chars": 225,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.hupu.com/bbs-share/631446199.html",
+      "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/631446199.html",
+      "published_at": "2025-03",
+      "title": "【球鞋特写】詹姆斯上脚黑粉色Lebron22，常规赛生涯总得分突破42000分",
+      "chars": 227,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1xGc7eQEDU",
+      "platform": "B站",
+      "author": "Niko-鞋评",
+      "author_id": "185993717",
+      "published_at": "2025-01",
+      "title": "Lebron 22 新配色开箱",
+      "chars": 59,
+      "rich": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1gv8vz3EHS",
+      "platform": "B站",
+      "author": "南哥说车",
+      "author_id": "268433764",
+      "published_at": "2025-07",
+      "title": "开箱篮球鞋：勒布朗22和AJ39，这就是300斤大体重优选",
+      "chars": 133,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2048,
+      "completion_tokens": 718,
+      "total_tokens": 2766,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 256
+    },
+    "latency_ms": 2682,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2154,
+        "completion_tokens": 207,
+        "total_tokens": 2361,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 1514
+      },
+      "latency_ms": 1313,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说LeBron22后掌爽"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说前掌zoom清晰"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论说比20和21更好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述logo像科比"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "说22配色奇葩"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "说配色帅爆细节足"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 2,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 8,
+    "perf_claims": 2,
+    "covered_dims": 2,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

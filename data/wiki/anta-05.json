@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-05",
+  "brand": "安踏",
+  "model": "KT10",
+  "aliases": [
+    "kt10",
+    "kt 10"
+  ],
+  "generated_at": "2026-12-08T02:19:35+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "2afaaddbc95c2730661c0751e300b4c0c4dce8051a71c5cf44e277504faa902f",
+  "corpus": {
+    "sources": 6,
+    "chars": 895,
+    "rich_sources": 3
+  },
+  "status": "thin",
+  "summary": "安踏KT10汇总 6 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：颜值。短板：耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟布料易磨烂",
+          "quote": "后跟布都让我磨烂了",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "金属色配色是设计灵魂",
+          "quote": "金属色就是这个设计的灵魂啊",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "大气稳重",
+          "quote": "kt10真的很大气稳重",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [],
+  "best_for": [
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1unmzYSE5S",
+      "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
+      "published_at": "2024-11",
+      "title": "「Kt10长测拆解」降价！减配！尖头设计宽脚落泪！",
+      "chars": 187,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV15CzJYXE6j",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2024-11",
+      "title": "国产唯二❗️依旧稳定，有诚意差点惊喜|安踏汤普森KT10拆解",
+      "chars": 222,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1cYuP6zEit",
+      "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
+      "published_at": "2026-08",
+      "title": "安踏KT10达拉斯实战测评，错在不出错？",
+      "chars": 171,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1aW42197gh",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2024-07",
+      "title": "KT10实战测评！终于像一双正儿八经的射手鞋了！缓震支撑敏捷？你认为射手鞋最需要什么性能",
+      "chars": 114,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1DhkqYvEBs",
+      "platform": "B站",
+      "author": "Shoes鞋同学",
+      "author_id": "387910090",
+      "published_at": "2024-12",
+      "title": "安踏KT10长测来啦，配置不顶不算好鞋？",
+      "chars": 102,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV13GyQBGEoz",
+      "platform": "B站",
+      "author": "瑰来之日",
+      "author_id": "284063962",
+      "published_at": "2025-11",
+      "title": "安踏KT10达拉斯开箱分享，换汤不换药？换队不换“汤”！",
+      "chars": 99,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 3,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1390,
+      "completion_tokens": 422,
+      "total_tokens": 1812,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152
+      },
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 238
+    },
+    "latency_ms": 2374,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 3,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 108,
+        "total_tokens": 880,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 644
+      },
+      "latency_ms": 994,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说KT10后跟布磨烂"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论直接肯定金属色设计"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论直接评价KT10大气稳重"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 0,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 10,
+    "perf_claims": 0,
+    "covered_dims": 0,
+    "thin_reason": "perf_claims<3"
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

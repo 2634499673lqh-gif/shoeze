@@ -1,0 +1,410 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-03",
+  "brand": "中乔体育",
+  "model": "磨砺6",
+  "aliases": [
+    "磨砺6",
+    "磨砺 6"
+  ],
+  "generated_at": "2026-12-08T02:17:46+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "933de692d7758c64d2a1c11b045462de6f740d9566e232e0b5303c76e8994d83",
+  "corpus": {
+    "sources": 5,
+    "chars": 962,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "中乔体育磨砺6汇总 5 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：耐磨。短板：缓震、轻量。存在分歧：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震极限约170斤但脚感不明显",
+          "quote": "缓震极限个人觉得能到170左右不过脚感确实是没有",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震存在小问题",
+          "quote": "缓震和R脚有点小问题",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(9赞)：618买的180的蜂刺7pro简直宽脚无敌好鞋，性价比耐磨抓地舒适度都拉满[doge]",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋子很重，达430克",
+          "quote": "第1个是很重430克",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨性非常出色",
+          "quote": "耐磨是非常耐磨",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(9赞)：618买的180的蜂刺7pro简直宽脚无敌好鞋，性价比耐磨抓地舒适度都拉满[doge]",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后掌力线正",
+          "quote": "感觉后掌力线挺正",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌外高内低",
+          "quote": "前掌有点外高内低",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "感觉后掌力线挺正",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "前掌有点外高内低",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码正或偏大仍可能顶脚趾",
+      "quote": "就算码数正或者偏大都会顶",
+      "source_id": "S2"
+    },
+    {
+      "text": "可能顶大拇指",
+      "quote": "这个鞋稍微有点顶大拇指",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "耐磨"
+  ],
+  "not_for": [
+    "缓震",
+    "轻量"
+  ],
+  "caveats": [
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1VT421k7Hg",
+      "platform": "B站",
+      "author": "二全超人DoubleQ",
+      "author_id": "44368690",
+      "published_at": "2024-07",
+      "title": "一年体验上百双❗这可能就是今年最好的外场球鞋❗中乔磨砺6❗",
+      "chars": 189,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1R2noe8EJa",
+      "platform": "B站",
+      "author": "WEN鞋评",
+      "author_id": "358758049",
+      "published_at": "2024-08",
+      "title": "一分钟测评:磨砺6实战优缺点分享",
+      "chars": 320,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1ur4EzHE6j",
+      "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
+      "published_at": "2025-10",
+      "title": "【开箱简评】中乔 磨砺6 耐磨是非常耐磨，但缓震和R脚有点小问题",
+      "chars": 202,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV171421t77D",
+      "platform": "B站",
+      "author": "Shoes鞋同学",
+      "author_id": "387910090",
+      "published_at": "2024-07",
+      "title": "中乔磨砺6开箱，这强度是来磨砺我的吧",
+      "chars": 122,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1PUSEYoE5G",
+      "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
+      "published_at": "2024-10",
+      "title": "磨砺6实战测评：一分为三❓还不如三合一❗",
+      "chars": 129,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1417,
+      "completion_tokens": 671,
+      "total_tokens": 2088,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1417
+    },
+    "latency_ms": 2292,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1620,
+        "completion_tokens": 232,
+        "total_tokens": 1852,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1620
+      },
+      "latency_ms": 1357,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说磨砺6缓震极限170但脚感没有"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确说磨砺6缓震有小问题"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论说磨砺6很重430克"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确说磨砺6非常耐磨"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论说磨砺6后掌力线挺正"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论说磨砺6前掌外高内低"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 2
+    },
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹",
+    "颜值"
+  ]
+}

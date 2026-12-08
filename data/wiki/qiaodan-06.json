@@ -1,0 +1,404 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-06",
+  "brand": "中乔体育",
+  "model": "锋刺RISE 3.0",
+  "aliases": [
+    "锋刺rise 3.0",
+    "锋刺rise3.0",
+    "锋刺 rise 3.0"
+  ],
+  "generated_at": "2026-12-08T02:17:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "43dce868423c5bc3f9d315610a6f9c60c45b2596e10c6776b92b48fb41c9d3b5",
+  "corpus": {
+    "sources": 6,
+    "chars": 1465,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "中乔体育锋刺RISE 3.0汇总 6 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：包裹。存在分歧：缓震、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体脚感软弹，小体重也能踩出软感",
+          "quote": "这鞋软是真软，甚至超级小体重都能踩出更明显的软感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "太软导致前掌卸力明显",
+          "quote": "但缺点是太软了，前掌不换鞋垫卸力明显",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹锁定基本是T1级别",
+          "quote": "但是包裹锁定没话说，基本是t1级别的锁定",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但是超临界外壳和超临界之间的材质搭配有些不合理，超临界太软，而外壳像是弹性很高的橡胶，像是杯状外底的感觉，分离感强，但是磨合可以消除。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "有颜值有碳板",
+          "quote": "有颜值有碳板",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "后跟中乔体育四个大字丑爆",
+          "quote": "能真正劝退我的是后面那个中乔体育那4个大字，真的放那里丑爆了",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "这鞋软是真软，甚至超级小体重都能踩出更明显的软感",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "但缺点是太软了，前掌不换鞋垫卸力明显",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "有颜值有碳板",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "能真正劝退我的是后面那个中乔体育那4个大字，真的放那里丑爆了",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋楦健康",
+      "quote": "鞋楦也健康",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "包裹"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "颜值"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1a4DyBgEsB",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2026-04",
+      "title": "0磨合，好跑好挑！锋刺RISE 3实战测评：完成度很高的团队鞋",
+      "chars": 322,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1dGQvBQEvJ",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2026-04",
+      "title": "【ENZO】差点被我错过的宝藏实战好鞋！锋刺RISE 3实战测评",
+      "chars": 417,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Fxun6JEm8",
+      "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
+      "published_at": "2026-08",
+      "title": "【Sunzz潮课】中乔 锋刺RISE3 充满性价比的口粮鞋！",
+      "chars": 461,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1EzcFzSEgj",
+      "platform": "B站",
+      "author": "剁手TALKSHOES",
+      "author_id": "374030948",
+      "published_at": "2026-02",
+      "title": "拉高配置降低门槛是26年实战鞋市场的主旋律吗？锋刺RISE3两场球后初体验！",
+      "chars": 82,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1Ad9ZBzEyc",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2026-05",
+      "title": "柔！顺！润！锋刺rise3这工艺质感和脚感！让人穿着忍不住上场！",
+      "chars": 97,
+      "rich": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1erYt69Eoh",
+      "platform": "B站",
+      "author": "大大大麦霸",
+      "author_id": "71204583",
+      "published_at": "2026-09",
+      "title": "锋刺rise3 分享穿着感受",
+      "chars": 86,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 5,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1786,
+      "completion_tokens": 655,
+      "total_tokens": 2441,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1786
+    },
+    "latency_ms": 2638,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 5,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 2161,
+        "completion_tokens": 175,
+        "total_tokens": 2336,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2161
+      },
+      "latency_ms": 832,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说该鞋软弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直指太软卸力"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定包裹T1"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称有颜值有碳板"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称四字丑爆"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 1,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 1
+    },
+    "unknown_dims": 6,
+    "perf_claims": 3,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "稳定"
+  ]
+}

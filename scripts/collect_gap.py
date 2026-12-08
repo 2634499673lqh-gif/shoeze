@@ -170,7 +170,7 @@ def main() -> None:
                 dims, sentiment = rule_extract(text)
                 bili_out.append(
                     {
-                        "id": f"{shoe['id']}-gap{len(bili_out):02d}",
+                        "id": f"{shoe['id']}-gap{v['url'].rstrip('/').split('/')[-1]}",
                         "shoe_id": shoe["id"],
                         "platform": "B站",
                         "url": v["url"],

@@ -1,0 +1,451 @@
+{
+  "schema_version": 2,
+  "shoe_id": "li-ning-08",
+  "brand": "李宁",
+  "model": "闪击11",
+  "aliases": [
+    "闪击11",
+    "闪击 11"
+  ],
+  "generated_at": "2026-12-08T02:17:12+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "deb021550f1a76dac76472d1930617cbc6ba28598e137a4ad2558dfd6f50f32c",
+  "corpus": {
+    "sources": 9,
+    "chars": 1840,
+    "rich_sources": 8
+  },
+  "status": "ok",
+  "summary": "李宁闪击11汇总 9 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、回弹。短板：包裹、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "双䨻科技加持下脚感有弹",
+          "quote": "中底采用䨻鞋垫加全掌䨻科技，是闪击11主打的双䨻科技",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "双䨻加持下能感受到弹",
+          "quote": "且在双䨻的加持下还能感受到弹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "宽脚也能穿，前掌有多余空间",
+          "quote": "这次闪击11宽脚也能穿，我正常脚型前掌还有多余空间",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "包裹不如上一代紧致",
+          "quote": "只是没有上一代那么紧，喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "单只41.5码333克，与上一代差不多",
+          "quote": "重量的话单只41.5码333克，跟上一代差不多",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌GCU大底防滑",
+          "quote": "用上了全掌GCU大底，防滑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有用户反映闪击11内扣明显",
+          "quote": "不知道为啥 闪击11我内扣的厉害",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "双䨻加持下能感受到弹",
+          "quote": "且在双䨻的加持下还能感受到弹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "宽脚可穿，正常脚型前掌有多余空间",
+      "quote": "这次闪击11宽脚也能穿，我正常脚型前掌还有多余空间",
+      "source_id": "S6"
+    },
+    {
+      "text": "喜欢紧致包裹需穿厚篮球袜",
+      "quote": "喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
+      "source_id": "S6"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "回弹"
+  ],
+  "not_for": [
+    "包裹",
+    "稳定"
+  ],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1gnxxe1EXe",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2024-09",
+      "title": "李宁闪击11实战测评：闪击11测评来了！你们认为它能排进年度榜单吗？",
+      "chars": 166,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1hDsoeaEVK",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2024-09",
+      "title": "闪击11实战测评！s凹麦测评",
+      "chars": 149,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV17n67Y9EZA",
+      "platform": "B站",
+      "author": "我是花针",
+      "author_id": "212397930",
+      "published_at": "2024-12",
+      "title": "实测｜依旧是标杆，但有些创新没必要：闪击11 长测拆解",
+      "chars": 162,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1i2kbYpEqB",
+      "platform": "B站",
+      "author": "小蟹说鞋",
+      "author_id": "648607690",
+      "published_at": "2024-12",
+      "title": "上脚实测李宁闪击11，最极致的贴地？最好的后卫鞋？",
+      "chars": 160,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV194NxztEnP",
+      "platform": "B站",
+      "author": "轰田41不会中投",
+      "author_id": "112850425",
+      "published_at": "2025-06",
+      "title": "「闪击11」跑起来仍然是闪击的味道！3开后卫实战鞋里的佼佼者",
+      "chars": 193,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4515898",
+      "platform": "识货",
+      "author": "dessonzbr",
+      "author_id": "",
+      "published_at": "2024-09",
+      "title": "闪击11丛林之王配色实战分享",
+      "chars": 447,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4706471",
+      "platform": "识货",
+      "author": "是小灰嘛",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "闪击11🆚10！同样3张多！教你如何选择‼️",
+      "chars": 228,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4774027",
+      "platform": "识货",
+      "author": "AREG沙漠鞋汇",
+      "author_id": "",
+      "published_at": "2024-11",
+      "title": "闪击11真那么好穿❓",
+      "chars": 230,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV189xE6uEp8",
+      "platform": "B站",
+      "author": "雨滴-plum",
+      "author_id": "3546961856694930",
+      "published_at": "2026-10",
+      "title": "帅哥闪击11测评【景天雨】",
+      "chars": 105,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 2146,
+      "completion_tokens": 955,
+      "total_tokens": 3101,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2146
+    },
+    "latency_ms": 2928,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 3210,
+        "completion_tokens": 276,
+        "total_tokens": 3486,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3210
+      },
+      "latency_ms": 1605,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说闪击11双䨻脚感弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说能感受到弹"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述脚型适配空间"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说不如上代紧致"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说防滑"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "用户反映内扣明显"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说能感受到弹"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 4,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "耐磨",
+    "透气",
+    "支撑",
+    "稳定",
+    "颜值"
+  ]
+}

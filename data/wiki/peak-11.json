@@ -1,0 +1,680 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-11",
+  "brand": "匹克",
+  "model": "态极闪现3",
+  "aliases": [
+    "闪现3",
+    "态极闪现3"
+  ],
+  "generated_at": "2026-12-08T02:17:41+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b2aa615fbfa4ceac99a1444f503d41283e04cc7d7ade758019aff88515d9133a",
+  "corpus": {
+    "sources": 12,
+    "chars": 3425,
+    "rich_sources": 8
+  },
+  "status": "ok",
+  "summary": "匹克态极闪现3汇总 12 个真实来源、16 条可核验说法（覆盖 8/10 维）。优势：轻量、透气、抓地。短板：缓震、稳定、颜值。存在分歧：包裹、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌缓震不太够，大体重可能觉得疼",
+          "quote": "前掌的缓震我个人觉得不太够",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "启动快可能牺牲了部分前掌缓震",
+          "quote": "这可能是牺牲了部分前掌缓震得来的",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底一模双密，前掌魔弹后掌态极",
+          "quote": "中底用了一模双密，前掌魔弹，后掌态极",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这次闪现3的中底用了一模双密，前掌魔弹，后掌态极。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "静态上脚包裹不错",
+          "quote": "静态上脚包裹不错",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟动态包裹锁定偏差",
+          "quote": "后跟动态包裹锁定偏差",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟包裹不好，突破时感觉在滑",
+          "quote": "后跟包裹不好",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "单只43码仅366克，非常轻",
+          "quote": "单只43码只需要366克",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气性中等偏上",
+          "quote": "中等偏上的透气性",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地性能非常好",
+          "quote": "非常好的抓地性能",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场抓地牢固，室内灰多需擦拭",
+          "quote": "在外场十分牢固，但是在室内灰多的木地板就需要偶尔擦擦了",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "侧向支撑偏弱",
+          "quote": "侧向支撑偏弱",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻设计有缺陷",
+          "quote": "防侧翻设计有缺陷",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "防侧翻很安全，前掌收窄外底加宽",
+          "quote": "防侧翻很安全",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后跟过软稳定性堪忧",
+          "quote": "后跟过软稳定性堪忧",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前后落差太大，膝盖会变扭",
+          "quote": "前后落差太大",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "让整双鞋的防侧翻十分稳定。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "前掌鞋楦收窄，外底加宽，同时前掌有魔弹材料的上翻加固以及热压条的加固。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "而且高落差也让启动变得更快，毕竟随时感觉要冲出去。",
+          "source_id": "S7",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "泡泡配色被指工程样机当彩蛋卖",
+          "quote": "可以把泡泡配色理解为工程样机",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "静态上脚包裹不错",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "后跟动态包裹锁定偏差",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "防侧翻很安全",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "侧向支撑偏弱",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码偏大一码左右",
+      "quote": "尺码依旧偏大一码左右",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋楦改良，宽窄合适",
+      "quote": "鞋楦改良，宽窄合适",
+      "source_id": "S6"
+    },
+    {
+      "text": "宽脚初期卡脚，穿多可撑开",
+      "quote": "在初期上脚时我会觉得十分卡脚",
+      "source_id": "S7"
+    }
+  ],
+  "best_for": [
+    "轻量",
+    "透气",
+    "抓地"
+  ],
+  "not_for": [
+    "缓震",
+    "稳定",
+    "颜值"
+  ],
+  "caveats": [
+    "包裹",
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1cy4y1G7Ht",
+      "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
+      "published_at": "2021-08",
+      "title": "有惊喜也有失望！匹克闪现3实战测评",
+      "chars": 216,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Cq4y1D7ey",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2021-08",
+      "title": "【ENZO】跟臃肿拖沓说再见！——闪现3实战测评",
+      "chars": 265,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1fq4y1K74G",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2021-08",
+      "title": "闪现3实战测评：破案了！它和Kobe5 真正的差距",
+      "chars": 483,
+      "rich": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV16v411T7pF",
+      "platform": "B站",
+      "author": "Autohao",
+      "author_id": "60192398",
+      "published_at": "2021-10",
+      "title": "『凹凸开箱』 匹克态极闪现3 飞天配色 DNA颤动",
+      "chars": 179,
+      "rich": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1HU4y1g7v8",
+      "platform": "B站",
+      "author": "Autohao",
+      "author_id": "60192398",
+      "published_at": "2021-11",
+      "title": "『凹凸开箱』 匹克态极 闪现3 历练",
+      "chars": 331,
+      "rich": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/read/cv13051016",
+      "platform": "B站·专栏",
+      "author": "一个盐官人",
+      "author_id": "395907087",
+      "published_at": "2021-09",
+      "title": "有进步 但也不算有多大进步，匹克 闪现3 实战评测分享",
+      "chars": 337,
+      "rich": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/read/cv13271133",
+      "platform": "B站·专栏",
+      "author": "多点儿",
+      "author_id": "13684335",
+      "published_at": "2021-09",
+      "title": "匹克闪现3实战测评（长测）",
+      "chars": 956,
+      "rich": true
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/read/cv18897960",
+      "platform": "B站·专栏",
+      "author": "ZERO鞋说",
+      "author_id": "1174897853",
+      "published_at": "2022-10",
+      "title": "闪现3实战测评！",
+      "chars": 252,
+      "rich": true
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1cQ4y167ss",
+      "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
+      "published_at": "2021-09",
+      "title": "闪现3代实战测评——缺点全解析",
+      "chars": 45,
+      "rich": false
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bilibili.com/video/BV1Em4y1o7RN",
+      "platform": "B站",
+      "author": "剁手TALKSHOES",
+      "author_id": "374030948",
+      "published_at": "2022-02",
+      "title": "改良版闪现3实战测评｜哎呀，真香了！",
+      "chars": 130,
+      "rich": false
+    },
+    {
+      "id": "S11",
+      "url": "https://www.bilibili.com/video/BV1Mg4y1j73p",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2023-05",
+      "title": "【布拉格方程】闪现3Elite『开箱+上脚初体验』",
+      "chars": 73,
+      "rich": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/read/cv18897745",
+      "platform": "B站·专栏",
+      "author": "ZERO鞋说",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "【亚当球鞋】匹克态极闪现3实战测评 当态极不再笨重 当匹克不再宽大｜课代表来啦！",
+      "chars": 158,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 16,
+    "dropped_claims": 3,
+    "usage": {
+      "prompt_tokens": 3121,
+      "completion_tokens": 1281,
+      "total_tokens": 4402,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3121
+    },
+    "latency_ms": 3379,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 18,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 9194,
+        "completion_tokens": 650,
+        "total_tokens": 9844,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 9066
+      },
+      "latency_ms": 3389,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说前掌缓震不够"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持牺牲前掌缓震"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述中底配置"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说静态包裹不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接说后跟锁定偏差"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文及上下文支持后跟包裹差"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文给出重量并称轻"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说透气中等偏上"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说抓地非常好"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "外场好室内需擦，中性描述"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说闪现3侧向支撑偏弱"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确列缺点防侧翻有缺陷"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称防侧翻很安全"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称后跟过软稳定性堪忧"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称落差大膝盖变扭"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "过渡好非回弹，维度不符"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论指工程样机当彩蛋卖"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问句转述网评，非事实"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 4
+    },
+    "unknown_dims": 2,
+    "perf_claims": 10,
+    "covered_dims": 8,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "颜值"
+  ]
+}

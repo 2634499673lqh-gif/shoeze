@@ -1,0 +1,428 @@
+{
+  "schema_version": 2,
+  "shoe_id": "361-07",
+  "brand": "361°",
+  "model": "禅5",
+  "aliases": [
+    "禅5",
+    "禅5代"
+  ],
+  "generated_at": "2026-12-08T02:16:46+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "92f7fc7fc3060046ac6b82a63c03f27d6c830869a90fb7031d7e542f20c7d927",
+  "corpus": {
+    "sources": 5,
+    "chars": 1029,
+    "rich_sources": 1
+  },
+  "status": "ok",
+  "summary": "361°禅5汇总 5 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：包裹、透气、抓地。短板：缓震、支撑。存在分歧：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌E韧框架+填腹碳临界，脚感没那么软",
+          "quote": "采用全掌E韧 框架+填腹式碳临界材料",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "填腹超临界材料基本没什么感觉",
+          "quote": "超临界材料这样做基本没什么感觉",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹和锁定感都还不错",
+          "quote": "包裹和锁定感都还不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体鞋面较为透气",
+          "quote": "整体鞋面较为透气",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地还算理想",
+          "quote": "抓地还算理想",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "高强度变相时稳定性还是不行",
+          "quote": "稳定性还是不行，但是是基于你要打高强度变相的时候",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体稳定性比三代有很大进步",
+          "quote": "整体稳定性来说比三代有很大的进步",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "纯后掌落地建议慎选",
+          "quote": "如果你是一个纯后掌落地的，那我建议还是润吧",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "整体稳定性来说比三代有很大的进步",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "如果你是一个纯后掌落地的，那我建议还是润吧",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "低足弓朋友终于可以尝试",
+      "quote": "低足弓的朋友们终于可以尝试了",
+      "source_id": "S1"
+    },
+    {
+      "text": "对正常脚型更友好，贴合度更好",
+      "quote": "这次对正常脚型就友好多了，贴合度也好多了",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "透气",
+    "抓地"
+  ],
+  "not_for": [
+    "缓震",
+    "支撑"
+  ],
+  "caveats": [
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/read/cv24547825",
+      "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
+      "published_at": "2023-06",
+      "title": "EP979_禅5开箱实战：全面进化，但支撑安全还得继续抓！",
+      "chars": 611,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1hh4y1g78k",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2023-06",
+      "title": "EP969_禅5开箱实战：全面进化，但支撑安全还得继续抓！",
+      "chars": 85,
+      "rich": false
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV11h4y1Z7mQ",
+      "platform": "B站",
+      "author": "木木说鞋",
+      "author_id": "420412073",
+      "published_at": "2023-07",
+      "title": "361度禅5上脚体验分享",
+      "chars": 69,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1xh4y117xz",
+      "platform": "B站",
+      "author": "木木说鞋",
+      "author_id": "420412073",
+      "published_at": "2023-07",
+      "title": "361度禅5实战初体验",
+      "chars": 102,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1K84y1f77f",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-08",
+      "title": "低价好货？NBA总冠军戈登最爱的支线球鞋行不行？期待AG4｜361° 禅5拆解",
+      "chars": 162,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1406,
+      "completion_tokens": 848,
+      "total_tokens": 2254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1406
+    },
+    "latency_ms": 3141,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 4181,
+        "completion_tokens": 312,
+        "total_tokens": 4493,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4181
+      },
+      "latency_ms": 1742,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文明确说脚感没那么软"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称填腹超临界没感觉"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定包裹锁定"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说较为透气"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说抓地理想"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "配置不能推出稳定进步"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说稳定性不行"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说稳定性进步"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "建议后掌落地者慎选"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 0,
+      "advice": 1,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 5,
+    "perf_claims": 5,
+    "covered_dims": 5,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "轻量",
+    "耐磨",
+    "回弹",
+    "颜值"
+  ]
+}

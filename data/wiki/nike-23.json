@@ -1,0 +1,376 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-23",
+  "brand": "耐克",
+  "model": "LeBron 23",
+  "aliases": [
+    "lebron 23",
+    "lebron23",
+    "lbj 23",
+    "lbj23",
+    "詹姆斯23",
+    "勒布朗23"
+  ],
+  "generated_at": "2026-12-08T02:17:33+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "3e65c49d14e35d2f97f19b4e7356c3768966e5f90811ca9f015dac1f86fd7d45",
+  "corpus": {
+    "sources": 5,
+    "chars": 615,
+    "rich_sources": 2
+  },
+  "status": "ok",
+  "summary": "耐克LeBron 23汇总 5 个真实来源、6 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、回弹、颜值。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "ZoomX中底带来系列最韧弹脚感",
+          "quote": "在ZoomX中底的加持下，LeBron 23绝对是系列历史脚感最韧弹、统一、舒适的一代",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹表现不错",
+          "quote": "包裹、支撑、抓地各个方面也都不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地表现不错",
+          "quote": "包裹、支撑、抓地各个方面也都不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "支撑表现不错",
+          "quote": "包裹、支撑、抓地各个方面也都不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感韧弹",
+          "quote": "在ZoomX中底的加持下，LeBron 23绝对是系列历史脚感最韧弹、统一、舒适的一代",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "部分配色外观受好评",
+          "quote": "感觉这个配色是目前所有里最好看的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [],
+  "fit_notes": [
+    {
+      "text": "建议发售后线下试穿",
+      "quote": "建议发售后都去线下试穿一下",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "包裹",
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1g4a1z5EES",
+      "platform": "B站",
+      "author": "鞋吧Sneakersbar",
+      "author_id": "334764423",
+      "published_at": "2025-09",
+      "title": "【鞋吧FRESH】LeBron 23 极速上脚实战体验分享",
+      "chars": 221,
+      "rich": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV17exDzpEGJ",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-10",
+      "title": "【ENZO】LeBron23 实战长测总结",
+      "chars": 196,
+      "rich": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Tt2pBxEWq",
+      "platform": "B站",
+      "author": "伦伦伦bruce",
+      "author_id": "382787766",
+      "published_at": "2025-12",
+      "title": "沉浸式开箱LeBron 23，Grand Opening",
+      "chars": 80,
+      "rich": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1k9ut6GEJK",
+      "platform": "B站",
+      "author": "给你Qi桑窝",
+      "author_id": "3537124873734148",
+      "published_at": "2026-08",
+      "title": "詹姆斯23代（LBJ23）绿军眼中钉配色开箱！！！",
+      "chars": 56,
+      "rich": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1VSW76KEcF",
+      "platform": "B站",
+      "author": "满阶梧童",
+      "author_id": "312616211",
+      "published_at": "2026-11",
+      "title": "LeBron 23 首秀纪念配色开箱｜始于首秀，终于23",
+      "chars": 62,
+      "rich": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1123,
+      "completion_tokens": 729,
+      "total_tokens": 1852,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1123
+    },
+    "latency_ms": 2592,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 1492,
+        "completion_tokens": 205,
+        "total_tokens": 1697,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1492
+      },
+      "latency_ms": 992,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说LeBron 23脚感最韧弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称包裹不错"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称抓地不错"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称支撑不错"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称脚感韧弹"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称该配色最好看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 6,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 0
+    },
+    "unknown_dims": 4,
+    "perf_claims": 6,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "耐磨",
+    "透气",
+    "稳定"
+  ]
+}

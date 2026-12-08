@@ -9,7 +9,7 @@
     "大三6",
     "big3 six"
   ],
-  "generated_at": "2026-12-04T02:31:31+0000",
+  "generated_at": "2026-12-08T02:20:36+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,37 +17,27 @@
     "model": "deepseek-chat",
     "mode": "llm"
   },
-  "evidence_hash": "b8db5f9dfc29b7ecca6158e24489ca0bfcaf90724fdaf3b5ac63a8ce48d8cc45",
+  "evidence_hash": "8800e6a7f48a081f5f1745077321b725a8a9dcbc82aa322b179912f7c38b240e",
   "corpus": {
-    "sources": 8,
-    "chars": 1597,
-    "rich_sources": 4
+    "sources": 1,
+    "chars": 73,
+    "rich_sources": 0
   },
   "status": "thin",
-  "summary": "361°BIG3 6.0汇总 8 个真实来源、0 条可核验说法（覆盖 0/10 维）。",
+  "summary": "361°BIG3 6.0汇总 1 个真实来源、0 条可核验说法（覆盖 0/10 维）。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "与喜欢脚感自然灵活，强操控性类型球鞋的中小体重后卫及灵活运动型锋线更为适配！",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -175,72 +165,6 @@
   "sources": [
     {
       "id": "S1",
-      "url": "https://www.bilibili.com/video/BV1L5G9zdE8B",
-      "platform": "B站",
-      "author": "庄维老师",
-      "author_id": "541345162",
-      "published_at": "2025-04",
-      "title": "BIG3 6.0PRO实战长测❗唯一版本❗有深度的团队旗舰",
-      "chars": 173,
-      "rich": true
-    },
-    {
-      "id": "S2",
-      "url": "https://www.bilibili.com/video/BV19Jg8z7E1d",
-      "platform": "B站",
-      "author": "爱打球的三文鱼",
-      "author_id": "18794652",
-      "published_at": "2025-07",
-      "title": "「Big 3 6.0 pro」矩阵简化，性能开花，但前掌有诈！",
-      "chars": 539,
-      "rich": true
-    },
-    {
-      "id": "S3",
-      "url": "https://www.bilibili.com/video/BV1XYxYzFEVy",
-      "platform": "B站",
-      "author": "SolerBros球鞋兄弟",
-      "author_id": "37516952",
-      "published_at": "2025-10",
-      "title": "【球鞋兄弟】361度上半年最佳！BIG3 6.0 Quick Pro长测",
-      "chars": 274,
-      "rich": true
-    },
-    {
-      "id": "S4",
-      "url": "https://www.bilibili.com/video/BV1vdm9BhE9z",
-      "platform": "B站",
-      "author": "诺天王的传人",
-      "author_id": "14365255",
-      "published_at": "2025-12",
-      "title": "篮球鞋实战测评：361°Big3 6.0pro，两个方面做到了全市场top级，但终究没能成为完美的美式后卫鞋",
-      "chars": 235,
-      "rich": true
-    },
-    {
-      "id": "S5",
-      "url": "https://www.bilibili.com/video/BV1T5L8zJEr3",
-      "platform": "B站",
-      "author": "我是小明zz",
-      "author_id": "384955290",
-      "published_at": "2025-04",
-      "title": "Big36.0quickpro实战测评，重心低，场地感好，有速度有爆发的兄弟们太适合你们穿了",
-      "chars": 98,
-      "rich": false
-    },
-    {
-      "id": "S6",
-      "url": "https://www.bilibili.com/video/BV1XHLbzREBY",
-      "platform": "B站",
-      "author": "S凹麦",
-      "author_id": "67258294",
-      "published_at": "2025-04",
-      "title": "big3 6.0quick pro实战测评！后卫薄底快靴新选择！",
-      "chars": 76,
-      "rich": false
-    },
-    {
-      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1skVXzrE8B",
       "platform": "B站",
       "author": "名字被用的wang",
@@ -249,33 +173,22 @@
       "title": "big3 6.0实战测评",
       "chars": 73,
       "rich": false
-    },
-    {
-      "id": "S8",
-      "url": "https://www.bilibili.com/video/BV1yv3fzXEL7",
-      "platform": "B站",
-      "author": "我是花针",
-      "author_id": "212397930",
-      "published_at": "2025-07",
-      "title": "实测｜最强的一代！361° BIG3 6.0 PRO 长测拆解",
-      "chars": 129,
-      "rich": false
     }
   ],
   "stats": {
     "verified_claims": 0,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1853,
-      "completion_tokens": 355,
-      "total_tokens": 2208,
+      "prompt_tokens": 674,
+      "completion_tokens": 314,
+      "total_tokens": 988,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 1341
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 674
     },
-    "latency_ms": 2528,
+    "latency_ms": 1827,
     "verifier": {
       "ok": true,
       "claims_checked": 0,
@@ -288,14 +201,15 @@
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 1
+      "raw": 0
     },
-    "unknown_dims": 9,
+    "unknown_dims": 10,
     "perf_claims": 0,
-    "covered_dims": 1,
+    "covered_dims": 0,
     "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
+    "缓震",
     "包裹",
     "轻量",
     "耐磨",
