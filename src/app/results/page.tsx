@@ -221,7 +221,7 @@ export default function ResultsPage() {
         }),
       });
       const data = (await res.json()) as LivePayload & { error?: string };
-      if (!res.ok) throw new Error(data.error ?? `重排失败 ${res.status}`);
+      if (!res.ok) throw new Error(data.error ?? (res.status === 401 ? '未授权：请先访问 /unlock 解锁' : `重排失败 ${res.status}`));
       if (data.phase !== "done" || !data.top?.length) {
         throw new Error("没有匹配结果，试着放宽预算或减少勾选");
       }

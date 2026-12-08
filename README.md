@@ -21,7 +21,7 @@
 extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（150 双 / 9 品牌 · 1414 条真实证据：B站视频 832 + 热评 445 + 专栏 24 + 虎扑 74 + 识货 34 + 媒体 5 · FTS5 + bge-small-zh 向量召回）
+SQLite（152 双 / 9 品牌 · 1522 条真实证据：B站视频 864 + 热评 439 + 专栏 51 + 虎扑 88 + 识货 54 + 媒体 26 · FTS5 + bge-small-zh 向量召回）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
@@ -81,14 +81,17 @@ python3 scripts/llm_extract.py --all     # DeepSeek 逐条逐维情感抽取（-
 python3 scripts/compute_subscores.py   # 多源证据 → 加权维度子分（LLM 优先，规则回退）
 python3 scripts/build_db.py            # SQLite + FTS5
 node scripts/embed.mjs                 # bge 向量预计算（经 hf-mirror 下载模型）
-# 或一步完成并自检：
-npm run db:build && npm run db:check   # 建库 + 向量 + seed/管线校验
+# 一步完成：建库 + 向量 + 构建清单 + 数据自检（推荐）
+npm run data:build
+npm run data:health                    # 全量体检（含文档数字一致性）
 python3 scripts/validate_pipeline.py   # 质量报告
 python3 scripts/make_human_check.py    # 生成 Wiki 人工抽检表（data/wiki/human-check.md）
 npm run dev                            # http://localhost:3000
 ```
 
 > 仓库已附带构建好的 `data/shooze.db` 与证据 jsonl，**克隆后 `npm install && npm run dev` 即可直接跑**，无需重新采集。
+
+> `data/shooze.db` 视为**构建产物**（入库只为 clone-and-run 方便，不要手工改库）：改动 seed / 证据 / 抽取后运行 `npm run data:build` 重建；`data/build-manifest.json` 记录输入文件 sha256、DB sha256 与行数，`npm run data:health` 会检测「DB 与输入不一致 / 向量未生成 / 文档数字陈旧」并返回非零退出码。生产启动可设 `SHOOZE_STRICT_DATA=1`，向量缺失时直接启动失败而不是静默退化。
 
 ### GitHub Codespaces 在线预览（无需本地环境）
 
@@ -105,7 +108,7 @@ npm run dev                            # http://localhost:3000
 
 ```bash
 npm run typecheck   # tsc --noEmit
-npm test            # 45 单测（评分/引擎/Agent/护栏/解释层）
+npm test            # 56 单测（评分/引擎/Agent/护栏/解释层/鉴权/数据完整性）
 npm run eval        # 40 画像确定性评估（含 held-out）→ evals/report.md（Mock，零成本）
 npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/llm-report.md
 ```
@@ -125,18 +128,18 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 96% 完全有据 / 0% 无据 / 100% 引文准确；Wiki·确定性 99% / 0% / 100%（0 token）；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（见 `data/wiki/ab-report-phase1b3.md`） |
 | 解释层扩样 A/B（212 case，40 双新鞋） | Wiki·LLM 91% 有据 / 0% 无据 / 100% 引文；Wiki·确定性 94% / 1% / 100%（0 token）；新鞋 7/40 薄页、known 维度 1.8%（见 `data/wiki/ab-report-phase2a.md`） |
 | NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
-| Top10 覆盖 / 品牌多样性 | 40/150 双 · 平均 5.5 个品牌/画像（9 品牌库） |
+| Top10 覆盖 / 品牌多样性 | 31/152 双 · 平均 5.5 个品牌/画像（9 品牌库） |
 | P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |
 
 详见 [evals/report.md](evals/report.md)、[evals/llm-report.md](evals/llm-report.md) 与 [evals/ndcg-report.md](evals/ndcg-report.md)。LLM 指标运行：`npm run eval:llm` / `npm run eval:ndcg`（需 .env 中的 DeepSeek key）。
 
 ## 数据与诚实性
 
-- 鞋库 150 双 / 9 品牌（2026-12 扩编：5 年内热门在售 + Kobe Protro 等复刻；三轮补采后仍无测评的冷门款已剔除替换）；价格已校准 109 款（逐款记录见 docs/price-check.md），其余 41 款为编辑估计、可能高于当前市场价，详情页逐款标注
+- 鞋库 152 双 / 9 品牌（2026-12 扩编：5 年内热门在售 + Kobe Protro 等复刻；三轮补采后仍无测评的冷门款已剔除替换）；价格已校准 109 款（逐款记录见 docs/price-check.md），其余 43 款为编辑估计、可能高于当前市场价，详情页逐款标注
 - 证据分两级：**真实**（B 站视频/专栏/热评 + 虎扑长帖，摘要 + 原始链接）与 **Mock**（`mock://` 占位，仅管线自检），页面与报告均明确标记
 - 维度子分两条路径（详情页逐鞋标注）：① **LLM 逐维评分**——抓取测评原文（视频简介+热评、专栏全文），DeepSeek 逐条逐维抽取 -2~2 分 + 来源置信度，按 种类权重×置信度×作者去重 加权，再按样本量向 5 收缩（避免少量好评打满）；② **规则评分**（回退）= 5 + 5×Σ(来源权重×情感)/Σ权重，权重 专栏 1.0 > 视频 0.8 > 虎扑 0.7 > 热评 0.4。真实证据 ≥5 条的鞋只信真实
 - LLM 解释强制引用证据具体说法，无证据时客观描述维度，不编造（实测有据率 100%；引用不足时回退为证据原文摘录）；Wiki 模式在写入期逐字核验、查询期引文不落地即回退确定性理由
-- **鞋图**：150/150 双全部为真实商品/社区图（淘宝/得物/识货/京东/B站/什么值得买/拼多多/搜狐资讯），逐鞋标注来源与原始链接（`data/shoe-images.json`、`data/assets.manifest.json`）；AI 品牌插画仅作兜底保留并标注「AI 插画 · 非实物」。**图片仅限非商用本地 demo 引用，版权归原商家/拍摄者所有，如权利人有异议即删除**
+- **鞋图**：149/152 双有真实商品/社区图（淘宝/得物/识货/京东/B站/什么值得买/拼多多/搜狐资讯），逐鞋标注来源与原始链接（`data/shoe-images.json`、`data/assets.manifest.json`）；peak-13/14/15 三双新页暂无实物图，回退 AI 品牌插画并标注「AI 插画 · 非实物」。**图片仅限非商用本地 demo 引用，版权归原商家/拍摄者所有，如权利人有异议即删除**
 - 推荐仅供选购参考，不构成购买建议
 
 ## 发布
@@ -149,7 +152,26 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 - 护栏已内置：IP 限流 30/分、每日 5000 请求封顶、结果缓存；LLM 另有日调用封顶（默认 300）控成本与 30s 请求超时（失败自动回退模板）
 - 护栏为**单实例内存实现**（按进程计数、重启清零）：本地 demo / 单实例够用；多实例部署需换 Redis/Upstash 共享限流与缓存
 - API 入参有界：`/api/agent` 请求体 ≤20KB、`prev` ≤4KB；`/api/feedback` ≤16KB、`profilePatch` ≤1.2KB，畸形 JSON 返回 400 而非 500
-- 环境变量：`LLM_PROVIDER`、`DEEPSEEK_API_KEY`、`LLM_DAILY_CALL_CAP`、`LLM_TIMEOUT_MS`（见 `.env.example`）
+- 环境变量：`LLM_PROVIDER`、`DEEPSEEK_API_KEY`、`LLM_DAILY_CALL_CAP`、`LLM_TIMEOUT_MS`、`SHOOZE_API_TOKEN`、`SHOOZE_STRICT_DATA`（见 `.env.example`）
+
+### 接口鉴权（公网部署必配）
+
+默认未设置 `SHOOZE_API_TOKEN` 时为本地开放模式。公网部署请设置一个随机长令牌：
+
+```bash
+SHOOZE_API_TOKEN=<随机长串> npm run start
+```
+
+- 写入/耗钱接口（`POST /api/agent`、`POST /api/feedback`）校验 `Authorization: Bearer <token>` 或 HttpOnly 会话 cookie；未授权返回 401
+- 浏览器访问 `/unlock` 输入令牌会换取 12 小时 HttpOnly / SameSite=Strict 会话 cookie（存 sha256，不存明文），之后正常使用页面
+- 读接口与静态页面不受影响；`GET /api/auth` 返回 `{required, authed}` 便于前端提示
+- 这是**演示级**鉴权：服务端只认环境变量里的单一共享令牌，没有用户体系、审计与令牌轮换；面向公网正式产品应换成真实登录/API key 体系
+
+### 部署约束（诚实版）
+
+- 限流与缓存均为**进程内内存**（30 次/分/IP、5000 次/日、10 分钟缓存、最多跟踪 5000 个 IP）：单实例有效，重启清零，多实例/Serverless 横向扩容时各实例独立计数，不构成全局配额
+- `x-forwarded-for` 仅在受信反代（Vercel/Cloudflare）后可信；直连暴露 Node 端口时可被伪造，需在反代层再加限流
+- 本项目的定位是作品集 demo：公网开放时应配置 `SHOOZE_API_TOKEN` + 平台层限流/配额；不建议直接裸奔承载真实流量
 
 ## 文档
 

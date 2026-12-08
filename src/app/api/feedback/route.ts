@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { appendFileSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
+import { checkApiAuth } from '@/lib/server/auth';
 
 export const runtime = 'nodejs';
 
@@ -8,6 +9,10 @@ const MAX_BODY = 16_000;
 const MAX_PATCH = 1_200;
 
 export async function POST(req: NextRequest) {
+  const auth = checkApiAuth(req.headers);
+  if (!auth.ok) {
+    return NextResponse.json({ error: auth.reason }, { status: auth.status });
+  }
   if (Number(req.headers.get('content-length') ?? 0) > MAX_BODY) {
     return NextResponse.json({ error: '请求体过大' }, { status: 413 });
   }

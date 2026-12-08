@@ -12,7 +12,9 @@
     "snapshot": "LLM_PROVIDER=mock tsx scripts/gen_demo_snapshot.ts",
     "eval:llm": "node --env-file=.env --import tsx evals/llm-eval.ts",
     "eval:ndcg": "node --env-file=.env --import tsx evals/ndcg-eval.ts",
-    "db:build": "python3 scripts/build_db.py && node scripts/embed.mjs",
+    "db:build": "npm run data:build",
+    "data:build": "python3 scripts/build_db.py && node scripts/embed.mjs && python3 scripts/write_manifest.py && python3 scripts/check_health.py --skip-docs",
+    "data:health": "python3 scripts/check_health.py",
     "db:check": "python3 scripts/validate_seed.py && python3 scripts/validate_pipeline.py",
     "wiki:compile": "python3 scripts/wiki_compile.py"
   },

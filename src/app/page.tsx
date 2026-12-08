@@ -129,7 +129,7 @@ export default function HomePage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ input, prev }),
       });
-      if (!res.ok) throw new Error(`请求失败 ${res.status}`);
+      if (!res.ok) throw new Error(res.status === 401 ? '未授权：请先访问 /unlock 解锁' : `请求失败 ${res.status}`);
       const data = await res.json();
       if (data.phase === "clarify") {
         setQuestion(data.question);

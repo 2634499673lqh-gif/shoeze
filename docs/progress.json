@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-08",
-  "current": "block-3-key-built-149-pages-ok",
+  "current": "p2-engineering-security-hardening",
   "overall_percent": 99,
   "milestones": [
     {
@@ -595,6 +595,46 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M16",
+      "name": "P2 工程与安全收尾（公网部署硬门槛）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "写入接口可选共享令牌鉴权 + /unlock 会话（未配置时本地开放）",
+          "done": true
+        },
+        {
+          "name": "鉴权与数据完整性单测（45 → 56）",
+          "done": true
+        },
+        {
+          "name": "启动向量守卫（SHOOZE_STRICT_DATA=1 缺失即失败）",
+          "done": true
+        },
+        {
+          "name": "一条命令数据体检（check_health.py）+ 构建清单防 stale",
+          "done": true
+        },
+        {
+          "name": "data:build 串起 build→embed→manifest→health",
+          "done": true
+        },
+        {
+          "name": "来源闸门 HANDS_ON_WORDS 去泛词；重编译受影响页",
+          "done": true
+        },
+        {
+          "name": "质量报告/价格/评估/README 数字与 DB 同源",
+          "done": true
+        },
+        {
+          "name": "部署约束文档（单实例内存限流、XFF、鉴权边界）",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -617,8 +657,10 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "45/45 pass",
+    "tests": "56/56 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150+2 shoes；DB evidence 3335（真实 1525，1520 带作者；5 条 B 站评论无作者）；Wiki 149 页全部 ok / thin 0（判定未放宽），known 114/1490，perf claim 1004；引文审计 2542 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双（small 70 / medium 2）；本轮 DeepSeek 约 ¥0.37，累计约 ¥2.04 / ¥5；3 双无页按数据事实记录"
+    "pipeline": "152 shoes；DB evidence 3332（真实 1522 / Mock 1810，独立来源 1088；5 条 B 站评论无作者）；向量 152/152；FTS 3332 行/\"篮球鞋\"命中 65 双；Wiki 149 页全部 ok / thin 0（判定未放宽），known 113/1490，perf claim 1000；引文审计 2532 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双；P2 重编译约 ¥0.05，累计约 ¥2.09 / ¥5；3 双无页按数据事实记录",
+    "data_health": "pass（文档数字与 DB 一致；告警：5 条无作者评论、1 双无维度信号）",
+    "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/feedback 401 守卫；演示级共享令牌"
   }
 }

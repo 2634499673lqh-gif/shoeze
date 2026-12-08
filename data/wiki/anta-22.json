@@ -7,7 +7,7 @@
     "轻狂2",
     "轻狂 2"
   ],
-  "generated_at": "2026-12-08T02:17:07+0000",
+  "generated_at": "2026-12-08T07:21:24+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,14 +15,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7040b20c1bf647795ea7da53bca0a7d5ca49e390e1475cdb48ceb500e4c87b68",
+  "evidence_hash": "6ac4161f65b61fa5070eff85b3a341c32065e71e379e1aeddc52a9b0136957ed",
   "corpus": {
-    "sources": 7,
-    "chars": 2862,
-    "rich_sources": 4
+    "sources": 6,
+    "chars": 1736,
+    "rich_sources": 3
   },
   "status": "ok",
-  "summary": "安踏轻狂2汇总 7 个真实来源、10 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、耐磨、透气、支撑、稳定。存在分歧：颜值。",
+  "summary": "安踏轻狂2汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：缓震、包裹、耐磨、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -33,8 +33,8 @@
       "claims": [
         {
           "text": "ALTI-FLASH中底缓震够用，软弹韧兼顾",
-          "quote": "缓震够用，鞋垫也挺厚的",
-          "source_id": "S4",
+          "quote": "搭载了安踏自家全新的ALTI-FLASH中底缓震科技",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -49,32 +49,24 @@
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "整体包裹极致，全方位贴合",
-          "quote": "整体的包裹非常极致，从脚面到后跟，全方位的极致贴合",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "前掌TPU+织带增强包裹性",
-          "quote": "可以很好的起到增强球鞋整体包裹性的作用",
+          "text": "整体包裹极致，脚在鞋里几乎动弹不得",
+          "quote": "整体的包裹非常极致，从脚面到后跟，全方位的极致贴合，脚在鞋里几乎就是动弹不得",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.85,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -86,11 +78,11 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "全新安踏轻狂2代实战篮球鞋发售！安踏中端篮球鞋阵营中又一全新力作",
+          "quote": "外场实战优选！能干爆夏天的轻狂二代！",
           "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
@@ -98,7 +90,7 @@
           "verified": false
         },
         {
-          "quote": "球鞋的外观设计部分 首先，从球鞋的外观设计上讲，这双安踏轻狂2代实战篮球鞋的外观其实是有一点平庸的，球鞋整体上就有一股浓浓的安踏风。",
+          "quote": "造型还是延续了轻狂一代的设计语言，尤其是大底的这个样式，和前作比起来真的可以说异曲同工之妙。",
           "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
@@ -115,9 +107,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "耐磨优秀，几乎0磨损",
-          "quote": "耐磨是安踏球鞋一贯的优点，几乎0磨损",
-          "source_id": "S3",
+          "text": "耐磨表现优秀，几乎0磨损",
+          "quote": "耐磨是安踏球鞋一贯的优点，几乎0磨损，本次轻狂二代表现的可以说是十分优秀",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -132,24 +124,25 @@
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "A-SHOCK FIBER鞋面保证透气性",
-          "quote": "可以在保证球鞋整体透气性的同时",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "我们来看官方对于这款球鞋的介绍：A-SHOCK FIBER鞋面兼具强韧与透气，前掌特别采用TPU+织带设计，侧向支撑，锁定前掌，提供极致包裹。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
@@ -167,57 +160,18 @@
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "TPU支撑模块提升鞋面支撑性能",
-          "quote": "也可以在一定程度上提升球鞋鞋面部分的支撑性能",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "外底延伸很好防止侧翻",
-          "quote": "外底的延伸很好的防止侧翻",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "足中稳定科技增强抗扭性能",
-          "quote": "增强这双球鞋整体的抗扭性能",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.85,
+      "trust_weight": 1.7,
       "single_source": false,
       "raw_evidence": [
         {
-          "quote": "球鞋的中足部分 在这双安踏轻狂2代实战篮球鞋的中足部分，搭载了安踏自家全新的足中稳定技术，这也是安踏在自家这款全新的中端篮球鞋上，做的一种替代碳板的技术。",
+          "quote": "我们来看官方对于这款球鞋的介绍：A-SHOCK FIBER鞋面兼具强韧与透气，前掌特别采用TPU+织带设计，侧向支撑，锁定前掌，提供极致包裹。",
           "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
@@ -225,8 +179,39 @@
           "verified": false
         },
         {
-          "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹，透明耐磨橡胶底搭配足中稳定科技，整体以黑色作为主色调，辅以蓝色，白色和沙茶绿点缀细节。",
+          "quote": "②抗扭：10分 在这双安踏轻狂2代实战篮球鞋的中足部分，搭",
           "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹，透明耐磨橡胶底搭配足中稳定科技，整体以黑色作为主色调，辅以蓝色，白色和沙茶绿点缀细节。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "安踏 轻狂2代 实战测评：保护性稳定性优异！",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -249,7 +234,7 @@
       "raw_evidence": [
         {
           "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹，透明耐磨橡胶底搭配足中稳定科技，整体以黑色作为主色调，辅以蓝色，白色和沙茶绿点缀细节。",
-          "source_id": "S3",
+          "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -257,7 +242,7 @@
         },
         {
           "quote": "一上脚就能感觉出中底的存在，但是不属于那种很软的脚感，差不多软，弹，韧兼顾。",
-          "source_id": "S4",
+          "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -267,84 +252,48 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观平庸，浓浓安踏风",
-          "quote": "外观其实是有一点平庸的，球鞋整体上就有一股浓浓的安踏风",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "配色很街头",
+          "text": "黑白沙茶绿配色很街头",
           "quote": "开箱第一刻觉得这个配色很街头",
-          "source_id": "S3",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "球鞋的外观设计部分 首先，从球鞋的外观设计上讲，这双安踏轻狂2代实战篮球鞋的外观其实是有一点平庸的，球鞋整体上就有一股浓浓的安踏风。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     }
   },
-  "controversies": [
-    {
-      "dim": "looks",
-      "topic": "颜值",
-      "pro": {
-        "quote": "开箱第一刻觉得这个配色很街头",
-        "source_id": "S3"
-      },
-      "con": {
-        "quote": "外观其实是有一点平庸的，球鞋整体上就有一股浓浓的安踏风",
-        "source_id": "S2"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [
     {
       "text": "尺码与平常一致，不偏码",
       "quote": "鞋的尺码与平常的球鞋尺码一致没有出现偏码的现象",
-      "source_id": "S3"
+      "source_id": "S2"
     },
     {
       "text": "43码不偏码",
       "quote": "尺码 43码（不偏码）",
-      "source_id": "S4"
+      "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
     "耐磨",
-    "透气",
-    "支撑",
-    "稳定"
-  ],
-  "not_for": [],
-  "caveats": [
     "颜值"
   ],
+  "not_for": [],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -355,21 +304,11 @@
       "published_at": "2022-04",
       "title": "「白鞋分享」底价？错峰体验轻狂2",
       "chars": 238,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
-      "url": "https://www.bilibili.com/read/cv10406145",
-      "platform": "B站·专栏",
-      "author": "菜鸟找鞋",
-      "author_id": "19788473",
-      "published_at": "2021-03",
-      "title": "全新安踏轻狂2代实战篮球鞋发售！安踏中端篮球鞋阵营中又一全新力作",
-      "chars": 1126,
-      "rich": true
-    },
-    {
-      "id": "S3",
       "url": "https://m.hupu.com/bbs-share/42855056.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -377,10 +316,11 @@
       "published_at": "2021-05",
       "title": "外场实战优选！能干爆夏天的轻狂二代！",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S4",
+      "id": "S3",
       "url": "https://m.hupu.com/bbs-share/42880325.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -388,10 +328,11 @@
       "published_at": "2021-05",
       "title": "海沃德看了会流泪，不转不是汤普森——【安踏轻狂2代静态实战测评】",
       "chars": 602,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1f44y1r7FC",
       "platform": "B站",
       "author": "天天鞋评",
@@ -399,10 +340,11 @@
       "published_at": "2021-05",
       "title": "安踏轻狂2代起跳死亡形变及静态下性能测试",
       "chars": 121,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1xZ4y1d7MN",
       "platform": "B站",
       "author": "S凹麦",
@@ -410,10 +352,11 @@
       "published_at": "2022-02",
       "title": "安踏 轻狂2代 实战测评：保护性稳定性优异！",
       "chars": 102,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1tT411278w",
       "platform": "B站",
       "author": "波比1006",
@@ -421,125 +364,115 @@
       "published_at": "2023-01",
       "title": "轻狂2和轻狂TD，安踏高性价比中端实战鞋，相似度极高，又有所不同",
       "chars": 70,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 2,
+    "verified_claims": 4,
+    "dropped_claims": 6,
     "usage": {
-      "prompt_tokens": 2704,
-      "completion_tokens": 1000,
-      "total_tokens": 3704,
+      "prompt_tokens": 1938,
+      "completion_tokens": 947,
+      "total_tokens": 2885,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 128
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2704
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1810
     },
-    "latency_ms": 3209,
+    "latency_ms": 3331,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 2,
+      "claims_checked": 10,
+      "dropped": 6,
       "usage": {
-        "prompt_tokens": 7520,
-        "completion_tokens": 409,
-        "total_tokens": 7929,
+        "prompt_tokens": 4329,
+        "completion_tokens": 343,
+        "total_tokens": 4672,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 7392
+        "prompt_cache_miss_tokens": 4201
       },
-      "latency_ms": 2457,
+      "latency_ms": 1319,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确轻狂2缓震够用软弹韧"
+          "reason": "上下文明确轻狂2代，直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": false,
-          "polarity": "neutral",
-          "reason": "官方介绍配置非实测"
+          "polarity": "pro",
+          "reason": "官方介绍配置，非实测结论"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实测包裹极致贴合"
+          "reason": "实测直接支持包裹极致"
         },
         "c4": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "TPU织带增强包裹"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "官方配置描述，非实测"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实测耐磨几乎0磨损"
+          "reason": "实测直接支持耐磨优秀"
         },
         "c6": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "鞋面保证透气性"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "官方配置描述，非实测"
         },
         "c7": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "TPU提升支撑性能"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题，无正文支撑"
         },
         "c8": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "外底延伸防侧翻"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题，无正文支撑"
         },
         "c9": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "足中科技增强抗扭"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "官方宣传语，非实测"
         },
         "c10": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "官方宣传语非实测"
-        },
-        "c11": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "明确说轻狂2外观平庸"
-        },
-        "c12": {
-          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该配色很街头"
+          "reason": "个人主观评价，直接支持"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
+      "perf": 3,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 7
+      "off_dim": 1,
+      "raw": 9
     },
-    "unknown_dims": 1,
-    "perf_claims": 7,
-    "covered_dims": 9,
+    "unknown_dims": 2,
+    "perf_claims": 3,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "抓地"
+    "抓地",
+    "颜值"
   ]
 }

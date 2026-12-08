@@ -25,7 +25,37 @@ ZH_TO_DIM = {v: k for k, v in DIM_LABELS.items()}
 
 
 def load_evidence() -> list[dict]:
-    out: list[dict] = []
+    """优先读 build 后的 DB，保证报告数字与页面/健康检查同源。
+
+    DB 已应用来源闸门；直接汇总 jsonl 会把已拦截的发售稿算进来，导致文档数字
+    比实际展示数据虚高。DB 不存在时退回原始 jsonl（仅用于未构建的裸仓库）。
+    """
+    db_path = DATA_DIR / "shooze.db"
+    if db_path.exists():
+        try:
+            conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+            rows = conn.execute(
+                "SELECT id, shoe_id, platform, url, author, published_at, snippet, "
+                "dimensions, sentiment, mock, asr FROM evidence"
+            ).fetchall()
+            conn.close()
+            out: list[dict] = []
+            for r in rows:
+                try:
+                    dims = json.loads(r[7] or "[]")
+                except json.JSONDecodeError:
+                    dims = []
+                out.append({
+                    "id": r[0], "shoe_id": r[1], "platform": r[2], "url": r[3],
+                    "author": r[4] or "", "published_at": r[5] or "",
+                    "snippet": r[6] or "", "dimensions": dims,
+                    "sentiment": r[8] or "neutral", "mock": int(r[9] or 0),
+                    "asr": int(r[10] or 0),
+                })
+            return out
+        except sqlite3.Error:
+            pass
+    out = []
     for name in ("evidence.mock.jsonl", "evidence.real.jsonl", "evidence.comments.jsonl", "evidence.articles.jsonl", "evidence.hupu.jsonl", "evidence.shihuo.jsonl"):
         path = DATA_DIR / name
         if path.exists():

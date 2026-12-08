@@ -1,10 +1,44 @@
 # STATUS
 
-- 当前里程碑：板块三 key 接入后建页完成：**149 页全部 ok / thin 0、known 114**，ASR 72 条（medium 2）；五页优先 + 4/7 无页转正
+- 当前里程碑：P2 工程与安全收尾完成（鉴权 / 启动与数据守卫 / 数据体检 / 构建清单 / 闸门修复 / 文档同源）；149 页仍全部 ok
 - 更新时间：2026-12-08
-- 总进度：99%（剩价格语义专项 + 公网发布）
+- 总进度：99%（剩价格语义专项 + 公网发布；P2 公网部署硬门槛已完成）
 
 ## 已完成
+
+## 2026-12-08 P2 工程与安全收尾（公网部署硬门槛）
+
+**1. 接口安全（演示级共享令牌，不破坏本地体验）**
+- 新增 `src/lib/server/auth.ts`：读 `SHOOZE_API_TOKEN`；未设置 → 本地开放；设置后校验 `Authorization: Bearer` 或 HttpOnly cookie `shoeze_session`（值为 token 的 sha256，`timingSafeEqual` 比较），会话 12h。
+- 新增 `GET/POST/DELETE /api/auth` 与浏览器解锁页 `/unlock`；`POST /api/agent`、`POST /api/feedback` 入口加 401 守卫；首页/结果页 401 时提示去 `/unlock`。
+- 诚实边界：单一共享令牌，无用户体系/审计/轮换，属作品集 demo 级；公网正式产品应换真实登录/API key。
+
+**2. 测试补缺口 + 静默退化守卫**
+- 新增 `tests/auth.test.ts`（5 项）：未配置开放、Bearer 正确/错误、cookie 只认 sha256、会话值生成。
+- 新增 `tests/data-integrity.test.ts`（6 项）：向量全覆盖/512 维/归一化、meta 数量、逐鞋证据数 SQL 一致性、外键与空 snippet、FTS 行数与召回、seed 与 DB 鞋数一致。
+- 新增 `src/instrumentation.ts`：Node 启动时检查 `withVector/total`；缺失时告警，`SHOOZE_STRICT_DATA=1` 直接启动失败。`npm test` 45 → **56**。
+
+**3. 数据健康检查（一条命令）**
+- 新增 `scripts/check_health.py`：鞋数 vs seed、证据 total/real/mock、真实独立 URL、无作者、逐鞋证据/来源列、逐维信号、非空向量/维度/范数、meta 数量、构建清单输入 sha256 与 DB/count 是否 stale、FTS 行数与真实召回、wiki ok/thin、文档数字 vs DB；失败非零退出。
+- 当前结果：鞋 152 · 证据 3332（真 1522 / Mock 1810）· 真实独立来源 1088 · 逐维信号 151/152 · 向量 152/152 · FTS 3332 行/命中 65 双 · wiki 149 ok/0 thin · 文档全部一致。
+- 已知告警（如实保留）：5 条真实 B 站评论无作者（评论席可接受）；1 双无维度信号。
+
+**4. `data/shooze.db` 构建产物化**
+- 新增 `scripts/write_manifest.py` → `data/build-manifest.json`：11 个输入文件 sha256 + DB sha256 + 行数；`npm run data:build` = build_db → embed → manifest → health（缺向量会失败）。
+- 取舍：DB 仍**入库**，保证 clone / Codespaces 打开即跑；代价是二进制 diff 大、易手改。已用 manifest + 健康检查把「手改/stale」变成显式失败，并在 README 标明不要手工改库、改数据必须 `data:build`。
+
+**5. 来源闸门遗留修复**
+- `scripts/models.py` 的 `HANDS_ON_WORDS` 去掉「实战/脚感/感受」等泛词（发售稿常写「提升实战抓地」）；保留「穿过/穿了/打球/长测/实测/亲测/打了/入手后」等第一手信号。
+- 影响：多拦截 3 条发售/配色稿（anta-01-art18232、anta-22-art61450、xtep-02-art41920）；DB 证据 3335→3332、真实 1525→1522。`anta-01`/`anta-22` 页仍有引用这些稿的 claim，已 `--force` 重编译（分别 10 / 4 条 verified claim，仍 ok），审计恢复 miss=0。
+
+**6. 文档同源**
+- `scripts/validate_pipeline.py` 改为**从 DB 读证据**（DB 已应用闸门），避免报告直接汇总 jsonl 把已拦截稿算进来；质量报告 152 双 / 3332 条（真 1522）。
+- `docs/price-check.md`：第一轮「5/91」改为历史表述，当前校准总览 109/150 → **109/152（其余 43）**；`evals/report.md` 用当前数据重跑（152 双 / 1522 条真证，Top10 覆盖 31/152）；README 鞋数、证据构成、鞋图 149/152、单测数与 `data:build`/`data:health`/鉴权/部署约束全部同步。
+- `check_health.py` 增加「文档数字 vs DB」校验，后续漂移会直接报失败。
+
+**验证**：`npx tsc --noEmit` ✓ · `npm test` 56/56 ✓ · `npm run build` ✓ · 引文审计 `pages=149 quotes=2532 miss=0 unverified=0 vfail=0` ✓ · `npm run data:health` 全绿（仅上述 2 条告警）✓。
+
+**花费**：本轮重编译 anta-01/anta-22 约 **¥0.05**；累计约 **¥2.09 / ¥5**。
 
 ## 2026-12-08 key 接入：五页建页 + 无页攻坚（149 页 ok / thin 0）
 

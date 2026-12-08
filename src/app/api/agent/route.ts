@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { runAgent } from '@/lib/agent/graph';
 import { explainTop } from '@/lib/agent/explain';
 import { guard, putCache } from '@/lib/server/guard';
+import { checkApiAuth } from '@/lib/server/auth';
 
 export const runtime = 'nodejs';
 
@@ -9,6 +10,10 @@ const MAX_BODY = 20_000;
 const MAX_PREV = 4_000;
 
 export async function POST(req: NextRequest) {
+  const auth = checkApiAuth(req.headers);
+  if (!auth.ok) {
+    return NextResponse.json({ error: auth.reason }, { status: auth.status });
+  }
   if (Number(req.headers.get('content-length') ?? 0) > MAX_BODY) {
     return NextResponse.json({ error: '请求体过大' }, { status: 413 });
   }
