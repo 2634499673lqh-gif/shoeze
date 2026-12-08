@@ -1,0 +1,481 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-12",
+  "brand": "特步",
+  "model": "逆天2",
+  "aliases": [
+    "逆天2",
+    "逆天 2"
+  ],
+  "generated_at": "2026-12-08T04:36:18+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "b2852bf901933694b6679700605691cc58753adae7275b937f3cab0c4878fba7",
+  "corpus": {
+    "sources": 6,
+    "chars": 2321,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "特步逆天2汇总 6 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、稳定、颜值。短板：包裹。存在分歧：轻量。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震软大于弹，舒适度不错",
+          "quote": "软大于弹,但是又没有那么软",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "还不错啊这颜值,期待它的脚感了,整个重量还是不算特别轻质了。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度是当前最大问题",
+          "quote": "最大问题就一个,就是我刚才说的色墙鞋面这个强度",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "体验上后跟有些滑动感",
+          "quote": "体验上还是后跟有些滑动感",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "上脚感觉还挺轻",
+          "quote": "还挺轻啊",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体重量不算特别轻质",
+          "quote": "整个重量还是不算特别轻质了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底抓地性能更好",
+          "quote": "他的脉膜跟抓地力的性能更好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这些现在其实,刚第一版,要说最大问题就一个,就是我刚才说的色墙鞋面这个强度。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底大波浪设计稳路还可以",
+          "quote": "外底看起来还是比较稳的,这种大波浪的感觉,稳路还可以啊",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "软大于弹,但是又没有那么软。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "没有说能挡能弹起来。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "黑武士配色质感非常OK",
+          "quote": "这配色之前没怎么曝光过,这质感还非常OK",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "还不错啊这颜值,期待它的脚感了,整个重量还是不算特别轻质了。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "lightweight",
+      "topic": "轻量",
+      "pro": {
+        "quote": "还挺轻啊",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "整个重量还是不算特别轻质了",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [],
+  "best_for": [
+    "缓震",
+    "抓地",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [
+    "包裹"
+  ],
+  "caveats": [
+    "轻量"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1zNyGBCEAs",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2025-11",
+      "title": "逆天二代致敬谁重要么？重要的是它得又帅又能打！实战性能持续修改中！",
+      "chars": 701,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1qiCCBfEaA",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2025-11",
+      "title": "逆天二代实战测试各方面性能都可以！唯独只有一处问题是后面需要攻克的！",
+      "chars": 561,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1M1BSBJEdm",
+      "platform": "B站",
+      "author": "臭鑫鑫小屁精",
+      "author_id": "256405206",
+      "published_at": "2025-12",
+      "title": "逆天2代，新造型！老问题？",
+      "chars": 253,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1qYBMBjE6Y",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2025-12",
+      "title": "【布拉格方程】逆天2代『开箱』|把球给我！给我就得亖！",
+      "chars": 479,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1GavfBuEgV",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2026-01",
+      "title": "【布拉格方程】逆天2代『上脚初体验』|优点缺点并存，如果99那就别挑了😂",
+      "chars": 238,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1NJpE6QEQk",
+      "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
+      "published_at": "2026-10",
+      "title": "【开箱分享】特步 逆天2代 复古外观很出圈，可惜引导不匹配",
+      "chars": 89,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 8,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 2300,
+      "completion_tokens": 792,
+      "total_tokens": 3092,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2300
+    },
+    "latency_ms": 3261,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 9,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 3634,
+        "completion_tokens": 322,
+        "total_tokens": 3956,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 3634
+      },
+      "latency_ms": 1208,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说逆天二代且评价软弹舒适"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "作者自述鞋面强度是最大问题"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说后跟有滑动感"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "上脚口播称还挺轻"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "开箱称重量不算特别轻质"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播称抓地性能更好"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "开箱称外底稳路还可以"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称黑武士配色质感非常OK"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题，无正文支撑"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 5,
+      "raw": 5
+    },
+    "unknown_dims": 4,
+    "perf_claims": 3,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹",
+    "耐磨",
+    "透气",
+    "稳定"
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "schema_version": 2,
+  "shoe_id": "anta-13",
+  "brand": "安踏",
+  "model": "水花6",
+  "aliases": [
+    "水花6",
+    "水花 6"
+  ],
+  "generated_at": "2026-12-08T04:36:02+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0bddd7b782c007e0ec3f667aa9a65f9ddcc6a0d86f839fdb7713974dfec633d9",
+  "corpus": {
+    "sources": 5,
+    "chars": 1198,
+    "rich_sources": 2
+  },
+  "status": "ok",
+  "summary": "安踏水花6汇总 5 个真实来源、14 条可核验说法（覆盖 9/10 维）。优势：缓震、轻量、耐磨、稳定、回弹、颜值。存在分歧：透气、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌内嵌氮科技，脚感软弹",
+          "quote": "这次中底用上全掌内嵌氮科技，脚感是又软又弹。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "全掌内嵌氮气发泡，低重心且有澎湃感",
+          "quote": "中底Flesh Edge 搭载全掌内嵌式氮气发泡。在保证低重型的同时 竟然还有些许澎湃感。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "镂空设计减轻整体鞋身重量",
+          "quote": "楼空的设计减轻了整体鞋身重量。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底硬度70左右，可以干水泥",
+          "quote": "印度高达70左右 可以干水力。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "水泥克星大底硬度74，外场征战无压力",
+          "quote": "水泥克型大底硬度74 外产增胜毫无压力。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋头开透气窗，很凉快",
+          "quote": "鞋头也开了透气窗，很凉快。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气性不如水花5",
+          "quote": "只不过透气性没水花5那么好。",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "魔鬼球场抓地中等偏善",
+          "quote": "在魔鬼球场的抓地水平也属于中等偏善。",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "足弓承托饱满，高足弓喜欢",
+          "quote": "足弓承托给的比较饱满。高足弓选手会非常喜欢",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "中底TPU接触脚底，有点顶足弓",
+          "quote": "中途TPU是直接接触脚底 有点顶足弓。",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "启动不拖踏 侧灯强度够。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌外侧补强，防侧翻稳",
+          "quote": "全掌外侧做了史诗集补枪。防射方不像前几代那样软趴趴 稳住盘时。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "偏宽外底设计，跳投落地稳",
+          "quote": "偏宽的外底设计让我在跳头落地时特别稳。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "水花六是一双 软弹 稳定 又耐磨的。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "无球跑动多 追求投射稳定的兄弟。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感又软又弹",
+          "quote": "脚感是又软又弹。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值不逊色于前几代",
+          "quote": "当说颜值 个人感觉丝毫不逊色于前面一到五代。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "breathability",
+      "topic": "透气",
+      "pro": {
+        "quote": "鞋头也开了透气窗，很凉快。",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "只不过透气性没水花5那么好。",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "足弓承托给的比较饱满。高足弓选手会非常喜欢",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "中途TPU是直接接触脚底 有点顶足弓。",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "高脚背选手需要试穿",
+      "quote": "高脚背选手需要试穿。",
+      "source_id": "S2"
+    },
+    {
+      "text": "扁平足选手大概率劝退",
+      "quote": "扁平足选手大概率劝退。",
+      "source_id": "S2"
+    },
+    {
+      "text": "宽脚劝退",
+      "quote": "宽脚劝退。",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "轻量",
+    "耐磨",
+    "稳定",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "透气",
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Uz421Q7uj",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2024-03",
+      "title": "兄弟们，真正的水花6正代测评来了哇！",
+      "chars": 450,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1iz42167ru",
+      "platform": "B站",
+      "author": "千宇ACL",
+      "author_id": "3461569771998021",
+      "published_at": "2024-04",
+      "title": "国产新一代六边形战❗无球跑位，射手党实战爽鞋——水花6代实战测评",
+      "chars": 465,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Bqp2eCE7n",
+      "platform": "B站",
+      "author": "涡轮WE",
+      "author_id": "1639961825",
+      "published_at": "2024-08",
+      "title": "安踏水花6，实战好鞋",
+      "chars": 52,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV19bzaYDEPJ",
+      "platform": "B站·评论",
+      "author": "",
+      "author_id": "",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 173,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1DF4m1P7pW",
+      "platform": "B站·评论",
+      "author": "",
+      "author_id": "",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 58,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 14,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1542,
+      "completion_tokens": 1365,
+      "total_tokens": 2907,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1542
+    },
+    "latency_ms": 4184,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 15,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 6535,
+        "completion_tokens": 546,
+        "total_tokens": 7081,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 6407
+      },
+      "latency_ms": 3039,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确水花6中底软弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确水花6低重心澎湃"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确水花6镂空减重"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "ASR转写硬度70可干水泥"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确水花6外场耐磨"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确水花6透气窗凉快"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确透气不如水花5"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "中等偏善属中性描述"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确足弓承托饱满"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确TPU顶足弓缺点"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说水花6外侧补强防侧翻稳"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说水花6偏宽外底落地稳"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说水花6脚感软弹"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "侧灯强度非回弹，结论偏题"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说水花6颜值不逊前代"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 9,
+      "config": 0,
+      "advice": 0,
+      "fit": 3,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 3
+    },
+    "unknown_dims": 1,
+    "perf_claims": 9,
+    "covered_dims": 9,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "包裹"
+  ]
+}

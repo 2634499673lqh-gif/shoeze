@@ -84,6 +84,14 @@ test('鞋库行包含真实证据数与逐维信号', () => {
   assert.ok(shoes.every((s) => typeof s.real_evidence_count === 'number'));
   assert.ok(shoes.every((s) => typeof s.dim_signals === 'object'));
   assert.ok(shoes.every((s) => Array.isArray(s.position_tags) && s.position_tags.length > 0));
-  const neutral = shoes.filter((s) => (s.signal_dim_count ?? 0) === 0);
-  assert.ok(neutral.length >= 1, 'expected at least one all-neutral shoe');
+  // signal_dim_count 必须与 dim_signals 里 >0 的维度数一致；
+  // 不再假设一定存在「全维度无信号」的鞋（薄页补源 + ASR 转写后 361-09 等也已拿到信号）
+  assert.ok(
+    shoes.every(
+      (s) =>
+        Number.isInteger(s.signal_dim_count ?? 0) &&
+        (s.signal_dim_count ?? 0) === Object.values(s.dim_signals as Record<string, number>).filter((n) => n > 0).length,
+    ),
+    'signal_dim_count 应等于有信号的维度数',
+  );
 });

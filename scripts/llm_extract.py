@@ -14,7 +14,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-from models import is_low_quality_source
+from models import asr_excerpt, is_low_quality_source, load_asr_map
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 OUT = DATA / "llm-extracts.jsonl"
@@ -41,12 +41,16 @@ def load_key() -> str:
 
 
 def build_sources(rows: list[dict]) -> list[str]:
+    asr_map = load_asr_map()
     out = []
     for r in rows:
         kind = {"article": "专栏", "hupu": "虎扑长帖", "shihuo": "识货笔记", "web": "媒体测评"}.get(r["kind"], "视频")
         parts = [f"标题：{r['title']}"]
         if r.get("desc"):
             parts.append(("正文：" if r["kind"] in ("article", "hupu", "shihuo", "web") else "简介：") + r["desc"])
+        asr = asr_map.get(r.get("url") or "")
+        if asr:
+            parts.append("【ASR 转写（作者口播，机器转写，可能有同音错字）】" + asr_excerpt(asr["text"], 1500))
         for c in r.get("comments", []):
             parts.append(f"热评[{c['like']}赞]：{c['text']}")
         out.append(f"（{kind}，作者：{r.get('up_name', '')}）\n" + "\n".join(parts))

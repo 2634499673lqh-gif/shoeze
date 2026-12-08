@@ -101,6 +101,20 @@ def aliases(model: str) -> list[str]:
     return list(dict.fromkeys(out))
 
 
+def derivative_terms(shoe_id: str) -> list[str]:
+    """data/sources/shoe-aliases.json 里登记的衍生款写法（归一化后用于排除）。"""
+    path = DATA_DIR / "sources" / "shoe-aliases.json"
+    if not path.exists():
+        return []
+    rule = json.loads(path.read_text(encoding="utf-8")).get(shoe_id) or {}
+    return [norm(t) for t in (rule.get("none") or []) if norm(t)]
+
+
+def is_derivative(shoe_id: str, *texts: str) -> bool:
+    hay = norm(" ".join(t or "" for t in texts))
+    return any(t in hay for t in derivative_terms(shoe_id))
+
+
 def low_shoes() -> list[dict]:
     db = sqlite3.connect(DATA_DIR / "shooze.db")
     counts = dict(
@@ -166,6 +180,9 @@ def main() -> None:
                 # 质量闸门：假鞋广告 / 谍照新闻 / 搬运总结 / 带货 一律不收
                 if is_low_quality_source(v["title"], text):
                     continue
+                # 衍生款（Pro/Quick/TD/Lite/ICON/X 等）不是正代，不收
+                if is_derivative(shoe["id"], v["title"], v["snippet"]):
+                    continue
                 seen.add(v["url"])
                 dims, sentiment = rule_extract(text)
                 bili_out.append(
@@ -216,6 +233,8 @@ def main() -> None:
                 ):
                     continue
                 if is_low_quality_source(title, body):
+                    continue
+                if is_derivative(shoe["id"], title, body):
                     continue
                 seen.add(url)
                 dims, sentiment = rule_extract(body[:2000])

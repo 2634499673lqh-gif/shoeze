@@ -7,7 +7,7 @@
     "闪击12",
     "闪击 12"
   ],
-  "generated_at": "2026-12-08T02:20:38+0000",
+  "generated_at": "2026-12-08T04:34:55+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,40 +15,118 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "382feb6ae6fd9fb8070224faa994fecb999bc59b0c6a6ca664f31fbb0cbd0586",
+  "evidence_hash": "1e05bf5906bc3630180717d47e7ffb59f724c7d1b8dd5be5e5e651c356fd47f9",
   "corpus": {
     "sources": 6,
-    "chars": 1045,
-    "rich_sources": 4
+    "chars": 4087,
+    "rich_sources": 6
   },
-  "status": "thin",
-  "summary": "李宁闪击12汇总 6 个真实来源、1 条可核验说法（覆盖 1/10 维）。优势：颜值。",
+  "status": "ok",
+  "summary": "李宁闪击12汇总 6 个真实来源、20 条可核验说法（覆盖 8/10 维）。优势：包裹、耐磨、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（2 正 / 1 负 / 1 中性）",
+      "evidence_sources": 4,
+      "claims": [
+        {
+          "text": "前掌蜂窝切槽带来正好场地感",
+          "quote": "会进一步给到正好的场地感表现",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌中底仅14毫米，极致贴地",
+          "quote": "这双鞋的前掌中底厚度只有14毫米",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "外场不板脚，脚感比闪击11更好",
+          "quote": "在外场我也不觉得板脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌基本零缓震",
+          "quote": "都基本零缓震",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "这脚感来说更好一些。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "竖镜环抱系统提升包裹与鞋脚一体性",
+          "quote": "会明显感受到整体锁定带来的极佳鞋脚一体性",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "动态侧蹬时给到更足支撑",
+          "quote": "还在动态侧灯时给到了更足的支撑",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "包裹贴合刚好，对宽脚高脚背友好",
+          "quote": "12代就提合的刚刚好,对宽角高脚背也更友好",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "要注意的是13挑脚型的问题，按正常码选即可～ 【ASR 转写（作者口播，机器转写，可能有同音错字）】他们两中底的区别有点像9代和10代中底的差别。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -65,16 +143,35 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "一段时间穿着后耐用表现还可以",
+          "quote": "也有着还可以的耐用表现",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(3赞)：有没有兄弟说一下这个好不好[doge]，耐磨啊之类的[星星眼]，最近价格还可以",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -92,19 +189,90 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "有灰外场抓地强劲",
+          "quote": "实战中在有灰的外场。都有着强劲抓地",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌GCU抓地力给力",
+          "quote": "这个前掌GT外地抓地力有多给力",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场抓地整体表现不错",
+          "quote": "整体表现确实很不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌防侧翻脚设计稳定优秀",
+          "quote": "加上前掌优秀的防侧翻脚设计",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "足弓TPU提供承托稳住力线",
+          "quote": "它上层浓状结构的内侧提供了承托。稳住了立线",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "外侧加强鞋面提供中足防侧翻",
+          "quote": "外侧则加强了鞋面。解决了闪机10鞋面偏软的问题。并且提供了中足防侧翻",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
       "raw_evidence": [
         {
-          "quote": "闪击12不愧是每年我最期待的战靴！魔鬼主场抓地防滑实战测评！",
-          "source_id": "S5",
+          "quote": "就像是强度更高。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "而前掌为了平衡外侧的防侧翻强度。",
+          "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -112,56 +280,25 @@
         }
       ]
     },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "评论称细节刻画到位且帅气",
-          "quote": "细节也刻画到位，真的有点帅到我了。",
-          "source_id": "S3",
+          "text": "力线和补外翻都很正",
+          "quote": "大家关心的力线和补外翻也都很正",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "稳定表现优秀",
+          "quote": "闪击12的稳定表现 优秀的一批",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -170,17 +307,120 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "启动提速弹射给力",
+          "quote": "让闪击12 启动提速 弹射给力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌反馈比闪击11更快",
+          "quote": "让前掌的反馈比闪机11更快",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "不少朋友说丑，但配色能拯救",
+          "quote": "不少朋友都说丑。但相信我 他必定能配色拯救",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外骨骼格设计更有科技感",
+          "quote": "带一个外谷格的闪计12会更有科技感",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "会进一步给到正好的场地感表现",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "都基本零缓震",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "B2343鞋楦兼容大多数脚型",
+      "quote": "B2343的鞋炫能兼容大多数脚型",
+      "source_id": "S1"
+    },
+    {
+      "text": "42码长宽与旗舰JB3一致",
+      "quote": "42码的长度和宽度和旗舰。JB3是一致的",
+      "source_id": "S2"
+    },
+    {
+      "text": "对宽脚高脚背更友好",
+      "quote": "对宽角高脚背也更友好",
+      "source_id": "S4"
+    },
+    {
+      "text": "小拇指突出者需注意侧墙偏硬",
+      "quote": "小拇指突出的小伴要注意时传",
+      "source_id": "S2"
+    }
+  ],
   "best_for": [
+    "包裹",
+    "耐磨",
+    "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "缓震"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -190,8 +430,9 @@
       "author_id": "244792227",
       "published_at": "2025-09",
       "title": "依旧年度Top的延续❓❗️是实战党超爱的薄底|李宁闪击12拆解",
-      "chars": 161,
-      "rich": true
+      "chars": 1145,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S2",
@@ -201,11 +442,36 @@
       "author_id": "2554172",
       "published_at": "2025-09",
       "title": "为什么是最强闪击？江西首席后卫实战闪击12！",
-      "chars": 316,
-      "rich": true
+      "chars": 964,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1UxmQBVEYi",
+      "platform": "B站",
+      "author": "周凡Fan",
+      "author_id": "295528370",
+      "published_at": "2025-12",
+      "title": "闪击12不愧是每年我最期待的战靴！魔鬼主场抓地防滑实战测评！",
+      "chars": 665,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1WnWV6zE3v",
+      "platform": "B站",
+      "author": "永远的斯蒂芬_STX",
+      "author_id": "182025232",
+      "published_at": "2026-11",
+      "title": "居然还能更薄丨闪击12 & 13对比",
+      "chars": 955,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S5",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5498164",
       "platform": "识货",
       "author": "芝加哥的天",
@@ -213,10 +479,11 @@
       "published_at": "2025-09",
       "title": "闪击12的外骨骼TPU‼️有什么作用❓",
       "chars": 186,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S4",
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6066358",
       "platform": "识货",
       "author": "阿涛ATX",
@@ -224,94 +491,181 @@
       "published_at": "2026-09",
       "title": "啊哈哈中秋的素材现在发｜阿涛分享",
       "chars": 172,
-      "rich": true
-    },
-    {
-      "id": "S5",
-      "url": "https://www.bilibili.com/video/BV1UxmQBVEYi",
-      "platform": "B站",
-      "author": "周凡Fan",
-      "author_id": "295528370",
-      "published_at": "2025-12",
-      "title": "闪击12不愧是每年我最期待的战靴！魔鬼主场抓地防滑实战测评！",
-      "chars": 82,
-      "rich": false
-    },
-    {
-      "id": "S6",
-      "url": "https://www.bilibili.com/video/BV1WnWV6zE3v",
-      "platform": "B站",
-      "author": "永远的斯蒂芬_STX",
-      "author_id": "182025232",
-      "published_at": "2026-11",
-      "title": "居然还能更薄丨闪击12 & 13对比",
-      "chars": 128,
-      "rich": false
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 1,
+    "verified_claims": 20,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1438,
-      "completion_tokens": 455,
-      "total_tokens": 1893,
+      "prompt_tokens": 3432,
+      "completion_tokens": 1494,
+      "total_tokens": 4926,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 1054
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3432
     },
-    "latency_ms": 2270,
+    "latency_ms": 4786,
     "verifier": {
       "ok": true,
-      "claims_checked": 2,
+      "claims_checked": 21,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 601,
-        "completion_tokens": 73,
-        "total_tokens": 674,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 473
+        "prompt_tokens": 15544,
+        "completion_tokens": 750,
+        "total_tokens": 16294,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 15160
       },
-      "latency_ms": 755,
+      "latency_ms": 5115,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "标题仅提及测评，未给抓地结论"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说闪击12前掌场地感正好"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述厚度数据，未评价好坏"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确称细节到位帅气"
+          "reason": "外场不板脚且脚感更好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说前掌基本零缓震"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "锁定带来极佳鞋脚一体性"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "动态侧蹬支撑更足"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹刚好且对宽脚友好"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "耐用表现还可以属正面"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "有灰外场抓地强劲"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌抓地力给力"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说闪击12外场抓地不错"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定防侧翻优秀"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称承托稳住力线"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称提供中足防侧翻"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称力线补外翻正"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接称稳定优秀"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述对称设计未提力线"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称启动弹射给力"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称前掌反馈更快"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "丑但配色可救，态度中性"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说闪击12更有科技感"
         }
       }
     },
     "claim_kinds": {
-      "perf": 1,
-      "config": 0,
+      "perf": 7,
+      "config": 2,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 1
+      "off_dim": 9,
+      "raw": 5
     },
-    "unknown_dims": 8,
-    "perf_claims": 1,
-    "covered_dims": 2,
-    "thin_reason": "perf_claims<3"
+    "unknown_dims": 2,
+    "perf_claims": 7,
+    "covered_dims": 8,
+    "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
     "轻量",
-    "耐磨",
-    "透气",
-    "支撑",
-    "稳定",
-    "回弹"
+    "透气"
   ]
 }

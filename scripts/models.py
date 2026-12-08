@@ -26,6 +26,94 @@ BRANDS = [
 
 BRAND_CODE = {b["name"]: b["code"] for b in BRANDS}
 
+# B 站视频 ASR 转写（scripts/asr_bili.py 产物）：url -> {text, asr_model, ...}
+ASR_PATH = DATA_DIR / "asr-transcripts.jsonl"
+# 挑 ASR 摘录窗口用的维度信号词：命中越多说明这段口播越可能在讲可抽取的维度
+ASR_DIM_KEYWORDS = (
+    "缓震", "脚感", "包裹", "轻", "重", "耐磨", "外底", "透气", "支撑", "抗扭",
+    "防侧翻", "稳定", "抓地", "回弹", "启动", "颜值", "外观", "中底", "鞋面",
+    "碳板", "气垫", "泡棉", "外场", "内场", "宽脚", "窄脚", "鞋楦", "拇外翻",
+    "扁平足", "足弓", "尺码", "偏码",
+)
+_ASR_CACHE: dict[str, dict] | None = None
+
+
+def load_asr_map() -> dict[str, dict]:
+    """读取 ASR 转写（按 url 索引），文件不存在时返回空表。"""
+    global _ASR_CACHE
+    if _ASR_CACHE is not None:
+        return _ASR_CACHE
+    out: dict[str, dict] = {}
+    if ASR_PATH.exists():
+        for line in ASR_PATH.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                if r.get("url") and r.get("text"):
+                    out[r["url"]] = r
+    _ASR_CACHE = out
+    return out
+
+
+# ASR 转写会把带货话术转成同音错字（唯品会→维平会、领券→领圈），通用闸门的精确词表会漏；
+# 这里用更宽的带货信号词集合，命中 ≥3 个不同词即判为带货口播，不进语料。
+# 只收「平台/店铺/领券/链接」这类强信号：泛词（折扣/优惠/下单/抢）会误伤正常测评
+ASR_PROMO_TERMS = (
+    "唯品会", "维平会", "得物", "淘宝", "京东", "拼多多", "领券", "领圈", "优惠券",
+    "点击链接", "评论区链接", "直播间", "秒杀", "包邮", "七天无理由", "百亿补贴",
+    "到手价", "小黄车", "购物车", "补贴",
+)
+ASR_PROMO_MIN_HITS = 2
+
+
+def asr_promo_hits(text: str) -> list[str]:
+    """返回转写文本里命中的带货信号词（去重，顺序按词表）。"""
+    t = text or ""
+    return [w for w in ASR_PROMO_TERMS if w in t]
+
+
+def asr_excerpt(text: str, budget: int = 1200, window: int = 180) -> str:
+    """从 ASR 转写里按维度关键词密度挑连续片段，拼成不超过 budget 字的逐字摘录。
+
+    只做「选段 + 用 … 标出省略」，不改写、不纠错、不补全：摘录里的每个字都来自转写原文，
+    因此下游的逐字引文校验依然成立（引文不允许跨 … 省略号）。
+    有句读时按句子成段（保证摘录里的句子完整可引），没有句读时退回定长窗口。
+    """
+    text = (text or "").strip()
+    if not text:
+        return ""
+    if len(text) <= budget:
+        return text
+    sents = [s for s in re.findall(r"[^。！？!?；;]+[。！？!?；;]?", text) if s.strip()]
+    if sum(1 for s in sents if s[-1] in "。！？!?；;") >= 3:
+        chunks: list[str] = []
+        cur = ""
+        for s in sents:
+            if cur and len(cur) + len(s) > window:
+                chunks.append(cur)
+                cur = s
+            else:
+                cur += s
+        if cur:
+            chunks.append(cur)
+    else:
+        chunks = [text[i : i + window] for i in range(0, len(text), window)]
+    scored = sorted(
+        range(len(chunks)),
+        key=lambda k: (-sum(chunks[k].count(w) for w in ASR_DIM_KEYWORDS), k),
+    )
+    picked: list[int] = []
+    total = 0
+    for k in scored:
+        if total + len(chunks[k]) > budget:
+            continue
+        picked.append(k)
+        total += len(chunks[k])
+        if total >= budget - window:
+            break
+    picked.sort()
+    return "…".join(chunks[k] for k in picked)
+
+
 
 @dataclass
 class Shoe:
@@ -86,6 +174,11 @@ REPOST_MARKERS = ("搬运", "转载", "译自", "本文转于", "原地址", "we
 # 外网测评汇总：作者本人没穿过，只是把 YouTube/外网测评总结一遍 → 逐字引文失去意义
 AGGREGATOR_RE = re.compile(r"(外网|油管|youtube)[^。]{0,24}(测评|评测|视频)", re.I)
 AGGREGATOR_SUMMARY_WORDS = ("总结", "汇总", "整理", "搬运", "翻译", "转述")
+# 假鞋批次暗号：标题/作者里出现即判为假鞋内容（h12/vf/gx 不会出现在正代球鞋名里；
+# star 需带批次语境，避免误伤 "ALL-STAR" 这类配色名）
+REPLICA_CODE_RE = re.compile(r"(?<![a-z])(h12|vf|gx)(?![a-z])", re.I)
+REPLICA_STAR_RE = re.compile(r"(?<![a-z])star(?![a-z])", re.I)
+REPLICA_STAR_CONTEXT = ("双气垫", "模具", "批次", "版本", "市面", "档口")
 PROMO_MARKERS = ("唯品会", "限时清仓", "手慢无", "正品现货", "新人折上", "券后", "立减", "下单")
 PROMO_LINKS = ("b23.tv/mall", "mall.bilibili.com")
 
@@ -106,6 +199,10 @@ def is_low_quality_source(title: str, text: str, author: str = "") -> str | None
     if any(m in low_title for m in FAKE_SHOE_MARKERS) or any(m in low_title for m in REPLICA_MARKERS):
         return "fake_shoe_ad"
     if any(m in low_author for m in FAKE_AUTHOR_MARKERS):
+        return "fake_shoe_ad"
+    if REPLICA_CODE_RE.search(title) or REPLICA_CODE_RE.search(author):
+        return "fake_shoe_ad"
+    if REPLICA_STAR_RE.search(title) and any(w in title for w in REPLICA_STAR_CONTEXT):
         return "fake_shoe_ad"
     # 新闻稿：标题带谍照/曝光/发售等词，标题与正文都没有任何测评/第一手上脚信号
     if (

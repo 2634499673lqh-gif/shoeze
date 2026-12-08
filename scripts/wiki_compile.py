@@ -31,7 +31,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-from models import is_low_quality_source
+from models import asr_excerpt, is_low_quality_source, load_asr_map
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "shooze.db"
@@ -225,6 +225,7 @@ def get_shoe(shoe_id: str) -> dict:
 def build_corpus(shoe_id: str) -> list[dict]:
     """按 DB 已策展的真实来源构建语料，并用 review-texts 补全正文/评论。"""
     review = load_review_map()
+    asr_map = load_asr_map()
     sources: list[dict] = []
     seen: set[str] = set()
     comment_only: dict[str, list[str]] = defaultdict(list)
@@ -251,7 +252,13 @@ def build_corpus(shoe_id: str) -> list[dict]:
             txt = clean_text(c.get("text") or "").replace("\n", " ")
             if txt:
                 comments.append(f"评论({c.get('like') or 0}赞)：{txt[:160]}")
-        body = "\n".join(x for x in [desc, "\n".join(comments)] if x)
+        # 有 ASR 转写时：简介让位（截到 400 字），保证口播正文不被 MAX_SOURCE_CHARS 截掉
+        asr = asr_map.get(url) or {}
+        asr_body = ""
+        if asr.get("text"):
+            desc = desc[:400]
+            asr_body = "【ASR 转写（作者口播，机器转写，可能有同音错字）】" + asr_excerpt(asr["text"], 1200)
+        body = "\n".join(x for x in [desc, asr_body, "\n".join(comments)] if x)
         if len(body) < 30:
             body = clean_text(r["snippet"])
         # 同一视频下的零散评论（review 缺失时）补进来
@@ -273,6 +280,7 @@ def build_corpus(shoe_id: str) -> list[dict]:
                 "title": title,
                 "text": text[:MAX_SOURCE_CHARS],
                 "rich": len(body) >= 120,
+                "asr": bool(asr_body),
             }
         )
 
@@ -552,6 +560,7 @@ def validate_page(
                 "title": s["title"],
                 "chars": len(s["text"]),
                 "rich": s["rich"],
+                "asr": bool(s.get("asr")),
             }
             for s in sources
         ],
@@ -901,6 +910,7 @@ def deterministic_page(shoe: dict, sources: list[dict], note: str = "no-llm") ->
                 "title": s["title"],
                 "chars": len(s["text"]),
                 "rich": s["rich"],
+                "asr": bool(s.get("asr")),
             }
             for s in sources
         ],

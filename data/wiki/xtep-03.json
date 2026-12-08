@@ -1,0 +1,605 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-03",
+  "brand": "特步",
+  "model": "游云4",
+  "aliases": [
+    "游云4",
+    "游云 4"
+  ],
+  "generated_at": "2026-12-08T04:36:11+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "a7549e3987b091c515af3090b81c5a4a870d3ce81f45cb014343b9c7ca07d3eb",
+  "corpus": {
+    "sources": 4,
+    "chars": 4157,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "特步游云4汇总 4 个真实来源、18 条可核验说法（覆盖 7/10 维）。优势：抓地、支撑、回弹、颜值。短板：包裹、轻量。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（2 正 / 2 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底物理缓震软弹兼具韧性，类似Bounce与李宁云",
+          "quote": "有一点点像阿迪达斯的Bounce和李宁云缓震。和二为一的感觉。兼具了软弹和韧性",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震极限不够，大体重大概率震脑",
+          "quote": "因为它的缓震极限还是不太够。大体中的朋友可能会有点震惱感",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "实战中缓震无明显感觉，不弹不软",
+          "quote": "我也没觉得它弹,我也没觉得它的软,它没有给你很特殊很突兀的感觉",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后掌材料厚但形变少，弹球测试优于EVA",
+          "quote": "前掌是52.2,后掌是51.2,比绝大多数那种EVA",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "缓震保护膝盖，落地无不适",
+          "quote": "我用它扣篮还是上篮,落地或膝盖没事",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面包裹奇差，脚趾在鞋内滑动",
+          "quote": "这个鞋子的鞋面包裹。奇差无比",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "动态包裹差，鞋垫滑导致脚在鞋内打滑",
+          "quote": "由于鞋垫非常的滑。我能够明显的感觉到脚板在鞋里面打滑",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前掌鞋面硬且鞋带包覆面积小，包裹拉稀",
+          "quote": "前掌鞋面硬而且鞋带包覆面积小导致前掌包裹很拉稀",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "作为后卫鞋重量过重，单只接近一斤",
+          "quote": "游云寺作为一双后卫鞋的重量过重",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "单只重量503克，超过500克",
+          "quote": "它的装量有503克",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "超重源于缓震和耐用性设计",
+          "quote": "这些导致这双鞋超重了",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "半透明外底抓地强，急停加速变向不打滑",
+          "quote": "那就是Translucent不滑。就是整地特别脏的时候你猜一点点点就可以",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "我能够明显的感觉到脚板在鞋里面打滑。",
+          "source_id": "S1",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "防侧翻性能非常出色，侧边支撑稳",
+          "quote": "非常非常非常出色的防侧翻性能",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "抗扭转力强劲，镂空设计加TPU加固",
+          "quote": "这双鞋子非常强劲的抗扭转力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻好，变向加速保护脚不崴脚",
+          "quote": "它会保护你的脚,不会让你受伤,不会让你崴脚",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "所以弃紧加速变相,做它的幅度的动作,它会保护你的脚,不会让你受伤,不会让你崴脚。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌踩踏有弹感，类似Bounce",
+          "quote": "我感觉到好像就是那种bounce的感觉,就是很弹,真的很弹,很舒服",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "纯白设计质感讨喜，颜值有意思",
+          "quote": "这双鞋的外观给我的感觉是很有质感 非常的讨喜的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "外观好看，作者自称Oscu Guy觉得nice",
+          "quote": "所以看到它的样子我觉得很nice",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "有一点点像阿迪达斯的Bounce和李宁云缓震。和二为一的感觉。兼具了软弹和韧性",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "因为它的缓震极限还是不太够。大体中的朋友可能会有点震惱感",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚可穿，建议试穿",
+      "quote": "所以如果大家有宽脚的话,应该不会有什么问题",
+      "source_id": "S4"
+    },
+    {
+      "text": "鞋头偏大，包裹松",
+      "quote": "刚上脚的时候我能感觉到它的鞋头有点大",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [
+    "包裹",
+    "轻量"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1bJ411d7Hi",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2019-11",
+      "title": "特步游云4实战测评：一半恶魔，一半天使",
+      "chars": 1384,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1qJ411x7ns",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2019-12",
+      "title": "EP557_特步游云4长测+拆解：林书豪的签名鞋未来可期",
+      "chars": 1253,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV157411P7h6",
+      "platform": "B站",
+      "author": "CP鞋窟",
+      "author_id": "419567035",
+      "published_at": "2020-02",
+      "title": "特步游云4实战测评：平平无奇的旗舰款",
+      "chars": 249,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1sv41157VA",
+      "platform": "B站",
+      "author": "MannoSports",
+      "author_id": "613836272",
+      "published_at": "2021-05",
+      "title": "特步游云4实战测评",
+      "chars": 1271,
+      "rich": true,
+      "asr": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 18,
+    "dropped_claims": 5,
+    "usage": {
+      "prompt_tokens": 3185,
+      "completion_tokens": 1613,
+      "total_tokens": 4798,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3185
+    },
+    "latency_ms": 5572,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 23,
+      "dropped": 5,
+      "usage": {
+        "prompt_tokens": 15532,
+        "completion_tokens": 836,
+        "total_tokens": 16368,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 15276
+      },
+      "latency_ms": 4147,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确游云4中底软弹兼具韧性"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称缓震极限不够"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "实战不弹不软无感觉"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述材料厚度与测试数据"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "落地膝盖没事肯定缓震"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "包裹奇差脚趾滑动"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "鞋垫滑致脚内打滑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称前掌包裹拉稀"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "后卫鞋重量过重"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述503克重量"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说游云4超重"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播称半透明外底不滑"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定防侧翻"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定抗扭"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述外置抗扭片，未提中段坚硬"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播称保护脚不崴脚"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未提重心低，上下文无此句"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述外扩设计，未提侧向稳"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播称前掌很弹"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现，上下文无此句"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说游云4外观有质感讨喜"
+        },
+        "c22": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文谈中底抗扭片，非外观电镀"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "作者称喜欢其样子很nice"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 9,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 7,
+      "raw": 2
+    },
+    "unknown_dims": 3,
+    "perf_claims": 9,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "颜值"
+  ]
+}

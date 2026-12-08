@@ -1,0 +1,556 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-07",
+  "brand": "adidas",
+  "model": "Trae Young 3",
+  "aliases": [
+    "trae young 3",
+    "traeyoung3",
+    "特雷杨3",
+    "吹杨3"
+  ],
+  "generated_at": "2026-12-08T04:35:55+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "029b9cb2af629cb8a30aa16c437073b094313322ac9fee9d1afadaecd09b6d63",
+  "corpus": {
+    "sources": 4,
+    "chars": 3133,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "adidasTrae Young 3汇总 4 个真实来源、16 条可核验说法（覆盖 7/10 维）。优势：轻量、抓地、支撑、稳定。存在分歧：缓震、包裹、耐磨。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底新材料基础性能不错，启动不泄力",
+          "quote": "前两场材材也不会有任何那种。丝软泄力的感觉。启动起来就是平等。没有加扯也没有衰减。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "新中底科技脚感与之前体验相差无几",
+          "quote": "对比之前Line Strike来说更加亲致一些,体验相差无几,耐用性目前还不错。",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "实际穿着效果和之前Bounce等没有太大改变",
+          "quote": "我穿着效果其实和之前并没有什么太大的改变,比如说Bounce和接没有什么太大的改变。",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋面贴合度舒适性高，包裹体验不错",
+          "quote": "贴合度舒适性。其实我能够给到一个比较高的评价。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹体验没有大问题，未发生掉跟",
+          "quote": "不过包裹体验并没有大问题,后跟满头式填充配合纽约内扣的港宝和TPU,实战也并未发生掉根情况。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体包裹性不错，贴合度较高",
+          "quote": "整体包裹性还是不错的,贴合度也比较高,柔软的舒适度也还算不错",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "标题称包裹体验阴间，与正文评价矛盾",
+          "quote": "阴间包裹体验",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体重量调得可以，比较轻",
+          "quote": "整体的重量我觉得调的还可以。比较轻。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底耐磨极度没有信心，纹路易揪下",
+          "quote": "我觉得我对它的耐磨是极度没有信心。",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底纹路起毛断裂，像小米粉一样",
+          "quote": "这一搓一搓的跟个小米粉一样的。就是透明向脚底的部分就是这么糟糕。",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "中底耐用性目前还不错",
+          "quote": "耐用性目前还不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "室内抓地力完全OK，吸灰不明显",
+          "quote": "然后抓地力我觉得是完全OK。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "两侧强度维持较好，内侧植物压起关键作用",
+          "quote": "像是两侧的强度。都还维持的比较好。内侧这个植物压。我觉得可以是起到比较关键的作用。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟TPU支撑给得足",
+          "quote": "后跟部分有TPU的支撑,这个给的还是挺足的。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋身侧面三条纹有一定支撑效果",
+          "quote": "鞋身侧面的三条纹也有一定的支撑效果",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟框架包裹后稳定性不错，170斤没问题",
+          "quote": "并且整个稳定性也还不错。我这个体重170斤。反正也没有问题。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "前两场材材也不会有任何那种。丝软泄力的感觉。启动起来就是平等。没有加扯也没有衰减。",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "我穿着效果其实和之前并没有什么太大的改变,比如说Bounce和接没有什么太大的改变。",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "贴合度舒适性。其实我能够给到一个比较高的评价。",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "阴间包裹体验",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "耐用性目前还不错",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "我觉得我对它的耐磨是极度没有信心。",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "前面留的富裕较大，需按实际穿着感受选码",
+      "quote": "前面留的富裕比较大,大家要根据自己的一个实际穿着感受",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "轻量",
+    "抓地",
+    "支撑",
+    "稳定"
+  ],
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "包裹",
+    "耐磨"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1x94y1v7Zt",
+      "platform": "B站",
+      "author": "庄维老师",
+      "author_id": "541345162",
+      "published_at": "2023-07",
+      "title": "特雷杨3代实战测评❗❗中底新材料！阴间包裹体验！ 醒了吗？如醒…",
+      "chars": 1293,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1BC4y157fS",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-10",
+      "title": "阿迪又行了？！吹杨3代脚感真奇妙，谁穿谁知道！|Adidas 特雷杨3代拆解！",
+      "chars": 508,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1J34y1V7wL",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2023-10",
+      "title": "鞋会开箱 | adidas Trae Young 3",
+      "chars": 1249,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1UV41137Wd",
+      "platform": "B站·评论",
+      "author": "tubob",
+      "author_id": "7134492",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 83,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 16,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 2579,
+      "completion_tokens": 1309,
+      "total_tokens": 3888,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2579
+    },
+    "latency_ms": 4367,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 17,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 10483,
+        "completion_tokens": 592,
+        "total_tokens": 11075,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 10355
+      },
+      "latency_ms": 2399,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说特雷杨3中底不泄力"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "说体验相差无几属中性"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "说穿着效果无大改变偏负面"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确给贴合舒适高评价"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹无大问题未掉跟"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹不错贴合较高"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题称阴间包裹属负面"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说重量轻"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "对耐磨极度没信心"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "纹路起毛断裂属负面"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说中底耐用性不错"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "室内抓地OK且吸灰不明显"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持两侧强度好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后跟TPU支撑给得足"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "三条纹有一定支撑效果"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳定性不错170斤没问题"
+        },
+        "c17": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "评论未明确指目标鞋款"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 11,
+      "config": 2,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 0
+    },
+    "unknown_dims": 4,
+    "perf_claims": 11,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "透气",
+    "回弹",
+    "颜值"
+  ]
+}

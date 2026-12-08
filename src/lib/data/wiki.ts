@@ -74,6 +74,8 @@ export interface WikiPage {
     title: string;
     chars: number;
     rich: boolean;
+    /** 该来源正文含 B 站视频 ASR 转写（作者口播的机器转写，可能有同音错字）。 */
+    asr?: boolean;
   }[];
   stats: Record<string, unknown>;
 }

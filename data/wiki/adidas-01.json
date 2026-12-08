@@ -1,0 +1,654 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-01",
+  "brand": "adidas",
+  "model": "Harden Vol. 8",
+  "aliases": [
+    "harden 8",
+    "harden8",
+    "哈登8",
+    "哈登 8"
+  ],
+  "generated_at": "2026-12-08T04:35:47+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "5c3f77e46cc87dbe62e3d29a0e4d5d9c0002ce967ef375e0cd181e495284dab7",
+  "corpus": {
+    "sources": 8,
+    "chars": 4959,
+    "rich_sources": 5
+  },
+  "status": "ok",
+  "summary": "adidasHarden Vol. 8汇总 8 个真实来源、17 条可核验说法（覆盖 9/10 维）。优势：缓震、透气、抓地、稳定、颜值。短板：耐磨、支撑。存在分歧：包裹、轻量。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌Boost缓震极限高，大体重也撑得住",
+          "quote": "全掌的Jet Boost加上泡棉框架的包裹展示出了非常好的缓震极限",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震很好",
+          "quote": "缓震很好",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "拉紧鞋带后帮面收缩不够，包裹不极致",
+          "quote": "拉紧后直锁鞋带。并没有锁脚。不够紧实",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "包裹不错",
+          "quote": "包裹不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "43码约460克，比哈登7轻不少",
+          "quote": "460多克一点。就和4.2码的哈登7是接近的。所以它比哈登7和华字1还是轻了不少的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "44码单支480克，体重超标拿在手里不轻",
+          "quote": "44码右脚单支,480克,左脚482克,体重确实超标拿在手里也不轻",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "泡棉框架衰减是问题",
+          "quote": "可是它的衰减是一个大问题",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气性不错，脚趾缝透气好",
+          "quote": "在透气性上我觉得它其实挺不错的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地非常不错，各个方向都出色",
+          "quote": "是它的抓地。非常不错。各个方向上无论是内场。还是外场都有很出色的集体能力",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "足弓支撑一般，扁平足高足弓不够",
+          "quote": "足弓支撑方面我认为非常一般",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "足弓贴合有限但适配范围广",
+          "quote": "足弓这部分的贴合做的比较有限",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "严重扁平足或足外翻可能不行",
+          "quote": "严重扁平足或者严重足外翻的,这双鞋可能就不行",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "防侧翻安全感强，重心低贴地",
+          "quote": "实际穿起来还是非常非常有安全感的,主要是它整体重心很低",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底稳定性不需要质疑",
+          "quote": "中底的稳定性也是不需要质疑的",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "前后掌的中底回弹率都是55%左右。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "在弹跳与弯折的时候。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "颜值个性独特，赛博复古未来感",
+          "quote": "赛博复古的未来感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "延续简洁时尚外观设计",
+          "quote": "延续了前作简洁时尚的外观设计",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "颜值耐看",
+          "quote": "就这个登8颜值是最耐看的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "包裹不错",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "拉紧后直锁鞋带。并没有锁脚。不够紧实",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "lightweight",
+      "topic": "轻量",
+      "pro": {
+        "quote": "460多克一点。就和4.2码的哈登7是接近的。所以它比哈登7和华字1还是轻了不少的",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "44码右脚单支,480克,左脚482克,体重确实超标拿在手里也不轻",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "前掌空间足，不适合超级瘦脚",
+      "quote": "前掌的空间余量其实比较足的。不适合超级瘦的角形",
+      "source_id": "S1"
+    },
+    {
+      "text": "鞋码偏大一码",
+      "quote": "鞋码偏大一码",
+      "source_id": "S7"
+    },
+    {
+      "text": "新配色改材质后需大半码",
+      "quote": "新配色改了脚背那的材质 从袜套变太空棉了 之前试过端午 44合适 换材质后得44半了",
+      "source_id": "S4"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "透气",
+    "抓地",
+    "稳定",
+    "颜值"
+  ],
+  "not_for": [
+    "耐磨",
+    "支撑"
+  ],
+  "caveats": [
+    "包裹",
+    "轻量"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1HC41147xA",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2024-02",
+      "title": "实战进步很大❗️哈登8实战测评：性能进步很大，颜值依旧个性独特",
+      "chars": 1705,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV17K421y7aE",
+      "platform": "B站",
+      "author": "鞋会说",
+      "author_id": "431747841",
+      "published_at": "2024-02",
+      "title": "鞋会开箱 | adidas Harden Vol.8",
+      "chars": 188,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1vj421U78Y",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2024-03",
+      "title": "【ENZO】哈登8超详尽实战测评",
+      "chars": 1368,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1tT421y7uP",
+      "platform": "B站",
+      "author": "小蛛分享",
+      "author_id": "1711413493",
+      "published_at": "2024-04",
+      "title": "真实+深度的分享哈登8的进步与退步！Adidas 哈登8代实战测评！",
+      "chars": 203,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV14S411F7Vw",
+      "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
+      "published_at": "2024-05",
+      "title": "「哈登8长测拆解」原来这就是适合节奏流选手的球鞋？",
+      "chars": 1204,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1T94y177KR",
+      "platform": "B站",
+      "author": "实习UP主",
+      "author_id": "1610680232",
+      "published_at": "2023-12",
+      "title": "Harden Vol.8 （哈登8）实战镜头",
+      "chars": 87,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1cZ421Y7DY",
+      "platform": "B站",
+      "author": "奉天Manu",
+      "author_id": "435214310",
+      "published_at": "2024-03",
+      "title": "哈登8测评、Harden8测评",
+      "chars": 72,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV12E421M739",
+      "platform": "B站",
+      "author": "J脖士",
+      "author_id": "509803356",
+      "published_at": "2024-04",
+      "title": "哈登8 Harden Vol. 8纯白开箱/尺码/上脚",
+      "chars": 132,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 17,
+    "dropped_claims": 4,
+    "usage": {
+      "prompt_tokens": 3963,
+      "completion_tokens": 1475,
+      "total_tokens": 5438,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3963
+    },
+    "latency_ms": 5007,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 21,
+      "dropped": 4,
+      "usage": {
+        "prompt_tokens": 14052,
+        "completion_tokens": 739,
+        "total_tokens": 14791,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 13796
+      },
+      "latency_ms": 3957,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登8，引文支持"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "前掌柔和贴地无直接引文"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说缓震很好"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "鞋仓深限制晃动无引文"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说不够紧实"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说包裹不错"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持重量对比"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说拿手里不轻"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "中底抗衰减无引文支持"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说衰减大问题"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登8透气不错"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文仅说进步大，未提内外场"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地内外场都出色"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "足弓支撑一般，特殊脚型不够"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "贴合有限但适配广，中性"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "严重扁平足外翻可能不行"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻安全感强重心低"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中底稳定性不需质疑"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "赛博复古未来感肯定"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "延续简洁时尚外观"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说登8颜值最耐看"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 2,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 2
+    },
+    "unknown_dims": 2,
+    "perf_claims": 10,
+    "covered_dims": 8,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "支撑"
+  ]
+}
