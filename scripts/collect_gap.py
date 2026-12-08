@@ -13,7 +13,7 @@ import time
 
 from collect import ALIASES, QUERY_OVERRIDE, BilibiliAdapter, rule_extract, strip_tags
 from collect_hupu import TITLE_WORDS, post_body, search_posts
-from models import DATA_DIR, load_json
+from models import DATA_DIR, is_low_quality_source, load_json
 
 REVIEW_WORDS = ("测评", "实战", "脚感", "上脚", "长测", "拆解", "开箱", "体验", "评测", "感受", "口碑", "对比")
 
@@ -62,6 +62,36 @@ EXTRA = {
     "Sabrina 3": ["sabrina3", "萨布丽娜3"],
     "LeBron 23": ["lebron23", "詹姆斯23"],
     "利刃6": ["利刃六"],
+    # 本轮数据质量攻坚：目标鞋的中文昵称/去品牌写法
+    "禅5": ["禅五代", "361禅5"],
+    "禅3": ["禅三代", "361禅3"],
+    "AG2": ["ag2", "ag二代"],
+    "BIG3 3.0": ["big3三代", "big33.0"],
+    "狂潮4": ["狂潮四代", "shockwave4"],
+    "KT10": ["kt10", "汤普森10"],
+    "水花6": ["水花六代"],
+    "轻狂2": ["轻狂二代"],
+    "闪击11": ["闪击十一", "闪击11代"],
+    "闪击12": ["闪击十二", "闪击12代"],
+    "LeBron 21": ["詹姆斯21", "lbj21", "勒布朗21"],
+    "LeBron 22": ["詹姆斯22", "lbj22", "勒布朗22"],
+    "KD 15": ["kd15", "杜兰特15"],
+    "速鹰2": ["速鹰二代"],
+    "态极闪现3": ["闪现3", "闪现三代"],
+    "锋刺8": ["锋刺八代"],
+    "锋刺7": ["锋刺七代"],
+    "磨砺6": ["磨砺六代"],
+    "战戟5": ["战戟五代"],
+    "Curry 11": ["curry11", "库里11"],
+    "游云6": ["游云六代"],
+    "游云5": ["游云五代"],
+    "游云4": ["游云四代"],
+    "游云7": ["游云七代"],
+    "逆天2": ["逆天二代"],
+    "Freak 5": ["freak5", "字母哥5", "字母哥五代"],
+    "Dame 6": ["dame6", "利拉德6"],
+    "Harden Vol. 8": ["harden8", "哈登8"],
+    "Trae Young 3": ["traeyoung3", "特雷杨3", "吹杨3"],
 }
 
 
@@ -133,6 +163,9 @@ def main() -> None:
                 text = f"{v['title']} {v['snippet']}"
                 if not any(w in text for w in REVIEW_WORDS):
                     continue
+                # 质量闸门：假鞋广告 / 谍照新闻 / 搬运总结 / 带货 一律不收
+                if is_low_quality_source(v["title"], text):
+                    continue
                 seen.add(v["url"])
                 dims, sentiment = rule_extract(text)
                 bili_out.append(
@@ -181,6 +214,8 @@ def main() -> None:
                 if not any(k in norm(body) for k in keys) or not any(
                     w in title or w in body[:800] for w in REVIEW_WORDS
                 ):
+                    continue
+                if is_low_quality_source(title, body):
                     continue
                 seen.add(url)
                 dims, sentiment = rule_extract(body[:2000])
