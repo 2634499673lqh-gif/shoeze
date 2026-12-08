@@ -268,7 +268,8 @@ def build_corpus(shoe_id: str) -> list[dict]:
         text = f"标题：{title}\n{body}".strip()
         # 来源质量闸门（与采集侧共用）：假鞋广告 / 谍照新闻 / 外网搬运 / 带货 一律不进语料。
         # 只看作者自己的正文；作者没正文时才退而看评论（避免评论里贴的购买链接误伤真实长测）。
-        if is_low_quality_source(title, desc if desc.strip() else body, (rv.get("up_name") or "")):
+        raw_comment_text = "\n".join(c.get("text") or "" for c in (rv.get("comments") or []))
+        if is_low_quality_source(title, desc if desc.strip() else body, (rv.get("up_name") or ""), raw_comment_text):
             continue
         sources.append(
             {

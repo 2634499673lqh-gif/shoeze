@@ -76,7 +76,12 @@ def llm_subscores() -> dict[str, dict[str, float]]:
             if line.strip():
                 r = json.loads(line)
                 # 来源质量闸门与采集/语料侧一致：被剔除的来源不参与子分投票
-                if r.get("ok") and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or ""):
+                if r.get("ok") and not is_low_quality_source(
+                    r.get("title") or "",
+                    r.get("desc") or "",
+                    r.get("up_name") or "",
+                    "\n".join(c.get("text") or "" for c in (r.get("comments") or [])),
+                ):
                     meta[r["url"]] = r
     by_shoe: dict[str, dict[str, dict]] = defaultdict(dict)  # shoe -> url -> source
     for line in ext_path.read_text(encoding="utf-8").splitlines():

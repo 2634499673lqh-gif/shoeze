@@ -1,7 +1,7 @@
 {
   "model": "Xenova/bge-small-zh-v1.5",
   "dim": 512,
-  "count": 150,
+  "count": 152,
   "quantized": false,
-  "built_at": "2026-12-08T04:34:23.026Z"
+  "built_at": "2026-12-08T05:47:06.099Z"
 }

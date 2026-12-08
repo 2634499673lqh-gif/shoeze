@@ -186,12 +186,21 @@ def main() -> None:
         help="手工排除的 bvid（逗号分隔）：型号身份存疑/纯新闻汇总等不进语料的视频",
     )
     ap.add_argument(
+        "--model", default=MODEL_NAME,
+        help="faster-whisper 模型名（small/medium/large-v3）；换大模型重转可减少同音错字",
+    )
+    ap.add_argument(
+        "--redo-bvid", default="",
+        help="用当前模型重转这些 bvid（逗号分隔）：旧记录会被替换",
+    )
+    ap.add_argument(
         "--redo-unpunctuated", action="store_true",
         help="重转写已有记录里句读不足（句末标点 <3 个）的视频",
     )
     args = ap.parse_args()
 
     shoes = [s.strip() for s in args.shoes.split(",") if s.strip()]
+    redo_bvids = {b.strip() for b in args.redo_bvid.split(",") if b.strip()}
     done: set[str] = set()
     kept: list[str] = []
     if OUT.exists():
@@ -199,12 +208,14 @@ def main() -> None:
             if not line.strip():
                 continue
             rec = json.loads(line)
+            if redo_bvids and rec.get("bvid") in redo_bvids:
+                continue  # 指定重转：旧记录不保留
             unpunctuated = sum(rec.get("text", "").count(c) for c in "。！？!?；;") < 3
             if args.redo_unpunctuated and unpunctuated:
                 continue  # 重转写：旧记录不保留
             kept.append(line)
             done.add(rec["url"])
-        if args.redo_unpunctuated:
+        if args.redo_unpunctuated or redo_bvids:
             OUT.write_text("".join(kept), encoding="utf-8")
 
     aliases = load_aliases()
@@ -232,7 +243,7 @@ def main() -> None:
 
     sess = Session()
     model = WhisperModel(
-        MODEL_NAME, device="cpu", compute_type="int8", cpu_threads=4,
+        args.model, device="cpu", compute_type="int8", cpu_threads=4,
         download_root="/tmp/whisper-models",
     )
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -289,7 +300,7 @@ def main() -> None:
                     "up_mid": c["up_mid"],
                     "up_name": c["up_name"],
                     "duration": duration,
-                    "asr_model": f"faster-whisper {MODEL_NAME} (int8, cpu)",
+                    "asr_model": f"faster-whisper {args.model} (int8, cpu)",
                     "text": text,
                     "text_raw": text_raw,
                     "fetched_at": time.strftime("%Y-%m-%d %H:%M"),

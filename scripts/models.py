@@ -181,17 +181,35 @@ REPLICA_STAR_RE = re.compile(r"(?<![a-z])star(?![a-z])", re.I)
 REPLICA_STAR_CONTEXT = ("双气垫", "模具", "批次", "版本", "市面", "档口")
 PROMO_MARKERS = ("唯品会", "限时清仓", "手慢无", "正品现货", "新人折上", "券后", "立减", "下单")
 PROMO_LINKS = ("b23.tv/mall", "mall.bilibili.com")
+# B 站带货视频的固定简介/昵称话术，以及带尺码的商品页标题（都不是作者本人的实战测评）
+PROMO_PHRASES = ("精选好物", "好物分享", "好物推荐")
+SHOPPING_TITLE_RE = re.compile(r"\d{2}\s*码")
+# 商品页标题常以「配色【…】 42」结尾：尺码 + 配色括号同时出现才判为商品页
+SHOPPING_SIZE_TAIL_RE = re.compile(r"\s(?:3[5-9]|4[0-8])$")
+# 商品页标题的另一种形态：「篮球鞋 + 战靴 + 低帮/薄底/运动鞋」这类货架文案堆叠
+# （实测 1187 条已有测评标题中 0 命中）
+SHOPPING_SHELF_RE = re.compile(r"篮球鞋.*战靴")
+SHOPPING_SHELF_WORDS = ("低帮", "薄底", "运动鞋", "高帮")
+# 假鞋对比/鉴定内容：正文主体是仿鞋批次而不是这双鞋的实战表现
+REPLICA_COMPARE_RE = re.compile(r"真假(对比|细节对比|鉴定)")
 
 
-def is_low_quality_source(title: str, text: str, author: str = "") -> str | None:
+# B 站商品视频的自动评论固定以「今日推荐：」开头（测评人自己贴的购买链接不是这个形态，
+# 因此不能用「评论里有商品链接」判带货——鞋道馆等真实测评也会挂链接）
+MALL_COMMENT_RE = re.compile(r"^今日推荐[:：]")
+
+
+def is_low_quality_source(title: str, text: str, author: str = "", comments: str = "") -> str | None:
     """返回拒绝原因；None 表示可收录。
 
     只看标题、作者名与作者自己的正文：真实测评的正文里也会提到“曝光/谍照”，
     评论区也会贴购买链接，扫全文会误伤。
+    comments 只在「评论以『今日推荐：』开头」时参与判断——那是 B 站商品视频的自动评论。
     """
     title = title or ""
     text = text or ""
     author = author or ""
+    comments = comments or ""
     low_title = title.lower()
     low_text = text.lower()
     low_author = author.lower()
@@ -220,6 +238,17 @@ def is_low_quality_source(title: str, text: str, author: str = "") -> str | None
         return "repost"
     if any(link in low_text for link in PROMO_LINKS):
         return "promo"
+    if any(p in low_text for p in PROMO_PHRASES) or any(p in low_author for p in PROMO_PHRASES):
+        return "promo"
+    if SHOPPING_TITLE_RE.search(title) or (SHOPPING_SIZE_TAIL_RE.search(title) and "【" in title):
+        return "shopping_listing"
+    if SHOPPING_SHELF_RE.search(title) and any(w in title for w in SHOPPING_SHELF_WORDS):
+        return "shopping_listing"
+    if REPLICA_COMPARE_RE.search(title):
+        return "fake_shoe_ad"
+    for line in comments.split("\n"):
+        if MALL_COMMENT_RE.match(line.strip()):
+            return "mall_video"
     if sum(1 for m in PROMO_MARKERS if m in low_text) >= 2:
         return "promo"
     return None

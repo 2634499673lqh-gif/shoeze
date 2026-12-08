@@ -24,6 +24,9 @@ def norm(s: str) -> str:
 
 # 手工别名：常见中文昵称 / 去品牌前缀写法
 EXTRA = {
+    "态极无双": ["无双", "态极无双", "匹克无双"],
+    "态极轻灵3.0": ["轻灵3", "轻灵3.0", "轻灵三代", "轻灵"],
+    "态极将军": ["将军", "态极将军", "将军大三角"],
     "Trae Young 2": ["特雷杨2", "吹杨2"],
     "Trae Young 1": ["特雷杨1", "吹杨1"],
     "G.T. Jump 2": ["gt jump2"],
@@ -158,8 +161,8 @@ def main() -> None:
         keys = aliases(shoe["model"])
         queries = [QUERY_OVERRIDE.get(shoe["model"], f"{shoe['brand']} {shoe['model']} 测评"), f"{shoe['model']} 实战"]
         extra = EXTRA.get(shoe["model"], []) + ALIASES.get(shoe["model"], [])
-        if extra:
-            queries.append(f"{extra[0]} 实战")
+        for alias in extra[:3]:
+            queries.append(f"{alias} 实战")
         got = 0
         for q in queries:
             try:
@@ -176,6 +179,11 @@ def main() -> None:
                     continue
                 text = f"{v['title']} {v['snippet']}"
                 if not any(w in text for w in REVIEW_WORDS):
+                    continue
+                # 泛化别名（如「无双」「将军」）会命中游戏/卡牌等同名内容：
+                # 只有「含品牌或系列词的强别名」命中时才放行，否则要求正文里出现品牌名。
+                strong = [k for k in keys if norm(shoe["brand"]) in k or "态极" in k]
+                if not any(k in title_n for k in strong) and norm(shoe["brand"]) not in norm(text):
                     continue
                 # 质量闸门：假鞋广告 / 谍照新闻 / 搬运总结 / 带货 一律不收
                 if is_low_quality_source(v["title"], text):

@@ -96,7 +96,12 @@ def main() -> None:
             # 来源质量闸门与采集/语料/子分侧一致：被剔除的来源不送 LLM、不进抽取结果
             if (
                 r.get("ok")
-                and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or "")
+                and not is_low_quality_source(
+                    r.get("title") or "",
+                    r.get("desc") or "",
+                    r.get("up_name") or "",
+                    "\n".join(c.get("text") or "" for c in (r.get("comments") or [])),
+                )
                 and (not args.hupu_only or r.get("kind") == "hupu")
             ):
                 by_shoe[r["shoe_id"]].append(r)

@@ -8,7 +8,7 @@
     "利刃 6",
     "利刃六"
   ],
-  "generated_at": "2026-12-04T02:52:49+0000",
+  "generated_at": "2026-12-08T05:48:41+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,14 +16,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0909e0abdd72acaa3b0eb6606f99e3f828acdc0dcded34ab1d82f9fe1d596b57",
+  "evidence_hash": "89928245541e2194be43c5b875b9b96bd3be4c5a790d4eeaf19e85182e407bd0",
   "corpus": {
-    "sources": 20,
-    "chars": 2653,
+    "sources": 19,
+    "chars": 2580,
     "rich_sources": 7
   },
   "status": "ok",
-  "summary": "李宁利刃6汇总 20 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、轻量、支撑、回弹、颜值。存在分歧：包裹。",
+  "summary": "李宁利刃6汇总 19 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、轻量、支撑、回弹、颜值。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -35,7 +35,7 @@
         {
           "text": "全掌䨻科技脚感反馈灵敏",
           "quote": "全掌䨻科技脚感反馈灵敏",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
@@ -49,7 +49,7 @@
       "raw_evidence": [
         {
           "quote": "全掌䨻科技脚感反馈灵敏，鞋身轻质，突破变向的时候很灵活，支撑到位。",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -67,7 +67,7 @@
         {
           "text": "编织鞋面包裹贴合",
           "quote": "编织鞋面包裹贴合",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -97,7 +97,7 @@
         {
           "text": "鞋身轻质",
           "quote": "鞋身轻质",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -124,7 +124,7 @@
       "raw_evidence": [
         {
           "quote": "编织鞋面包裹贴合，打外场、内场都适配，正常脚选常规尺码。",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -167,8 +167,8 @@
       "claims": [
         {
           "text": "突破变向时支撑到位",
-          "quote": "支撑到位",
-          "source_id": "S19",
+          "quote": "突破变向的时候很灵活，支撑到位",
+          "source_id": "S18",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -218,32 +218,32 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "整体浅白素雅外观，颜值很耐看",
+          "text": "浅白素雅外观，颜值耐看",
           "quote": "整体浅白素雅外观，颜值很耐看",
-          "source_id": "S19",
+          "source_id": "S18",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "简洁的外观，藏着华丽的细节",
-          "quote": "简洁的外观，藏着华丽的细节",
-          "source_id": "S7",
+          "text": "齐天配色小细节蛮多",
+          "quote": "小细节还是蛮多的",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     }
   },
   "controversies": [
@@ -252,7 +252,7 @@
       "topic": "包裹",
       "pro": {
         "quote": "编织鞋面包裹贴合",
-        "source_id": "S19"
+        "source_id": "S18"
       },
       "con": {
         "quote": "最上面鞋带孔系紧之后勒脚腕",
@@ -265,12 +265,12 @@
     {
       "text": "正常脚选常规尺码",
       "quote": "正常脚选常规尺码",
-      "source_id": "S19"
+      "source_id": "S18"
     },
     {
       "text": "宽脚穿脱太费劲",
       "quote": "宽脚穿脱太费劲了",
-      "source_id": "S17"
+      "source_id": "S16"
     }
   ],
   "best_for": [
@@ -294,7 +294,8 @@
       "published_at": "2025-09",
       "title": "【布拉格方程】利刃6上脚初体验|这是利刃4Pro?",
       "chars": 217,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -305,7 +306,8 @@
       "published_at": "2025-09",
       "title": "这么多团队鞋，为什么只有利刃持续霸榜？利刃6 开箱+实战简评",
       "chars": 279,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -316,7 +318,8 @@
       "published_at": "2025-09",
       "title": "鞋会开箱 李宁 利刃6 齐天",
       "chars": 189,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -327,7 +330,8 @@
       "published_at": "2025-09",
       "title": "实战团队鞋标杆❗️会是实战党的期盼？｜李宁利刃6拆解",
       "chars": 164,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -338,7 +342,8 @@
       "published_at": "2025-09",
       "title": "利刃6力线内扣？不实战的测评你敢看吗？",
       "chars": 145,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -349,7 +354,8 @@
       "published_at": "2025-11",
       "title": "【布拉格方程】给利刃6泼泼冷水！不是我的实战神鞋了！",
       "chars": 192,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -360,7 +366,8 @@
       "published_at": "2025-09",
       "title": "用实战说话！利刃6到底好不好穿？",
       "chars": 254,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
@@ -371,7 +378,8 @@
       "published_at": "2025-09",
       "title": "优缺点详解，利刃6长测！买前必看！",
       "chars": 136,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S9",
@@ -382,7 +390,8 @@
       "published_at": "2025-09",
       "title": "利刃6实战表现很满意！",
       "chars": 28,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S10",
@@ -393,7 +402,8 @@
       "published_at": "2025-09",
       "title": "利刃6实战评测",
       "chars": 88,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S11",
@@ -404,7 +414,8 @@
       "published_at": "2025-09",
       "title": "利刃6实战测评：结构再优化！卷出来的实战神装！",
       "chars": 102,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S12",
@@ -415,7 +426,8 @@
       "published_at": "2025-09",
       "title": "【布拉格方程】历代最强耐磨？！利刃6双配色开箱",
       "chars": 93,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S13",
@@ -426,7 +438,8 @@
       "published_at": "2025-09",
       "title": "利刃6测评",
       "chars": 16,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S14",
@@ -437,7 +450,8 @@
       "published_at": "2026-01",
       "title": "【布拉格方程】利刃6V2黑曜石『上脚初体验』",
       "chars": 120,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S15",
@@ -448,21 +462,11 @@
       "published_at": "2026-01",
       "title": "玩配色还得是利刃！李宁利刃6V2李小龙配色开箱",
       "chars": 128,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S16",
-      "url": "https://www.bilibili.com/video/BV1ZH1VzeEhY",
-      "platform": "B站",
-      "author": "bili_3706949545757432",
-      "author_id": "3706949545757432",
-      "published_at": "2026-11",
-      "title": "LiNing李宁 利刃6V2 实战篮球鞋",
-      "chars": 73,
-      "rich": false
-    },
-    {
-      "id": "S17",
       "url": "https://www.bilibili.com/video/BV1SJ4b6KE22",
       "platform": "B站",
       "author": "名字懒得取啊",
@@ -470,10 +474,11 @@
       "published_at": "2026-11",
       "title": "趁双十一真实测评李宁利刃6的硬伤！",
       "chars": 120,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S18",
+      "id": "S17",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5573143",
       "platform": "识货",
       "author": "小蛛分享",
@@ -481,10 +486,11 @@
       "published_at": "2025-11",
       "title": "利刃系列对比！利刃5low 利刃5v2 利刃6基本信息数据对比！",
       "chars": 108,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S19",
+      "id": "S18",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6117742",
       "platform": "识货",
       "author": "土龙弟弟c3Y0",
@@ -492,10 +498,11 @@
       "published_at": "2026-11",
       "title": "李宁利刃6万花筒配色上脚分享✨",
       "chars": 121,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S20",
+      "id": "S19",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6155030",
       "platform": "识货",
       "author": "L._YH",
@@ -503,97 +510,98 @@
       "published_at": "2026-11",
       "title": "利刃5v2🆚利刃6❗有很大升级吗❓❗",
       "chars": 80,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 8,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 3003,
-      "completion_tokens": 782,
-      "total_tokens": 3785,
+      "prompt_tokens": 2929,
+      "completion_tokens": 773,
+      "total_tokens": 3702,
       "prompt_tokens_details": {
-        "cached_tokens": 2176
+        "cached_tokens": 1920
       },
-      "prompt_cache_hit_tokens": 2176,
-      "prompt_cache_miss_tokens": 827
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 1009
     },
-    "latency_ms": 2969,
+    "latency_ms": 2591,
     "verifier": {
       "ok": true,
       "claims_checked": 8,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1642,
-        "completion_tokens": 288,
-        "total_tokens": 1930,
+        "prompt_tokens": 1607,
+        "completion_tokens": 295,
+        "total_tokens": 1902,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1514
+        "prompt_cache_miss_tokens": 1479
       },
-      "latency_ms": 1687,
+      "latency_ms": 1635,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "明确利刃6配色，直接肯定脚感"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "明确利刃6，直接肯定包裹"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确说利刃6勒脚腕"
+          "reason": "利刃6评论，明确勒脚腕"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "明确利刃6，直接肯定轻质"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "明确利刃6，直接肯定支撑"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "总结直接评价利刃6"
+          "reason": "利刃6测评总结，肯定更弹"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "明确利刃6配色，肯定颜值"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说利刃6且直接支持"
+          "reason": "利刃6齐天，肯定细节多"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
+      "perf": 5,
       "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 2,
       "raw": 2
     },
     "unknown_dims": 3,
-    "perf_claims": 6,
+    "perf_claims": 5,
     "covered_dims": 7,
     "thin_reason": null
   },

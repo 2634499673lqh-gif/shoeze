@@ -120,7 +120,6 @@ export const SHOE_PHOTO_SOURCE: Record<string, string> = {
   "peak-03": "淘宝商品图",
   "peak-04": "淘宝商品图",
   "peak-05": "淘宝商品图",
-  "peak-07": "得物社区",
   "peak-08": "拼多多商品图",
   "peak-09": "淘宝商品图",
   "peak-10": "淘宝",

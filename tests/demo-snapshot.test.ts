@@ -35,7 +35,8 @@ test('离线快照 Top 全部来自真实鞋库且分数合法', () => {
   }
 });
 
-test('离线快照为模板解释（不依赖 LLM）', () => {
-  assert.equal(snapshot.reasonSource, 'template');
+test('离线快照解释不依赖 LLM', () => {
+  // template 与 wiki 都是查询期本地解释（wiki 读已编译页面，不调模型）；出现 llm/hybrid 即为违规
+  assert.ok(['template', 'wiki'].includes(snapshot.reasonSource), `unexpected ${snapshot.reasonSource}`);
   assert.equal(typeof snapshot.profile.court, 'string');
 });

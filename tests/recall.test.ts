@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { extractProfile } from '../src/lib/agent/tools';
 import { recommend } from '../src/lib/core/engine';
 import { profileToQuery } from '../src/lib/core/query';
@@ -80,7 +82,11 @@ test('召回命中可以重排分数接近的鞋（最多 +1.2）', () => {
 
 test('鞋库行包含真实证据数与逐维信号', () => {
   const shoes = loadShoes();
-  assert.equal(shoes.length, 150);
+  // 鞋库规模随补录变动：与种子文件对齐，而不是写死数字
+  const seed = JSON.parse(readFileSync(path.join(process.cwd(), 'data', 'shoes.seed.json'), 'utf8')) as {
+    shoes: { id: string }[];
+  };
+  assert.equal(shoes.length, seed.shoes.length);
   assert.ok(shoes.every((s) => typeof s.real_evidence_count === 'number'));
   assert.ok(shoes.every((s) => typeof s.dim_signals === 'object'));
   assert.ok(shoes.every((s) => Array.isArray(s.position_tags) && s.position_tags.length > 0));

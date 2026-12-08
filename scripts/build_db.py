@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import sqlite3
 
-from models import DATA_DIR, is_low_quality_source, load_json
+from models import DATA_DIR, is_low_quality_source, load_asr_map, load_json
 
 DB_PATH = DATA_DIR / "shooze.db"
 
@@ -59,7 +59,8 @@ def gate_reason(e: dict, reviews: dict[str, dict]) -> str | None:
     rv = reviews.get(e["url"]) or {}
     title = (rv.get("title") or e["snippet"].split("｜")[0])[:120]
     text = " ".join((rv.get("desc") or "").split()) or e["snippet"]
-    return is_low_quality_source(title, text, (rv.get("up_name") or e.get("author") or ""))
+    comments = "\n".join(c.get("text") or "" for c in (rv.get("comments") or []))
+    return is_low_quality_source(title, text, (rv.get("up_name") or e.get("author") or ""), comments)
 
 
 def llm_dim_signals() -> dict[str, dict[str, int]]:
@@ -77,7 +78,12 @@ def llm_dim_signals() -> dict[str, dict[str, int]]:
             for line in (DATA_DIR / name).read_text(encoding="utf-8").splitlines()
             if line.strip()
         )
-        if r.get("ok") and not is_low_quality_source(r.get("title") or "", r.get("desc") or "", r.get("up_name") or "")
+        if r.get("ok") and not is_low_quality_source(
+            r.get("title") or "",
+            r.get("desc") or "",
+            r.get("up_name") or "",
+            "\n".join(c.get("text") or "" for c in (r.get("comments") or [])),
+        )
     }
     out: dict[str, dict[str, int]] = {}
     for line in ext_path.read_text(encoding="utf-8").splitlines():
@@ -171,7 +177,8 @@ def main() -> None:
             snippet TEXT NOT NULL,
             dimensions TEXT NOT NULL,
             sentiment TEXT NOT NULL,
-            mock INTEGER NOT NULL DEFAULT 1
+            mock INTEGER NOT NULL DEFAULT 1,
+            asr INTEGER NOT NULL DEFAULT 0
         );
         CREATE INDEX idx_evidence_shoe ON evidence(shoe_id);
         CREATE VIRTUAL TABLE evidence_fts USING fts5(
@@ -211,9 +218,11 @@ def main() -> None:
         ],
     )
     authors = author_by_url(reviews)
+    # 该来源正文是否含 B 站视频 ASR 转写：前端据此打「ASR 转写」徽标，提示可能有同音错字。
+    asr_urls = set(load_asr_map())
     conn.executemany(
-        "INSERT INTO evidence (id, shoe_id, platform, url, author, published_at, snippet, dimensions, sentiment, mock) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO evidence (id, shoe_id, platform, url, author, published_at, snippet, dimensions, sentiment, mock, asr) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
         [
             (
                 e["id"], e["shoe_id"], e["platform"], e["url"],
@@ -221,6 +230,7 @@ def main() -> None:
                 e["published_at"],
                 e["snippet"], json.dumps(e["dimensions"], ensure_ascii=False), e["sentiment"],
                 1 if e.get("mock") else 0,
+                1 if (not e.get("mock") and e["url"] in asr_urls) else 0,
             )
             for e in evidence
         ],

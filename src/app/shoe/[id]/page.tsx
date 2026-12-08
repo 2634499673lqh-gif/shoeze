@@ -16,6 +16,8 @@ interface Evidence {
   dimensions: string[];
   sentiment: string;
   mock: boolean;
+  /** 该来源正文含 B 站视频 ASR 机器转写（作者口播，可能有同音错字）。 */
+  asr?: boolean;
 }
 
 interface Detail {
@@ -158,6 +160,9 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                         </Chip>
                       ) : null;
                     })}
+                    {evidence.some((e) => e.asr) && (
+                      <Chip>ASR 转写 {evidence.filter((e) => e.asr).length}</Chip>
+                    )}
                     {evidence.some((e) => e.mock) && <Chip>Mock {evidence.filter((e) => e.mock).length}</Chip>}
                   </>
                 ) : (
@@ -246,6 +251,14 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
                       w={sourceTrust(e.platform, e.author).toFixed(2)}
                     </span>
                   )}
+                  {e.asr && (
+                    <span
+                      title="该来源正文含视频 ASR 机器转写（作者口播），可能有同音错字"
+                      className="rounded-full border border-accent/25 px-1.5 py-0.5 font-mono text-[9px] text-accent/70"
+                    >
+                      ASR 转写
+                    </span>
+                  )}
                   {e.author && (
                     <span className="text-fog/80">
                       · {e.platform === 'B站·评论' ? `视频作者 ${e.author} 的评论区` : e.author}
@@ -278,7 +291,7 @@ export default function ShoeDetailPage({ params }: { params: Promise<{ id: strin
         </div>
 
         <p className="mt-8 text-center text-[10px] text-fog/50">
-          真实证据来自 B 站视频/专栏/热评与虎扑公开帖子（链接可访问）；MOCK 条目为管线占位（mock:// 不可访问）。维度标注「暂无」表示没有真实来源提及该维度，按中性 5.0 处理，不是实测得分。
+          标「ASR 转写」的来源正文含视频口播的机器转写，可能有同音错字；真实证据来自 B 站视频/专栏/热评与虎扑公开帖子（链接可访问）；MOCK 条目为管线占位（mock:// 不可访问）。维度标注「暂无」表示没有真实来源提及该维度，按中性 5.0 处理，不是实测得分。
         </p>
       </main>
     </div>

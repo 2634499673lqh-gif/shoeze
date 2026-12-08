@@ -768,18 +768,6 @@
       "bounce": 7.4,
       "looks": 5.0
     },
-    "peak-07": {
-      "cushion": 5.9,
-      "containment": 5.0,
-      "lightweight": 5.0,
-      "durability": 5.0,
-      "breathability": 5.0,
-      "grip": 5.0,
-      "support": 5.9,
-      "stability": 5.9,
-      "bounce": 5.9,
-      "looks": 5.0
-    },
     "361-01": {
       "cushion": 7.9,
       "containment": 6.3,
@@ -904,10 +892,10 @@
       "cushion": 7.1,
       "containment": 7.2,
       "lightweight": 5.0,
-      "durability": 7.6,
+      "durability": 7.3,
       "breathability": 6.0,
       "grip": 7.7,
-      "support": 6.4,
+      "support": 7.1,
       "stability": 7.1,
       "bounce": 7.1,
       "looks": 6.4
@@ -1799,6 +1787,42 @@
       "stability": 3.7,
       "bounce": 5.6,
       "looks": 6.2
+    },
+    "peak-13": {
+      "cushion": 5.0,
+      "containment": 5.0,
+      "lightweight": 5.0,
+      "durability": 5.0,
+      "breathability": 5.0,
+      "grip": 5.0,
+      "support": 5.0,
+      "stability": 5.0,
+      "bounce": 5.0,
+      "looks": 5.0
+    },
+    "peak-14": {
+      "cushion": 5.0,
+      "containment": 5.0,
+      "lightweight": 5.0,
+      "durability": 5.0,
+      "breathability": 5.0,
+      "grip": 5.0,
+      "support": 5.0,
+      "stability": 5.0,
+      "bounce": 5.0,
+      "looks": 5.0
+    },
+    "peak-15": {
+      "cushion": 5.0,
+      "containment": 5.0,
+      "lightweight": 5.0,
+      "durability": 5.0,
+      "breathability": 5.0,
+      "grip": 5.0,
+      "support": 5.0,
+      "stability": 5.0,
+      "bounce": 5.0,
+      "looks": 5.0
     }
   },
   "methods": {
@@ -1866,7 +1890,6 @@
     "peak-03": "llm",
     "peak-04": "llm",
     "peak-05": "llm",
-    "peak-07": "llm",
     "361-01": "llm",
     "361-02": "llm",
     "361-03": "llm",
@@ -1951,6 +1974,9 @@
     "qiaodan-7": "llm",
     "xtep-11": "llm",
     "xtep-12": "llm",
-    "qiaodan-9": "llm"
+    "qiaodan-9": "llm",
+    "peak-13": "rule",
+    "peak-14": "rule",
+    "peak-15": "rule"
   }
 }

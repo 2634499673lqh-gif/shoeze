@@ -13,6 +13,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
     ...e,
     dimensions: JSON.parse(e.dimensions) as string[],
     mock: Boolean(e.mock),
+    asr: Boolean(e.asr),
   }));
   return NextResponse.json({ shoe, evidence });
 }

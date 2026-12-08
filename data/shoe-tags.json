@@ -1,6 +1,6 @@
 {
   "source": "系列级位置标签（编辑整理，非官方尺码数据）",
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-08",
   "tags": {
     "li-ning-01": {
       "position": [
@@ -345,12 +345,6 @@
     "peak-05": {
       "position": [
         "后卫"
-      ]
-    },
-    "peak-07": {
-      "position": [
-        "后卫",
-        "锋线"
       ]
     },
     "361-01": {
@@ -820,6 +814,23 @@
     "qiaodan-9": {
       "position": [
         "后卫"
+      ]
+    },
+    "peak-13": {
+      "position": [
+        "后卫"
+      ]
+    },
+    "peak-14": {
+      "position": [
+        "后卫",
+        "锋线"
+      ]
+    },
+    "peak-15": {
+      "position": [
+        "后卫",
+        "锋线"
       ]
     }
   }
