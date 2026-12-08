@@ -33,6 +33,8 @@ export interface RecommendResult {
   top: RankedShoe[];
   rejected: { id: string; reason: string }[];
   candidates: number;
+  /** 本次召回命中（FTS+向量，鞋 id → 命中数），用于评估/调试，不参与展示。 */
+  recallHits?: Record<string, number>;
 }
 
 /** 系列级位置标签的排序加成：命中 +2，未命中 -0.8，不改变 fit.total。 */
@@ -132,5 +134,5 @@ export function recommend(
   selectFrom(primary, limit);
   if (selected.length < limit) selectFrom(fallback, limit - selected.length);
   selected.sort(compare);
-  return { top: selected, rejected, candidates: candidates.length };
+  return { top: selected, rejected, candidates: candidates.length, recallHits: ftsHits };
 }

@@ -8,9 +8,10 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { recommendFromDb } from '../src/lib/data/repo';
-import { evidenceFor } from '../src/lib/data/db';
+import { evidenceFor, loadShoes } from '../src/lib/data/db';
 import { extractProfile } from '../src/lib/agent/tools';
 import { getProvider } from '../src/lib/providers/llm';
+import { normalizeJudgeRels, ndcgAtK } from './metrics';
 import type { EngineProfile, RankedShoe } from '../src/lib/core/engine';
 
 const root = path.resolve(__dirname, '..');
@@ -21,10 +22,6 @@ const heldout = JSON.parse(readFileSync(path.join(root, 'evals/heldout.json'), '
   profiles: { id: string; kind: string; text: string }[];
 };
 const profiles = [...data.profiles, ...heldout.profiles];
-
-function dcg(rels: number[]): number {
-  return rels.reduce((s, r, i) => s + (2 ** r - 1) / Math.log2(i + 2), 0);
-}
 
 function needsText(p: EngineProfile): string {
   const parts: string[] = [];
@@ -80,19 +77,8 @@ ${top.map(shoeBlock).join('\n')}`;
     { temperature: 0, maxTokens: 600 }
   );
   const parsed = JSON.parse(raw.match(/\{[\s\S]*\}/)?.[0] ?? '{}') as Record<string, unknown>;
-  const rels: Record<string, number> = {};
-  let missing = 0;
-  for (const s of top) {
-    const rawV = parsed[s.id];
-    const v = Number(rawV);
-    if (!Number.isFinite(v)) {
-      missing++;
-      rels[s.id] = 0;
-    } else {
-      rels[s.id] = Math.max(0, Math.min(3, Math.round(v)));
-    }
-  }
-  return { rels, missing };
+  const { rels, missing } = normalizeJudgeRels(parsed, top.map((s) => s.id));
+  return { rels, missing: missing.length };
 }
 
 async function main() {
@@ -101,6 +87,7 @@ async function main() {
     process.exit(1);
   }
   const rows: string[] = [];
+  const catalogSize = loadShoes().length;
   const byKind: Record<string, { n: number; ndcg: number; rel: number }> = {};
   const relCounts = [0, 0, 0, 0];
   let sumNdcg = 0;
@@ -118,9 +105,7 @@ async function main() {
     const rec = await recommendFromDb(profile, 10, c.text);
     const { rels, missing } = await judge(profile, rec.top, c.text);
     const rel = rec.top.map((s) => rels[s.id] ?? 0);
-    const ideal = [...rel].sort((a, b) => b - a);
-    const idcg = dcg(ideal);
-    const ndcg = idcg > 0 ? dcg(rel) / idcg : 0;
+    const ndcg = ndcgAtK(rel);
     const meanRel = rel.length ? rel.reduce((a, b) => a + b, 0) / rel.length : 0;
     sumNdcg += ndcg;
     sumRel += rel.reduce((a, b) => a + b, 0);
@@ -153,7 +138,7 @@ async function main() {
 
 - 日期：${date} · Provider：DeepSeek-chat
 - 样本：${n} 画像（10 典型 + 10 极端 + 10 冲突 + 10 held-out）
-- 方法：LLM 只依据需求、价格、系列定位与真实证据摘要打 0–3 相关性分；不喂引擎子分。缺失判定按 0 分。
+- 方法：LLM 只依据需求、价格、系列定位与真实证据摘要打 0–3 相关性分；不喂引擎子分。缺失/非法分数按 0 分（不默认 1，避免抬高 NDCG）。
 - 成本：${n} 次批量评判调用（Top10 合并单次请求）
 
 ## 指标
@@ -165,7 +150,7 @@ async function main() {
 | 相关性分布 | 3: ${relCounts[3]}（${pct(relCounts[3], relTotal)}）· 2: ${relCounts[2]}（${pct(relCounts[2], relTotal)}）· 1: ${relCounts[1]}（${pct(relCounts[1], relTotal)}）· 0: ${relCounts[0]}（${pct(relCounts[0], relTotal)}） | 0/1 占比高说明“有候选但不够契合” |
 | 缺失判定 | ${missingTotal} 条 | 评委未返回合法 0–3 整数，按 0 分处理 |
 | 预算上沿超限率 | ${pct(priceHighOver, slots)}（${priceHighOver}/${slots}） | price_high > budget；预算语义待后续处理，本报告只如实统计 |
-| Top10 覆盖鞋款 | ${unique.size}/150 | ${n} 个画像去重后进过 Top10 的鞋 |
+| Top10 覆盖鞋款 | ${unique.size}/${catalogSize} | ${n} 个画像去重后进过 Top10 的鞋 |
 | Top10 品牌多样性 | 平均 ${(brandSlots / n).toFixed(1)} 个品牌/画像 | 同画像 Top10 内品牌数 |
 
 ## 分组 NDCG

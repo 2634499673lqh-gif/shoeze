@@ -124,12 +124,18 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | 排序确定性 | 100% |
 | Top10 完整性 | 100% |
 | 追问有效性 | 100%（5/5） |
-| 解释有据率（LLM） | 100%（100/100，DeepSeek；无证据时客观声明，引用不足则回退证据摘录） |
+| 解释有据率（LLM） | 100%（100/100，DeepSeek；引用真实来源原文，无证据时客观声明） |
 | 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 96% 完全有据 / 0% 无据 / 100% 引文准确；Wiki·确定性 99% / 0% / 100%（0 token）；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（见 `data/wiki/ab-report-phase1b3.md`） |
 | 解释层扩样 A/B（212 case，40 双新鞋） | Wiki·LLM 91% 有据 / 0% 无据 / 100% 引文；Wiki·确定性 94% / 1% / 100%（0 token）；新鞋 7/40 薄页、known 维度 1.8%（见 `data/wiki/ab-report-phase2a.md`） |
-| NDCG@10（LLM 评判，40 画像） | 0.928（平均相关性 1.69/3；含 10 个 held-out） |
+| Recall@10（位置感知金标，40 画像） | 86.5%（346/400；金标=硬约束内按评分+位置加成排序的 Top10） |
+| 金标 Top1 进最终 Top10 | 97.5%（39/40） |
+| 检索召回@10（金标被 FTS/向量命中） | 60.8%（243/400；召回目前只做 tie-break，不是硬候选集） |
+| Top10 真实证据覆盖 | 100%（390/390），平均 8.9 个有效维度 |
+| NDCG@10（LLM 评判，40 画像） | 0.912（平均相关性 1.71/3；含 10 个冲突 + 10 个 held-out） |
 | Top10 覆盖 / 品牌多样性 | 31/152 双 · 平均 5.5 个品牌/画像（9 品牌库） |
-| P95 单轮延迟 | ~32 ms（本地 SQLite + 向量召回） |
+| P95 单轮延迟 | ~45 ms（本地 SQLite + 向量召回） |
+
+> 人工盲评 ≥200 pair **未做**（需真人判断），因此上述 NDCG/有据率仍属自动代理，不能替代人工相关性标注。
 
 详见 [evals/report.md](evals/report.md)、[evals/llm-report.md](evals/llm-report.md) 与 [evals/ndcg-report.md](evals/ndcg-report.md)。LLM 指标运行：`npm run eval:llm` / `npm run eval:ndcg`（需 .env 中的 DeepSeek key）。
 
