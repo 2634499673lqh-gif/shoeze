@@ -469,5 +469,73 @@
   {
     "shoe_id": "peak-14",
     "goods_url": "https://m.shihuo.cn/page/goodsDetail/7417402?goodsId=7417402"
+  },
+  {
+    "shoe_id": "anta-01",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5847642"
+    ]
+  },
+  {
+    "shoe_id": "anta-03",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=2419259"
+    ]
+  },
+  {
+    "shoe_id": "adidas-05",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=1944714"
+    ]
+  },
+  {
+    "shoe_id": "adidas-07",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=4957831"
+    ]
+  },
+  {
+    "shoe_id": "adidas-14",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5671186"
+    ]
+  },
+  {
+    "shoe_id": "nike-06",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5083215"
+    ]
+  },
+  {
+    "shoe_id": "ua-9",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5818900",
+      "https://m.shihuo.cn/page/findCommunityDetail?id=2072308"
+    ]
+  },
+  {
+    "shoe_id": "li-ning-26",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=2112655",
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5790236"
+    ]
+  },
+  {
+    "shoe_id": "qiaodan-7",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=3631902"
+    ]
+  },
+  {
+    "shoe_id": "peak-15",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5668741"
+    ]
+  },
+  {
+    "shoe_id": "xtep-11",
+    "note_urls": [
+      "https://m.shihuo.cn/page/findCommunityDetail?id=5944577"
+    ]
   }
 ]

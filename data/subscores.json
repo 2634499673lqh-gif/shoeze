@@ -193,15 +193,15 @@
       "looks": 5.5
     },
     "anta-01": {
-      "cushion": 7.2,
-      "containment": 8.0,
-      "lightweight": 6.5,
-      "durability": 8.4,
-      "breathability": 6.5,
+      "cushion": 7.3,
+      "containment": 8.3,
+      "lightweight": 6.6,
+      "durability": 8.7,
+      "breathability": 6.7,
       "grip": 8.4,
-      "support": 8.1,
-      "stability": 6.9,
-      "bounce": 8.1,
+      "support": 8.0,
+      "stability": 8.1,
+      "bounce": 8.5,
       "looks": 5.0
     },
     "anta-02": {
@@ -217,14 +217,14 @@
       "looks": 8.2
     },
     "anta-03": {
-      "cushion": 8.6,
-      "containment": 7.3,
+      "cushion": 7.8,
+      "containment": 7.2,
       "lightweight": 5.0,
-      "durability": 7.8,
+      "durability": 6.3,
       "breathability": 7.9,
-      "grip": 7.2,
-      "support": 7.9,
-      "stability": 6.6,
+      "grip": 8.1,
+      "support": 7.8,
+      "stability": 4.4,
       "bounce": 3.9,
       "looks": 7.2
     },
@@ -397,16 +397,16 @@
       "looks": 6.9
     },
     "nike-06": {
-      "cushion": 5.2,
+      "cushion": 5.9,
       "containment": 5.0,
-      "lightweight": 7.4,
+      "lightweight": 8.0,
       "durability": 5.0,
-      "breathability": 5.0,
-      "grip": 7.4,
-      "support": 5.2,
-      "stability": 6.2,
+      "breathability": 3.9,
+      "grip": 5.0,
+      "support": 3.7,
+      "stability": 7.3,
       "bounce": 5.0,
-      "looks": 6.2
+      "looks": 6.1
     },
     "nike-07": {
       "cushion": 8.8,
@@ -613,16 +613,16 @@
       "looks": 8.6
     },
     "adidas-05": {
-      "cushion": 5.6,
-      "containment": 5.8,
-      "lightweight": 5.6,
-      "durability": 2.9,
-      "breathability": 5.0,
-      "grip": 5.0,
-      "support": 5.8,
-      "stability": 5.8,
+      "cushion": 5.8,
+      "containment": 6.4,
+      "lightweight": 6.2,
+      "durability": 3.7,
+      "breathability": 5.7,
+      "grip": 5.4,
+      "support": 6.6,
+      "stability": 6.6,
       "bounce": 5.0,
-      "looks": 5.6
+      "looks": 7.0
     },
     "adidas-06": {
       "cushion": 7.2,
@@ -637,15 +637,15 @@
       "looks": 7.2
     },
     "adidas-07": {
-      "cushion": 6.4,
-      "containment": 6.6,
+      "cushion": 7.2,
+      "containment": 4.4,
       "lightweight": 6.2,
       "durability": 2.6,
       "breathability": 5.0,
       "grip": 6.2,
-      "support": 6.4,
-      "stability": 6.6,
-      "bounce": 5.0,
+      "support": 6.6,
+      "stability": 6.4,
+      "bounce": 6.2,
       "looks": 5.0
     },
     "adidas-08": {
@@ -1166,15 +1166,15 @@
     },
     "adidas-14": {
       "cushion": 6.3,
-      "containment": 6.7,
+      "containment": 6.9,
       "lightweight": 5.0,
       "durability": 7.1,
       "breathability": 5.0,
       "grip": 7.1,
-      "support": 5.2,
+      "support": 6.0,
       "stability": 7.1,
       "bounce": 7.1,
-      "looks": 3.8
+      "looks": 4.9
     },
     "ua-07": {
       "cushion": 6.0,
@@ -1429,16 +1429,16 @@
       "looks": 8.5
     },
     "li-ning-26": {
-      "cushion": 5.9,
-      "containment": 6.9,
+      "cushion": 6.9,
+      "containment": 7.7,
       "lightweight": 5.0,
-      "durability": 5.0,
-      "breathability": 5.0,
-      "grip": 5.0,
-      "support": 5.0,
-      "stability": 3.1,
-      "bounce": 5.9,
-      "looks": 6.2
+      "durability": 4.7,
+      "breathability": 6.0,
+      "grip": 6.7,
+      "support": 6.9,
+      "stability": 4.7,
+      "bounce": 6.3,
+      "looks": 6.5
     },
     "li-ning-27": {
       "cushion": 6.2,
@@ -1621,15 +1621,15 @@
       "looks": 5.0
     },
     "ua-9": {
-      "cushion": 7.9,
-      "containment": 5.0,
-      "lightweight": 7.2,
-      "durability": 2.2,
-      "breathability": 7.2,
-      "grip": 5.0,
-      "support": 5.0,
-      "stability": 3.9,
-      "bounce": 5.0,
+      "cushion": 7.8,
+      "containment": 7.3,
+      "lightweight": 8.7,
+      "durability": 1.4,
+      "breathability": 8.5,
+      "grip": 7.2,
+      "support": 7.2,
+      "stability": 4.4,
+      "bounce": 6.5,
       "looks": 5.0
     },
     "ua-10": {
@@ -1741,28 +1741,28 @@
       "looks": 7.8
     },
     "qiaodan-7": {
-      "cushion": 6.9,
-      "containment": 6.1,
+      "cushion": 6.7,
+      "containment": 5.5,
       "lightweight": 5.0,
       "durability": 5.0,
       "breathability": 5.0,
-      "grip": 6.9,
-      "support": 5.3,
-      "stability": 6.9,
-      "bounce": 6.9,
-      "looks": 5.0
+      "grip": 6.7,
+      "support": 5.9,
+      "stability": 6.7,
+      "bounce": 6.7,
+      "looks": 6.6
     },
     "xtep-11": {
-      "cushion": 7.8,
+      "cushion": 7.9,
       "containment": 8.3,
       "lightweight": 4.0,
       "durability": 3.0,
       "breathability": 5.0,
       "grip": 7.7,
-      "support": 8.0,
-      "stability": 8.5,
+      "support": 7.2,
+      "stability": 8.0,
       "bounce": 7.7,
-      "looks": 6.0
+      "looks": 6.7
     },
     "xtep-12": {
       "cushion": 5.9,
@@ -1814,15 +1814,15 @@
     },
     "peak-15": {
       "cushion": 7.4,
-      "containment": 6.9,
+      "containment": 7.4,
       "lightweight": 5.0,
       "durability": 5.0,
-      "breathability": 3.9,
+      "breathability": 3.8,
       "grip": 5.2,
       "support": 7.4,
-      "stability": 6.7,
+      "stability": 6.5,
       "bounce": 8.5,
-      "looks": 8.7
+      "looks": 8.1
     }
   },
   "methods": {

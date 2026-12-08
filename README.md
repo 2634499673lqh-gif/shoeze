@@ -21,7 +21,7 @@
 extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
        │
        ▼
-SQLite（152 双 / 9 品牌 · 1859 条真实证据：B站视频 864 + 热评 439 + 专栏 51 + 虎扑 88 + 识货 391 + 媒体 26 · FTS5 + bge-small-zh 向量召回）
+SQLite（152 双 / 9 品牌 · 1872 条真实证据：B站视频 864 + 热评 439 + 专栏 51 + 虎扑 88 + 识货 404 + 媒体 26 · FTS5 + bge-small-zh 向量召回）
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出

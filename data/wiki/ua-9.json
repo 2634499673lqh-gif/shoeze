@@ -9,7 +9,7 @@
     "curry8",
     "curry 8"
   ],
-  "generated_at": "2026-12-04T02:33:20+0000",
+  "generated_at": "2026-12-08T09:39:34+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,24 +17,40 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "10e23228ff6e1cc267cea5041eb79606d0504fce129c9dd425201d705ec1317c",
+  "evidence_hash": "890b2e29f950888f526e85f36a15918dd6d17248e628d7a54f4f6094615c8065",
   "corpus": {
-    "sources": 7,
-    "chars": 1162,
-    "rich_sources": 3
+    "sources": 9,
+    "chars": 2777,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "UACurry 8汇总 7 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震。短板：包裹、耐磨。",
+  "summary": "UACurry 8汇总 9 个真实来源、17 条可核验说法（覆盖 8/10 维）。优势：缓震、轻量、透气、抓地、回弹。短板：耐磨。存在分歧：包裹、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "FLOW带来大幅提升的软弹脚感",
+          "text": "缓震相比前代有质的飞跃，整体韧弹",
+          "quote": "当时看简直是质的飞跃，库里的球鞋终于有脚感了",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底不软，更韧，回弹像更有活力的react",
+          "quote": "讲道理不软，没有䨻的澎湃，或者boost那种软弹感",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "FLOW带来软弹大幅提升",
           "quote": "但当软弹也是大幅度的提升了",
           "source_id": "S3",
           "polarity": "pro",
@@ -42,57 +58,52 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "变相急停有顶脚趾问题",
-          "quote": "变相急停确实有顶脚趾的问题",
-          "source_id": "S2",
+          "text": "鞋面强度强，侧面皮革锁脚安心",
+          "quote": "鞋面强度，一个字，强！！！不仅仅是够用",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "编织材料牢固紧致，不软塌",
+          "quote": "其实呢还挺牢固和紧致的，并没有觉得特别软塌塌",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟港宝顶脚跟磨得慌",
+          "quote": "就是后跟内置的港宝有些顶后脚跟，磨得慌",
+          "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验｜库里系列的又一巅峰，可惜不耐用。",
+          "quote": "前掌空间刚刚好，当然瘦脚的人第一个鞋带孔穿两次问题不大。",
           "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
@@ -101,15 +112,53 @@
         }
       ]
     },
-    "durability": {
-      "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "FLOW鞋底不耐磨",
+          "text": "整鞋重量轻，穿起来像没穿",
+          "quote": "带动整鞋重量轻的一批。加上它袜套鞋舌的设计，穿起来跟没穿一样",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "满场飞奔灵活且轻盈",
+          "quote": "满场飞奔灵活且轻盈",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "大底耐磨超级差",
+          "quote": "当然大底耐磨肯定是超级差的",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "FLOW不耐磨，丧良心的开端",
           "quote": "从库里8开始上了 FLOW 就慢慢不耐磨丧良心了",
           "source_id": "S3",
           "polarity": "con",
@@ -117,58 +166,66 @@
           "kind": "perf"
         },
         {
-          "text": "被戏称为橡皮擦",
+          "text": "写作库里八，读作橡皮擦",
           "quote": "写作库里八，读作橡皮擦",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "大面积散热孔，散热效果好不闷脚",
+          "quote": "鞋身大面积的散热孔不是摆设，鞋面像凉鞋，所以散热效果还是可以的，不会觉得闷脚",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "text": "压马路磨损也快",
-          "quote": "FLOW真就是那种不打球出门压马路都觉得磨损快",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "透气，适合夏天穿",
+          "quote": "因为透气，又轻，加上袜套穿着方便",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "但当软弹也是大幅度的提升了，所以就看你是要耐磨还是脚感了！",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "negative",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地灵敏，吸盘自动刹车不打滑",
+          "quote": "吸盘，自动刹车，没有声音，都是给我的感受",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
@@ -187,32 +244,36 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋面强度完全够用，侧面锁死",
+          "quote": "鞋面强度完全够用，特别是侧面，做动作安心的一批",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻凑合，不太稳",
+          "quote": "还算是凑合吧，只能说不太稳",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -221,18 +282,40 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "但当软弹也是大幅度的提升了，所以就看你是要耐磨还是脚感了！",
-          "source_id": "S3",
+          "quote": "防侧翻方面：前掌厚度适中，有外延但是不多，好在外侧有补强，还算是凑合吧，只能说不太稳，具体的就看你自己的脚踝力量了！",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "回弹是有的，像更有活力的react",
+          "quote": "回弹是有的，有点像更有活力的react",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -248,32 +331,65 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "鞋面强度，一个字，强！！！不仅仅是够用",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "就是后跟内置的港宝有些顶后脚跟，磨得慌",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "鞋面强度完全够用，特别是侧面，做动作安心的一批",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "还算是凑合吧，只能说不太稳",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "适合体重较轻的投手",
-      "quote": "体重较轻，投手，这就是神鞋",
-      "source_id": "S1"
+      "text": "尺码正常不偏码，鞋楦正常",
+      "quote": "我穿 45 的鞋正合适，尺码正常不偏码，鞋楦做的正常",
+      "source_id": "S5"
     },
     {
-      "text": "适合中型体重灵活射手",
-      "quote": "整体适合中型体重，跑动类型，灵活的射手们穿着",
-      "source_id": "S3"
+      "text": "鞋楦包容度高，大宽脚不压迫",
+      "quote": "所以这个鞋楦的包容度比较高，我大宽脚，侧面完全不压迫",
+      "source_id": "S4"
     },
     {
-      "text": "建议室内穿着",
-      "quote": "需要注意的就是室内穿着很重要",
-      "source_id": "S3"
+      "text": "鞋头落地有点顶脚趾",
+      "quote": "就是鞋头处在落地的时候有点顶脚，大拇指有些难受",
+      "source_id": "S5"
     }
   ],
   "best_for": [
-    "缓震"
+    "缓震",
+    "轻量",
+    "透气",
+    "抓地",
+    "回弹"
   ],
   "not_for": [
-    "包裹",
     "耐磨"
   ],
-  "caveats": [],
+  "caveats": [
+    "包裹",
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -284,7 +400,8 @@
       "published_at": "2020-11",
       "title": "库里8实战体验：只专注于像库里一样的“有钱人”？",
       "chars": 234,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -295,7 +412,8 @@
       "published_at": "2021-03",
       "title": "【ENZO】库里8实战测评+打分 新一代室内后卫神鞋",
       "chars": 359,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -306,10 +424,35 @@
       "published_at": "2026-04",
       "title": "【Sunzz潮课】UA Curry8 不耐磨丧良心的开端！",
       "chars": 266,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2072308",
+      "platform": "识货",
+      "author": "恩比德叫我爷爷",
+      "author_id": "",
+      "published_at": "2022-06",
+      "title": "打败你的是天真，不是无鞋",
+      "chars": 686,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5818900",
+      "platform": "识货",
+      "author": "Sunzz潮课",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "实战测评｜UA CURRY8 不耐磨丧良心的开端！",
+      "chars": 929,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1Nh411277y",
       "platform": "B站",
       "author": "极客鞋谈",
@@ -317,10 +460,11 @@
       "published_at": "2021-01",
       "title": "EP702_库里8长测+拆解：用心做旗舰，轻质新体验",
       "chars": 73,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1hF411p7SX",
       "platform": "B站",
       "author": "S凹麦",
@@ -328,10 +472,11 @@
       "published_at": "2022-01",
       "title": "curry库里8代实战测评",
       "chars": 32,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1aF411p7V7",
       "platform": "B站",
       "author": "S凹麦",
@@ -339,10 +484,11 @@
       "published_at": "2022-01",
       "title": "curry库里8代vs库里9代 实战对比测评",
       "chars": 59,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1cP411L7X9",
       "platform": "B站",
       "author": "养牛王",
@@ -350,99 +496,156 @@
       "published_at": "2022-08",
       "title": "库里8代，这双鞋有很多优点，但是我可能不会长期穿它实战……",
       "chars": 139,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 2,
+    "verified_claims": 17,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1511,
-      "completion_tokens": 768,
-      "total_tokens": 2279,
+      "prompt_tokens": 2611,
+      "completion_tokens": 1338,
+      "total_tokens": 3949,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 871
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 2099
     },
-    "latency_ms": 2567,
+    "latency_ms": 5085,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 2,
+      "claims_checked": 17,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 1898,
-        "completion_tokens": 249,
-        "total_tokens": 2147,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1770
+        "prompt_tokens": 9579,
+        "completion_tokens": 602,
+        "total_tokens": 10181,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 9323
       },
-      "latency_ms": 1195,
+      "latency_ms": 3183,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说库里8软弹大幅提升"
+          "reason": "明确说库里8缓震韧弹有飞跃"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确提库里8顶脚趾"
+          "polarity": "neutral",
+          "reason": "描述不软更韧回弹，中性配置描述"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文截断未表锁定不足"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说软弹大幅提升"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅标题口号非性能事实"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋面强度强锁脚"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确库里8 FLOW不耐磨"
+          "polarity": "pro",
+          "reason": "明确说编织牢固紧致不软塌"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论戏称库里8橡皮擦"
+          "reason": "明确说港宝顶脚跟磨得慌"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说整鞋轻如没穿"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说灵活轻盈"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "评论称FLOW压马路磨损快"
+          "reason": "明确说耐磨超级差"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说FLOW不耐磨"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确指库里8耐磨差"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持透气好"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持透气适合夏天"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "上下文明确抓地灵敏不打滑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持鞋面强度"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文承认防侧翻不太稳"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持回弹"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 10,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 5
+      "off_dim": 6,
+      "raw": 3
     },
-    "unknown_dims": 5,
-    "perf_claims": 3,
-    "covered_dims": 5,
+    "unknown_dims": 1,
+    "perf_claims": 10,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "透气",
-    "支撑",
-    "稳定",
     "颜值"
   ]
 }

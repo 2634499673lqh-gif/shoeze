@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "闪击8",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:30+0000",
+  "generated_at": "2026-12-08T09:39:22+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,36 +12,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ebbb327bb0072da6cf47f26264ecc4f0e90ebee075811cfab46d0b63606748df",
+  "evidence_hash": "24272376cec66b8501a0bc3768f405549f437e720e52fc03fd74ab1bf85cb68c",
   "corpus": {
-    "sources": 8,
-    "chars": 1203,
-    "rich_sources": 2
+    "sources": 10,
+    "chars": 2182,
+    "rich_sources": 4
   },
   "status": "ok",
-  "summary": "李宁闪击8汇总 8 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：缓震、包裹、颜值。短板：支撑。",
+  "summary": "李宁闪击8汇总 10 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、耐磨、抓地、回弹。短板：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "后跟有缓震，对小体重后卫友好",
-          "quote": "后跟也有缓震 对我这种小体重后卫真的太友好了",
+          "text": "后跟有缓震，小体重后卫够用",
+          "quote": "后跟也有缓震",
           "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "䨻科技中底缓震弹，落地舒服",
+          "quote": "缓震弹到离谱",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -80,116 +88,200 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "防侧翻角突出但鞋头收得太狠易崴脚",
-          "quote": "防侧翻角突出，但是鞋头处收得太狠，导致的脚十分容易像斜前方崴去",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "mixed",
-      "confidence": 0.3,
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "实战后的白红闪击8很帅",
-          "quote": "脏了的白红闪击8真的帅",
-          "source_id": "S8",
+          "text": "耐磨在线，外场水泥地能扛",
+          "quote": "耐磨表现也在线，外场水泥地照样能扛",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "突破、急停、起跳落地都很舒服，像脚下自带小弹簧一样～对膝盖党、爱跑动党都很友好👏 🛞【防滑耐磨，外场党狂喜】 鞋底抓地力很稳，变向的时候不容易打滑，安全感直接拉满！",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "🔷总结：闪击8⃣️夏季版较普通版做了一些修补提升，弥补了普通版出现的问题，更加贴合实战鞋的标签，现在价格也是比较能打，加上它透气的鞋面，夏季值得入手体验一波。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底抓地力稳，变向不易打滑",
+          "quote": "鞋底抓地力很稳，变向的时候不容易打滑",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "突破、急停、起跳落地都很舒服，像脚下自带小弹簧一样～对膝盖党、爱跑动党都很友好👏 🛞【防滑耐磨，外场党狂喜】 鞋底抓地力很稳，变向的时候不容易打滑，安全感直接拉满！",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "🔷支撑抗扭：鞋身中段的镂空托盘设计，大大加强了鞋身抗扭转，导管设计在勒紧鞋带后，在鞋身中段也能给到出色的包裹。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "🔷后跟包裹：后跟全包的硬质tpu支撑，搭配厚实的后跟填充，包裹锁定出色。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻角突出但鞋头收得太狠，易斜前方崴脚",
+          "quote": "防侧翻角突出，但是鞋头处收得太狠，导致的脚十分容易像斜前方崴去",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "场地感很好",
+          "quote": "场地感很好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.2,
+      "trust_weight": 1.8,
       "single_source": false,
       "raw_evidence": [
         {
+          "quote": "🔷中底科技：与此前闪击8⃣️普通版一样搭配全掌lightfoam，后掌䨻材质，但是比普通版更加的韧弹。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "🏀【脚感这块，直接真香】 䨻科技中底真的不是说说而已，缓震弹到离谱！",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
           "quote": "评论(21赞)：驭帅15穿40码穿篮球袜内长刚好，买闪击8怕磨后跟（驭帅15一开始磨后跟痛死了），买41会差很多吗[脸红]",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "con",
           "kind": "comment",
           "from_comment": true,
@@ -201,18 +293,25 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "尺码建议不要买大",
-      "quote": "不要再买大了",
-      "source_id": "S5"
+      "text": "夏季版鞋楦加宽，宽脚也舒适",
+      "quote": "鞋楦相对普通版稍微做了加宽",
+      "source_id": "S3"
+    },
+    {
+      "text": "鞋头内收不突兀，过渡自然不挤脚",
+      "quote": "鞋头内收不突兀，过渡自然不挤脚",
+      "source_id": "S2"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
-    "颜值"
+    "耐磨",
+    "抓地",
+    "回弹"
   ],
   "not_for": [
-    "支撑"
+    "稳定"
   ],
   "caveats": [],
   "sources": [
@@ -225,7 +324,8 @@
       "published_at": "2021-10",
       "title": "闪击8实战测评：吹得太狠 入手之前劝你看看",
       "chars": 476,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -236,10 +336,35 @@
       "published_at": "2022-02",
       "title": "可能是目前最好的国产后卫鞋！李宁闪击8实战测评",
       "chars": 264,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2112655",
+      "platform": "识货",
+      "author": "LamAllen",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "实战性能更强悍的夏季版！",
+      "chars": 598,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5790236",
+      "platform": "识货",
+      "author": "雪儿飞花",
+      "author_id": "",
+      "published_at": "2026-03",
+      "title": "🔥家人们！李宁闪击8也太会打了吧🏀⚡️",
+      "chars": 381,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV15S4y1d7fc",
       "platform": "B站",
       "author": "程师傅_",
@@ -247,10 +372,11 @@
       "published_at": "2021-11",
       "title": "【李宁闪击8】个人实战体验分享",
       "chars": 50,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S4",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1CT4y197Gf",
       "platform": "B站",
       "author": "S凹麦",
@@ -258,10 +384,11 @@
       "published_at": "2021-11",
       "title": "闪击8代实战长测：后卫鞋年度Top5之一",
       "chars": 87,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1uL411j7FR",
       "platform": "B站",
       "author": "阿蛟1991",
@@ -269,10 +396,11 @@
       "published_at": "2021-12",
       "title": "买了两个尺码，评测闪击8尺码大小 不要再买大了！！！！",
       "chars": 106,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1bR4y1L7NQ",
       "platform": "B站",
       "author": "张园长游乐园",
@@ -280,10 +408,11 @@
       "published_at": "2022-02",
       "title": "球鞋测评-李宁闪击8相见恨晚，不打后卫也爱穿的后卫鞋。",
       "chars": 98,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV183411p7Qe",
       "platform": "B站",
       "author": "阿旭刚好170",
@@ -291,10 +420,11 @@
       "published_at": "2022-03",
       "title": "这缺点你能忍？闪击8实战测评（3）",
       "chars": 40,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1tG4y1R7xE",
       "platform": "B站",
       "author": "千扉の痛",
@@ -302,89 +432,150 @@
       "published_at": "2022-12",
       "title": "实战后的闪击8更帅",
       "chars": 82,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 1,
+    "verified_claims": 7,
+    "dropped_claims": 9,
     "usage": {
-      "prompt_tokens": 1614,
-      "completion_tokens": 625,
-      "total_tokens": 2239,
+      "prompt_tokens": 2363,
+      "completion_tokens": 1195,
+      "total_tokens": 3558,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1614
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1851
     },
-    "latency_ms": 2239,
+    "latency_ms": 6816,
     "verifier": {
       "ok": true,
-      "claims_checked": 5,
-      "dropped": 1,
+      "claims_checked": 16,
+      "dropped": 9,
       "usage": {
-        "prompt_tokens": 1527,
-        "completion_tokens": 180,
-        "total_tokens": 1707,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1527
+        "prompt_tokens": 6452,
+        "completion_tokens": 567,
+        "total_tokens": 7019,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6196
       },
-      "latency_ms": 807,
+      "latency_ms": 2935,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说闪击八后跟有缓震"
+          "reason": "评论明确说闪击8后跟有缓震"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说闪击八包裹极致"
+          "reason": "引文直接支持缓震弹落地舒服"
         },
         "c3": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "评论指闪击八易崴脚"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是闪击7而非目标鞋"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "缓震不能推出支撑"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说闪击8包裹极致"
         },
         "c5": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是夏季版非目标鞋"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是夏季版非目标鞋"
+        },
+        "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说白红闪击8帅"
+          "reason": "引文直接支持耐磨在线"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是夏季版非目标鞋"
+        },
+        "c9": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "说的是夏季版非目标鞋"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持抓地稳"
+        },
+        "c11": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文指夏季版非目标款"
+        },
+        "c12": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文指夏季版非目标款"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说易崴脚"
+        },
+        "c14": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文说闪击7更稳定"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定场地感好"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文未提颜值能打"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 6,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 1,
-      "raw": 1
+      "raw": 8
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 1,
+    "perf_claims": 6,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "耐磨",
-    "透气",
-    "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
+    "轻量"
   ]
 }
