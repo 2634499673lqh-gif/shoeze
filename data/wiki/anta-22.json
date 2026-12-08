@@ -7,7 +7,7 @@
     "轻狂2",
     "轻狂 2"
   ],
-  "generated_at": "2026-12-08T07:21:24+0000",
+  "generated_at": "2026-12-08T08:46:20+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,21 +15,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "6ac4161f65b61fa5070eff85b3a341c32065e71e379e1aeddc52a9b0136957ed",
+  "evidence_hash": "b5a8795a463f8d60361d0b8ff0403bf7881e4e77026fa66598c3e46b5cd196c3",
   "corpus": {
-    "sources": 6,
-    "chars": 1736,
-    "rich_sources": 3
+    "sources": 8,
+    "chars": 2522,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "安踏轻狂2汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：缓震、包裹、耐磨、颜值。",
+  "summary": "安踏轻狂2汇总 8 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、耐磨、支撑、稳定、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "ALTI-FLASH中底缓震够用，软弹韧兼顾",
@@ -38,35 +38,59 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+        },
         {
-          "text": "整体包裹极致，脚在鞋里几乎动弹不得",
-          "quote": "整体的包裹非常极致，从脚面到后跟，全方位的极致贴合，脚在鞋里几乎就是动弹不得",
-          "source_id": "S2",
+          "text": "中底缓震软弹明显，但强度大后有衰减",
+          "quote": "中底缓震明显感受得到软弹(强度比赛多了多少有一些衰减）",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "整体包裹极致，脚在鞋里几乎动弹不得",
+          "quote": "整体的包裹非常极致，从脚面到后跟，全方位的极致贴合",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹舒适，鞋脚一体性好",
+          "quote": "包裹很舒适，对比首发的几个配色，在这次新品上填充的更加饱满，鞋脚一体型很好",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "极致包裹，脚踝锁定优秀",
+          "quote": "极致包裹，对于脚踝的锁定优秀",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -107,8 +131,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "耐磨表现优秀，几乎0磨损",
-          "quote": "耐磨是安踏球鞋一贯的优点，几乎0磨损，本次轻狂二代表现的可以说是十分优秀",
+          "text": "耐磨优秀，几乎0磨损",
+          "quote": "耐磨是安踏球鞋一贯的优点，几乎0磨损",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -160,116 +184,105 @@
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.7,
-      "single_source": false,
-      "raw_evidence": [
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "我们来看官方对于这款球鞋的介绍：A-SHOCK FIBER鞋面兼具强韧与透气，前掌特别采用TPU+织带设计，侧向支撑，锁定前掌，提供极致包裹。",
+          "text": "前掌TPU+织带设计提供侧向支撑",
+          "quote": "前掌特别采用TPU+织带设计，侧向支撑，锁定前掌",
           "source_id": "S2",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "②抗扭：10分 在这双安踏轻狂2代实战篮球鞋的中足部分，搭",
-          "source_id": "S3",
+          "text": "前掌加宽设计，急停变相给足配置",
+          "quote": "抗扭绝对没问题，在前掌也做了加宽设计，做急停，变相都是给足了配置",
+          "source_id": "S4",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹，透明耐磨橡胶底搭配足中稳定科技，整体以黑色作为主色调，辅以蓝色，白色和沙茶绿点缀细节。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "安踏 轻狂2代 实战测评：保护性稳定性优异！",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.7,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹，透明耐磨橡胶底搭配足中稳定科技，整体以黑色作为主色调，辅以蓝色，白色和沙茶绿点缀细节。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "一上脚就能感觉出中底的存在，但是不属于那种很软的脚感，差不多软，弹，韧兼顾。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "黑白沙茶绿配色很街头",
+          "text": "外底延伸很好防止侧翻",
+          "quote": "外底的延伸很好的防止侧翻",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "ALTI-FLASH中底高能回弹",
+          "quote": "搭载ALTI-FL ASH中底科技充分缓震，高能回弹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "配色很街头，颜值在线",
           "quote": "开箱第一刻觉得这个配色很街头",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "颜值爆炸，糖果配色个人很喜欢",
+          "quote": "颜值爆炸",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
@@ -281,15 +294,23 @@
       "source_id": "S2"
     },
     {
-      "text": "43码不偏码",
-      "quote": "尺码 43码（不偏码）",
-      "source_id": "S3"
+      "text": "正常脚型可选，高脚背也ok",
+      "quote": "适合脚型:正常脚型，高脚背也ok",
+      "source_id": "S5"
+    },
+    {
+      "text": "正常尺码，参考内长",
+      "quote": "尺码推荐:正常尺码，参考内长",
+      "source_id": "S5"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
     "耐磨",
+    "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [],
@@ -333,6 +354,30 @@
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1754477",
+      "platform": "识货",
+      "author": "north777",
+      "author_id": "",
+      "published_at": "2021-12",
+      "title": "安踏性价比天花板？",
+      "chars": 392,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2451796",
+      "platform": "识货",
+      "author": "小姚莫得感情",
+      "author_id": "",
+      "published_at": "2023-03",
+      "title": "｜👟先来说说综合评价吧：",
+      "chars": 394,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1f44y1r7FC",
       "platform": "B站",
       "author": "天天鞋评",
@@ -344,7 +389,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1xZ4y1d7MN",
       "platform": "B站",
       "author": "S凹麦",
@@ -356,7 +401,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1tT411278w",
       "platform": "B站",
       "author": "波比1006",
@@ -369,110 +414,127 @@
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 6,
+    "verified_claims": 12,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1938,
-      "completion_tokens": 947,
-      "total_tokens": 2885,
+      "prompt_tokens": 2498,
+      "completion_tokens": 1204,
+      "total_tokens": 3702,
       "prompt_tokens_details": {
-        "cached_tokens": 128
+        "cached_tokens": 1024
       },
-      "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 1810
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 1474
     },
-    "latency_ms": 3331,
+    "latency_ms": 4010,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 6,
+      "claims_checked": 13,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 4329,
-        "completion_tokens": 343,
-        "total_tokens": 4672,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 4201
+        "prompt_tokens": 5623,
+        "completion_tokens": 496,
+        "total_tokens": 6119,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 4855
       },
-      "latency_ms": 1319,
+      "latency_ms": 2331,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "上下文明确轻狂2代，直接支持"
+          "reason": "引文明确说轻狂2代缓震够用软弹韧兼顾"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "官方介绍配置，非实测结论"
+          "reason": "引文直接支持软弹及衰减"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实测直接支持包裹极致"
+          "reason": "引文直接支持极致包裹动弹不得"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "官方配置描述，非实测"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持包裹舒适鞋脚一体"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实测直接支持耐磨优秀"
+          "reason": "引文直接支持极致包裹脚踝锁定"
         },
         "c6": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "官方配置描述，非实测"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持耐磨几乎0磨损"
         },
         "c7": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅标题，无正文支撑"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述前掌TPU织带侧向支撑"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅标题，无正文支撑"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持前掌加宽急停变相配置"
         },
         "c9": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "官方宣传语，非实测"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持外底延伸防侧翻"
         },
         "c10": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅标题无正文支撑"
+        },
+        "c11": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "个人主观评价，直接支持"
+          "reason": "引文明确说轻狂二代中底高能回弹"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称该配色很街头，正面评价"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称颜值爆炸且个人喜欢"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 10,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 1,
-      "raw": 9
+      "raw": 3
     },
-    "unknown_dims": 2,
-    "perf_claims": 3,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 10,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "抓地",
-    "颜值"
+    "抓地"
   ]
 }

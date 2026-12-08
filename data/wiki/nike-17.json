@@ -9,7 +9,7 @@
     "字母哥5",
     "字母哥 5"
   ],
-  "generated_at": "2026-12-08T02:18:08+0000",
+  "generated_at": "2026-12-08T08:48:46+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,24 +17,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "18b39504b7f344abed77c12748745fbe8c2ff7d5ef87e689ff41695eaebd1693",
+  "evidence_hash": "2c18cc9b52ba751f471d15e139638f9f8057d9ae5efb82c232983aedfd7e41ba",
   "corpus": {
-    "sources": 8,
-    "chars": 2169,
-    "rich_sources": 5
+    "sources": 9,
+    "chars": 2696,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "耐克Freak 5汇总 8 个真实来源、16 条可核验说法（覆盖 6/10 维）。优势：包裹、轻量、抓地、支撑。存在分歧：缓震、稳定。",
+  "summary": "耐克Freak 5汇总 9 个真实来源、25 条可核验说法（覆盖 9/10 维）。优势：包裹、轻量、抓地、回弹。短板：透气。存在分歧：缓震、耐磨、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "3 个来源说法不一（1 正 / 2 负 / 1 中性）",
-      "evidence_sources": 3,
+      "confidence": 0.7,
+      "consensus": "4 个来源说法不一（1 正 / 3 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "缓震中规中矩，不软弹也不硬，够用",
+          "text": "前掌Zoom回弹迅速，起跳无卸力",
+          "quote": "前掌Zoom回弹迅速，起跳无卸力",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "缓震中规中矩，不软弹也不硬够用",
           "quote": "缓震方面，中规中矩，我感觉说不上软弹，但也不硬，够用",
           "source_id": "S5",
           "polarity": "neutral",
@@ -50,27 +58,27 @@
           "kind": "off_dim"
         },
         {
-          "text": "内场缓震能适配到180斤",
-          "quote": "内场缓震也能适配到180斤",
-          "source_id": "S4",
-          "polarity": "pro",
+          "text": "中底泡棉易衰减，降低缓震极限",
+          "quote": "中底泡棉易衰减，长期使用会降低缓震极限与动态锁定效果",
+          "source_id": "S6",
+          "polarity": "con",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         },
         {
           "text": "前面气垫衰减严重",
-          "quote": "前面气垫衰减严重",
+          "quote": "打了四五场 前面气垫衰减严重",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -96,9 +104,17 @@
           "kind": "fit"
         },
         {
-          "text": "鞋脚一体性不错",
-          "quote": "首先鞋脚一体性不错",
-          "source_id": "S5",
+          "text": "脚型适配性广且包裹出色",
+          "quote": "脚型适配性广且包裹出色",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "磨合后鞋脚一体感强",
+          "quote": "磨合后鞋脚一体感强",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -113,14 +129,22 @@
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "重量很轻，44.5码单只360多克",
+          "text": "重量很轻，44.5码单只360多g",
           "quote": "很轻 不论是实际重量还是体感都很轻 44.5码单只360多g",
           "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋身轻盈，44.5码单只约380g",
+          "quote": "鞋身轻盈（44.5码单只约380g）",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -135,80 +159,116 @@
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
       "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底耐用性可圈可点，适配多种场地",
+          "quote": "外底耐用性可圈可点，国内版XDR材质搭配深纹路，能适配塑胶地、油漆地等多种场地",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "纹路细密，外场水泥地劝退",
+          "quote": "抓地力不挑场地，但纹路细密，外场水泥地劝退",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "3. 横移与变向抓地优秀，外底纹路类似全人字纹，木地板抓地干脆，抗灰抗潮，前掌内侧设计提升变向反应性，动态锁定效果佳。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气性一般，长时间实战略闷热",
+          "quote": "透气性一般，内层大面积加固覆盖，仅少量缝隙透气，长时间实战略闷热",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
       "claims": [
         {
           "text": "抓地力不错，吸灰控制还好",
-          "quote": "抓地力也不错 吸灰控制还好 起码不拉跨",
+          "quote": "抓地力也不错 吸灰控制还好",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "抓地力不挑场地，但纹路细密外场劝退",
-          "quote": "抓地力不挑场地，但纹路细密，外场水泥地劝退",
-          "source_id": "S4",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "室内木地板防滑很好，潮湿天气也在线",
+          "text": "室内木地板防滑很好，潮湿也在线",
           "quote": "在室内木地板防滑很好，沈阳前段时间天天下雨潮的一p，但这鞋防滑也在线",
           "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底纹路类似全人字纹，木地板抓地干脆",
+          "quote": "外底纹路类似全人字纹，木地板抓地干脆，抗灰抗潮",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
       "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
@@ -220,19 +280,27 @@
           "kind": "perf"
         },
         {
-          "text": "鞋面强度、动态鞋脚一体适配各位置",
-          "quote": "鞋面强度、动态鞋脚一体，适配各位置选择",
-          "source_id": "S4",
+          "text": "内侧支撑结构能合理固定脚部",
+          "quote": "内侧支撑结构能合理固定脚部，避免不适",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
+        },
+        {
+          "text": "中足无内置抗扭片，极限弹跳力传导虚浮",
+          "quote": "中足无内置抗扭片，极限弹跳时力传导稍显虚浮，形变恢复慢，长期实战可能影响刚性",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
@@ -252,7 +320,7 @@
         {
           "text": "中底偏软，力量大时不够稳定",
           "quote": "字母哥5结构不错，中底偏软，力量大时不够稳定",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -277,33 +345,32 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
-      "single_source": false,
-      "raw_evidence": [
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "2.鞋垫略滑，需更换一副5mm慢回弹防滑鞋垫。",
-          "source_id": "S4",
+          "text": "前掌Zoom回弹迅速，起跳无卸力",
+          "quote": "前掌Zoom回弹迅速，起跳无卸力",
+          "source_id": "S6",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "缓震方面，中规中矩，我感觉说不上软弹，但也不硬，够用。",
-          "source_id": "S5",
+          "text": "启动很快",
+          "quote": "启动很快",
+          "source_id": "S1",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -324,12 +391,38 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "内场缓震也能适配到180斤",
-        "source_id": "S4"
+        "quote": "前掌Zoom回弹迅速，起跳无卸力",
+        "source_id": "S6"
       },
       "con": {
         "quote": "除了感觉不到气垫 别的都算是不错",
         "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "外底耐用性可圈可点，国内版XDR材质搭配深纹路，能适配塑胶地、油漆地等多种场地",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "抓地力不挑场地，但纹路细密，外场水泥地劝退",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "前掌外侧看似材料薄 但是侧面有跟鞋带连接的皮质条带加固 包裹支撑没问题",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "中足无内置抗扭片，极限弹跳时力传导稍显虚浮，形变恢复慢，长期实战可能影响刚性",
+        "source_id": "S6"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -342,7 +435,7 @@
       },
       "con": {
         "quote": "字母哥5结构不错，中底偏软，力量大时不够稳定",
-        "source_id": "S7"
+        "source_id": "S8"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -354,9 +447,9 @@
       "source_id": "S4"
     },
     {
-      "text": "开始有点夹脚，磨合一场后好不少",
-      "quote": "这freak5虽然开始也有点夹脚，但磨合一场之后就能好不少",
-      "source_id": "S5"
+      "text": "脚趾特宽者易引发拇外翻，需谨慎选择",
+      "quote": "脚趾特宽者穿着易引发拇外翻，需谨慎选择",
+      "source_id": "S6"
     },
     {
       "text": "静态拇外翻可忽略，动态急停多会有轻微压迫",
@@ -364,20 +457,24 @@
       "source_id": "S4"
     },
     {
-      "text": "完全没有拇外翻的感觉",
-      "quote": "完全没有拇外翻的感觉",
-      "source_id": "S3"
+      "text": "开始有点夹脚，磨合一场后好不少",
+      "quote": "这freak5虽然开始也有点夹脚，但磨合一场之后就能好不少",
+      "source_id": "S5"
     }
   ],
   "best_for": [
     "包裹",
     "轻量",
     "抓地",
-    "支撑"
+    "回弹"
   ],
-  "not_for": [],
+  "not_for": [
+    "透气"
+  ],
   "caveats": [
     "缓震",
+    "耐磨",
+    "支撑",
     "稳定"
   ],
   "sources": [
@@ -390,7 +487,8 @@
       "published_at": "2023-07",
       "title": "NIKE字母哥ZOOM FREAK5实战感受！",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -401,7 +499,8 @@
       "published_at": "2023-07",
       "title": "Not bad？字母哥5实战测评！比4好但仍然缺乏亮点！听说字母哥已现身中国西安？/NIKE FREAK5",
       "chars": 214,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -412,7 +511,8 @@
       "published_at": "2023-08",
       "title": "【ENZO】好喷不好测！字母哥5代 (Freak5) 超详尽实战测评",
       "chars": 337,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -423,7 +523,8 @@
       "published_at": "2026-11",
       "title": "2026了，还有穿字母哥5实战的吗？Nike zoom freak 5实战长测",
       "chars": 417,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -434,10 +535,23 @@
       "published_at": "2024-08",
       "title": "字母freak5，被低估的实战好鞋？",
       "chars": 594,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5599068",
+      "platform": "识货",
+      "author": "爱测评的ED",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "字母哥5代实战测评：槽点虽有但实战真香！",
+      "chars": 527,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1h94y137yh",
       "platform": "B站",
       "author": "DoctorMA科研了吗",
@@ -445,10 +559,11 @@
       "published_at": "2023-11",
       "title": "实战分享‼️Nike freak5 字母哥5代。你可能错过了一双好鞋。",
       "chars": 76,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1sC41137Gr",
       "platform": "B站",
       "author": "猫炳聊鞋",
@@ -456,10 +571,11 @@
       "published_at": "2024-04",
       "title": "【对比分享】Nike freak5 VS kobe5 protro 字母哥5太好穿但脚趾好痛",
       "chars": 169,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1LfWQeZEi6",
       "platform": "B站",
       "author": "鞋疯报告",
@@ -467,151 +583,204 @@
       "published_at": "2024-08",
       "title": "字母哥Freak 6 比 Freak 5 强在哪儿？详细对比来啦！",
       "chars": 104,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 16,
+    "verified_claims": 25,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2266,
-      "completion_tokens": 1345,
-      "total_tokens": 3611,
+      "prompt_tokens": 2674,
+      "completion_tokens": 1832,
+      "total_tokens": 4506,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2266
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1394
     },
-    "latency_ms": 4225,
+    "latency_ms": 5299,
     "verifier": {
       "ok": true,
-      "claims_checked": 16,
+      "claims_checked": 25,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 5721,
-        "completion_tokens": 569,
-        "total_tokens": 6290,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 5593
+        "prompt_tokens": 10077,
+        "completion_tokens": 891,
+        "total_tokens": 10968,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9693
       },
-      "latency_ms": 2735,
+      "latency_ms": 4268,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "明确说freak5缓震中规中矩"
+          "polarity": "pro",
+          "reason": "引文明确说前掌Zoom回弹迅速"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论说感觉不到气垫"
+          "polarity": "neutral",
+          "reason": "中规中矩够用，中性描述"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "长测称内场缓震适配180斤"
+          "polarity": "con",
+          "reason": "感觉不到气垫为负面"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称前掌气垫衰减严重"
+          "reason": "泡棉易衰减降低缓震极限"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "实战评论称包裹支撑没问题"
+          "polarity": "con",
+          "reason": "气垫衰减严重为负面"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "长测称包裹锁定适配各位置"
+          "reason": "包裹支撑没问题为肯定"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说鞋脚一体性不错"
+          "reason": "包裹锁定适配各位置为肯定"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "实测重量轻且给出克数"
+          "reason": "包裹出色为正面"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称很轻很稳"
+          "reason": "鞋脚一体感强为正面"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称抓地不错吸灰还好"
+          "reason": "重量很轻为正面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "引文直接描述抓地优缺点"
+          "polarity": "pro",
+          "reason": "明确说字母哥5且引文支持"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定室内防滑"
+          "reason": "评论明确指五代且支持"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称包裹支撑没问题"
+          "reason": "引文直接支持耐磨结论"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文肯定鞋面强度与一体性"
+          "polarity": "con",
+          "reason": "纹路细密水泥地劝退"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称很轻很稳"
+          "polarity": "con",
+          "reason": "透气一般闷热为负面"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确五代且肯定抓地"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确freak5且防滑在线"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持抓地"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确五代且肯定支撑"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持内侧支撑"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "引文指力量大时不够稳定"
+          "reason": "明确说字母哥5中足无抗扭片力传导虚浮"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说字母哥5很轻很稳"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说字母哥5中底偏软不够稳定"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接支持前掌Zoom回弹迅速"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说字母哥5启动很快"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
-      "config": 1,
+      "perf": 17,
+      "config": 0,
       "advice": 0,
       "fit": 3,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 3
+      "off_dim": 5,
+      "raw": 2
     },
-    "unknown_dims": 3,
-    "perf_claims": 8,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 17,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "耐磨",
-    "透气",
     "颜值"
   ]
 }

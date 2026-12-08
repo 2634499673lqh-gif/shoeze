@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "反伍3",
   "aliases": [],
-  "generated_at": "2026-12-04T06:32:50+0000",
+  "generated_at": "2026-12-08T08:34:49+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,22 +12,39 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "e358a2f090ea61dd833292138a7bbcf538e6d9779f66d073285f75cfab5aa09c",
+  "evidence_hash": "ba63f7764b8f1dac3921a44a09a4cd38fbc71198c29bb8540246c2be3cc64c5f",
   "corpus": {
-    "sources": 7,
-    "chars": 1756,
-    "rich_sources": 5
+    "sources": 11,
+    "chars": 2186,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "李宁反伍3汇总 7 个真实来源、3 条可核验说法（覆盖 2/10 维）。优势：颜值。存在分歧：耐磨。",
+  "summary": "李宁反伍3汇总 11 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：抓地、支撑、颜值。短板：轻量。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "高回弹缓震",
+          "quote": "高回弹+防滑耐磨",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "正常选码很快脚酸",
+          "quote": "正常选码情况下很快就会脚酸",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -51,9 +68,18 @@
       "label": "轻量",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋子有点重",
+          "quote": "鞋子有点重",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -63,31 +89,39 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "超级耐磨属性可驾驭各种场地",
-          "quote": "超级耐磨的属性也让它能驾驭各种场地",
-          "source_id": "S3",
+          "text": "外场耐磨抗造",
+          "quote": "外场实战耐磨抗造",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "该配色橡胶底无tuff OS不耐磨",
-          "quote": "打外场的兄弟们别选这个配色，橡胶底才有tuff OS，这个配色不耐磨的",
-          "source_id": "S6",
+          "text": "适合水泥地比较耐磨",
+          "quote": "适合水泥地，比较耐磨",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "该配色橡胶底不耐磨",
+          "quote": "这个配色不耐磨的",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
       "single_source": false
     },
     "breathability": {
@@ -105,28 +139,46 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防滑",
+          "quote": "高回弹+防滑耐磨",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中帮设计给到脚踝支撑",
+          "quote": "中帮设计给到脚踝稳稳支撑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
@@ -144,77 +196,100 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋翻科技加持，高回弹+防滑耐磨，外场实战耐磨抗造；",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有复古慵懒感",
+          "quote": "有那种复古的感觉，很慵懒",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
       "trust_weight": 0,
       "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "外观有复古慵懒感，蛮帅",
-          "quote": "我觉得三蛮帅的，有那种复古的感觉，很慵懒",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
     }
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "高回弹+防滑耐磨",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "正常选码情况下很快就会脚酸",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "超级耐磨的属性也让它能驾驭各种场地",
-        "source_id": "S3"
+        "quote": "外场实战耐磨抗造",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "打外场的兄弟们别选这个配色，橡胶底才有tuff OS，这个配色不耐磨的",
-        "source_id": "S6"
+        "quote": "这个配色不耐磨的",
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "宽脚型劝退，适合窄脚型后卫",
-      "quote": "适合中小型体重，突投结合，要求场地感和灵活性的窄脚型后卫们！这次宽脚型真的劝退呀！",
-      "source_id": "S3"
-    },
-    {
       "text": "宽脚高脚背偏平足慎选",
-      "quote": "但对脚型要求极高！宽脚高脚背、偏平足慎选！",
-      "source_id": "S7"
+      "quote": "宽脚高脚背、偏平足慎选",
+      "source_id": "S8"
     },
     {
-      "text": "正常选码易脚酸，尺码稍大感受好",
+      "text": "正常选码易脚酸，稍大感受好",
       "quote": "尺码稍大情况下感受还好，正常选码情况下很快就会脚酸",
       "source_id": "S1"
     }
   ],
   "best_for": [
+    "抓地",
+    "支撑",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "轻量"
+  ],
   "caveats": [
+    "缓震",
     "耐磨"
   ],
   "sources": [
@@ -227,7 +302,8 @@
       "published_at": "2023-04",
       "title": "为什么呢❓反伍3实战长测：学生党慎买❗️健康隐患需注意",
       "chars": 571,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -238,7 +314,8 @@
       "published_at": "2023-04",
       "title": "李宁反伍3实战测评：有一说一，这双鞋子远比我想象中的牛X很多！看完这四个维度你就懂了！",
       "chars": 220,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -249,7 +326,8 @@
       "published_at": "2024-03",
       "title": "【Sunzz潮课】李宁反伍3 Low 外场鞋里的天花板？",
       "chars": 416,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -260,7 +338,8 @@
       "published_at": "2023-03",
       "title": "丑的有底气❗反伍3实战测评：反伍2升级版",
       "chars": 155,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -271,10 +350,23 @@
       "published_at": "2023-04",
       "title": "【ENZO】别买反伍3！直接冲Ultra！反伍3Ultra实战测评",
       "chars": 203,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5587215",
+      "platform": "识货",
+      "author": "禾乃大王",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "外场实战党必冲！李宁反伍3篮球鞋，性能与性价比的双重暴击",
+      "chars": 163,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1kh4y1H7Bb",
       "platform": "B站",
       "author": "S凹麦",
@@ -282,10 +374,11 @@
       "published_at": "2023-04",
       "title": "反伍3实战测评:强度不足？和反伍2谁更强？",
       "chars": 137,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Sm4y1C7Y6",
       "platform": "B站",
       "author": "JYHchok锋",
@@ -293,68 +386,147 @@
       "published_at": "2023-05",
       "title": "反伍3实战测评",
       "chars": 54,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5970842",
+      "platform": "识货",
+      "author": "蜗牛 投三分球",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "挑战第四天，每天投进200个三分球",
+      "chars": 74,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5975311",
+      "platform": "识货",
+      "author": "蜗牛 投三分球",
+      "author_id": "",
+      "published_at": "2026-08",
+      "title": "挑战第六天，每天投进200个三分球",
+      "chars": 83,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6171347",
+      "platform": "识货",
+      "author": "Whynot30",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "反伍3高帮—为什么丑帅丑帅的？",
+      "chars": 110,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 3,
-    "dropped_claims": 0,
+    "verified_claims": 9,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1954,
-      "completion_tokens": 709,
-      "total_tokens": 2663,
+      "prompt_tokens": 2386,
+      "completion_tokens": 870,
+      "total_tokens": 3256,
       "prompt_tokens_details": {
-        "cached_tokens": 768
+        "cached_tokens": 1152
       },
-      "prompt_cache_hit_tokens": 768,
-      "prompt_cache_miss_tokens": 1186
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 1234
     },
-    "latency_ms": 2311,
+    "latency_ms": 3780,
     "verifier": {
       "ok": true,
-      "claims_checked": 3,
-      "dropped": 0,
+      "claims_checked": 10,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 1025,
-        "completion_tokens": 111,
-        "total_tokens": 1136,
+        "prompt_tokens": 2178,
+        "completion_tokens": 333,
+        "total_tokens": 2511,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 897
+        "prompt_cache_miss_tokens": 2050
       },
-      "latency_ms": 775,
+      "latency_ms": 1697,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说反伍3 Low超级耐磨"
+          "reason": "明确说反伍3高回弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称该配色不耐磨"
+          "reason": "正常选码脚酸"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确说鞋子有点重"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论称反伍3复古慵懒蛮帅"
+          "reason": "明确外场耐磨抗造"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确适合水泥地耐磨"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "该配色不耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确防滑"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确脚踝支撑"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称复古慵懒"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题指高帮版非目标"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 5,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 4,
+      "raw": 1
     },
-    "unknown_dims": 8,
-    "perf_claims": 3,
-    "covered_dims": 2,
+    "unknown_dims": 6,
+    "perf_claims": 5,
+    "covered_dims": 4,
     "thin_reason": null
   },
   "unknown_dimensions": [
@@ -362,9 +534,7 @@
     "包裹",
     "轻量",
     "透气",
-    "抓地",
-    "支撑",
     "稳定",
-    "回弹"
+    "颜值"
   ]
 }

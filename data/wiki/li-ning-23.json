@@ -9,7 +9,7 @@
     "yushuai14",
     "yushuai 14"
   ],
-  "generated_at": "2026-12-03T08:44:12+0000",
+  "generated_at": "2026-12-08T08:37:39+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,14 +17,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "46926ad227679b009ace92c19c0c8b4166f17384433b1ce7ca5d5de37363d267",
+  "evidence_hash": "28a9d3954a3dcb98f9deb6f04e736900fcc78464d1fecf23222db3eb4fd915d0",
   "corpus": {
-    "sources": 15,
-    "chars": 4925,
-    "rich_sources": 10
+    "sources": 18,
+    "chars": 5577,
+    "rich_sources": 13
   },
   "status": "ok",
-  "summary": "李宁驭帅14汇总 15 个真实来源、19 条可核验说法（覆盖 9/10 维）。优势：缓震、透气、支撑、回弹、颜值。短板：耐磨。存在分歧：包裹、抓地、稳定。",
+  "summary": "李宁驭帅14汇总 18 个真实来源、19 条可核验说法（覆盖 8/10 维）。优势：缓震、支撑、回弹、颜值。短板：耐磨。存在分歧：包裹、抓地、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -34,7 +34,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌䨻缓震效果很棒，前后掌过渡绵软舒服",
+          "text": "全掌䨻缓震效果很棒，前后过渡绵软舒服",
           "quote": "驭帅14䨻采用了全掌䨻作为中底科技，效果确实很棒",
           "source_id": "S7",
           "polarity": "pro",
@@ -42,7 +42,7 @@
           "kind": "config"
         },
         {
-          "text": "后掌缓震不错，鞋垫有下陷感",
+          "text": "后掌缓震不错，鞋垫带来明显下陷感",
           "quote": "后掌缓震不错，注意这里是指后掌",
           "source_id": "S8",
           "polarity": "pro",
@@ -52,19 +52,19 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.85
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 3,
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "拉紧鞋带后包裹体验非常优秀，可用极致形容",
+          "text": "拉紧鞋带后包裹体验极致优秀",
           "quote": "拉紧鞋带后的包裹体验是非常优秀的，可以用极致来形容",
           "source_id": "S9",
           "polarity": "pro",
@@ -72,17 +72,25 @@
           "kind": "perf"
         },
         {
-          "text": "前掌略空，喜欢极致包裹的会不喜欢",
-          "quote": "前掌仍然略空，喜欢鞋头有脚趾微调整空间的朋友会觉得不错，喜欢鞋头极致包裹的会不喜欢",
-          "source_id": "S5",
-          "polarity": "con",
+          "text": "低帮包裹不错，非常跟脚",
+          "quote": "确实包裹非常不错，耐克我穿40.5，这个41也一点不大，低帮鞋也完全没有掉后跟的意思，非常跟脚",
+          "source_id": "S8",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
+          "text": "前掌略空，鞋头包裹非极致",
+          "quote": "前掌仍然略空，喜欢鞋头有脚趾微调整空间的朋友会觉得不错",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
           "text": "前段锁定有问题，急停脚会侧滑",
           "quote": "感觉前段锁定有点问题，不知道为什么前段锁定没反伍2好，挺懵的，急停脚会侧滑",
-          "source_id": "S14",
+          "source_id": "S17",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -90,9 +98,9 @@
       ],
       "coverage": "conflict",
       "source_count": 3,
-      "single_source": false,
       "authors": 3,
-      "trust_weight": 2.45
+      "trust_weight": 2.45,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -103,6 +111,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
       "single_source": false,
       "raw_evidence": [
         {
@@ -121,9 +131,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.7
+      ]
     },
     "durability": {
       "label": "耐磨",
@@ -141,7 +149,7 @@
           "kind": "config"
         },
         {
-          "text": "䨻材料外露导致不耐刮问题仍然存在",
+          "text": "䨻材料外露不耐刮问题仍存在",
           "quote": "䨻材料外露而带来的不耐刮问题仍然存在",
           "source_id": "S5",
           "polarity": "con",
@@ -151,6 +159,8 @@
       ],
       "coverage": "weak",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
       "single_source": false,
       "raw_evidence": [
         {
@@ -169,54 +179,53 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.7
+      ]
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
       "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "外层MONO纱鞋面强韧透气",
-          "quote": "外层MONO纱鞋面强韧透气",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.85
+      "trust_weight": 0.85,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "它由MONO纱外壳＋独立后跟TPU+织物内靴(鞋面/鞋舌/鞋帮三处厚度强度透气性贴合度完全不同)＋180°TPU+全掌䨻+3/4 3D碳板+外底组成。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "鞋面上，双层材质在舒适型，耐用性，透气，包裹都进行了升级，内靴一体编织中加入了TPU线，后跟海绵填充很扎实，可以代替初级护踝，外层MONO纱鞋面强韧透气。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "外场塑胶地抓地力优秀，甚至抓地过剩",
-          "quote": "这双鞋我实战中真的不滑，甚至抓地力非常好，没有打滑过，甚至出现抓地过剩的情况",
+          "text": "外场塑胶地抓地优秀，未打滑",
+          "quote": "这双鞋我实战中真的不滑，甚至抓地力非常好，没有打滑过",
           "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "在瓷砖地侧向蹬地差点劈叉，防滑差",
-          "quote": "在家里的瓷砖地做了一个侧向蹬地，差点劈了个叉",
-          "source_id": "S7",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         },
         {
           "text": "室内木地板抓地中规中矩",
@@ -225,10 +234,20 @@
           "polarity": "neutral",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "瓷砖地侧向蹬地打滑严重",
+          "quote": "在家里的瓷砖地做了一个侧向蹬地，差点劈了个叉",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
       "single_source": true,
       "raw_evidence": [
         {
@@ -239,19 +258,17 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.85
+      ]
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "异形碳板与䨻科技带来很好的足弓支撑",
+          "text": "异形碳板与䨻带来很好足弓支撑",
           "quote": "肉眼可见的异形碳板以及䨻科技的加持给我带来很好的足弓支撑",
           "source_id": "S9",
           "polarity": "pro",
@@ -259,7 +276,15 @@
           "kind": "fit"
         },
         {
-          "text": "后跟海绵填充扎实，可代替初级护踝",
+          "text": "低帮防侧翻不错，结构合理",
+          "quote": "虽然是低帮鞋，但是防侧翻做的不错，而且整体的结构也非常合理",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟海绵填充扎实可代替初级护踝",
           "quote": "后跟海绵填充很扎实，可以代替初级护踝",
           "source_id": "S5",
           "polarity": "pro",
@@ -269,6 +294,8 @@
       ],
       "coverage": "weak",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
       "single_source": false,
       "raw_evidence": [
         {
@@ -287,20 +314,18 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.7
+      ]
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "低帮但防侧翻做的不错，整体结构合理",
-          "quote": "虽然是低帮鞋，但是防侧翻做的不错，而且整体的结构也非常合理",
+          "text": "防侧翻做的不错，整体结构合理",
+          "quote": "防侧翻做的不错，而且整体的结构也非常合理",
           "source_id": "S8",
           "polarity": "pro",
           "verified": true,
@@ -317,9 +342,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.6
+      "trust_weight": 1.6,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -329,7 +354,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "碳板延伸至前掌，增加启动推进感",
+          "text": "碳板延伸前掌增加启动推进感",
           "quote": "碳板延伸至前掌，增加了启动推进感",
           "source_id": "S5",
           "polarity": "pro",
@@ -337,7 +362,7 @@
           "kind": "config"
         },
         {
-          "text": "碳板提供刚性，有一丢丢弹力但不明显",
+          "text": "碳板提供刚性，有一丢丢弹力",
           "quote": "碳板也能提供不错的刚性，有一丢丢弹力，但是不明显",
           "source_id": "S8",
           "polarity": "neutral",
@@ -347,41 +372,35 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值毫无争议获胜，上脚颜色加成好看",
+          "text": "颜值毫无争议获胜",
           "quote": "颜值这方面我觉得驭帅14䨻应该是毫无争议的获胜",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
-        },
-        {
-          "text": "鞋身圆润流线感强，夜光效果酷炫",
-          "quote": "整体鞋身圆润，同时流线感很强",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
       "single_source": false,
       "raw_evidence": [
         {
           "quote": "今日上脚一款驭帅14䨻果酸绿，也被大家称为莫吉托，配置方面搭载了全掌䨻，异形碳板。性能强悍，颜值出众！",
-          "source_id": "S14",
+          "source_id": "S17",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -395,9 +414,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.6
+      ]
     }
   },
   "controversies": [
@@ -409,7 +426,7 @@
         "source_id": "S9"
       },
       "con": {
-        "quote": "前掌仍然略空，喜欢鞋头有脚趾微调整空间的朋友会觉得不错，喜欢鞋头极致包裹的会不喜欢",
+        "quote": "前掌仍然略空，喜欢鞋头有脚趾微调整空间的朋友会觉得不错",
         "source_id": "S5"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -418,7 +435,7 @@
       "dim": "grip",
       "topic": "抓地",
       "pro": {
-        "quote": "这双鞋我实战中真的不滑，甚至抓地力非常好，没有打滑过，甚至出现抓地过剩的情况",
+        "quote": "这双鞋我实战中真的不滑，甚至抓地力非常好，没有打滑过",
         "source_id": "S10"
       },
       "con": {
@@ -431,7 +448,7 @@
       "dim": "stability",
       "topic": "稳定",
       "pro": {
-        "quote": "虽然是低帮鞋，但是防侧翻做的不错，而且整体的结构也非常合理",
+        "quote": "防侧翻做的不错，而且整体的结构也非常合理",
         "source_id": "S8"
       },
       "con": {
@@ -448,19 +465,18 @@
       "source_id": "S3"
     },
     {
-      "text": "正常脚型选李宁42码，对应Nike42.5",
-      "quote": "李宁篮球鞋我穿的都是42码，us9码，对应nike42.5码",
+      "text": "正常脚型选同码，包裹极致",
+      "quote": "我是正常脚型，不宽不瘦，正常足弓。李宁篮球鞋我穿的都是42码",
       "source_id": "S9"
     },
     {
-      "text": "偏瘦脚觉得包裹好，41码不大",
+      "text": "偏瘦脚选41码，包裹紧致不掉跟",
       "quote": "耐克我穿40.5，这个41也一点不大",
       "source_id": "S8"
     }
   ],
   "best_for": [
     "缓震",
-    "透气",
     "支撑",
     "回弹",
     "颜值"
@@ -478,325 +494,391 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1C44y1r7oP",
       "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
       "published_at": "2021-05",
       "title": "李宁驭帅14䨻高低帮对比评测！你们更喜欢哪个?评论区告诉我！",
       "chars": 243,
       "rich": true,
-      "author": "叶全错_球鞋显V镜",
-      "author_id": "53432014"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1N34y1J7Wj",
       "platform": "B站",
+      "author": "凌幕-",
+      "author_id": "172208290",
       "published_at": "2022-07",
       "title": "驭帅14䨻 莫吉托配色开箱上脚，养生实战",
       "chars": 222,
       "rich": true,
-      "author": "凌幕-",
-      "author_id": "172208290"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1a8411V73G",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2022-12",
       "title": "《窄鞋楦的危害》-以驭帅14普通版的实战测评为例！",
       "chars": 316,
       "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1dA411m7yf",
       "platform": "B站",
+      "author": "千宇ACL",
+      "author_id": "3461569771998021",
       "published_at": "2023-02",
       "title": "二十多场的感受——驭帅14䨻实战长测❗",
       "chars": 168,
       "rich": true,
-      "author": "千宇ACL",
-      "author_id": "3461569771998021"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://m.hupu.com/bbs-share/39681458.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/39681458.html",
       "published_at": "2020-12",
       "title": "#Piki实战# 李宁驭帅14䨻详细介绍 & 360度无死角图片",
       "chars": 593,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/39681458.html"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://m.hupu.com/bbs-share/40684931.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/40684931.html",
       "published_at": "2021-01",
       "title": "WOW9 驭帅14四雷   今年鞋圈实战之王的双响炮",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/40684931.html"
+      "asr": false
     },
     {
       "id": "S7",
       "url": "https://m.hupu.com/bbs-share/41810057.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/41810057.html",
       "published_at": "2021-03",
       "title": "AJ35和驭帅14䨻的实战对比测评",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/41810057.html"
+      "asr": false
     },
     {
       "id": "S8",
       "url": "https://m.hupu.com/bbs-share/46540709.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/46540709.html",
       "published_at": "2021-12",
       "title": "驭帅14䨻实战体验，给想买的人一些参考",
       "chars": 590,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/46540709.html"
+      "asr": false
     },
     {
       "id": "S9",
       "url": "https://m.hupu.com/bbs-share/53996656.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/53996656.html",
       "published_at": "2022-05",
       "title": "第一届-全民测评大赛 驭帅14䨻low实战测评",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/53996656.html"
+      "asr": false
     },
     {
       "id": "S10",
       "url": "https://m.hupu.com/bbs-share/56211896.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/56211896.html",
       "published_at": "2022-10",
       "title": "驭帅14䨻环保配色实战测评",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/56211896.html"
+      "asr": false
     },
     {
       "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=876318",
+      "platform": "识货",
+      "author": "方的好物",
+      "author_id": "",
+      "published_at": "2020-11",
+      "title": "｜驭帅14low",
+      "chars": 209,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=990061",
+      "platform": "识货",
+      "author": "皮_蛋",
+      "author_id": "",
+      "published_at": "2021-01",
+      "title": "驭帅14low",
+      "chars": 293,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1455327",
+      "platform": "识货",
+      "author": "庄维老师",
+      "author_id": "",
+      "published_at": "2021-07",
+      "title": "李宁驭帅14Low 开箱",
+      "chars": 150,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S14",
       "url": "https://www.bilibili.com/video/BV1sT4y1o7mj",
       "platform": "B站",
+      "author": "一刻钟gay倾向",
+      "author_id": "9213498",
       "published_at": "2021-10",
       "title": "「开箱」李宁驭帅14䨻  aape配色  高帮",
       "chars": 50,
       "rich": false,
-      "author": "一刻钟gay倾向",
-      "author_id": "9213498"
+      "asr": false
     },
     {
-      "id": "S12",
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1GL411A7xn",
       "platform": "B站",
+      "author": "拾肆开箱",
+      "author_id": "605104085",
       "published_at": "2022-03",
       "title": "【拾肆开箱】巴特勒同款 李宁驭帅14䨻家乡配色—目前为止最不一样的驭帅14䨻",
       "chars": 105,
       "rich": false,
-      "author": "拾肆开箱",
-      "author_id": "605104085"
+      "asr": false
     },
     {
-      "id": "S13",
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1dq4y1a783",
       "platform": "B站",
+      "author": "卡基诺",
+      "author_id": "35130631",
       "published_at": "2022-04",
       "title": "「4K首发开箱！最冷门驭帅14？」李宁驭帅14䨻低帮Low致敬 九度灰配色亮点",
       "chars": 75,
       "rich": false,
-      "author": "卡基诺",
-      "author_id": "35130631"
+      "asr": false
     },
     {
-      "id": "S14",
+      "id": "S17",
       "url": "https://www.bilibili.com/video/BV1s3411F7Gp",
       "platform": "B站",
+      "author": "HWJ99九",
+      "author_id": "1366928700",
       "published_at": "2022-07",
       "title": "今日上脚一款驭帅14䨻果酸绿，也被大家称为莫吉托，配置方面搭载了全掌䨻，异形碳板。性能强悍，颜值出众！",
       "chars": 125,
       "rich": false,
-      "author": "HWJ99九",
-      "author_id": "1366928700"
+      "asr": false
     },
     {
-      "id": "S15",
+      "id": "S18",
       "url": "https://www.bilibili.com/video/BV1wg4y1g7X6",
       "platform": "B站",
+      "author": "敎練我想打篮球",
+      "author_id": "1834893331",
       "published_at": "2023-04",
       "title": "驭帅14崩实战测评！",
       "chars": 26,
       "rich": false,
-      "author": "敎練我想打篮球",
-      "author_id": "1834893331"
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 19,
-    "dropped_claims": 0,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 4435,
-      "completion_tokens": 1564,
-      "total_tokens": 5999,
+      "prompt_tokens": 4942,
+      "completion_tokens": 1693,
+      "total_tokens": 6635,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 3328
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 4435
+      "prompt_cache_hit_tokens": 3328,
+      "prompt_cache_miss_tokens": 1614
     },
-    "latency_ms": 5173,
+    "latency_ms": 6189,
     "verifier": {
       "ok": true,
-      "claims_checked": 19,
-      "dropped": 0,
+      "claims_checked": 22,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 8923,
-        "completion_tokens": 708,
-        "total_tokens": 9631,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 8923
+        "prompt_tokens": 10707,
+        "completion_tokens": 868,
+        "total_tokens": 11575,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 10323
       },
-      "latency_ms": 2076,
+      "latency_ms": 4731,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说效果很棒且过渡绵软"
+          "reason": "引文明确说全掌䨻效果很棒且过渡绵软舒服"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确后掌缓震不错且有下陷感"
+          "reason": "引文明确后掌缓震不错且鞋垫带来下陷感"
         },
         "c3": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确包裹优秀可用极致形容"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题为驭帅14low，非目标鞋款"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文指出前掌略空，属负面"
+          "polarity": "pro",
+          "reason": "引文明确拉紧鞋带包裹极致优秀"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确前段锁定有问题会侧滑"
+          "polarity": "pro",
+          "reason": "引文明确低帮包裹不错且非常跟脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "还可以与差强人意矛盾，态度中性"
+          "polarity": "con",
+          "reason": "引文明确前掌略空，非极致包裹"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文明确不耐刮问题存在"
+          "reason": "引文明确前段锁定有问题且急停侧滑"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确外层MONO纱强韧透气"
+          "polarity": "neutral",
+          "reason": "引文说还可以但差强人意，态度中性偏弱"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确塑胶地抓地力优秀"
+          "polarity": "con",
+          "reason": "引文明确䨻外露不耐刮问题仍存在"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确瓷砖地差点劈叉防滑差"
+          "polarity": "pro",
+          "reason": "引文明确塑胶地抓地力非常好未打滑"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "引文明确室内木地板中规中矩"
+          "reason": "引文明确说驭帅14䨻抓地中规中矩"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确带来很好足弓支撑"
+          "polarity": "con",
+          "reason": "瓷砖地侧向蹬地差点劈叉，打滑"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确填充扎实可代替护踝"
+          "reason": "引文直接说带来很好足弓支撑"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确防侧翻不错结构合理"
+          "reason": "引文肯定防侧翻和结构合理"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确崴脚三次属负面"
+          "polarity": "pro",
+          "reason": "引文直接说可代替初级护踝"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确增加启动推进感"
+          "reason": "引文肯定防侧翻和结构合理"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "弹力不明显，态度中性偏描述"
+          "polarity": "con",
+          "reason": "评论称穿14䨻崴脚三次"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确颜值毫无争议获胜"
+          "reason": "引文直接说增加启动推进感"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "弹力不明显，仅描述刚性"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确圆润流线夜光酷炫"
+          "reason": "引文直接说颜值毫无争议获胜"
+        },
+        "c21": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指驭帅14䨻非驭帅14"
+        },
+        "c22": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文指驭帅14䨻非驭帅14"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
+      "perf": 7,
       "config": 7,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 9
+      "off_dim": 4,
+      "raw": 11
     },
     "unknown_dims": 1,
-    "perf_claims": 8,
+    "perf_claims": 7,
     "covered_dims": 9,
     "thin_reason": null
   },

@@ -9,7 +9,7 @@
     "fox1",
     "fox 1"
   ],
-  "generated_at": "2026-12-08T02:18:16+0000",
+  "generated_at": "2026-12-08T08:49:59+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,21 +17,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f6a10f1c4e8c9c943ce3e94362c67391a00552838679e7bbb04e54e6737710b8",
+  "evidence_hash": "52c18a3875305fb60cae5a6f69936342b1bcb8d0e411b51595a9f3a54cd60f24",
   "corpus": {
-    "sources": 9,
-    "chars": 2731,
-    "rich_sources": 8
+    "sources": 11,
+    "chars": 3551,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "UAFox 1汇总 9 个真实来源、26 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定、回弹、颜值。存在分歧：耐磨。",
+  "summary": "UAFox 1汇总 11 个真实来源、33 条可核验说法（覆盖 10/10 维）。优势：轻量、透气、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震、包裹、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（3 正 / 2 负）",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "中底材料调教得比较韧",
@@ -42,33 +42,49 @@
           "kind": "perf"
         },
         {
-          "text": "FLOW中底反馈迅速，启动无拖沓",
-          "quote": "轻量化的FLOW中底反馈迅速，启动时毫无拖沓感",
-          "source_id": "S7",
+          "text": "轻量化FLOW中底反馈迅速",
+          "quote": "轻量化的FLOW中底反馈迅速",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "脚感软弹灵敏，场地感极强",
-          "quote": "脚感软弹灵敏、场地感极强",
-          "source_id": "S8",
+          "text": "脚感软弹灵敏",
+          "quote": "脚感软弹灵敏",
+          "source_id": "S10",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "完全不适合大体重，中底特别不喜欢",
+          "quote": "完全不适合大体重。这个中底我特别不喜欢",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "没强度，没缓震",
+          "quote": "没强度，没缓震",
+          "source_id": "S9",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "known",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.55,
+      "coverage": "conflict",
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.45,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
+      "consensus": "3 个来源说法不一（2 正 / 1 负 / 1 中性）",
       "evidence_sources": 3,
       "claims": [
         {
@@ -80,17 +96,55 @@
           "kind": "fit"
         },
         {
-          "text": "魔术贴加固，变向时脚踝锁定稳",
+          "text": "鞋面网布加魔术贴，变向时脚踝锁定超稳",
           "quote": "加上魔术贴的加固设计，变向时脚踝锁定超稳",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "可调节中足魔术贴锁定前掌，突破不晃脚",
-          "quote": "搭配可调节中足魔术贴，牢牢锁定前掌，突破时不晃脚",
+          "text": "包裹感还不错，但鞋面强度不高",
+          "quote": "包裹感还不错，但是强度不高",
+          "source_id": "S9",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "魔术贴对包裹毫无作用",
+          "quote": "这个魔术贴只有固定鞋带的作用，对包裹毫无作用",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "轻量化FLOW中底",
+          "quote": "轻量化的FLOW中底",
           "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "追求轻量化实战",
+          "quote": "追求轻量化实战",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -102,37 +156,6 @@
       "trust_weight": 1.8,
       "single_source": false
     },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.65,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "作为福克斯的专属签名鞋，UA CURRY FOX1在性能上专为后卫打造：轻量化的FLOW中底反馈迅速，启动时毫无拖沓感，完美适配福克斯的超快突破节奏；",
-          "source_id": "S7",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "这是一双1开档没一点毛病的轻体重123号位适配鞋款，除非你鸡蛋里挑石头吹毛求疵。",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
     "durability": {
       "label": "耐磨",
       "level": "mixed",
@@ -141,47 +164,47 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "耐磨太差，几乎没有性价比",
-          "quote": "毕竟耐磨太差了",
+          "text": "耐磨太差",
+          "quote": "耐磨太差了",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "Flow外底怕灰尘，打外场磨损较快",
-          "quote": "Flow外底怕灰尘、打外场磨损较快",
-          "source_id": "S8",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "外场塑料拼接地板半个月无明显磨穿",
-          "quote": "打外场塑料拼接地板，目前已经半个月了，没有很明显的磨穿的现象",
+          "text": "外场半个月无明显磨穿",
+          "quote": "没有很明显的磨穿的现象",
           "source_id": "S2",
           "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "Flow外底打外场磨损较快",
+          "quote": "Flow外底怕灰尘、打外场磨损较快",
+          "source_id": "S10",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.4,
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋面网布材质兼顾透气与包裹",
           "quote": "鞋面的网布材质兼顾透气与包裹",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -189,7 +212,7 @@
         {
           "text": "工程网布轻盈透气",
           "quote": "工程网布轻盈透气",
-          "source_id": "S8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -204,13 +227,13 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.8,
-      "consensus": "4 个来源一致偏正面",
-      "evidence_sources": 4,
+      "confidence": 0.7,
+      "consensus": "5 个来源一致偏正面",
+      "evidence_sources": 5,
       "claims": [
         {
           "text": "抓地性依旧是超高水平",
-          "quote": "灵活性和抓地性依旧是超高的水平",
+          "quote": "抓地性依旧是超高的水平",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
@@ -225,17 +248,25 @@
           "kind": "perf"
         },
         {
-          "text": "抓地力强悍，与纹路存在与否差别不大",
-          "quote": "抓地力强悍，跟纹路存在与否差别不大",
+          "text": "抓地力强悍",
+          "quote": "抓地力强悍",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
+          "text": "flow外底止滑依然在线",
+          "quote": "flow外底止滑依然在线",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
           "text": "急停急起也能牢牢抓地",
           "quote": "急停急起也能牢牢抓地",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -243,7 +274,7 @@
         {
           "text": "抓地表现顶尖",
           "quote": "抓地表现顶尖",
-          "source_id": "S8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -257,10 +288,10 @@
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "足弓支撑明显",
@@ -271,39 +302,57 @@
           "kind": "fit"
         },
         {
+          "text": "足弓和脚踝处锁定更强，后跟支撑包裹更好",
+          "quote": "足弓和脚踝处的锁定更强，后跟支撑包裹强度也更好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
           "text": "内置中足抗扭片提升稳定性",
           "quote": "内置中足抗扭片提升稳定性",
-          "source_id": "S8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "后跟锁定还不错，不会掉跟",
+          "quote": "后跟锁定还不错，不会掉跟",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "没强度，没缓震，不耐磨，不防滑！",
+          "source_id": "S9",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
-        {
-          "text": "变向时脚踝锁定超稳",
-          "quote": "变向时脚踝锁定超稳",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
         {
           "text": "内置中足抗扭片提升稳定性",
           "quote": "内置中足抗扭片提升稳定性",
-          "source_id": "S8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -318,14 +367,14 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "FLOW中底反馈迅速，启动无拖沓",
-          "quote": "轻量化的FLOW中底反馈迅速，启动时毫无拖沓感",
-          "source_id": "S7",
+          "text": "启动时毫无拖沓感",
+          "quote": "启动时毫无拖沓感",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -333,7 +382,7 @@
         {
           "text": "脚感软弹灵敏",
           "quote": "脚感软弹灵敏",
-          "source_id": "S8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -347,13 +396,13 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋型流畅简约，速度感强",
+          "text": "鞋型流畅简约，速度感很强",
           "quote": "整个鞋型非常流畅简约，速度感很强",
           "source_id": "S5",
           "polarity": "pro",
@@ -361,38 +410,46 @@
           "kind": "off_dim"
         },
         {
-          "text": "魔术贴尾端尖头像狐狸尾巴，细节大爱",
-          "quote": "整个魔术贴的尾端是尖头的，特别像狐狸的尾巴，这个细节我大爱",
+          "text": "蓝橙配色对比鲜明",
+          "quote": "蓝色的鞋身，橙色的魔术贴很醒目，对比很鲜明",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "蓝橙配色颜值直接拉满，赛场吸睛",
-          "quote": "颜值直接拉满，赛场吸睛度绝了",
-          "source_id": "S7",
+          "text": "魔术贴尾端尖头像狐狸尾巴",
+          "quote": "整个魔术贴的尾端是尖头的，特别像狐狸的尾巴",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         },
         {
-          "text": "蓝橙配色活力感拉满，辨识度高",
-          "quote": "活力感拉满，赛场辨识度超高",
-          "source_id": "S8",
+          "text": "蓝橙太炸，活力感拉满",
+          "quote": "蓝橙太炸",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.65,
-      "single_source": false,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
       "raw_evidence": [
         {
           "quote": "Fox1 & 2上脚对比丨颜值高的性能更差❓",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "综合来讲Fox1更偏实战，Fox2更偏穿搭，当然性能也不会差很多，🤏🏻主要是一些细节上的差异。",
           "source_id": "S3",
           "polarity": "con",
           "kind": "raw",
@@ -404,14 +461,40 @@
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "中底材料调教的比较韧了",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "完全不适合大体重。这个中底我特别不喜欢",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "魔术贴的加持既能增加球鞋包裹，提高脚背贴合度",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "这个魔术贴只有固定鞋带的作用，对包裹毫无作用",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "打外场塑料拼接地板，目前已经半个月了，没有很明显的磨穿的现象",
+        "quote": "没有很明显的磨穿的现象",
         "source_id": "S2"
       },
       "con": {
-        "quote": "毕竟耐磨太差了",
+        "quote": "耐磨太差了",
         "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -429,19 +512,23 @@
       "source_id": "S4"
     },
     {
-      "text": "鞋楦偏瘦，宽脚建议大半码",
-      "quote": "鞋楦偏瘦，宽脚建议大半码",
-      "source_id": "S8"
+      "text": "鞋楦比库里签名鞋系列更宽",
+      "quote": "FOX 1鞋楦比库里签名鞋系列更宽",
+      "source_id": "S6"
     },
     {
-      "text": "魔术贴位置有人觉得压脚背",
-      "quote": "魔术贴位置有人会觉得压脚背，需要适应",
-      "source_id": "S8"
+      "text": "鞋楦偏瘦，宽脚建议大半码",
+      "quote": "鞋楦偏瘦，宽脚建议大半码",
+      "source_id": "S10"
+    },
+    {
+      "text": "前掌微宽，宽脚不挤脚",
+      "quote": "前掌微宽",
+      "source_id": "S9"
     }
   ],
   "best_for": [
-    "缓震",
-    "包裹",
+    "轻量",
     "透气",
     "抓地",
     "支撑",
@@ -451,6 +538,8 @@
   ],
   "not_for": [],
   "caveats": [
+    "缓震",
+    "包裹",
     "耐磨"
   ],
   "sources": [
@@ -463,7 +552,8 @@
       "published_at": "2025-04",
       "title": "【Sunzz潮课】这对吗 UA Curry Fox1 你礼貌吗？",
       "chars": 386,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -474,7 +564,8 @@
       "published_at": "2025-10",
       "title": "UA 福克斯一代 FOX1实战测评，低性价比训练鞋",
       "chars": 169,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -485,7 +576,8 @@
       "published_at": "2026-06",
       "title": "Fox1 & 2上脚对比丨颜值高的性能更差❓",
       "chars": 161,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -496,7 +588,8 @@
       "published_at": "2026-12",
       "title": "UA FOX1 安德玛福克斯1代，实战长测:鞋盲鉴定器",
       "chars": 212,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -507,10 +600,23 @@
       "published_at": "2024-12",
       "title": "达龙·福克斯第1代签名鞋Curry Brand D.Fox1『实战测评』动如灵狐",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4817754",
+      "platform": "识货",
+      "author": "爱打篮球的梨儿",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "库总裁亲自带货❗️重视程度堪比儿子出生",
+      "chars": 304,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4827778",
       "platform": "识货",
       "author": "洪哥爱运动",
@@ -518,10 +624,11 @@
       "published_at": "2024-12",
       "title": "2024年度鞋王｜小狐狸一代这绑带太帅了！",
       "chars": 221,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5635541",
       "platform": "识货",
       "author": "球鞋疯子KICK",
@@ -529,10 +636,23 @@
       "published_at": "2025-12",
       "title": "福克斯亲穿的UA签名鞋不香吗？",
       "chars": 325,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5880608",
+      "platform": "识货",
+      "author": "MY球鞋",
+      "author_id": "",
+      "published_at": "2026-06",
+      "title": "校园学生实战篮球鞋避雷！福克斯1代太拉了！",
+      "chars": 516,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6087956",
       "platform": "识货",
       "author": "人丑脾气怪",
@@ -540,10 +660,11 @@
       "published_at": "2026-10",
       "title": "库里上脚示范🔥Curry Brand Fox 1「Happy Fox Day」蓝橙太炸",
       "chars": 577,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1EwWM67Ema",
       "platform": "B站",
       "author": "川西小汉堡",
@@ -551,47 +672,48 @@
       "published_at": "2026-11",
       "title": "【小汉堡】FOX1代实战测评！",
       "chars": 77,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 26,
-    "dropped_claims": 2,
+    "verified_claims": 33,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 2571,
-      "completion_tokens": 2056,
-      "total_tokens": 4627,
+      "prompt_tokens": 3166,
+      "completion_tokens": 2120,
+      "total_tokens": 5286,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 1024
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 2059
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 2142
     },
-    "latency_ms": 6000,
+    "latency_ms": 5906,
     "verifier": {
       "ok": true,
-      "claims_checked": 28,
-      "dropped": 2,
+      "claims_checked": 34,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 10472,
-        "completion_tokens": 1013,
-        "total_tokens": 11485,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 9832
+        "prompt_tokens": 12941,
+        "completion_tokens": 1180,
+        "total_tokens": 14121,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 12173
       },
-      "latency_ms": 4597,
+      "latency_ms": 6322,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1中底较韧"
+          "reason": "明确说Fox1中底调教较韧"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确Fox1 FLOW反馈迅速"
+          "reason": "明确Fox1中底反馈迅速"
         },
         "c3": {
           "about_target": true,
@@ -602,166 +724,202 @@
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Fox1魔术贴增包裹"
+          "polarity": "con",
+          "reason": "明确说不适合大体重不喜欢中底"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Fox1脚踝锁定稳"
+          "polarity": "con",
+          "reason": "明确说没强度没缓震"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确Fox1锁定前掌"
+          "reason": "明确魔术贴增加包裹贴合"
         },
         "c7": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "中底轻量推不出适合轻体重"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说脚踝锁定超稳"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "适配人群非性能事实"
+          "reason": "包裹好但强度不高，褒贬并存"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说耐磨太差"
+          "reason": "明确说魔术贴对包裹无用"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说外场磨损快"
+          "polarity": "neutral",
+          "reason": "仅描述中底配置轻量化"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说福克斯一代外场半月未磨穿"
+          "reason": "适配人群明确含目标鞋"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说该鞋网布兼顾透气包裹"
+          "polarity": "con",
+          "reason": "明确说耐磨太差"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋工程网布轻盈透气"
+          "reason": "外场半月无明显磨穿"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说该鞋抓地超高"
+          "polarity": "con",
+          "reason": "外场磨损较快"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋抓地不挑场地"
+          "reason": "网布兼顾透气包裹"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋抓地力强悍"
+          "reason": "工程网布轻盈透气"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋急停急起抓地牢"
+          "reason": "抓地超高水准"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋抓地表现顶尖"
+          "reason": "抓地不挑场地"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋足弓支撑明显"
+          "reason": "抓地力强悍"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋抗扭片提升稳定性"
+          "reason": "flow外底止滑在线"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1变向锁定稳"
+          "reason": "明确说Fox1抓地"
         },
         "c22": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1抗扭片提升稳定"
+          "reason": "明确说Fox1抓地顶尖"
         },
         "c23": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1中底反馈迅速"
+          "reason": "长测明确说足弓支撑"
         },
         "c24": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1脚感软弹灵敏"
+          "reason": "明确说Fox1锁定支撑"
         },
         "c25": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1鞋型流畅速度感强"
+          "reason": "配置描述即结论"
         },
         "c26": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1魔术贴细节大爱"
+          "reason": "明确说后跟锁定好"
         },
         "c27": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1配色颜值拉满"
+          "reason": "配置描述即结论"
         },
         "c28": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Fox1配色活力辨识度高"
+          "reason": "明确说启动无拖沓"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说脚感软弹"
+        },
+        "c30": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋型流畅"
+        },
+        "c31": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Fox1蓝橙配色对比鲜明"
+        },
+        "c32": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接描述魔术贴尾端像狐狸尾巴"
+        },
+        "c33": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指Poppy配色，非目标蓝橙款"
+        },
+        "c34": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题与正文均赞蓝橙配色炸裂"
         }
       }
     },
     "claim_kinds": {
-      "perf": 20,
-      "config": 0,
+      "perf": 22,
+      "config": 1,
       "advice": 0,
-      "fit": 2,
+      "fit": 3,
       "comment": 0,
-      "off_dim": 4,
+      "off_dim": 7,
       "raw": 3
     },
     "unknown_dims": 0,
-    "perf_claims": 20,
+    "perf_claims": 22,
     "covered_dims": 10,
     "thin_reason": null
   },

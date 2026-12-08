@@ -4,7 +4,7 @@
   "brand": "UA",
   "model": "Curry 7",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:41+0000",
+  "generated_at": "2026-12-08T08:37:59+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,43 +12,65 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7772c84c1cef88d3c3c4a00e191e8d6b17e2bc48886b6edd9f637cee17fa2444",
+  "evidence_hash": "6fedab196c6545d66dbc10642a8502ca2ceeb9c297c84d2d3169da52924dbdfb",
   "corpus": {
-    "sources": 5,
-    "chars": 1359,
-    "rich_sources": 4
+    "sources": 8,
+    "chars": 2146,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "UACurry 7汇总 5 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：耐磨、抓地、稳定。短板：缓震。",
+  "summary": "UACurry 7汇总 8 个真实来源、11 条可核验说法（覆盖 6/10 维）。优势：包裹、抓地、稳定、颜值。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "negative",
-      "confidence": 0.65,
-      "consensus": "2 个来源一致偏负面",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "缓震偏硬，不适合需要缓震的球员",
-          "quote": "只要你能接受它的硬，那其它都是满分水平",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "advice"
-        },
-        {
-          "text": "缓震一般，几个月后不想穿",
-          "quote": "唯独我觉得缓震一般，几个月就不想穿了",
-          "source_id": "S4",
+          "text": "缓震脚感像踩板砖",
+          "quote": "缓震虽然是双层的，但是脚感嘎嘎硬。我觉得基本上像踩着两块板砖",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "评论区调侃缓震差",
-          "quote": "水花兄弟一起走，谁有缓震谁是狗",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "只要能接受硬，其他都是满分",
+          "quote": "只要你能接受它的硬，那其它都是满分水平",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹性自然紧致，人鞋合一",
+          "quote": "尤其包裹性，相当自然且紧致",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面包裹强度强",
+          "quote": "鞋面的包裹强度还有外底的防滑性能都很强",
+          "source_id": "S6",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -56,21 +78,8 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.75,
+      "trust_weight": 1.8,
       "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -87,13 +96,21 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "改善了前代断底问题",
+          "text": "橡胶偏软，不太耐磨",
+          "quote": "就是橡胶偏软，不太耐磨",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "改善了CURRY 6的断底问题",
           "quote": "改善了之前CURRY 6上出现的一些类似于断底的问题",
           "source_id": "S1",
           "polarity": "pro",
@@ -101,11 +118,21 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但他其他方面都挺好的，鞋面的包裹强度还有外底的防滑性能都很强，即使地板有灰也能牢牢的抓住地，就是橡胶偏软，不太耐磨。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -123,12 +150,20 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋底纹路有高低不同，抓地很好",
+          "text": "外底防滑性能强，有灰也能抓住地",
+          "quote": "外底的防滑性能都很强，即使地板有灰也能牢牢的抓住地",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋底纹路高低不同，抓地很好",
           "quote": "鞋底纹路有高低不同，抓地很好",
           "source_id": "S4",
           "polarity": "pro",
@@ -136,24 +171,34 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "但他其他方面都挺好的，鞋面的包裹强度还有外底的防滑性能都很强，即使地板有灰也能牢牢的抓住地，就是橡胶偏软，不太耐磨。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -192,40 +237,86 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值一般但配色骚气回头率高",
+          "quote": "颜值非常的一般，但是配色很骚气，场上回头率超高",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "糖果配色出彩，外观性能优秀",
+          "quote": "不管是外观还是性能都十分优秀",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "只要你能接受它的硬，那其它都是满分水平",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "缓震虽然是双层的，但是脚感嘎嘎硬。我觉得基本上像踩着两块板砖",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "改善了之前CURRY 6上出现的一些类似于断底的问题",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "就是橡胶偏软，不太耐磨",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "建议买大半码",
+      "text": "建议买大半码并加缓震鞋垫",
       "quote": "这鞋得买大半码然后加个缓震鞋垫",
       "source_id": "S4"
     },
     {
-      "text": "适合瘦脚",
+      "text": "瘦脚推荐",
       "quote": "瘦脚推荐",
       "source_id": "S4"
     }
   ],
   "best_for": [
-    "耐磨",
+    "包裹",
     "抓地",
-    "稳定"
+    "稳定",
+    "颜值"
   ],
-  "not_for": [
-    "缓震"
+  "not_for": [],
+  "caveats": [
+    "缓震",
+    "耐磨"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -236,7 +327,8 @@
       "published_at": "2019-11",
       "title": "库里7实战测评：安德玛重拳出击，库里系列再上层楼？",
       "chars": 210,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -247,7 +339,8 @@
       "published_at": "2019-11",
       "title": "【ENZO】针对性极强——UA Curry 7 (库里7) 实战测评（初测简评）",
       "chars": 318,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -258,7 +351,8 @@
       "published_at": "2020-03",
       "title": "【ENZO】库里式打法专用——库里7(Curry 7)实战测评+打分",
       "chars": 382,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -269,10 +363,47 @@
       "published_at": "2026-04",
       "title": "【Sunzz潮课】UA Curry7 用实力走上巅峰！",
       "chars": 310,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1796137",
+      "platform": "识货",
+      "author": "好浩蛋",
+      "author_id": "",
+      "published_at": "2022-01",
+      "title": "小学生的糖果战靴",
+      "chars": 412,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5452778",
+      "platform": "识货",
+      "author": "张若曦",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "库里的小熊最🐻软糖鸳鸯🍬",
+      "chars": 232,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5510244",
+      "platform": "识货",
+      "author": "我只会扔三分",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "拜托 鸳鸯超帅的好吗",
+      "chars": 143,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1b54y1z728",
       "platform": "B站",
       "author": "高胜禹Jammy",
@@ -280,101 +411,122 @@
       "published_at": "2020-07",
       "title": "Under Armour Curry 7库里七代实战测评",
       "chars": 139,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
+    "verified_claims": 11,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1515,
-      "completion_tokens": 752,
-      "total_tokens": 2267,
+      "prompt_tokens": 2083,
+      "completion_tokens": 1007,
+      "total_tokens": 3090,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1515
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1315
     },
-    "latency_ms": 2978,
+    "latency_ms": 3621,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 1,
+      "claims_checked": 11,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 1947,
-        "completion_tokens": 243,
-        "total_tokens": 2190,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1947
+        "prompt_tokens": 3071,
+        "completion_tokens": 373,
+        "total_tokens": 3444,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 2815
       },
-      "latency_ms": 1033,
+      "latency_ms": 3376,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说硬且不推荐需缓震者"
+          "reason": "明确说库里7缓震硬如板砖"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论直言缓震一般"
+          "polarity": "pro",
+          "reason": "接受硬则其他满分"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "调侃句暗指缓震差"
+          "polarity": "pro",
+          "reason": "包裹紧致人鞋合一"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "朋友夸好非直接性能事实"
+          "reason": "鞋面包裹强度强"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说改善前代断底"
+          "polarity": "con",
+          "reason": "橡胶软不耐磨"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论直接肯定抓地好"
+          "reason": "改善断底问题"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文肯定不失稳定性"
+          "reason": "防滑强有灰也抓地"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称抓地很好"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "灵活舒适且稳定"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "颜值一般配色骚气"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说糖果配色外观性能优秀"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 9,
       "config": 0,
-      "advice": 1,
+      "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 0
+      "off_dim": 2,
+      "raw": 2
     },
-    "unknown_dims": 7,
-    "perf_claims": 4,
-    "covered_dims": 3,
+    "unknown_dims": 3,
+    "perf_claims": 9,
+    "covered_dims": 7,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
     "轻量",
-    "耐磨",
     "透气",
-    "支撑",
-    "回弹",
-    "颜值"
+    "回弹"
   ]
 }

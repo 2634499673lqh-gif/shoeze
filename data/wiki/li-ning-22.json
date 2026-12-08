@@ -7,7 +7,7 @@
     "808 4 ultra",
     "8084ultra"
   ],
-  "generated_at": "2026-12-08T06:50:09+0000",
+  "generated_at": "2026-12-08T08:47:31+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,76 +15,100 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a7dff920b61eacdc6e1fd5520fad547fe672102d3ac8418dd25d8cf6d4d583c9",
+  "evidence_hash": "2453cb56be695dba34ba117db257ef3de13d3408182da603ed1b529883bcf769",
   "corpus": {
-    "sources": 3,
-    "chars": 3809,
-    "rich_sources": 3
+    "sources": 5,
+    "chars": 4234,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "李宁808 4 Ultra汇总 3 个真实来源、11 条可核验说法（覆盖 6/10 维）。优势：颜值。短板：缓震。存在分歧：包裹、支撑、稳定。",
+  "summary": "李宁808 4 Ultra汇总 5 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：透气、抓地、支撑。短板：稳定。存在分歧：缓震、包裹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "抽拉式中底鞋垫太软，踩踏塌陷感严重",
-          "quote": "抽拉式的中底鞋垫。太软了。",
+          "text": "全掌䨻可拆卸中底软弹缓震",
+          "quote": "全掌䨻可拆卸中底软弹缓震",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "䨻中底偏软，穿久足弓易酸",
+          "quote": "䨻中底偏软，加上内扣，穿久了足弓容易酸",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "抽拉式鞋垫太软，塌陷感严重",
+          "quote": "抽拉式的中底鞋垫。太软了",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "前中段锁定感非常好",
-          "quote": "前中桩的锁定感。我觉得是非常的好的。",
+          "quote": "前中桩的锁定感。我觉得是非常的好的",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "鞋带系再紧也没有带来特别好的保护感",
-          "quote": "不管把鞋带机的多紧。它都没有带来一个特别特别好的保护感。",
+          "text": "鞋带系紧也无良好保护感",
+          "quote": "不管把鞋带机的多紧。它都没有带来一个特别特别好的保护感",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "后跟锁定一般，轻微掉跟",
+          "quote": "后跟锁定一般，轻微掉跟",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.35,
       "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外底挖掉大量橡胶以减重",
+          "text": "挖掉外底橡胶以减重",
           "quote": "它省掉了大量的橡胶的面积去减重",
           "source_id": "S1",
           "polarity": "neutral",
@@ -92,11 +116,21 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "其次，鞋脚一体性和过渡感是真的差， 后跟锁定一般，轻微掉跟。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
@@ -114,59 +148,59 @@
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "绳绣鞋面透气不闷脚",
+          "quote": "绳绣鞋面透气不闷脚",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "当然它里面还有一层透气网眼 就是那种更偏包裹感。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "…还有一个负责包裹的这种透气网纱。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "GCU橡胶大底室内外抓地在线",
+          "quote": "GCU耐磨橡胶大底室内外场地抓地在线",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "碳板贯穿足弓、前掌和后跟，刚性紧",
-          "quote": "碳板贯穿了足弓。半个前脚掌和大半个后脚跟的位置。整个的刚性非常的紧。",
-          "source_id": "S2",
-          "polarity": "neutral",
+          "text": "碳板+足弓TPU双重抗扭，侧向支撑拉满",
+          "quote": "碳板+足弓TPU双重抗扭，侧向支撑拉满",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "fit"
         },
@@ -179,49 +213,61 @@
           "kind": "fit"
         },
         {
-          "text": "鞋垫与碳板脱离，蹬地时力量无法释放",
-          "quote": "碳板的刚性由于和中底脱离。所以没有办法去释放到给你的脚踝。",
+          "text": "碳板贯穿足弓前后，刚性紧",
+          "quote": "碳板贯穿了足弓。半个前脚掌和大半个后脚跟的位置。整个的刚性非常的紧",
           "source_id": "S2",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "config"
+          "kind": "fit"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "李宁2024韦德808 4 ULTRA男子支撑稳定篮球专业比赛鞋大码篮球鞋",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋垫与框架契合度强，动作顺畅",
-          "quote": "它的鞋垫跟框架的契合度是很强的",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "感觉不是我在控制球鞋，而是球鞋在控制我",
-          "quote": "穿起来感觉不是我在控制球鞋，而是球鞋在控制我！",
-          "source_id": "S2",
+          "text": "后跟外强内弱，引导外翻",
+          "quote": "外强内弱，引导外翻，反人类啊",
+          "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "李宁2024韦德808 4 ULTRA男子支撑稳定篮球专业比赛鞋大码篮球鞋",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -238,93 +284,100 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外观符合审美，流线型造型帅",
-          "quote": "整个流线型的身体。与绿色魔鬼鱼的一个外观。简直是帅炸了。",
+          "text": "外观符合审美，颜值高",
+          "quote": "它是一双很符合我审美的保底快学",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         },
         {
-          "text": "观感和触感契合复古造型",
-          "quote": "它在整个观感和触感上会更加契合。它这种比较复古的造型。",
-          "source_id": "S1",
-          "polarity": "pro",
+          "text": "颜值大于实战功能",
+          "quote": "整体还是颜值大于实战功能",
+          "source_id": "S4",
+          "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "全掌䨻可拆卸中底软弹缓震",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "䨻中底偏软，加上内扣，穿久了足弓容易酸",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "containment",
       "topic": "包裹",
       "pro": {
-        "quote": "前中桩的锁定感。我觉得是非常的好的。",
+        "quote": "前中桩的锁定感。我觉得是非常的好的",
         "source_id": "S2"
       },
       "con": {
-        "quote": "不管把鞋带机的多紧。它都没有带来一个特别特别好的保护感。",
+        "quote": "不管把鞋带机的多紧。它都没有带来一个特别特别好的保护感",
         "source_id": "S2"
       },
       "note": "同一来源前后说法不一"
     },
     {
-      "dim": "support",
-      "topic": "支撑",
+      "dim": "looks",
+      "topic": "颜值",
       "pro": {
-        "quote": "这个地方给到了一个挺不错的足弓支撑",
-        "source_id": "S1"
-      },
-      "con": {
-        "quote": "碳板的刚性由于和中底脱离。所以没有办法去释放到给你的脚踝。",
+        "quote": "它是一双很符合我审美的保底快学",
         "source_id": "S2"
       },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "stability",
-      "topic": "稳定",
-      "pro": {
-        "quote": "它的鞋垫跟框架的契合度是很强的",
-        "source_id": "S1"
-      },
       "con": {
-        "quote": "穿起来感觉不是我在控制球鞋，而是球鞋在控制我！",
-        "source_id": "S2"
+        "quote": "整体还是颜值大于实战功能",
+        "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "瘦脚型穿入无问题但包裹保护不足",
-      "quote": "穿进去是没有问题。",
+      "text": "瘦脚型穿入无问题但包裹不足",
+      "quote": "受炫的话。穿进去是没有问题",
       "source_id": "S2"
+    },
+    {
+      "text": "高脚背高足弓穿易酸",
+      "quote": "高脚背高足弓感觉穿什么鞋都很酸",
+      "source_id": "S4"
     }
   ],
   "best_for": [
-    "颜值"
+    "透气",
+    "抓地",
+    "支撑"
   ],
   "not_for": [
-    "缓震"
+    "稳定"
   ],
   "caveats": [
+    "缓震",
     "包裹",
-    "支撑",
-    "稳定"
+    "颜值"
   ],
   "sources": [
     {
@@ -362,129 +415,191 @@
       "chars": 1275,
       "rich": true,
       "asr": true
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4915663",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "避雷808 4 ultra，能劝一个是一个！",
+      "chars": 222,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5909768",
+      "platform": "识货",
+      "author": "沙漠奈亚A0k8",
+      "author_id": "",
+      "published_at": "2026-06",
+      "title": "李宁2024韦德808 4 ULTRA男子支撑稳定篮球专业比赛鞋大码篮球鞋",
+      "chars": 203,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 11,
-    "dropped_claims": 1,
+    "verified_claims": 15,
+    "dropped_claims": 4,
     "usage": {
-      "prompt_tokens": 3042,
-      "completion_tokens": 1030,
-      "total_tokens": 4072,
+      "prompt_tokens": 3401,
+      "completion_tokens": 1371,
+      "total_tokens": 4772,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2432
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 3042
+      "prompt_cache_hit_tokens": 2432,
+      "prompt_cache_miss_tokens": 969
     },
-    "latency_ms": 3664,
+    "latency_ms": 4370,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 1,
+      "claims_checked": 19,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 8919,
-        "completion_tokens": 420,
-        "total_tokens": 9339,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 8791
+        "prompt_tokens": 9067,
+        "completion_tokens": 690,
+        "total_tokens": 9757,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 8811
       },
-      "latency_ms": 4235,
+      "latency_ms": 3437,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说鞋垫太软塌陷严重"
+          "polarity": "pro",
+          "reason": "引文明确说目标鞋款软弹缓震"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未提BON材料及重心"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持偏软足弓酸"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接肯定前中段锁定感"
+          "polarity": "con",
+          "reason": "引文说太软塌陷感严重"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "直接否定保护感"
+          "polarity": "pro",
+          "reason": "引文肯定前中段锁定感好"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述减重设计不表态"
+          "polarity": "con",
+          "reason": "引文说系紧也无良好保护"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述碳板配置刚性"
+          "polarity": "con",
+          "reason": "引文直接说后跟锁定一般掉跟"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接肯定足弓支撑"
+          "polarity": "neutral",
+          "reason": "仅描述减重设计不表态"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "指出脱离致力量无法释放"
+          "polarity": "pro",
+          "reason": "引文直接说透气不闷脚"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "肯定契合度与动作顺畅"
+          "reason": "引文直接说抓地在线"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "标题直接负面评价控制感"
+          "polarity": "pro",
+          "reason": "引文直接肯定抗扭支撑"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说目标鞋外观帅炸"
+          "reason": "明确说足弓TPU上包支撑不错"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述碳板范围与刚性，未评好坏"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文无包裹支撑差原话"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "引文称观感触感契合复古造型"
+          "reason": "购买推荐语，非实测事实"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确批评后跟引导外翻"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅提防侧翻设计，未评力线"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确称符合审美"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "称颜值大于实战，贬实战"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "购买推荐语，非实测事实"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 1,
+      "perf": 7,
+      "config": 0,
       "advice": 0,
-      "fit": 2,
+      "fit": 4,
       "comment": 0,
-      "off_dim": 5,
-      "raw": 2
+      "off_dim": 4,
+      "raw": 3
     },
-    "unknown_dims": 6,
-    "perf_claims": 3,
-    "covered_dims": 4,
+    "unknown_dims": 2,
+    "perf_claims": 7,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
     "耐磨",
-    "抓地",
-    "支撑",
-    "稳定",
     "回弹"
   ]
 }

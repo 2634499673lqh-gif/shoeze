@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "反伍5",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:33+0000",
+  "generated_at": "2026-12-08T08:46:52+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "89f9fd9b3288cfc9cc10ab59932c3ae0ab0e738cd6e8e9787973147c0f4d2389",
+  "evidence_hash": "4d50518ceca38d8c9addf9490446df77fdf329ac7591f18f99f33938f6ffd749",
   "corpus": {
-    "sources": 5,
-    "chars": 837,
+    "sources": 7,
+    "chars": 986,
     "rich_sources": 3
   },
   "status": "ok",
-  "summary": "李宁反伍5汇总 5 个真实来源、9 条可核验说法（覆盖 7/10 维）。优势：缓震、耐磨、回弹、颜值。短板：包裹、支撑、稳定。",
+  "summary": "李宁反伍5汇总 7 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：缓震、回弹、颜值。短板：包裹、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -59,7 +59,7 @@
           "kind": "perf"
         },
         {
-          "text": "包裹感并不好，内长偏长",
+          "text": "包裹感不好，内长偏长",
           "quote": "包裹感并不好，感觉内长有些长",
           "source_id": "S3",
           "polarity": "con",
@@ -99,24 +99,25 @@
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "适合对耐磨有要求的球员",
-          "quote": "对脚感和耐磨有要求的锋线或者小钢炮往里怼的兄弟们穿着",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "好价之后，外场值得你爱！",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -231,24 +232,32 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "外观很帅，很有特色",
+          "text": "很帅，很有特色",
           "quote": "很帅，很有特色",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "颜值非常在线",
+          "quote": "颜值方面确实是非常的不错的，很在线！",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -271,7 +280,6 @@
   ],
   "best_for": [
     "缓震",
-    "耐磨",
     "回弹",
     "颜值"
   ],
@@ -291,7 +299,8 @@
       "published_at": "2025-06",
       "title": "【Sunzz潮课】李宁 反伍5 室外暴徒狠到家了！",
       "chars": 286,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -302,7 +311,8 @@
       "published_at": "2025-06",
       "title": "升级超䨻，合理的填腹运用，爽！外场之王回来了|李宁反伍5拆解",
       "chars": 170,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -313,7 +323,8 @@
       "published_at": "2025-11",
       "title": "【灰机实战】2开拿下的李宁 反伍5代，表现如何？",
       "chars": 240,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -324,7 +335,8 @@
       "published_at": "2026-05",
       "title": "李宁反伍5篮球鞋外观展示",
       "chars": 103,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S5",
@@ -335,47 +347,72 @@
       "published_at": "2026-05",
       "title": "反伍5 低帮，外场实战性价比拉满",
       "chars": 38,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6063607",
+      "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "水泥地口粮鞋❗都是一开怎么选❓❗",
+      "chars": 72,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6129039",
+      "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "1.2张体验超䨻❗一个多月就磨平❓❓",
+      "chars": 77,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 9,
-    "dropped_claims": 3,
+    "dropped_claims": 5,
     "usage": {
-      "prompt_tokens": 1319,
-      "completion_tokens": 1012,
-      "total_tokens": 2331,
+      "prompt_tokens": 1479,
+      "completion_tokens": 1081,
+      "total_tokens": 2560,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1319
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 839
     },
-    "latency_ms": 3287,
+    "latency_ms": 3621,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 3,
+      "claims_checked": 14,
+      "dropped": 5,
       "usage": {
-        "prompt_tokens": 3493,
-        "completion_tokens": 416,
-        "total_tokens": 3909,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 3365
+        "prompt_tokens": 3442,
+        "completion_tokens": 481,
+        "total_tokens": 3923,
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 2418
       },
-      "latency_ms": 2104,
+      "latency_ms": 2423,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "标题疑问句非性能事实"
+          "reason": "疑问句标题非性能事实"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确推荐对脚感有要求者"
+          "reason": "明确推荐中大体重"
         },
         "c3": {
           "about_target": true,
@@ -396,46 +433,58 @@
           "reason": "疑问句不能当事实"
         },
         "c6": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确推荐对耐磨有要求者"
+          "reason": "未明确指目标鞋款"
         },
         "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "评论称足弓支撑不足"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确指目标鞋款"
         },
         "c8": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论称脚踝锁定较差"
+          "reason": "标题疑问非事实且未明确"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论指侧向支撑有问题"
+          "reason": "评论指足弓支撑不足"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题肯定升级超䨻"
+          "polarity": "con",
+          "reason": "评论指脚踝锁定较差"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论明确说反伍5很帅"
+          "polarity": "con",
+          "reason": "评论指反伍5侧向支撑问题"
         },
         "c12": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "配置诚意非颜值结论"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题直接肯定升级超䨻"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论肯定反伍5颜值"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文肯定颜值在线"
         }
       }
     },
@@ -446,7 +495,7 @@
       "fit": 2,
       "comment": 0,
       "off_dim": 2,
-      "raw": 2
+      "raw": 3
     },
     "unknown_dims": 5,
     "perf_claims": 4,

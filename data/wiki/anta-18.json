@@ -7,7 +7,7 @@
     "kt7",
     "kt 7"
   ],
-  "generated_at": "2026-12-04T02:32:09+0000",
+  "generated_at": "2026-12-08T08:37:50+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,24 +15,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "5cc7249a7707a48488475199f6ab6ac1a2ffa3622f99b3b30cf4089bc884ce42",
+  "evidence_hash": "3a4e9ce05fac362611ee2cbaf976adf8344e2b4d3dedea0ad399da1e61dba64f",
   "corpus": {
-    "sources": 17,
-    "chars": 4884,
-    "rich_sources": 12
+    "sources": 21,
+    "chars": 6328,
+    "rich_sources": 15
   },
   "status": "ok",
-  "summary": "安踏KT7汇总 17 个真实来源、18 条可核验说法（覆盖 9/10 维）。优势：缓震、支撑、稳定、回弹、颜值。短板：轻量、耐磨、抓地。存在分歧：包裹。",
+  "summary": "安踏KT7汇总 21 个真实来源、26 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、支撑、稳定、回弹、颜值。短板：轻量。存在分歧：耐磨、抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.65,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "全新缓震材料是这一代最突出亮点之一",
+          "text": "全新升级缓震材料是这一代突出亮点",
           "quote": "这次全新升级的缓震材料是这一代最突出的亮点之一",
           "source_id": "S9",
           "polarity": "pro",
@@ -40,12 +40,12 @@
           "kind": "perf"
         },
         {
-          "text": "氮科技脚感软弹，需磨合",
-          "quote": "中底的全掌氮科技需要磨合一下才能感受到软弹",
-          "source_id": "S12",
-          "polarity": "neutral",
+          "text": "氮科技脚感软弹回弹好",
+          "quote": "中底充氮，脚感当真很软弹",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
           "text": "后跟smart sam缓震大体重无压力",
@@ -54,19 +54,27 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "缓震10分给8分",
+          "quote": "缓震10分我给8分",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.7,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.6,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
       "claims": [
         {
@@ -86,27 +94,35 @@
           "kind": "perf"
         },
         {
-          "text": "脚踝锁定太牢固缺乏灵活性",
-          "quote": "脚踝锁定的太牢固毫无灵活性",
-          "source_id": "S11",
-          "polarity": "con",
+          "text": "包裹实在太好更适合投手内线",
+          "quote": "这双鞋子的包裹实在是有点太好了",
+          "source_id": "S14",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 3,
       "authors": 3,
-      "trust_weight": 2.55,
+      "trust_weight": 2.6,
       "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "鞋子偏重场地感一般",
+          "quote": "但是鞋子还是偏重、场地感一般",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
         {
           "text": "43码450g重量可以接受",
           "quote": "43码450g的重量算是可以接受",
@@ -116,51 +132,57 @@
           "kind": "perf"
         },
         {
-          "text": "鞋子偏重",
-          "quote": "但是鞋子还是偏重、场地感一般和耐用性不容忽略",
-          "source_id": "S8",
+          "text": "轻体重踩不开还会感觉沉",
+          "quote": "轻体重踩不开还会感觉沉",
+          "source_id": "S13",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "耐用性不容忽略",
-          "quote": "但是鞋子还是偏重、场地感一般和耐用性不容忽略",
+          "quote": "场地感一般和耐用性不容忽略",
           "source_id": "S8",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "橡胶大底耐磨还不错",
+          "quote": "鞋底是橡胶大底耐磨还不错",
+          "source_id": "S15",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "橡胶大底耐磨好内外场坚固",
+          "quote": "橡胶大底耐磨好内外场坚固",
+          "source_id": "S21",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
+      "source_count": 2,
       "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "静态感觉很好，包裹缓震都非常出色，今天第一次外场测试下感觉有点失望。",
-          "source_id": "S11",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -177,10 +199,10 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "negative",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋底防滑有点差",
@@ -189,33 +211,49 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "抓地10分给9分",
+          "quote": "抓地10分我给9分",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "支撑与抗扭转表现好，有碳板",
-          "quote": "支撑与抗扭转表现9.0分，有碳板再给0.5分",
+          "text": "支撑与抗扭转表现9.0分",
+          "quote": "支撑与抗扭转表现9.0分",
           "source_id": "S12",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "鞋面与中底TPU尼龙板包围，稳如装甲车",
-          "quote": "鞋面与中底大面积的TPU和尼龙板的包围KT7稳得就像是一台装甲车",
-          "source_id": "S12",
+          "text": "绝佳的保护性也带有一定灵活性",
+          "quote": "绝佳的保护性也带有一定的灵活性",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "保护性更好",
+          "quote": "毕竟价位很便宜，而且保护性更好",
+          "source_id": "S14",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -231,13 +269,21 @@
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "外底加宽，防侧翻OK",
-          "quote": "外底做了加宽，防侧翻也OK",
+          "text": "稳得像装甲车支撑性拉满",
+          "quote": "KT7稳得就像是一台装甲车，稳的不行，球鞋整体的支撑性直接拉满",
           "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "防侧翻10分满满安全感",
+          "quote": "防侧翻10分我给10分满满的安全感",
+          "source_id": "S13",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -246,38 +292,46 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "氮科技回弹有韧劲",
-          "quote": "脂肪族EPTU超临界发泡材料明显感觉更回弹，更有韧劲",
-          "source_id": "S12",
+          "text": "氮气缓震回弹相当不错",
+          "quote": "氮气的缓震脚感还是相当不错的，很强有力的回弹",
+          "source_id": "S14",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "脚力越强助推越明显",
-          "quote": "脚力越强助推越明显",
-          "source_id": "S8",
+          "text": "氮科技大底回弹超级好",
+          "quote": "氮科技大底回弹超级好",
+          "source_id": "S13",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "超临界发泡更回弹更有韧劲",
+          "quote": "脂肪族EPTU超临界发泡材料明显感觉更回弹，更有韧劲",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -287,7 +341,7 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "颜值极其炸裂",
+          "text": "颜值极其炸裂眼前一亮",
           "quote": "KT7这一代的颜值我觉得极其炸裂",
           "source_id": "S8",
           "polarity": "pro",
@@ -295,16 +349,16 @@
           "kind": "perf"
         },
         {
-          "text": "颜值在线",
-          "quote": "安踏kt7，不仅颜值在线",
+          "text": "颜值在线实战不输千元档",
+          "quote": "不仅颜值在线，并且实战不输其他品牌千元档球鞋",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "颜值个人给满分",
-          "quote": "颜值我个人肯定给满分",
+          "text": "颜值个人给满分10分",
+          "quote": "颜值我个人肯定给满分 10分",
           "source_id": "S12",
           "polarity": "pro",
           "verified": true,
@@ -320,14 +374,27 @@
   },
   "controversies": [
     {
-      "dim": "containment",
-      "topic": "包裹",
+      "dim": "durability",
+      "topic": "耐磨",
       "pro": {
-        "quote": "初上脚时给我的第一感觉就是包裹非常到位",
-        "source_id": "S9"
+        "quote": "鞋底是橡胶大底耐磨还不错",
+        "source_id": "S15"
       },
       "con": {
-        "quote": "脚踝锁定的太牢固毫无灵活性",
+        "quote": "场地感一般和耐用性不容忽略",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地10分我给9分",
+        "source_id": "S13"
+      },
+      "con": {
+        "quote": "鞋底感觉防滑有点差",
         "source_id": "S11"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -335,35 +402,40 @@
   ],
   "fit_notes": [
     {
-      "text": "前掌略宽，选正常码勉强合适",
+      "text": "前掌略宽选正常码勉强合适",
       "quote": "前掌略宽，之前的安踏穿44.5，因为kt7有了44码，穿回我正常的44码，勉强合适",
       "source_id": "S8"
     },
     {
-      "text": "鞋楦前掌偏窄，宽脚慎重",
+      "text": "低足弓宽脚包裹紧致但不夹脚",
+      "quote": "我的脚型是低足弓宽脚。初上脚时给我的第一感觉就是包裹非常到位",
+      "source_id": "S9"
+    },
+    {
+      "text": "鞋楦前掌偏窄宽脚慎重",
       "quote": "鞋楦前掌略有收紧，偏窄，前掌脚宽的慎重",
       "source_id": "S12"
     },
     {
-      "text": "低足弓宽脚初上脚包裹到位不夹脚",
-      "quote": "我的脚型是低足弓宽脚。初上脚时给我的第一感觉就是包裹非常到位",
-      "source_id": "S9"
+      "text": "鞋楦可以满足大部分脚型需求",
+      "quote": "鞋楦可以满足大部分脚型需求",
+      "source_id": "S10"
     }
   ],
   "best_for": [
     "缓震",
+    "包裹",
     "支撑",
     "稳定",
     "回弹",
     "颜值"
   ],
   "not_for": [
-    "轻量",
-    "耐磨",
-    "抓地"
+    "轻量"
   ],
   "caveats": [
-    "包裹"
+    "耐磨",
+    "抓地"
   ],
   "sources": [
     {
@@ -375,7 +447,8 @@
       "published_at": "2021-10",
       "title": "选哪双？KT7详细对比，不同配色材质也大有不同｜安踏KT7 “天使之城”“留白”",
       "chars": 168,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -386,7 +459,8 @@
       "published_at": "2021-10",
       "title": "KT7实战长测：买了的人和想买的人必看",
       "chars": 463,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -397,7 +471,8 @@
       "published_at": "2021-10",
       "title": "安踏KT7实战测评来了！适配大体重投射型、站桩型球员的好鞋！",
       "chars": 155,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -408,7 +483,8 @@
       "published_at": "2021-11",
       "title": "EP812_KT7长测+拆解：少数人的专属好鞋",
       "chars": 244,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -419,7 +495,8 @@
       "published_at": "2022-03",
       "title": "首发：KT 7low实战初体验测评｜舒适调整版的KT7",
       "chars": 210,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -430,7 +507,8 @@
       "published_at": "2022-06",
       "title": "并不灵活的KT7LOW实战测评：选KT7似乎更好？",
       "chars": 150,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -441,7 +519,8 @@
       "published_at": "2022-12",
       "title": "安踏kt系列真的只是在无脑堆料吗？这个视频告诉你！——kt7实战测评",
       "chars": 338,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
@@ -452,7 +531,8 @@
       "published_at": "2021-10",
       "title": "【给个叉评】安踏kt7实战初体验（优缺点分享）",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S9",
@@ -463,7 +543,8 @@
       "published_at": "2021-10",
       "title": "[逸期一测]安踏KT7开箱测评，一双有高级感的实战鞋",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S10",
@@ -474,7 +555,8 @@
       "published_at": "2021-10",
       "title": "激流勇进——安踏KT7实战体验感触分享",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S11",
@@ -485,7 +567,8 @@
       "published_at": "2022-02",
       "title": "kt7实战个人真实感受",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S12",
@@ -496,10 +579,47 @@
       "published_at": "2022-06",
       "title": "安踏KT7的个人实战体验",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2296300",
+      "platform": "识货",
+      "author": "闸北区安熙颜",
+      "author_id": "",
+      "published_at": "2022-11",
+      "title": "超级不错的实战篮球鞋",
+      "chars": 253,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2338749",
+      "platform": "识货",
+      "author": "淡漠就很酷",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "｜大家好，今天给大家分享两双球星战靴，杜兰特的kd 15和克莱汤普森的kt 7中国汤撕撕乐",
+      "chars": 912,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4127725",
+      "platform": "识货",
+      "author": "胖哥和克莱汤普森",
+      "author_id": "",
+      "published_at": "2024-04",
+      "title": "安踏汤普森kt7中国汤撕撕乐",
+      "chars": 167,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1ef4y1c7D8",
       "platform": "B站",
       "author": "S凹麦",
@@ -507,10 +627,11 @@
       "published_at": "2021-10",
       "title": "kt7实战测评—适合后卫吗？（初测）",
       "chars": 124,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S14",
+      "id": "S17",
       "url": "https://www.bilibili.com/video/BV1dq4y1g7nd",
       "platform": "B站",
       "author": "S凹麦",
@@ -518,10 +639,11 @@
       "published_at": "2021-11",
       "title": "KT7代实战测评：不同位置打法体验漫谈",
       "chars": 88,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S15",
+      "id": "S18",
       "url": "https://www.bilibili.com/video/BV1wi4y1y7dG",
       "platform": "B站",
       "author": "啊曜哥哥",
@@ -529,10 +651,11 @@
       "published_at": "2022-03",
       "title": "KT7实战测评，长时间穿着个人感受，优缺点和购买建议",
       "chars": 102,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S16",
+      "id": "S19",
       "url": "https://www.bilibili.com/video/BV1AD4y1Y7gf",
       "platform": "B站",
       "author": "tulutulu吐泡泡",
@@ -540,10 +663,11 @@
       "published_at": "2022-11",
       "title": "安踏Kt7火山汤海配色 开箱",
       "chars": 59,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S17",
+      "id": "S20",
       "url": "https://m.hupu.com/bbs-share/45376001.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -551,95 +675,108 @@
       "published_at": "2021-09",
       "title": "激流勇进",
       "chars": 113,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S21",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4205655",
+      "platform": "识货",
+      "author": "胖哥和克莱汤普森",
+      "author_id": "",
+      "published_at": "2024-05",
+      "title": "安踏汤普森kt7中国汤各个版本对比",
+      "chars": 112,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 18,
-    "dropped_claims": 3,
+    "verified_claims": 26,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 4255,
-      "completion_tokens": 1507,
-      "total_tokens": 5762,
+      "prompt_tokens": 5322,
+      "completion_tokens": 1757,
+      "total_tokens": 7079,
       "prompt_tokens_details": {
-        "cached_tokens": 768
+        "cached_tokens": 3200
       },
-      "prompt_cache_hit_tokens": 768,
-      "prompt_cache_miss_tokens": 3487
+      "prompt_cache_hit_tokens": 3200,
+      "prompt_cache_miss_tokens": 2122
     },
-    "latency_ms": 7892,
+    "latency_ms": 5974,
     "verifier": {
       "ok": true,
-      "claims_checked": 21,
-      "dropped": 3,
+      "claims_checked": 27,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 9213,
-        "completion_tokens": 730,
-        "total_tokens": 9943,
+        "prompt_tokens": 11328,
+        "completion_tokens": 955,
+        "total_tokens": 12283,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 8829
+        "prompt_cache_miss_tokens": 10944
       },
-      "latency_ms": 4079,
+      "latency_ms": 5067,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KT7测评，直接引用"
+          "reason": "明确KT7测评，直接肯定缓震"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述需磨合，中性"
+          "polarity": "pro",
+          "reason": "KT7长测，直接说软弹"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接肯定缓震无压力"
+          "reason": "KT7实战，直接肯定缓震"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "听说非实测，不能推出"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "KT7测评，直接给缓震评分"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "包裹到位且不夹脚"
+          "reason": "KT7测评，包裹到位不夹脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "包裹很棒但略生硬"
+          "reason": "KT7实战，包裹棒但生硬"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "锁定过牢缺乏灵活"
+          "polarity": "pro",
+          "reason": "KT7包裹太好适合投手内线"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "重量可接受，中性"
+          "polarity": "con",
+          "reason": "KT7初测，偏重场地感一般"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说鞋子偏重"
+          "polarity": "neutral",
+          "reason": "仅陈述重量可接受"
         },
         "c10": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "评论指KT7高帮非目标"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "KT7测评，轻体重感觉沉"
         },
         "c11": {
           "about_target": true,
@@ -650,76 +787,112 @@
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说防滑有点差"
+          "polarity": "pro",
+          "reason": "引文称橡胶大底耐磨还不错"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定支撑抗扭并提碳板"
+          "reason": "引文称耐磨好内外场坚固"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文正面描述稳如装甲车"
+          "polarity": "con",
+          "reason": "引文称防滑有点差"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定防侧翻OK"
+          "reason": "引文给抓地9分"
         },
         "c16": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "看上去就不一般属推测"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文给支撑抗扭9分"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定回弹有韧劲"
+          "reason": "引文称保护性绝佳"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文正面说助推明显"
+          "reason": "引文称保护性更好"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文夸颜值炸裂"
+          "reason": "引文称稳如装甲车"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定颜值在线"
+          "reason": "引文给防侧翻10分"
         },
         "c21": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "弹幕调侃，非实测结论"
+        },
+        "c22": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说KT7颜值给满分"
+          "reason": "明确说回弹不错"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接称回弹超级好"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确更回弹有韧劲"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确称颜值炸裂"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确称颜值在线"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确给满分"
         }
       }
     },
     "claim_kinds": {
-      "perf": 13,
-      "config": 1,
+      "perf": 21,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 1
+      "off_dim": 5,
+      "raw": 0
     },
     "unknown_dims": 1,
-    "perf_claims": 13,
+    "perf_claims": 21,
     "covered_dims": 9,
     "thin_reason": null
   },

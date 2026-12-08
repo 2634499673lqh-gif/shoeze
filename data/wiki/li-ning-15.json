@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "反伍4",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:58+0000",
+  "generated_at": "2026-12-08T08:39:12+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "dddb72b1f4aa5a48cb5e7042d305fd7ecb4af31f19cc8e8d63fb527bb07288c1",
+  "evidence_hash": "2f7df2dfb3a2449e44cac46791f3f4e05b1f6cc33a4b64a6a3e0a3a98ee6bb3f",
   "corpus": {
-    "sources": 5,
-    "chars": 1082,
-    "rich_sources": 4
+    "sources": 8,
+    "chars": 1611,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "李宁反伍4汇总 5 个真实来源、10 条可核验说法（覆盖 7/10 维）。优势：缓震、轻量、透气、稳定、回弹。短板：耐磨。存在分歧：支撑。",
+  "summary": "李宁反伍4汇总 8 个真实来源、13 条可核验说法（覆盖 7/10 维）。优势：缓震、轻量、回弹、颜值。短板：耐磨、支撑。存在分歧：透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -64,17 +64,17 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "重量轻了四五十克，上脚轻盈",
-          "quote": "这次重量轻了不少，大概轻了四五十克。上脚后，轻盈感立马就能感受到",
-          "source_id": "S4",
+          "text": "系列最轻最灵活，减重明显",
+          "quote": "4代是反伍系列中最轻、最灵活的",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "反伍系列最轻最灵活",
-          "quote": "4代是反伍系列中最轻、最灵活的",
-          "source_id": "S5",
+          "text": "重量轻了四五十克，上脚轻盈",
+          "quote": "这次重量轻了不少，大概轻了四五十克",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -91,16 +91,24 @@
       "coverage": "known",
       "source_count": 3,
       "authors": 3,
-      "trust_weight": 2.3,
+      "trust_weight": 2.45,
       "single_source": false
     },
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
+        {
+          "text": "外底采用TUFFOS防滑耐磨橡胶",
+          "quote": "TUFFOS防滑耐磨外底橡胶",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
         {
           "text": "中段露出泡棉耐磨性差",
           "quote": "鞋底中段露出的泡棉耐磨性差",
@@ -128,10 +136,10 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "COOLSHELL鞋面透气好不闷脚",
@@ -140,13 +148,21 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "鞋面不太透气",
+          "quote": "鞋面不太透气还好北方现在冷",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -173,18 +189,26 @@
     },
     "support": {
       "label": "支撑",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "后跟环抱TPU形成立体稳定结构",
           "quote": "后跟部分采用了环抱式TPU，形成了立体稳定结构",
           "source_id": "S4",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
+        },
+        {
+          "text": "内侧没什么抗扭",
+          "quote": "内侧也没什么抗扭",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "抗扭性比较弱",
@@ -195,33 +219,34 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "后跟环抱TPU形成立体稳定结构",
-          "quote": "后跟部分采用了环抱式TPU，形成了立体稳定结构",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.8,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "后跟部分采用了环抱式TPU，形成了立体稳定结构。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -247,52 +272,71 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "后跟还算比较好看",
+          "quote": "后跟还算比较好看",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "support",
-      "topic": "支撑",
+      "dim": "breathability",
+      "topic": "透气",
       "pro": {
-        "quote": "后跟部分采用了环抱式TPU，形成了立体稳定结构",
+        "quote": "鞋面采用了COOLSHELL材料，透气性很好，不会闷脚",
         "source_id": "S4"
       },
       "con": {
-        "quote": "抗扭性比较弱",
-        "source_id": "S4"
+        "quote": "鞋面不太透气还好北方现在冷",
+        "source_id": "S8"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "推荐给小宽脚",
-      "quote": "推荐给小宽脚",
+      "text": "推荐小宽脚",
+      "quote": "推荐给小宽脚、中低强度、突投打法的锋卫摇摆人",
       "source_id": "S5"
+    },
+    {
+      "text": "尺码选大半码包裹也不错",
+      "quote": "尺码选大半码包裹也不错",
+      "source_id": "S8"
+    },
+    {
+      "text": "足弓支撑偏平足劝退",
+      "quote": "本来感觉帅的一笔，然而这个足弓支撑，偏平足劝退了",
+      "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
     "轻量",
-    "透气",
-    "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
   "not_for": [
-    "耐磨"
+    "耐磨",
+    "支撑"
   ],
   "caveats": [
-    "支撑"
+    "透气"
   ],
   "sources": [
     {
@@ -304,7 +348,8 @@
       "published_at": "2024-06",
       "title": "反伍4球鞋短测：这双鞋是反伍系列最做减法的一双鞋，这或许是反伍实现轻量化的试验之作！",
       "chars": 181,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -315,7 +360,8 @@
       "published_at": "2024-07",
       "title": "反伍4它变了❓❗️瘦身成功，驾驭起来更轻松|李宁反伍4拆解",
       "chars": 241,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -326,7 +372,8 @@
       "published_at": "2025-01",
       "title": "反伍4WNTR：颜值无敌，性价比高，有点小问题",
       "chars": 358,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -337,10 +384,35 @@
       "published_at": "2024-09",
       "title": "反伍4实战测评：轻盈，透气好，缓震优秀",
       "chars": 181,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4264627",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "一堆问题？反伍4实战测评答疑解惑！",
+      "chars": 217,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4900126",
+      "platform": "识货",
+      "author": "故渊Leo",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "一起来退43步聊聊这双鞋（结尾福利）",
+      "chars": 195,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1kS421X7xJ",
       "platform": "B站",
       "author": "D总说个鞋",
@@ -348,65 +420,78 @@
       "published_at": "2024-07",
       "title": "一堆问题？反伍4实战测评答疑解惑！",
       "chars": 121,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5560152",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2025-10",
+      "title": "反伍4就是学生党打球别穿",
+      "chars": 117,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 2,
+    "verified_claims": 13,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1484,
-      "completion_tokens": 953,
-      "total_tokens": 2437,
+      "prompt_tokens": 1926,
+      "completion_tokens": 1120,
+      "total_tokens": 3046,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 972
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1158
     },
-    "latency_ms": 2683,
+    "latency_ms": 3829,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 2,
+      "claims_checked": 14,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 3039,
-        "completion_tokens": 450,
-        "total_tokens": 3489,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 2783
+        "prompt_tokens": 3310,
+        "completion_tokens": 517,
+        "total_tokens": 3827,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 2798
       },
-      "latency_ms": 1817,
+      "latency_ms": 2665,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确评价缓震优秀前掌软弹"
+          "reason": "引文明确说缓震优秀前掌软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说轻了四五十克上脚轻盈"
+          "reason": "引文明确称系列最轻最灵活"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确称系列最轻最灵活"
+          "reason": "引文明确减重四五十克上脚轻盈"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说瘦身成功驾驭轻松"
+          "reason": "标题称瘦身成功驾驭更轻松"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "仅配置名词未评价实际耐磨表现"
+          "reason": "仅描述外底材质配置"
         },
         "c6": {
           "about_target": true,
@@ -418,56 +503,67 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接评价透气好不闷脚"
+          "reason": "引文明确透气好不闷脚"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接描述后跟稳定结构"
+          "polarity": "con",
+          "reason": "引文明确说鞋面不太透气"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说抗扭性比较弱"
+          "polarity": "neutral",
+          "reason": "仅描述TPU结构配置"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接描述后跟稳定结构"
+          "polarity": "con",
+          "reason": "引文明确说内侧没什么抗扭"
         },
         "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说反伍4抗扭弱"
+        },
+        "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
           "reason": "引文直接描述前掌软弹启动快"
         },
-        "c12": {
+        "c13": {
           "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "引文指反伍4WNTR衍生款"
+          "reason": "引文指WNTR衍生款且无后跟"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说后跟比较好看"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
-      "config": 0,
+      "perf": 11,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 2
+      "off_dim": 0,
+      "raw": 3
     },
-    "unknown_dims": 2,
-    "perf_claims": 9,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 11,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "颜值"
+    "包裹"
   ]
 }

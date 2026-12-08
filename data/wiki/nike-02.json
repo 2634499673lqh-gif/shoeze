@@ -11,7 +11,7 @@
     "詹姆斯22",
     "勒布朗22"
   ],
-  "generated_at": "2026-12-08T04:35:17+0000",
+  "generated_at": "2026-12-08T08:32:55+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,30 +19,22 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a72636e9c4623c3e6adec6ed808795dad2c6a7b204b316fd8c109f1e68cb9e7b",
+  "evidence_hash": "1bfb43d7c903c5aea5600b78ae3dd7772140c862f6a955bb73174055307874b8",
   "corpus": {
-    "sources": 8,
-    "chars": 7484,
-    "rich_sources": 8
+    "sources": 13,
+    "chars": 8438,
+    "rich_sources": 12
   },
   "status": "ok",
-  "summary": "耐克LeBron 22汇总 8 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹。短板：轻量、颜值。",
+  "summary": "耐克LeBron 22汇总 13 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：包裹、耐磨、支撑、稳定。短板：轻量、透气。存在分歧：缓震、抓地、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.65,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.75,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
-        {
-          "text": "大体重缓震友好，踩开后有软感",
-          "quote": "它的整个抓地力缓震我觉得都不错",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
         {
           "text": "前后掌Zoom回弹发力踩挺爽",
           "quote": "前后掌ZOOM的那种回弹,你真的发力去踩,也还是挺爽的",
@@ -50,20 +42,36 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "75公斤上脚就有缓震感觉",
+          "quote": "中底前后气垫，75公斤上脚就有缓震感觉",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "刚上脚偏硬需踩开",
+          "quote": "你刚上脚的时候会觉得这双鞋比较硬",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.75,
+      "trust_weight": 1.9,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋面两侧包裹性和强度较高",
@@ -80,87 +88,111 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "包裹比21代好",
+          "quote": "包裹：22好",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "negative",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "单支444克，不算轻",
+          "text": "单支444克不算轻",
           "quote": "它的重量的状态是一个。444。那这个重量呢。你说它轻嘛。我觉得它肯定是不算轻的",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "重量都很重",
+          "quote": "重量：都很重啊",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "我觉得它肯定是不算轻的。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地力不错，该停就停",
-          "quote": "自己相當放心的做大部分的動作。表現也是該停就停",
+          "text": "耐磨比21代好",
+          "quote": "耐磨：22好",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "室外打应该没问题",
+          "quote": "室外打應該是沒問題喔",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
-        },
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气性很差",
+          "quote": "透气：都很差",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
           "text": "抓地力缓震都不错",
           "quote": "反正它的整个抓地力缓震我觉得都不错",
@@ -168,13 +200,21 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "抓地不如21代",
+          "quote": "抓地：21好",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -192,7 +232,7 @@
           "kind": "perf"
         },
         {
-          "text": "中足马鞍式稳定片包覆足弓",
+          "text": "中足有抗扭片和马鞍式稳定片",
           "quote": "中组马鞍式。环形稳定片。上包着整个足弓位置",
           "source_id": "S5",
           "polarity": "neutral",
@@ -209,48 +249,48 @@
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "后跟踩下去稳定性没问题",
-          "quote": "但是踩下去的稳定性是没问题的,不太的适配也很好,没有任何的晃动或者内外翻",
+          "text": "后跟稳定性没问题，无晃动",
+          "quote": "踩下去的稳定性是没问题的,不太的适配也很好,没有任何的晃动或者内外翻",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         },
         {
-          "text": "外底包覆中底，稳定性比前两代好",
+          "text": "外底包裹中底，稳定性好太多",
           "quote": "相对来说稳定性啊包括直升性啊就要好太多",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+        },
         {
-          "text": "前后掌Zoom回弹发力踩挺爽",
-          "quote": "前后掌ZOOM的那种回弹,你真的发力去踩,也还是挺爽的",
-          "source_id": "S3",
+          "text": "稳定比21代好",
+          "quote": "稳定:22好",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
         {
           "text": "前掌突破蹬地爆发力挺强",
           "quote": "前掌突破登地的爆发力也挺强",
@@ -258,6 +298,14 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "前掌弯折回弹力度弱化",
+          "quote": "弱化了一定前掌弯折回弹的力度",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -270,13 +318,21 @@
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "造型圆润缺乏视觉冲击",
-          "quote": "老人家整的有点圆圆 泡湖湖的 缺乏点视觉冲击底",
+          "text": "回归前几代设计感觉，比20和21更好",
+          "quote": "回归前几代的设计感觉了，比20和21更好",
           "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配色有点奇葩",
+          "quote": "其实22的配色都有点奇葩",
+          "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -299,37 +355,93 @@
       ]
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "前后掌ZOOM的那种回弹,你真的发力去踩,也还是挺爽的",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "你刚上脚的时候会觉得这双鞋比较硬",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "反正它的整个抓地力缓震我觉得都不错",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "抓地：21好",
+        "source_id": "S10"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "前掌突破登地的爆发力也挺强",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "弱化了一定前掌弯折回弹的力度",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "回归前几代的设计感觉了，比20和21更好",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "其实22的配色都有点奇葩",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "鞋楦中等，基本各个脚型都能穿",
+      "text": "鞋楦中规中矩，基本各脚型都能穿",
       "quote": "整齐22代呢它的这个鞋绪啊是中。基本上各个角形都能穿",
       "source_id": "S4"
     },
     {
-      "text": "需要磨合，初穿可能有点夹脚",
-      "quote": "它是需要磨合的。就可能你一穿上脚的话。会觉得稍微有一点繁脚",
-      "source_id": "S2"
+      "text": "鞋楦没问题，很舒服",
+      "quote": "鞋楦没问题，就是耐克的味儿，很舒服",
+      "source_id": "S12"
     },
     {
-      "text": "鞋面主体打孔人造革，没有磨合期",
-      "quote": "这次的鞋面主体采用的是打孔人造格。实际质感还是不错的,也没有磨合器",
-      "source_id": "S3"
+      "text": "宽脚建议买大一号",
+      "quote": "Leblanc那个稍微窄一点,但是你买大一号都比较适合宽调",
+      "source_id": "S6"
     }
   ],
   "best_for": [
-    "缓震",
     "包裹",
-    "抓地",
+    "耐磨",
     "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ],
   "not_for": [
     "轻量",
+    "透气"
+  ],
+  "caveats": [
+    "缓震",
+    "抓地",
+    "回弹",
     "颜值"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -426,34 +538,94 @@
       "chars": 227,
       "rich": true,
       "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4747947",
+      "platform": "识货",
+      "author": "Sunzz潮课",
+      "author_id": "",
+      "published_at": "2024-11",
+      "title": "【实战测评】LBJ22 今年锋线最强战力！",
+      "chars": 287,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4835406",
+      "platform": "识货",
+      "author": "solosneak",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "詹姆斯21vs22 性价比谁更好",
+      "chars": 268,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5713063",
+      "platform": "识货",
+      "author": "MY球鞋",
+      "author_id": "",
+      "published_at": "2026-02",
+      "title": "詹姆斯22和詹姆斯23怎么选？选择有气垫还是无气垫！",
+      "chars": 163,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5802501",
+      "platform": "识货",
+      "author": "玩胶鞋的飞哥",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "好价篮球鞋Nike詹姆斯22代｜气垫爱好者",
+      "chars": 158,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6126935",
+      "platform": "识货",
+      "author": "尼多王穷叉叉",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "Nike LeBron 22 EP “Crown Jewel” 白色",
+      "chars": 78,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 14,
-    "dropped_claims": 4,
+    "verified_claims": 22,
+    "dropped_claims": 5,
     "usage": {
-      "prompt_tokens": 5514,
-      "completion_tokens": 1431,
-      "total_tokens": 6945,
+      "prompt_tokens": 6297,
+      "completion_tokens": 1761,
+      "total_tokens": 8058,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 4864
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 5514
+      "prompt_cache_hit_tokens": 4864,
+      "prompt_cache_miss_tokens": 1433
     },
-    "latency_ms": 4759,
+    "latency_ms": 6492,
     "verifier": {
       "ok": true,
-      "claims_checked": 17,
-      "dropped": 3,
+      "claims_checked": 26,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 11128,
-        "completion_tokens": 603,
-        "total_tokens": 11731,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 10872
+        "prompt_tokens": 14376,
+        "completion_tokens": 878,
+        "total_tokens": 15254,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 13992
       },
-      "latency_ms": 2598,
+      "latency_ms": 5928,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -465,116 +637,167 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "大体重缓震友好且踩开变软"
+          "reason": "明确说回弹发力爽"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定回弹爽"
+          "reason": "明确说上脚有缓震"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文肯定包裹与强度"
+          "polarity": "con",
+          "reason": "明确说刚上脚偏硬"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接描述包裹脚踝"
+          "reason": "明确说包裹强度高"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "444克且明确不算轻"
+          "polarity": "pro",
+          "reason": "明确说包裹脚踝一半"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定抓地该停就停"
+          "reason": "明确说22包裹好"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接肯定抓地缓震"
+          "polarity": "con",
+          "reason": "明确说重量不算轻"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文肯定鞋帮支撑脚踝"
+          "polarity": "con",
+          "reason": "明确说重量都很重"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述稳定片结构"
+          "polarity": "pro",
+          "reason": "明确说22耐磨好"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说后跟踩下去稳定没问题"
+          "reason": "明确说室外打没问题"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "外底包覆中底稳定性好太多"
+          "polarity": "con",
+          "reason": "透气都很差"
         },
         "c13": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接肯定回弹爽"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现于上下文"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定前掌爆发力"
+          "reason": "抓地缓震都不错"
         },
         "c15": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "引文为评论区观点非正文"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "抓地21好于22"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "圆润缺乏视觉冲击为负面"
+          "polarity": "pro",
+          "reason": "鞋帮支撑脚踝"
         },
         "c17": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "仅标题感叹非正文评价"
+          "reason": "后跟稳定无晃动"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳定性好太多"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "稳定22好"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说前掌爆发力强"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文承认回弹力度弱化"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅说21澎湃未直接比较22"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说比20和21更好"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题感叹非性能事实"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称配色有点奇葩"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
+      "perf": 15,
       "config": 0,
       "advice": 0,
       "fit": 2,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 2
+      "off_dim": 5,
+      "raw": 1
     },
-    "unknown_dims": 2,
-    "perf_claims": 9,
-    "covered_dims": 8,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "耐磨",
-    "透气"
-  ]
+  "unknown_dimensions": []
 }

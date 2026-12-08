@@ -9,7 +9,7 @@
     "all city 10",
     "ac10"
   ],
-  "generated_at": "2026-12-03T08:44:26+0000",
+  "generated_at": "2026-12-08T08:33:49+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,14 +17,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9d1aba0ae17867804bcc1452f748f296ad1339d647b9816a680882ada26f40cd",
+  "evidence_hash": "4d53aeb7ef394d5c44378b18f02850dbaaaee9cdaba61349d718952d372168ca",
   "corpus": {
-    "sources": 11,
-    "chars": 2063,
-    "rich_sources": 6
+    "sources": 15,
+    "chars": 2862,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "李宁全城10汇总 11 个真实来源、13 条可核验说法（覆盖 7/10 维）。优势：缓震、轻量、抓地。短板：包裹、耐磨、支撑、稳定。",
+  "summary": "李宁全城10汇总 15 个真实来源、16 条可核验说法（覆盖 8/10 维）。优势：缓震、轻量、抓地、颜值。短板：稳定。存在分歧：包裹、耐磨、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -44,19 +44,27 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "脚踝填充物实打实减少",
+          "text": "前掌两侧和上方贴合很好",
+          "quote": "无论是前掌的两侧还是上方都能很好的贴合你的前掌",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚踝填充物实打实少了",
           "quote": "脚踝填充物是实打实的少了",
           "source_id": "S2",
           "polarity": "con",
@@ -70,26 +78,18 @@
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
-        },
-        {
-          "text": "拉紧鞋带后出现压脚背",
-          "quote": "拉紧了确实有压脚背的现象",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "fit"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -104,47 +104,47 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "存在开胶问题",
-          "quote": "第一个就是开胶",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "非常耐磨",
+          "quote": "非常耐磨",
+          "source_id": "S8",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "强度下降",
-          "quote": "第二个就是强度下降",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
           "text": "塑胶地三个月发力点磨损严重",
-          "quote": "我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
+          "quote": "全城10其实不怎么耐磨，我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
           "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "长测出现开胶问题",
+          "quote": "第一个就是开胶 弯折点",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -155,9 +155,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -177,19 +177,27 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "足弓支撑缺失",
+          "text": "足弓处贴合很不错",
+          "quote": "足弓处的贴合也做的很不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "足弓支撑没了",
           "quote": "我非常喜欢的足弓支撑也没了",
           "source_id": "S2",
           "polarity": "con",
@@ -207,6 +215,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -217,9 +227,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -247,9 +255,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -260,33 +268,90 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值担当",
+          "quote": "颜值担当",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "浅薄荷绿太治愈",
+          "quote": "浅薄荷绿太治愈了",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "无论是前掌的两侧还是上方都能很好的贴合你的前掌",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "脚踝填充物是实打实的少了",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "非常耐磨",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "全城10其实不怎么耐磨，我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "足弓处的贴合也做的很不错",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "我非常喜欢的足弓支撑也没了",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "拉紧鞋带会压脚背，多打几场后缓解",
+      "text": "拉紧鞋带会压脚背，多打几场好转",
       "quote": "拉紧了确实有压脚背的现象 多打了几场就好了",
       "source_id": "S3"
     },
     {
-      "text": "两侧夹脚",
+      "text": "两侧夹脚确实存在",
       "quote": "两侧夹脚是确实有的",
       "source_id": "S5"
     }
@@ -294,268 +359,353 @@
   "best_for": [
     "缓震",
     "轻量",
-    "抓地"
+    "抓地",
+    "颜值"
   ],
   "not_for": [
-    "包裹",
-    "耐磨",
-    "支撑",
     "稳定"
   ],
-  "caveats": [],
+  "caveats": [
+    "包裹",
+    "耐磨",
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1uR4y1u7Uz",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2022-01",
       "title": "【ENZO】全城10深度实战测评——更纯粹的实战设定 但也有离谱的小问题",
       "chars": 429,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1YZ4y1f7S2",
       "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
       "published_at": "2022-01",
       "title": "李宁全城10实战测评：我凭什么要当韭菜？",
       "chars": 340,
       "rich": true,
-      "author": "高胜禹Jammy",
-      "author_id": "454017630"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1kq4y1h74s",
       "platform": "B站",
+      "author": "爱打球的老师",
+      "author_id": "506140128",
       "published_at": "2022-01",
       "title": "全城10长测 通病合集 看看有没有你受不了的地方",
       "chars": 296,
       "rich": true,
-      "author": "爱打球的老师",
-      "author_id": "506140128"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1p341157Pi",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2022-02",
       "title": "李宁 全城10棉花糖 实战测评：超全面分析设计思路、性能。",
       "chars": 168,
       "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV19P4y1k7Pp",
       "platform": "B站",
+      "author": "拾伍thGear",
+      "author_id": "429526747",
       "published_at": "2023-01",
       "title": "只讲实战，大家久等的全城10最终测评",
       "chars": 209,
       "rich": true,
-      "author": "拾伍thGear",
-      "author_id": "429526747"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV1oK41127od",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2023-01",
       "title": "全城10v2 实战测评：真正的合格鞋款，吊打普通版和全城11？",
       "chars": 161,
       "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1946123",
+      "platform": "识货",
+      "author": "怡宝有点辣",
+      "author_id": "",
+      "published_at": "2022-04",
+      "title": "李宁 全城10！ 简单测评➕搭配推荐",
+      "chars": 312,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2058668",
+      "platform": "识货",
+      "author": "a心存侥幸",
+      "author_id": "",
+      "published_at": "2022-06",
+      "title": "全城10，无敌破坏王",
+      "chars": 187,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5801187",
+      "platform": "识货",
+      "author": "不平凡的小毛",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "夏天实战鞋选它，对手看你都觉得凉快🧊",
+      "chars": 205,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1Sq4y1C7vn",
       "platform": "B站",
+      "author": "快传体育",
+      "author_id": "397486575",
       "published_at": "2022-01",
       "title": "快传拆解｜韦德全城10拆解报告",
       "chars": 104,
       "rich": false,
-      "author": "快传体育",
-      "author_id": "397486575"
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1F3411T7cr",
       "platform": "B站",
+      "author": "-射手豌豆-",
+      "author_id": "12449180",
       "published_at": "2022-05",
       "title": "女生专属版全城10实战测评 青年版全城10怎么样？",
       "chars": 136,
       "rich": false,
-      "author": "-射手豌豆-",
-      "author_id": "12449180"
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1gP411E7Xg",
       "platform": "B站",
+      "author": "伊川同学",
+      "author_id": "177961951",
       "published_at": "2022-10",
       "title": "【全城10V2实战测评】这是最适合实战的一个版本！",
       "chars": 59,
       "rich": false,
-      "author": "伊川同学",
-      "author_id": "177961951"
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1UD4y1e7Qp",
       "platform": "B站",
+      "author": "Steam__Core",
+      "author_id": "140293796",
       "published_at": "2022-11",
       "title": "喧嚣过后，再看看全城10",
       "chars": 118,
       "rich": false,
-      "author": "Steam__Core",
-      "author_id": "140293796"
+      "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://www.bilibili.com/video/BV1gUPKeuEBD",
       "platform": "B站",
+      "author": "加点冰美式",
+      "author_id": "694683834",
       "published_at": "2025-02",
       "title": "全城10实战长测",
       "chars": 43,
       "rich": false,
-      "author": "加点冰美式",
-      "author_id": "694683834"
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5814052",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "全城10奥莱还有？学生党能穿吗？",
+      "chars": 95,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 13,
-    "dropped_claims": 0,
+    "verified_claims": 16,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2215,
-      "completion_tokens": 1092,
-      "total_tokens": 3307,
+      "prompt_tokens": 2895,
+      "completion_tokens": 1182,
+      "total_tokens": 4077,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1152
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2215
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 1743
     },
-    "latency_ms": 3379,
+    "latency_ms": 7343,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
-      "dropped": 0,
+      "claims_checked": 18,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 3532,
-        "completion_tokens": 437,
-        "total_tokens": 3969,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3532
+        "prompt_tokens": 4953,
+        "completion_tokens": 575,
+        "total_tokens": 5528,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 4441
       },
-      "latency_ms": 1486,
+      "latency_ms": 3666,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说全城10后跟缓震变好"
+          "reason": "明确全城10对比九代后跟缓震"
         },
         "c2": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "脚踝填充减少属负面"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅配置描述，弹飞为夸张宣传"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "掉跟为负面体验"
+          "polarity": "pro",
+          "reason": "明确全城10前掌贴合好"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "压脚背为负面"
+          "reason": "明确全城10脚踝填充减少"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "重量变轻为正面"
+          "polarity": "con",
+          "reason": "明确全城10初期掉跟"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "开胶为负面问题"
+          "polarity": "pro",
+          "reason": "明确全城10比九代轻"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "强度下降为负面"
+          "polarity": "pro",
+          "reason": "明确全城10非常耐磨"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "磨损严重为负面"
+          "reason": "明确全城10塑胶地磨损严重"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抓地无问题为正面"
+          "polarity": "con",
+          "reason": "明确全城10长测开胶"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "足弓支撑缺失为负面"
+          "polarity": "pro",
+          "reason": "明确全城10抓地无问题"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "足弓支撑不够为负面"
+          "polarity": "pro",
+          "reason": "明确全城10足弓贴合好"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "弯折受阻为负面"
+          "reason": "对比全城9足弓支撑没了"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "内扣为负面"
+          "reason": "评论确认足弓支撑不够"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "前掌弯折受阻为负面"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "内扣为负面评价"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "夸张宣传非事实"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "设计亮点称颜值担当"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "配色治愈为正面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 7,
       "config": 0,
       "advice": 0,
       "fit": 3,
       "comment": 0,
-      "off_dim": 7,
+      "off_dim": 6,
       "raw": 1
     },
-    "unknown_dims": 6,
-    "perf_claims": 3,
-    "covered_dims": 4,
+    "unknown_dims": 3,
+    "perf_claims": 7,
+    "covered_dims": 7,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "耐磨",
     "透气",
     "稳定",
-    "回弹",
-    "颜值"
+    "回弹"
   ]
 }

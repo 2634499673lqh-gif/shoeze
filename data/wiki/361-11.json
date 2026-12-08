@@ -8,7 +8,7 @@
     "ag 2",
     "ag二代"
   ],
-  "generated_at": "2026-12-08T06:50:26+0000",
+  "generated_at": "2026-12-08T08:52:13+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,14 +16,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "44c5c0b22fc400a3ec8b5535387985ab3e72612aab6cf718701dde1c0823848a",
+  "evidence_hash": "04a194b954f3b5e91f2b824d660d30338cd6476995612d2302f5c59584d45585",
   "corpus": {
-    "sources": 1,
-    "chars": 1341,
+    "sources": 2,
+    "chars": 1430,
     "rich_sources": 1
   },
-  "status": "ok",
-  "summary": "361°AG2汇总 1 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：抓地、支撑。短板：颜值。存在分歧：包裹。",
+  "status": "thin",
+  "summary": "361°AG2汇总 2 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：支撑、颜值。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -77,7 +77,7 @@
       "claims": [
         {
           "text": "重量与一代相同，44码485克",
-          "quote": "它的重量跟一带一样,去到了485克,完全没有变化",
+          "quote": "它的重量跟一带一样,去到了485克",
           "source_id": "S1",
           "polarity": "neutral",
           "verified": true,
@@ -118,24 +118,15 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "橡胶底抓地非常优秀",
-          "quote": "正了八经的橡胶底,非常优秀的抓地",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "support": {
@@ -188,24 +179,24 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "飞线拉出过长影响美观",
-          "quote": "太丑了,对不对,太丑了",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "夏季版配色和鞋型深得我心",
+          "quote": "这一双ag2夏季版无论是配色还是鞋型都深得我心",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     }
   },
@@ -226,23 +217,26 @@
   ],
   "fit_notes": [
     {
-      "text": "尺码正常，不偏码",
-      "quote": "正常码,你一带穿多大码,二带就是多大码,不偏码",
+      "text": "正常码，不偏码",
+      "quote": "尺码没变化啊,正常码",
       "source_id": "S1"
     },
     {
-      "text": "宽脚可穿，高脚背不合适",
+      "text": "宽脚可穿，高脚背不适合",
       "quote": "宽脚可以,高脚背不行",
       "source_id": "S1"
+    },
+    {
+      "text": "鞋楦窄，同尺码国产最窄",
+      "quote": "这是我穿过鞋楦最窄的一双国产篮球场",
+      "source_id": "S2"
     }
   ],
   "best_for": [
-    "抓地",
-    "支撑"
-  ],
-  "not_for": [
+    "支撑",
     "颜值"
   ],
+  "not_for": [],
   "caveats": [
     "包裹"
   ],
@@ -258,94 +252,114 @@
       "chars": 1341,
       "rich": true,
       "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2121065",
+      "platform": "识货",
+      "author": "美少女战士ol",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "夏季就得穿ag2",
+      "chars": 89,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
-    "dropped_claims": 0,
+    "verified_claims": 5,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1478,
-      "completion_tokens": 782,
-      "total_tokens": 2260,
+      "prompt_tokens": 1558,
+      "completion_tokens": 881,
+      "total_tokens": 2439,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1478
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 150
     },
-    "latency_ms": 3154,
+    "latency_ms": 3219,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
-      "dropped": 0,
+      "claims_checked": 7,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 4507,
-        "completion_tokens": 235,
-        "total_tokens": 4742,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 4507
+        "prompt_tokens": 4630,
+        "completion_tokens": 254,
+        "total_tokens": 4884,
+        "prompt_cache_hit_tokens": 2944,
+        "prompt_cache_miss_tokens": 1686
       },
-      "latency_ms": 1434,
+      "latency_ms": 1364,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说前掌动态飞线可调范围大且包裹紧"
+          "reason": "明确说AG2前掌动态飞线可调范围大"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文说新鞋前掌挤脚、撑开后有虚位"
+          "reason": "新鞋挤脚撑开有虚位"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅陈述重量数据，未评价轻重"
+          "reason": "仅陈述重量数据"
         },
         "c4": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接肯定抓地优秀"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文不在上下文，无法确认说AG2"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说足弓支撑明显有突起"
+          "reason": "足弓支撑明显有突起"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文直言飞线拉出过长太丑"
+          "polarity": "pro",
+          "reason": "夏季版配色鞋型深得我心"
+        },
+        "c7": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文不在上下文，无法确认"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 1,
       "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 2,
+      "off_dim": 3,
       "raw": 0
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
-    "thin_reason": null
+    "unknown_dims": 9,
+    "perf_claims": 1,
+    "covered_dims": 1,
+    "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
     "缓震",
     "包裹",
     "耐磨",
     "透气",
+    "抓地",
     "支撑",
     "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ]
 }

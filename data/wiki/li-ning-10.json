@@ -7,7 +7,7 @@
     "闪击9",
     "闪击 9"
   ],
-  "generated_at": "2026-12-03T07:51:11+0000",
+  "generated_at": "2026-12-08T08:46:37+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,25 +15,36 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "8247ed0660f060e46089fe0949f04711d7dacb1b8a247a64bacdb81f8425ee71",
+  "evidence_hash": "4beaddbd4ec1a0bc9353b1470087039de1fcf8d2cf30419fc435c57b2f127c67",
   "corpus": {
-    "sources": 5,
-    "chars": 1914,
-    "rich_sources": 4
+    "sources": 7,
+    "chars": 2512,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "李宁闪击9汇总 5 个真实来源、10 条可核验说法（覆盖 5/10 维）。优势：包裹、轻量、支撑、稳定、颜值。",
+  "summary": "李宁闪击9汇总 7 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：包裹、轻量、支撑、稳定、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌LIGHT FOAM+加前掌䨻科技",
+          "quote": "全掌LIGHT FOAM +，加上前掌的䨻科技",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "支撑：内侧的TPU和外侧李宁LOGO贯穿中底的设计起到了很大的支撑作用，鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性。",
@@ -42,48 +53,48 @@
           "kind": "raw",
           "from_comment": false,
           "verified": false
+        },
+        {
+          "quote": "👟球鞋名称：闪击9TD 🔍设计亮点：化繁为简，性价比高 ⛹️实战感受（缓震/包裹/抓地力）：缓震对于160以下的选手够用，包裹可以用极致来形容了，抓地力优秀。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.85
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋脚一体性强，包裹贴合",
-          "quote": "鞋脚一体性很强，几乎没有什么存在感",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋楦适配宽脚，鞋带孔锁死脚面",
-          "quote": "完美适配我的宽脚，非常贴合脚面，8组鞋带孔可以牢牢的锁死脚面",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "fit"
-        },
-        {
-          "text": "超低帮但无掉跟",
-          "quote": "虽然说是超低帮，但是个人穿着下来并没有掉跟的情况",
+          "text": "8组鞋带孔锁死脚面，后跟猫舌布防滑",
+          "quote": "8组鞋带孔可以牢牢的锁死脚面。后跟的猫舌布也起到了很好的防滑作用",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "👟球鞋名称：闪击9TD 🔍设计亮点：化繁为简，性价比高 ⛹️实战感受（缓震/包裹/抓地力）：缓震对于160以下的选手够用，包裹可以用极致来形容了，抓地力优秀。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -93,7 +104,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "44码单只375克，非常轻",
+          "text": "44码单只375克，穿过最轻篮球鞋",
           "quote": "44码单只375克的重量，是我穿过最轻的篮球鞋",
           "source_id": "S3",
           "polarity": "pro",
@@ -111,9 +122,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.7
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -124,9 +135,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -137,20 +148,22 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "negative",
+      "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "后跟的猫舌布也起到了很好的防滑作用，虽然说是超低帮，但是个人穿着下来并没有掉跟的情况。",
@@ -159,10 +172,16 @@
           "kind": "raw",
           "from_comment": false,
           "verified": false
+        },
+        {
+          "quote": "👟球鞋名称：闪击9TD 🔍设计亮点：化繁为简，性价比高 ⛹️实战感受（缓震/包裹/抓地力）：缓震对于160以下的选手够用，包裹可以用极致来形容了，抓地力优秀。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.85
+      ]
     },
     "support": {
       "label": "支撑",
@@ -172,27 +191,19 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "TPU和LOGO设计提供支撑",
+          "text": "TPU和LOGO贯穿中底提供支撑",
           "quote": "内侧的TPU和外侧李宁LOGO贯穿中底的设计起到了很大的支撑作用",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "后跟硬质海绵加强稳定性",
-          "quote": "鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.85
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -202,8 +213,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防侧翻角加宽，支撑稳定性强",
-          "quote": "结合防侧翻角的加宽，鞋子整体实战中的支撑稳定性还是非常强的，不太容易出现侧翻的情况",
+          "text": "后跟硬质海绵加强稳定性，防侧翻角加宽",
+          "quote": "鞋后跟两侧都有一块类似硬质海绵的材料，加强了后跟的整体稳定性。结合防侧翻角的加宽",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
@@ -212,9 +223,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.85
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -225,25 +236,17 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
-        {
-          "text": "颜值非常高",
-          "quote": "第一眼看到就爱了，颜值非常的高",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
         {
           "text": "外观速度感极强",
           "quote": "整双鞋速度感极强",
@@ -255,9 +258,27 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.85
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "｜这次的闪击9 TD版真的有的有惊艳到我，通体冰蓝色的鞋身非常讨喜，打篮球的男孩子应该都喜欢这种冰蓝色吧，李宁logo的放置设计也很巧妙，感觉比闪击9侧边大logo的放置好看多了。兄弟们蹲一波，后期肯定讲三开轻松入#闪击9 #双十二到手了啥",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "这次的闪击9 TD版真的有的有惊艳到我，通体冰蓝色的鞋身非常讨喜，打篮球的男孩子应该都喜欢这种冰蓝色吧，李宁logo的放置设计也很巧妙，感觉比闪击9侧边大logo的放置好看多了。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [],
@@ -266,6 +287,11 @@
       "text": "鞋楦适配宽脚，高脚背可试",
       "quote": "完美适配我的宽脚",
       "source_id": "S3"
+    },
+    {
+      "text": "鞋楦不像闪击8那么窄，高脚背可试",
+      "quote": "鞋楦不像闪击8那么多窄了，柔软的鞋舌高脚背也是可以试着驾驭一下",
+      "source_id": "S1"
     },
     {
       "text": "尺码建议正常李宁球鞋选择",
@@ -287,166 +313,197 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1n14y1Y7w5",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2022-09",
       "title": "【ENZO】优秀的后卫鞋 但小毛病也不少 闪击9实战测评",
       "chars": 311,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1Kd4y1i7cx",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2022-10",
       "title": "闪击9实战长测：最好的后卫鞋？差一点，抄底的价格够弥补了！",
       "chars": 369,
       "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://m.hupu.com/bbs-share/55710004.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/55710004.html",
       "published_at": "2022-09",
       "title": "快出天际-闪击9 Premium实战测评",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/55710004.html"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://m.hupu.com/bbs-share/55819462.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/55819462.html",
       "published_at": "2022-10",
       "title": "【球鞋日记】李宁 闪击9 实战测评——最符合“闪击”系列定位的一双后卫好鞋",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/55819462.html"
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2377017",
+      "platform": "识货",
+      "author": "小赐客",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "｜这次的闪击9 TD版真的有的有惊艳到我，通体冰蓝色的鞋身非常讨喜，打篮球的男孩子应该都喜欢这种冰蓝色吧，李宁logo的放置设计也很巧妙，感觉比闪击9侧边大logo的放置好看多了。兄弟们蹲一波，后期肯定讲三开轻松入#闪击9 #双十二到手了啥",
+      "chars": 355,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2385282",
+      "platform": "识货",
+      "author": "千宇ACL",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "非常不错的一双训练鞋——闪击9TD实战测评❗❗",
+      "chars": 243,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1CLW5eaEnp",
       "platform": "B站",
+      "author": "球鞋评价官",
+      "author_id": "3493122726169195",
       "published_at": "2024-08",
       "title": "大型纪录片李宁 闪击9",
       "chars": 28,
       "rich": false,
-      "author": "球鞋评价官",
-      "author_id": "3493122726169195"
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 4,
     "usage": {
-      "prompt_tokens": 1962,
-      "completion_tokens": 1016,
-      "total_tokens": 2978,
+      "prompt_tokens": 2504,
+      "completion_tokens": 1134,
+      "total_tokens": 3638,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1962
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1224
     },
-    "latency_ms": 2928,
+    "latency_ms": 4097,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 0,
+      "claims_checked": 11,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 4838,
-        "completion_tokens": 352,
-        "total_tokens": 5190,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 4838
+        "prompt_tokens": 4966,
+        "completion_tokens": 362,
+        "total_tokens": 5328,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4710
       },
-      "latency_ms": 1183,
+      "latency_ms": 2176,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确闪击9测评，直接支持"
+          "polarity": "neutral",
+          "reason": "描述配置非性能"
         },
         "c2": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "说的是闪击9TD"
         },
         "c3": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "说的是闪击9TD"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确支持包裹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确支持轻量"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确支持轻量"
         },
         "c7": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "说的是闪击9TD"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确支持支撑"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确支持稳定"
         },
         "c10": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "速度感强无引文支持"
+        },
+        "c11": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确闪击9，直接支持"
+          "reason": "明确评闪击9外观速度感强"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 0,
+      "perf": 4,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 2
+      "off_dim": 2,
+      "raw": 7
     },
-    "unknown_dims": 4,
-    "perf_claims": 5,
-    "covered_dims": 6,
+    "unknown_dims": 3,
+    "perf_claims": 4,
+    "covered_dims": 7,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
     "耐磨",
     "透气",
     "回弹"

@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "音速11",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:33+0000",
+  "generated_at": "2026-12-08T08:34:18+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,24 +12,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "50c7ce7c7150ec142ec75173ab565e9902ee0189be337d93e73b58d70f730c03",
+  "evidence_hash": "058c002a593a15ebb693bb619c87fec7367519682edea92cce1fe86ff2af0a6a",
   "corpus": {
-    "sources": 5,
-    "chars": 1140,
-    "rich_sources": 5
+    "sources": 9,
+    "chars": 2217,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "李宁音速11汇总 5 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地、支撑、回弹。",
+  "summary": "李宁音速11汇总 9 个真实来源、14 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、透气、抓地、支撑、回弹、颜值。短板：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "后掌䨻略厚，缓震极限很不错",
+          "text": "后掌䨻略厚加PU鞋垫，缓震极限很不错",
           "quote": "后掌䨻给人感觉略厚再结合后跟加厚凸起的PU鞋垫，缓震极限很不错",
           "source_id": "S5",
           "polarity": "pro",
@@ -37,19 +37,27 @@
           "kind": "perf"
         },
         {
-          "text": "前掌䨻偏薄，启动软弹但场地感一般",
-          "quote": "前掌䨻偏薄给予启动软弹触底反馈，但是场地感不会太好",
-          "source_id": "S5",
+          "text": "大底䨻科技回弹缓震",
+          "quote": "大底䨻科技，回弹缓震是你想要的",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "䨻科技+LIGHT FOAM缓震",
+          "quote": "䨻科技+LIGHT FOAM缓震",
+          "source_id": "S9",
           "polarity": "neutral",
           "verified": true,
           "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -88,37 +96,63 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "评论称只能打室内，室外不耐磨",
+          "quote": "已经证实了，这鞋子只能打室内室外任何场地都不行，不耐磨",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
+        {
+          "text": "䨻丝面料轻薄透气不闷脚",
+          "quote": "䨻丝面料，轻薄透气，不闷脚",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "学校场地抓地均能适配",
+          "quote": "不论地面什么情况，抓地均能适配",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
         {
           "text": "有灰地胶场地抓地很稳无打滑",
           "quote": "在有灰地胶场地上，没有任何打滑很稳",
@@ -126,51 +160,68 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "抓地力在线",
+          "quote": "抓地力也在线",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "足弓支撑很强",
-          "quote": "足弓支撑很强",
+          "text": "足弓支撑很强，鞋垫有隆起设计",
+          "quote": "足弓支撑很强，鞋垫也做个隆起设计",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         },
         {
-          "text": "鞋面支撑强度对一般选手过关",
-          "quote": "整体的鞋面支撑强度对于一般选手来说都是过关的",
-          "source_id": "S5",
+          "text": "嵌入式足弓支撑，高足弓也可选",
+          "quote": "嵌入式足弓支撑，除了扁平足，高足弓篮球爱好者也可选择",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "fit"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "内置PROBAR LOC镂空抗扭托盘",
+          "quote": "内置了PROBAR LOC镂空抗扭托盘",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -185,7 +236,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌启动软弹",
+          "text": "前掌䨻偏薄，启动软弹",
           "quote": "前掌䨻偏薄给予启动软弹触底反馈",
           "source_id": "S5",
           "polarity": "pro",
@@ -201,16 +252,35 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "白紫渐变颜值清爽吸睛",
+          "quote": "白紫渐变+薄荷绿中底，上脚清爽又吸睛",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "日常出街搭运动装也很绝，颜值和实力都在线的实战好鞋，爱了爱了～",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [],
@@ -219,16 +289,25 @@
       "text": "鞋楦中等偏瘦，正常脚型包裹好",
       "quote": "鞋楦属于中等偏瘦，对于正常脚型包裹鞋脚一体型很NICE",
       "source_id": "S5"
+    },
+    {
+      "text": "大宽脚放弃，瘦脚正常脚微宽可选",
+      "quote": "大宽脚可以放弃，瘦脚正常脚和微宽脚型都可选择",
+      "source_id": "S8"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "透气",
     "抓地",
     "支撑",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "耐磨"
+  ],
   "caveats": [],
   "sources": [
     {
@@ -240,7 +319,8 @@
       "published_at": "2023-03",
       "title": "音速11这配置，宁子真滴会啊！！|李宁音速11拆解",
       "chars": 161,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -251,7 +331,8 @@
       "published_at": "2023-03",
       "title": "帅炸❗若300 将乱杀！音速11实战测评：我上学的时候咋没这鞋",
       "chars": 322,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -262,7 +343,8 @@
       "published_at": "2023-03",
       "title": "【OSKU篮球】李宁音速11实战测评",
       "chars": 165,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -273,7 +355,8 @@
       "published_at": "2023-04",
       "title": "【老锅测评】李宁音速11 结构缺陷 遗憾 无法拯救",
       "chars": 250,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -284,106 +367,189 @@
       "published_at": "2023-07",
       "title": "音速11实战测评：启动软弹，抓地很稳",
       "chars": 242,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2451650",
+      "platform": "识货",
+      "author": "赵老GOU的记忆库",
+      "author_id": "",
+      "published_at": "2023-03",
+      "title": "球袜＋球鞋搭配分享丨有志者Uzis 光标系列",
+      "chars": 314,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2482946",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2023-03",
+      "title": "近期3双性价比超高的李宁篮球鞋，都有䨻！",
+      "chars": 242,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3774767",
+      "platform": "识货",
+      "author": "自己买鞋的阿磊",
+      "author_id": "",
+      "published_at": "2023-10",
+      "title": "音速11 实测亲穿",
+      "chars": 385,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5728319",
+      "platform": "识货",
+      "author": "甜妹归心",
+      "author_id": "",
+      "published_at": "2026-02",
+      "title": "李宁音速11 白紫渐变｜球场颜值与脚感双在线✨",
+      "chars": 136,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 2,
+    "verified_claims": 14,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1515,
-      "completion_tokens": 844,
-      "total_tokens": 2359,
+      "prompt_tokens": 2379,
+      "completion_tokens": 1171,
+      "total_tokens": 3550,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 875
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 1483
     },
-    "latency_ms": 2790,
+    "latency_ms": 4240,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 1,
+      "claims_checked": 14,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2257,
-        "completion_tokens": 276,
-        "total_tokens": 2533,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2129
+        "prompt_tokens": 4037,
+        "completion_tokens": 502,
+        "total_tokens": 4539,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3781
       },
-      "latency_ms": 1221,
+      "latency_ms": 3121,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说音速11后掌缓震"
+          "reason": "明确音速11后掌缓震正面评价"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述前掌配置与场地感"
+          "polarity": "pro",
+          "reason": "明确音速11大底䨻回弹缓震"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确肯定包裹一体"
+          "polarity": "neutral",
+          "reason": "仅描述配置未评价性能"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说抓地稳无打滑"
+          "reason": "明确正常脚型包裹一体性好"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "仅学校场地，非所有地面"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称室外不耐磨"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确肯定足弓支撑"
+          "reason": "明确䨻丝面料透气不闷脚"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说鞋面支撑过关"
+          "reason": "学校场地抓地均能适配"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说启动软弹"
+          "reason": "有灰地胶抓地稳无打滑"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确抓地力在线"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓支撑强有隆起设计"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说音速11足弓支撑"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述抗扭配置"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持启动软弹"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说白紫渐变清爽吸睛"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
-      "config": 1,
+      "perf": 7,
+      "config": 2,
       "advice": 0,
-      "fit": 2,
+      "fit": 4,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 1,
+      "raw": 1
     },
-    "unknown_dims": 6,
-    "perf_claims": 4,
-    "covered_dims": 4,
+    "unknown_dims": 4,
+    "perf_claims": 7,
+    "covered_dims": 6,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
     "轻量",
-    "耐磨",
-    "透气",
-    "稳定",
-    "颜值"
+    "支撑",
+    "稳定"
   ]
 }

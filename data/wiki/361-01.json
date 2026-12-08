@@ -8,7 +8,7 @@
     "ag 5",
     "ag五"
   ],
-  "generated_at": "2026-12-04T02:31:25+0000",
+  "generated_at": "2026-12-08T08:38:45+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,24 +16,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7cb77fa532ed038012c3083fffa66ba74157599d31981ffb547867b7d3df07c7",
+  "evidence_hash": "a2a785259259964b5070399494b561b7c976c354f0462c6a8faa885f453cf5d1",
   "corpus": {
-    "sources": 6,
-    "chars": 2660,
-    "rich_sources": 4
+    "sources": 9,
+    "chars": 3219,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "361°AG5汇总 6 个真实来源、11 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹、颜值。存在分歧：耐磨。",
+  "summary": "361°AG5汇总 9 个真实来源、15 条可核验说法（覆盖 9/10 维）。优势：包裹、抓地、支撑、稳定、回弹、颜值。短板：透气。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "大体重穿着舒适，落地无震感",
+          "text": "缓震优秀，大体重穿着舒适",
           "quote": "AG5缓震非常优秀，我这样的200+大前锋穿着都非常舒适",
           "source_id": "S3",
           "polarity": "pro",
@@ -41,41 +41,57 @@
           "kind": "perf"
         },
         {
-          "text": "后掌吸能缓震，扣篮落地无震感",
-          "quote": "后掌采用吸能缓震材料做到扣篮落地无震感",
-          "source_id": "S3",
+          "text": "前掌韧弹后掌平稳落地",
+          "quote": "前掌韧弹起飞，后掌平稳落地",
+          "source_id": "S1",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震前掌生疼",
+          "quote": "缓震前掌生疼",
+          "source_id": "S9",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.6,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "42码包裹舒适到位",
-          "quote": "选择42码的AG5代可以给我舒适且到位的包裹感受",
+          "text": "包裹感扎实，突破急停变向稳",
+          "quote": "实战的包裹感很扎实，突破、急停变向都很稳",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹舒适到位",
+          "quote": "可以给我舒适且到位的包裹感受",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -108,17 +124,17 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "耐磨给力，主要着力点纹路清晰",
-          "quote": "（磨损）微乎其微，（耐磨）很给力！",
+          "text": "耐磨很给力，磨损微乎其微",
+          "quote": "（磨损）微乎其微，（耐磨）很给力",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "打外场请谨慎，耐磨存疑",
+          "text": "打外场请谨慎",
           "quote": "阿隆戈登AG5打外场请谨慎",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -132,16 +148,35 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面有点厚，透气差点意思",
+          "quote": "虽说鞋面有点厚，透气差点意思",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "脚感韧弹，缓震舒适～虽说鞋面有点厚，透气差点意思，但支撑和耐用度完全配得上这价！",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
@@ -151,7 +186,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "抓地耐磨适合高强度比赛",
+          "text": "抓地适合高强度比赛",
           "quote": "AG5的抓地和耐磨都很适合高强度比赛",
           "source_id": "S3",
           "polarity": "pro",
@@ -167,24 +202,24 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前后掌材料内嵌中底框架确保稳定",
-          "quote": "前、后掌特异性材料又内嵌在中底框架中，确保了整双鞋的稳定性",
-          "source_id": "S3",
+          "text": "支撑和耐用度对得起价格",
+          "quote": "支撑和耐用度完全配得上这价",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
@@ -212,17 +247,55 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "突破有弹感，起跳有助力",
-          "quote": "突破时前掌有“duang”的弹感",
+          "text": "前掌有弹感，启动有助力",
+          "quote": "突破时前掌有“duang”的弹感，突破启动一刹那会感到脚底有助力",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "启动回馈直接迅速",
+          "quote": "有着更为直接迅速的启动回馈",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外观霸道张扬",
+          "quote": "从整体外观看，更加霸道张扬，有一种踩碎地板的感觉",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "复古球鞋造型有OG味道",
+          "quote": "整体是那种复古球鞋的造型，很有OG味道",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -230,62 +303,54 @@
       "authors": 1,
       "trust_weight": 0.85,
       "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "外观霸道张扬，有踩碎地板感",
-          "quote": "更加霸道张扬，有一种踩碎地板的感觉",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋头漆皮提升质感",
-          "quote": "鞋头一圈漆皮的材质给整双鞋平添了几分质感",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
     }
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "AG5缓震非常优秀，我这样的200+大前锋穿着都非常舒适",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "缓震前掌生疼",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "（磨损）微乎其微，（耐磨）很给力！",
+        "quote": "（磨损）微乎其微，（耐磨）很给力",
         "source_id": "S4"
       },
       "con": {
         "quote": "阿隆戈登AG5打外场请谨慎",
-        "source_id": "S5"
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
+      "text": "适合宽脚用户",
+      "quote": "这一代AG5更加适合宽较的用户",
+      "source_id": "S2"
+    },
+    {
       "text": "内长偏短，建议选大半码",
       "quote": "内长偏短，有顶脚的现象",
       "source_id": "S4"
+    },
+    {
+      "text": "脚型适配很广",
+      "quote": "鞋子的脚型适配很广",
+      "source_id": "S7"
     }
   ],
   "best_for": [
-    "缓震",
     "包裹",
     "抓地",
     "支撑",
@@ -293,8 +358,11 @@
     "回弹",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "透气"
+  ],
   "caveats": [
+    "缓震",
     "耐磨"
   ],
   "sources": [
@@ -307,7 +375,8 @@
       "published_at": "2024-09",
       "title": "测评丨AG5：“更好的鞋，不一定要更极致”",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -318,7 +387,8 @@
       "published_at": "2024-10",
       "title": "稳中求进,细节升级!AG5代实战测评!!!",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -329,7 +399,8 @@
       "published_at": "2024-10",
       "title": "【花落如风】开箱测评——AG5 暴力美学只是我的代名词之一",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -340,10 +411,35 @@
       "published_at": "2024-10",
       "title": "戈登亲自参与设计！？飞天遁地的361度AG5实战测评",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4890235",
+      "platform": "识货",
+      "author": "Hwjun🧊.",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "1月13日掘金对阵独行侠球员上脚图",
+      "chars": 266,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5957161",
+      "platform": "识货",
+      "author": "吉吉林",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "1开球星签名鞋？妥妥的实战口粮鞋！",
+      "chars": 209,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV198p4e2EP1",
       "platform": "B站",
       "author": "我是小明zz",
@@ -351,10 +447,11 @@
       "published_at": "2024-09",
       "title": "阿隆戈登AG5打外场请谨慎，不过鞋子的脚型适配很广，上脚的舒适度也很高。#实战篮球鞋 #球鞋测评 #球鞋耐磨",
       "chars": 140,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Ks2HYFEDu",
       "platform": "B站",
       "author": "瑰来之日",
@@ -362,133 +459,154 @@
       "published_at": "2024-10",
       "title": "361度AG5丹佛实战测评，反公式第一枪",
       "chars": 108,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4937782",
+      "platform": "识货",
+      "author": "solosneak",
+      "author_id": "",
+      "published_at": "2025-02",
+      "title": "暴力前锋ag5 缓震不行",
+      "chars": 84,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 11,
-    "dropped_claims": 4,
+    "verified_claims": 15,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 2483,
-      "completion_tokens": 1242,
-      "total_tokens": 3725,
+      "prompt_tokens": 2939,
+      "completion_tokens": 1302,
+      "total_tokens": 4241,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2483
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 1403
     },
-    "latency_ms": 4069,
+    "latency_ms": 4751,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
-      "dropped": 2,
+      "claims_checked": 15,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 6410,
-        "completion_tokens": 462,
-        "total_tokens": 6872,
+        "prompt_tokens": 5953,
+        "completion_tokens": 519,
+        "total_tokens": 6472,
         "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 6154
+        "prompt_cache_miss_tokens": 5697
       },
-      "latency_ms": 2674,
+      "latency_ms": 3800,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "配置描述不能推出缓震优秀"
+          "reason": "明确AG5缓震优秀"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持舒适无震感"
+          "reason": "直接描述前后掌脚感"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持后掌吸能"
+          "polarity": "con",
+          "reason": "明确说前掌生疼"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持包裹舒适"
+          "reason": "包裹扎实变向稳"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持耐磨给力"
+          "reason": "舒适到位包裹"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "标题直接提示外场谨慎"
+          "polarity": "pro",
+          "reason": "磨损微乎其微"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持抓地耐磨"
+          "polarity": "con",
+          "reason": "外场谨慎即耐磨差"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持稳定性"
+          "polarity": "con",
+          "reason": "透气差点意思"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持稳定性"
+          "reason": "抓地适合高强度"
         },
         "c10": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文未直接支持启动回馈迅速"
+          "reason": "支撑配得上价"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说AG5前掌弹感"
+          "reason": "引文明确说AG5内嵌中底框架确保稳定"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接描述AG5外观"
+          "reason": "引文直接描述前掌弹感与启动助力"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说AG5鞋头漆皮质感"
+          "reason": "引文直接说启动回馈直接迅速"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述外观霸道张扬"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说复古造型有OG味道"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
-      "config": 1,
+      "perf": 14,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 1
+      "off_dim": 1,
+      "raw": 2
     },
-    "unknown_dims": 3,
-    "perf_claims": 8,
-    "covered_dims": 7,
+    "unknown_dims": 0,
+    "perf_claims": 14,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "透气",
-    "支撑",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

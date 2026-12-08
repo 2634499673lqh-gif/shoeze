@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "全城11",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:29+0000",
+  "generated_at": "2026-12-08T08:46:26+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a8777b4728129e3718b5a900f795a678d498fae5f8f6c7920a8a3338f903f069",
+  "evidence_hash": "1d2ece8b05b51328d1af1c2d02ab9ed5f08789b86b89fdaf6674b928415adc04",
   "corpus": {
-    "sources": 4,
-    "chars": 726,
-    "rich_sources": 3
+    "sources": 6,
+    "chars": 1058,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "李宁全城11汇总 4 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：轻量、颜值。短板：缓震、耐磨、稳定。",
+  "summary": "李宁全城11汇总 6 个真实来源、11 条可核验说法（覆盖 7/10 维）。优势：轻量。短板：缓震、耐磨、稳定、回弹。存在分歧：支撑、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -67,14 +67,14 @@
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "偏轻体重后卫锋线，很灵活",
-          "quote": "偏轻体重后卫锋线，很灵活",
-          "source_id": "S3",
+          "text": "上脚感觉轻巧舒适",
+          "quote": "上脚的感觉也跟棉花糖一样，特别的轻巧又舒适",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -83,7 +83,7 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "durability": {
@@ -94,7 +94,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "软tpu包边无开槽，易开胶",
+          "text": "软tpu包边无开槽易开胶",
           "quote": "软tpu包边没有在弯折点做一个开槽，我就知道这个鞋一定会开胶",
           "source_id": "S2",
           "polarity": "con",
@@ -146,9 +146,26 @@
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋带绑到最后否则掉跟",
+          "quote": "要把鞋带绑到最后，不然掉跟",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "全掌内靴和鞋舌厚度不错",
+          "quote": "全掌内靴做的不错，鞋舌的厚度比较好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -163,7 +180,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "穿上后脚内扣，存在歪的问题",
+          "text": "穿上后脚内扣",
           "quote": "这个鞋的问题是 歪！穿上之后脚内扣",
           "source_id": "S1",
           "polarity": "con",
@@ -179,29 +196,16 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "晨曦配色最好看",
-          "quote": "晨曦确实容易开，这配色最好看结果市价最便宜",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "中底回弹少了点",
+          "quote": "中底回弹少了点",
+          "source_id": "S3",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
@@ -209,28 +213,93 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "玉兔配色更好看",
+          "quote": "我个人觉得玉兔配色更好看",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "晨曦实物特别廉价",
+          "quote": "质感兔年吊打晨曦晨曦实物特别廉价",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "全掌内靴做的不错，鞋舌的厚度比较好",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "要把鞋带绑到最后，不然掉跟",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "我个人觉得玉兔配色更好看",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "质感兔年吊打晨曦晨曦实物特别廉价",
+        "source_id": "S4"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "鞋带要绑到最后，否则掉跟",
+      "text": "鞋带需绑到最后否则掉跟",
       "quote": "要把鞋带绑到最后，不然掉跟",
       "source_id": "S3"
+    },
+    {
+      "text": "宽脚掌穿也无异物感",
+      "quote": "我个人是那种前脚掌比较宽的但是这双鞋穿起来就没有一点异物感",
+      "source_id": "S5"
     }
   ],
   "best_for": [
-    "轻量",
-    "颜值"
+    "轻量"
   ],
   "not_for": [
     "缓震",
     "耐磨",
-    "稳定"
+    "稳定",
+    "回弹"
   ],
-  "caveats": [],
+  "caveats": [
+    "支撑",
+    "颜值"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -241,7 +310,8 @@
       "published_at": "2023-02",
       "title": "全城11实战测评:全城11的上脚体验与10相差不大，但是哪双更适合你，看完视频 你一目了然！",
       "chars": 196,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -252,7 +322,8 @@
       "published_at": "2023-02",
       "title": "【严重开胶】李宁，全城11，买前必看",
       "chars": 181,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -263,10 +334,35 @@
       "published_at": "2022-12",
       "title": "李宁全城11实战测评！",
       "chars": 242,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2392148",
+      "platform": "识货",
+      "author": "斯蒂芬_STX",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "全城11玉兔&晨曦实物谁更帅？",
+      "chars": 197,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4327913",
+      "platform": "识货",
+      "author": "睡不醒的Y",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "这是什么神仙实战鞋❗❓",
+      "chars": 135,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/read/cv22588304",
       "platform": "B站·专栏",
       "author": "小鸡岛篮球场",
@@ -274,35 +370,36 @@
       "published_at": "2023-03",
       "title": "【ENZO】扭曲的平衡：全城11超详尽实战测评",
       "chars": 107,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 11,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1207,
-      "completion_tokens": 818,
-      "total_tokens": 2025,
+      "prompt_tokens": 1489,
+      "completion_tokens": 1036,
+      "total_tokens": 2525,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1207
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 977
     },
-    "latency_ms": 2754,
+    "latency_ms": 3639,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
+      "claims_checked": 11,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1777,
-        "completion_tokens": 236,
-        "total_tokens": 2013,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1777
+        "prompt_tokens": 2794,
+        "completion_tokens": 379,
+        "total_tokens": 3173,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 2154
       },
-      "latency_ms": 1064,
+      "latency_ms": 1932,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -320,46 +417,70 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说灵活"
+          "reason": "上脚轻巧舒适"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "预测会开胶"
+          "reason": "指出包边无开槽易开胶"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "说该配色易开胶"
+          "reason": "晨曦配色易开胶"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "说鞋歪脚内扣"
+          "reason": "不绑最后会掉跟"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称配色最好看"
+          "reason": "内靴鞋舌厚度好"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "穿上脚内扣"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "回弹少了点"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "个人觉得玉兔更好看"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说晨曦配色实物廉价"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 5,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
+      "off_dim": 6,
       "raw": 0
     },
-    "unknown_dims": 7,
-    "perf_claims": 4,
-    "covered_dims": 3,
+    "unknown_dims": 6,
+    "perf_claims": 5,
+    "covered_dims": 4,
     "thin_reason": null
   },
   "unknown_dimensions": [
@@ -368,7 +489,6 @@
     "透气",
     "抓地",
     "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ]
 }

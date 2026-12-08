@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "桀骜2",
   "aliases": [],
-  "generated_at": "2026-12-04T08:55:03+0000",
+  "generated_at": "2026-12-08T08:33:31+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "09e826cb4bd3661d1c6f5fe0568663889d1cdfedf60a9fc03fa92b2a1b2505e3",
+  "evidence_hash": "5470417221de750de2edfa2e3812fd0132970123755ff231ba73c2ac77135404",
   "corpus": {
-    "sources": 8,
-    "chars": 1266,
-    "rich_sources": 4
+    "sources": 12,
+    "chars": 2134,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "李宁桀骜2汇总 8 个真实来源、8 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定、回弹、颜值。",
+  "summary": "李宁桀骜2汇总 12 个真实来源、12 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、轻量、透气、抓地、支撑、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -51,7 +51,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "上脚贴合包裹感很好，有人鞋合一感",
+          "text": "上脚贴合包裹感很好，静态人鞋合一",
           "quote": "刚一上脚感觉它的贴合包裹感就很好，静态有一种人鞋合一的感觉",
           "source_id": "S4",
           "polarity": "pro",
@@ -69,24 +69,23 @@
       "label": "轻量",
       "level": "positive",
       "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量比看起来轻",
+          "quote": "重量比看起来轻",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "脚轻如燕舞球场， 外实战力更飞扬。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -111,7 +110,7 @@
         },
         {
           "quote": "篮球鞋外场极限防滑抓地测评｜-",
-          "source_id": "S5",
+          "source_id": "S8",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -144,9 +143,9 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "人字纹抓地OK，触地丝滑流畅",
@@ -155,13 +154,21 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "室内木地板防滑表现非常干脆",
+          "quote": "李宁桀骜2在室内木地板上的表现依旧挑不出毛病，并没有因为外底纹路粗犷就不适合内场，相反，防滑表现非常干脆",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -171,27 +178,13 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外侧贯穿TPU提供侧向稳定支撑",
+          "text": "一体式贯穿TPU提供侧向稳定支撑",
           "quote": "外侧的这一个一体式贯穿的TPU，侧向的稳定支撑",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+        },
         {
           "text": "足弓尼龙抗扭片，整体刚性强",
           "quote": "足弓这里搭载了尼龙抗扭片，整个鞋款的刚性还是很足的",
@@ -205,11 +198,32 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.8,
-      "single_source": true,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "外侧的这一个一体式贯穿的TPU，侧向的稳定支撑。",
           "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "【球鞋偏好】对于缓震，由于右脚后跟挫伤，对球鞋不追求极致贴地，但要求重心低的情况要有充足的缓震，尤其缓震要出色。",
+          "source_id": "S6",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -225,7 +239,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "全掌䨻科技，回弹表现更进一步",
+          "text": "全掌䨻科技回弹表现更进一步",
           "quote": "升级成了全掌的䨻科技中底，缓震以及回弹表现上要更进一步",
           "source_id": "S4",
           "polarity": "pro",
@@ -242,9 +256,9 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "整体颜值和配色丰富度相当不错",
@@ -253,13 +267,29 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "食人花配色越看越帅",
+          "quote": "我这双食人花配色也是越看越帅",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值和价格都香",
+          "quote": "最关键颜值，价格也香",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -268,15 +298,30 @@
       "text": "楦型相比初代更宽一点",
       "quote": "楦型相比初代要更宽一点",
       "source_id": "S4"
+    },
+    {
+      "text": "偏瘦脚型选42码前掌余量不足5毫米",
+      "quote": "桀骜2代黑武士配色我选择42码，前脚趾还有5毫米的不到余量，鞋楦偏宽",
+      "source_id": "S6"
+    },
+    {
+      "text": "该配色选43码包裹略降但内长够用",
+      "quote": "这个配色我选择43码，包裹略有下降，能接受，内长够用，感觉整体43码更合适",
+      "source_id": "S6"
+    },
+    {
+      "text": "大宽脚低帮选44码穿厚袜前掌有空间",
+      "quote": "我大宽脚低帮选的44，穿厚袜子前面有点空间",
+      "source_id": "S6"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "轻量",
     "透气",
     "抓地",
     "支撑",
-    "稳定",
     "回弹",
     "颜值"
   ],
@@ -292,7 +337,8 @@
       "published_at": "2024-12",
       "title": "【ENZO】野性中多了点细腻：桀骜2代实战测评",
       "chars": 315,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -303,7 +349,8 @@
       "published_at": "2025-03",
       "title": "桀骜2low实战测评！宽脚好鞋！比反伍2好穿！",
       "chars": 170,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -314,7 +361,8 @@
       "published_at": "2025-04",
       "title": "不止于耐磨！整体颜值和配色丰富度也相当不错|李宁桀骜2代拆解",
       "chars": 208,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -325,10 +373,47 @@
       "published_at": "2025-08",
       "title": "外场实战天花板？李宁桀骜2代实战测评",
       "chars": 212,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5419677",
+      "platform": "识货",
+      "author": "SkyLee_US8",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "桀骜2代高帮做了哪些升级？🧐",
+      "chars": 165,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5465359",
+      "platform": "识货",
+      "author": "布拉格方程0",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "｜【布拉格方程】桀骜2高帮“俄勒冈PE”上脚初体验 【布拉格个人基础信息】",
+      "chars": 446,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5535251",
+      "platform": "识货",
+      "author": "伊川同学",
+      "author_id": "",
+      "published_at": "2025-10",
+      "title": "外场利器！内场表现如何？",
+      "chars": 198,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1CvrsYnEYb",
       "platform": "B站",
       "author": "周凡Fan",
@@ -336,10 +421,11 @@
       "published_at": "2025-01",
       "title": "桀骜 2 魔鬼主场 | 除了抓地耐磨，更好穿还能打？咱们拭目以待！篮球鞋外场极限防滑抓地测评",
       "chars": 98,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1dJNVeNEiM",
       "platform": "B站",
       "author": "叶全错_球鞋显V镜",
@@ -347,10 +433,11 @@
       "published_at": "2025-02",
       "title": "大体重强度党、室外党的实战利器——桀骜2代！",
       "chars": 64,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1BQovY5EjY",
       "platform": "B站",
       "author": "SolerBros球鞋兄弟",
@@ -358,10 +445,11 @@
       "published_at": "2025-03",
       "title": "【球鞋兄弟】都说桀骜2好穿，长测告诉你比桀骜初代好在哪！",
       "chars": 143,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1F1o5YZEbj",
       "platform": "B站",
       "author": "祖祖祖權",
@@ -369,94 +457,137 @@
       "published_at": "2025-04",
       "title": "桀骜2实战后分享",
       "chars": 56,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6029206",
+      "platform": "识货",
+      "author": "吖瘦瘦",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "李宁桀骜2",
+      "chars": 59,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 1,
+    "verified_claims": 12,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1698,
-      "completion_tokens": 971,
-      "total_tokens": 2669,
+      "prompt_tokens": 2452,
+      "completion_tokens": 1444,
+      "total_tokens": 3896,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 1186
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1812
     },
-    "latency_ms": 2856,
+    "latency_ms": 5283,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 1,
+      "claims_checked": 14,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 2310,
-        "completion_tokens": 310,
-        "total_tokens": 2620,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2182
+        "prompt_tokens": 3462,
+        "completion_tokens": 511,
+        "total_tokens": 3973,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 2950
       },
-      "latency_ms": 961,
+      "latency_ms": 2788,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说桀骜2缓震回弹更进一步"
+          "reason": "明确说桀骜2全掌䨻缓震回弹更好"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述上脚包裹好"
+          "reason": "原文直接肯定包裹贴合"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅说沿用TUFFOS，未提耐磨"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称重量比看起来轻"
         },
         "c4": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "直接说透气还不错"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅提沿用TUFFOS，未说耐磨"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接肯定抓地表现"
+          "reason": "原文肯定透气还不错"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接说TPU侧向稳定支撑"
+          "reason": "原文肯定抓地OK流畅"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接说刚性强"
+          "reason": "原文肯定内场防滑干脆"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接说回弹更进一步"
+          "reason": "原文称TPU侧向稳定支撑"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接肯定颜值配色"
+          "reason": "原文称抗扭片刚性强"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述配置，未直接评稳定"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说桀骜2全掌䨻回弹更进一步"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题及正文直接肯定颜值配色"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说食人花配色越看越帅"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说桀骜2颜值价格香"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
+      "perf": 11,
       "config": 0,
       "advice": 0,
       "fit": 1,
@@ -465,7 +596,7 @@
       "raw": 4
     },
     "unknown_dims": 0,
-    "perf_claims": 7,
+    "perf_claims": 11,
     "covered_dims": 10,
     "thin_reason": null
   },

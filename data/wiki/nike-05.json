@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "G.T. Cut 2",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:54+0000",
+  "generated_at": "2026-12-08T08:48:08+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,24 +12,40 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "4df942e67cb9de5e812f147e1c46ce0e77672f014f858de1e1da6ffd4e62db56",
+  "evidence_hash": "ed0b49daf7877073b0115cd25dc909f2b93a8c4daf87fc1c35435afe620ba4d8",
   "corpus": {
-    "sources": 7,
-    "chars": 2121,
-    "rich_sources": 6
+    "sources": 11,
+    "chars": 3698,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "耐克G.T. Cut 2汇总 7 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：缓震、回弹。短板：包裹、耐磨、稳定。存在分歧：抓地、支撑、颜值。",
+  "summary": "耐克G.T. Cut 2汇总 11 个真实来源、24 条可核验说法（覆盖 8/10 维）。优势：缓震、抓地、回弹、颜值。短板：耐磨。存在分歧：包裹、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "缓震出色，急停跳投最舒服",
+          "text": "全掌气垫加后跟六边形气垫，缓震无敌",
+          "quote": "全掌气垫加上鞋垫后跟的六边形气垫，气压非常足，缓震无敌",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌Zoom Air加全掌ZoomX，回弹强启动快",
+          "quote": "前掌Zoom Air+全掌ZoomX，回弹强，启动快",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "急停跳投最舒服，得益于缓震",
           "quote": "这是一双我穿过急停跳投最舒服的篮球鞋，绝对得益于它的缓震",
           "source_id": "S6",
           "polarity": "pro",
@@ -37,36 +53,26 @@
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "现在想想那会应该是磨合完了，脚踩下去了所以才没有掉跟的感觉。",
-          "source_id": "S6",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋带系紧后无掉跟，包裹不贴合但强度够",
+          "text": "鞋带系紧没掉跟，鞋面强度够",
           "quote": "鞋带系紧一点没出现过掉跟情况，包裹虽然不贴和但不会不足因为鞋面强度是够的",
           "source_id": "S2",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
           "text": "后跟锁定不好，上脚感觉后跟很空",
@@ -77,74 +83,88 @@
           "kind": "perf"
         },
         {
-          "text": "初上脚掉跟，磨合后消失",
-          "quote": "穿上去没多久足弓就开始疼了，甚至还出现了掉跟现象",
-          "source_id": "S6",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "fit"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "enzo有一点没说这个鞋后跟锁定真的不太好，本身是超低帮设计，后跟填充不多而且内置tpu也比较软上脚感觉后跟是很空的。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "后掌变相处一个月磨平，不耐磨",
-          "quote": "兔年配色我穿了大概一个月后掌做变相的地方已经磨平了 感觉有点不耐磨",
-          "source_id": "S4",
+          "text": "初上脚脚踝锁定偏弱",
+          "quote": "初上脚脚踝锁定偏弱，建议穿高帮球袜",
+          "source_id": "S10",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "掉跟感很强，需换鞋带系法改善",
+          "quote": "脚感很棒，掉跟感很强，鞋带系法要换一下能改善",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.6,
-      "single_source": false,
+      "trust_weight": 1.9,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
       "raw_evidence": [
         {
-          "quote": "虽然这配色是水晶底的，但不管是在水泥塑胶还是木地板它的防滑性能我愿意给到93",
-          "source_id": "S6",
+          "quote": "✅核心配置 - 前掌Zoom Air+全掌ZoomX，回弹强，启动快，是典型后卫鞋 - 鞋面工程网布，轻薄贴合，侧向支撑不错 - 外底人字纹，室内塑胶场抓地顶级；",
+          "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "后掌变相处一个月磨平，不太耐磨",
+          "quote": "兔年配色我穿了大概一个月后掌做变相的地方已经磨平了 感觉有点不耐磨",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场不耐磨，塑胶场打多易磨平",
+          "quote": "外场不耐磨，塑胶场打多容易磨平",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "底快磨平但抓地防滑依旧好",
+          "quote": "我那双黑橙底都快磨平完了，但是抓地防滑依旧杠杠的",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -161,10 +181,10 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "多种场地防滑性能给到93分",
@@ -175,29 +195,37 @@
           "kind": "perf"
         },
         {
-          "text": "回南天走路滑",
-          "quote": "最近广东回南天走路滑死了",
-          "source_id": "S4",
-          "polarity": "con",
+          "text": "室内塑胶场抓地顶级",
+          "quote": "外底人字纹，室内塑胶场抓地顶级",
+          "source_id": "S10",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "水泥橡胶木地板抓地防滑依旧好",
+          "quote": "不管在水泥地、橡胶地还是木地板",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋面强度足够",
+          "text": "鞋面强度够，包裹不会不足",
           "quote": "包裹虽然不贴和但不会不足因为鞋面强度是够的",
           "source_id": "S2",
           "polarity": "pro",
@@ -205,8 +233,16 @@
           "kind": "perf"
         },
         {
+          "text": "鞋面工程网布侧向支撑不错",
+          "quote": "鞋面工程网布，轻薄贴合，侧向支撑不错",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "鞋面强度不够",
-          "quote": "鞋面强度不够，延展性，等等",
+          "quote": "重心高，鞋面强度不够，延展性",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
@@ -214,48 +250,64 @@
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
       "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "negative",
+      "level": "mixed",
       "confidence": 0.5,
-      "consensus": "2 个来源一致偏负面",
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "重心高，不适合常规打球",
-          "quote": "这鞋不适合常规打球，重心高",
-          "source_id": "S4",
+          "text": "重心偏高容易崴脚，但适应后不再崴",
+          "quote": "很多人说这双鞋重心偏高容易崴脚，确实，我刚开始穿黑橙配色的时候，崴过两次",
+          "source_id": "S8",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "重心小高，不太接受",
+          "text": "重心小高，磨合期较长",
           "quote": "重心小高，磨合期较长",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "重心还行，不算特别高",
+          "quote": "我觉得重心还行，不算特别高",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "known",
+      "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "回弹强，启动快",
+          "quote": "回弹强，启动快",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "下快攻有助推感，像越野车",
           "quote": "穿这双鞋下快攻，我是第一次感觉到球鞋是真的有助推的，感觉就像一辆越野车",
@@ -263,33 +315,11 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "颜值有点不行",
-          "quote": "颜值确实是有点内个了",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         },
         {
-          "text": "配色挑得好，挺喜欢",
-          "quote": "这配色确实挑的好，挺喜欢的",
-          "source_id": "S6",
+          "text": "缓震气压足，穿上去想扣篮",
+          "quote": "气压非常足，缓震无敌，穿上去想扣篮",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -298,23 +328,53 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值高，又帅又能打",
+          "quote": "颜值高，又帅又能打",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值高，日常搭阔腿卫裤好看",
+          "quote": "颜值高，日常搭阔腿卫裤也很好看",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "grip",
-      "topic": "抓地",
+      "dim": "containment",
+      "topic": "包裹",
       "pro": {
-        "quote": "不管是在水泥塑胶还是木地板它的防滑性能我愿意给到93",
-        "source_id": "S6"
+        "quote": "鞋带系紧一点没出现过掉跟情况，包裹虽然不贴和但不会不足因为鞋面强度是够的",
+        "source_id": "S2"
       },
       "con": {
-        "quote": "最近广东回南天走路滑死了",
-        "source_id": "S4"
+        "quote": "这个鞋后跟锁定真的不太好，本身是超低帮设计，后跟填充不多而且内置tpu也比较软上脚感觉后跟是很空的",
+        "source_id": "S2"
       },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     },
     {
       "dim": "support",
@@ -324,50 +384,55 @@
         "source_id": "S2"
       },
       "con": {
-        "quote": "鞋面强度不够，延展性，等等",
+        "quote": "重心高，鞋面强度不够，延展性",
         "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "looks",
-      "topic": "颜值",
+      "dim": "stability",
+      "topic": "稳定",
       "pro": {
-        "quote": "这配色确实挑的好，挺喜欢的",
-        "source_id": "S6"
+        "quote": "我觉得重心还行，不算特别高",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "颜值确实是有点内个了",
-        "source_id": "S1"
+        "quote": "很多人说这双鞋重心偏高容易崴脚，确实，我刚开始穿黑橙配色的时候，崴过两次",
+        "source_id": "S8"
       },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [
     {
-      "text": "初上脚顶足弓，磨合后消失",
-      "quote": "也没有顶足弓的现象",
+      "text": "正常43码挤脚，选44码更舒适",
+      "quote": "耐克鞋我正常穿43码，但是之前黑橙配色43码挤脚",
+      "source_id": "S8"
+    },
+    {
+      "text": "初上脚足弓疼，磨合后消失",
+      "quote": "穿上去没多久足弓就开始疼了",
       "source_id": "S6"
     },
     {
-      "text": "磨合期较长",
-      "quote": "磨合期较长",
-      "source_id": "S3"
+      "text": "掉跟可尝试反系鞋带改善",
+      "quote": "看网上也有很多人诟病cut2掉跟的情况也给出了解决方案-反系鞋带",
+      "source_id": "S6"
     }
   ],
   "best_for": [
     "缓震",
-    "回弹"
+    "抓地",
+    "回弹",
+    "颜值"
   ],
   "not_for": [
-    "包裹",
-    "耐磨",
-    "稳定"
+    "耐磨"
   ],
   "caveats": [
-    "抓地",
+    "包裹",
     "支撑",
-    "颜值"
+    "稳定"
   ],
   "sources": [
     {
@@ -379,7 +444,8 @@
       "published_at": "2022-08",
       "title": "Nike Air Zoom G.T. CUT 2实战测评",
       "chars": 222,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -390,7 +456,8 @@
       "published_at": "2022-10",
       "title": "【ENZO】ZOOM GT CUT 2实战测评& 1代2代对比",
       "chars": 483,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -401,7 +468,8 @@
       "published_at": "2022-12",
       "title": "【布拉格方程】耐克NikeG.T. Cut2『开箱上脚初体验』｜真的有那么爽？｜耐克的鞋楦调教，舒适度调教确实有功力，但是这双鞋重心我不太接受！",
       "chars": 259,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -412,7 +480,8 @@
       "published_at": "2023-03",
       "title": "7开的GT CUT2值不值得买？实战告诉你！",
       "chars": 307,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -423,7 +492,8 @@
       "published_at": "2022-10",
       "title": "如何看待球鞋测评博主Enzo 恩佐将Nike gtcut2誉为年度顶级实战鞋的说法？",
       "chars": 180,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -434,10 +504,59 @@
       "published_at": "2024-05",
       "title": "Gtcut2实战年测-球鞋版越野车",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3838518",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "2023年实战球鞋盘点",
+      "chars": 271,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4350896",
+      "platform": "识货",
+      "author": "感同身瘦0",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "gtcut2代 又帅又能打的实战神鞋  GTCUT2",
+      "chars": 711,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5935918",
+      "platform": "识货",
+      "author": "不想在嘉lO2",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "10秒说清cut1和2的差异🤞🏽最美黑武士之争🥷",
+      "chars": 198,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6040490",
+      "platform": "识货",
+      "author": "庆丰年",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "｜Nike Air Zoom GT Cut 2 「Greater Than Ever」",
+      "chars": 397,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1Sp4y1V7M3",
       "platform": "B站",
       "author": "魔也兽也",
@@ -445,139 +564,204 @@
       "published_at": "2023-08",
       "title": "实战利器认证？来看看G.T. Cut 2的中底配置。",
       "chars": 67,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 14,
-    "dropped_claims": 0,
+    "verified_claims": 24,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2161,
-      "completion_tokens": 1239,
-      "total_tokens": 3400,
+      "prompt_tokens": 3305,
+      "completion_tokens": 1799,
+      "total_tokens": 5104,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2161
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 1897
     },
-    "latency_ms": 4440,
+    "latency_ms": 6195,
     "verifier": {
       "ok": true,
-      "claims_checked": 14,
-      "dropped": 0,
+      "claims_checked": 25,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 5505,
-        "completion_tokens": 476,
-        "total_tokens": 5981,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 5377
+        "prompt_tokens": 10817,
+        "completion_tokens": 895,
+        "total_tokens": 11712,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 10433
       },
-      "latency_ms": 1964,
+      "latency_ms": 4084,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说目标鞋缓震好"
+          "reason": "明确说GT Cut 2且引文支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "包裹不贴合但强度够"
+          "polarity": "pro",
+          "reason": "标题与配置均指目标鞋"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "后跟锁定差"
+          "polarity": "pro",
+          "reason": "引文直接支持缓震好"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "初掉跟后磨合消失"
+          "polarity": "pro",
+          "reason": "引文支持包裹不差"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "一个月磨平不耐磨"
+          "reason": "引文明确后跟锁定差"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "多场地防滑93分"
+          "polarity": "con",
+          "reason": "引文明确脚踝锁定弱"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "回南天走路滑"
+          "reason": "引文明确掉跟感强"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "鞋面强度够"
+          "polarity": "con",
+          "reason": "引文明确不耐磨"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "鞋面强度不够"
+          "reason": "引文明确外场不耐磨"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "重心高不适合常规"
+          "polarity": "neutral",
+          "reason": "耐磨差但抓地好，中性"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说重心小高不太接受"
+          "polarity": "pro",
+          "reason": "明确Gtcut2且给93分"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接描述有助推感"
+          "reason": "明确型号且称顶级"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文说颜值有点内个"
+          "polarity": "pro",
+          "reason": "明确gtcut2且称抓地好"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文说配色挑得好挺喜欢"
+          "reason": "评论明确说鞋面强度够"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确型号且称支撑不错"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称鞋面强度不够"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "承认重心高易崴脚"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称重心小高"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称重心还行不算高"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确型号称回弹强"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说Gtcut2下快攻有助推感"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说gtcut2缓震气压足想扣篮"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说gtcut2颜值高又帅又能打"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说GT Cut2颜值高搭卫裤好看"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文实为负面评价，结论未体现"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
+      "perf": 18,
       "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 3
+      "off_dim": 5,
+      "raw": 1
     },
-    "unknown_dims": 3,
-    "perf_claims": 9,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 18,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "透气",
-    "回弹"
+    "透气"
   ]
 }

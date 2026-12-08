@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Dame 9",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:11+0000",
+  "generated_at": "2026-12-08T08:33:20+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,74 +12,113 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "16e56a235526ff79b0e23c2c8b3f93d0dbf8e70ac928d7175e49a4b523237dbd",
+  "evidence_hash": "79009ab84eb32e5fb8bb80a344fa984f368ab404587468c61586954c4ee38f79",
   "corpus": {
-    "sources": 3,
-    "chars": 1061,
-    "rich_sources": 3
+    "sources": 8,
+    "chars": 2272,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "adidasDame 9汇总 3 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：抓地、支撑、稳定、颜值。短板：轻量。存在分歧：缓震。",
+  "summary": "adidasDame 9汇总 8 个真实来源、27 条可核验说法（覆盖 9/10 维）。优势：包裹、抓地、支撑、稳定、颜值。短板：轻量。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "4 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "脚感偏硬，适合对缓震没要求的人",
-          "quote": "脚感又偏硬了",
+          "text": "脚感偏硬，适合对缓震没要求的小体重后卫",
+          "quote": "脚感又偏硬了！整体适合小体重，喜欢突破，对缓震没要求",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "缓震非常好，有点脚感且极限不错",
+          "text": "缓震非常好，有点脚感，极限还不错",
           "quote": "鞋子的缓震非常好，有点脚感，而且极限还不错",
           "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震易衰减",
+          "quote": "缓震易衰减",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底反馈没有想象的这么硬",
+          "quote": "中底反馈没有想象的这么硬",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.4,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
+      "confidence": 0.6,
+      "consensus": "4 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 4,
+      "claims": [
         {
-          "quote": "当然抓地力很不错，包裹很好。",
+          "text": "包裹很好",
+          "quote": "包裹很好",
           "source_id": "S3",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面贴合度高，系紧鞋带后脚踝被牢牢锁住",
+          "quote": "鞋面贴合度超高，系紧鞋带后，脚踝被牢牢锁住",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹评分8分",
+          "quote": "包裹：8",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面包裹很好",
+          "quote": "鞋面包裹很好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.55,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋子不算轻",
@@ -88,46 +127,96 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "重量评分6分",
+          "quote": "重量：6",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（2 正 / 1 负 / 1 中性）",
+      "evidence_sources": 4,
+      "claims": [
+        {
+          "text": "耐磨评分6分",
+          "quote": "耐磨：6",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场慎重但也能扛",
+          "quote": "外场慎重但也能扛",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋底耐磨性好",
+          "quote": "鞋底耐磨性好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底部分衰减的比较快",
+          "quote": "外底部分衰减的比较快",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气评分5分",
+          "quote": "透气：5",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "抓地力很不错",
@@ -136,20 +225,36 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "抓地力嘎嘎猛，急停急起不打滑",
+          "quote": "抓地力嘎嘎猛！急停急起不打滑",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地评分8分",
+          "quote": "抓地：8",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "支撑特别好",
@@ -158,20 +263,28 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "包裹和支撑性让人感动",
+          "quote": "包裹和支撑性简直让人感动到哭",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋子很稳",
@@ -180,13 +293,39 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "稳定评分8分",
+          "quote": "稳定:8",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻评分8分",
+          "quote": "防侧翻：8",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "> 最怕崴脚星人看过来！",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -204,9 +343,9 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "外观变帅了",
@@ -218,17 +357,33 @@
         },
         {
           "text": "颜值是真的顶",
-          "quote": "dame9颜值是真的顶",
+          "quote": "颜值是真的顶",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "颜值能打",
+          "quote": "颜值能打",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外观设计独特，颜值较高",
+          "quote": "外观设计独特，颜值较高",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
       "single_source": false
     }
   },
@@ -241,14 +396,34 @@
         "source_id": "S3"
       },
       "con": {
-        "quote": "脚感又偏硬了",
+        "quote": "脚感又偏硬了！整体适合小体重，喜欢突破，对缓震没要求",
         "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "外场慎重但也能扛",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "外底部分衰减的比较快",
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "尺码偏大",
+      "quote": "是否偏码【偏大/不偏码/偏小】：偏大",
+      "source_id": "S5"
+    }
+  ],
   "best_for": [
+    "包裹",
     "抓地",
     "支撑",
     "稳定",
@@ -258,7 +433,8 @@
     "轻量"
   ],
   "caveats": [
-    "缓震"
+    "缓震",
+    "耐磨"
   ],
   "sources": [
     {
@@ -270,7 +446,8 @@
       "published_at": "2024-09",
       "title": "【Sunzz潮课】整体偏硬 Adidas Dame9 有些失望！",
       "chars": 280,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -281,7 +458,8 @@
       "published_at": "2025-02",
       "title": "【球鞋特写】Dame Time！利拉德今日上脚个人第九代签名球鞋Dame9",
       "chars": 178,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -292,35 +470,96 @@
       "published_at": "2025-02",
       "title": "dame9测评（对比8.5，luka23）",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5265805",
+      "platform": "识货",
+      "author": "莫愁路￥",
+      "author_id": "",
+      "published_at": "2025-05",
+      "title": "🔥跪了！这双“冰川蓝战靴”穿上秒变球场利拉德！Adidas Dame 9！",
+      "chars": 440,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5563385",
+      "platform": "识货",
+      "author": "pizzaeB1",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "利拉德9的测评打分",
+      "chars": 308,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5969744",
+      "platform": "识货",
+      "author": "你头发乱了唔mT3",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "好物推荐",
+      "chars": 215,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5609090",
+      "platform": "识货",
+      "author": "我不是龙龙龙",
+      "author_id": "",
+      "published_at": "2025-12",
+      "title": "利拉德9代！北卡蓝上脚颜值确实帅！",
+      "chars": 127,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5647243",
+      "platform": "识货",
+      "author": "我不是龙龙龙",
+      "author_id": "",
+      "published_at": "2025-12",
+      "title": "2025得物年度鞋王｜利拉德9是年底答案⁉️",
+      "chars": 121,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
+    "verified_claims": 27,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1309,
-      "completion_tokens": 712,
-      "total_tokens": 2021,
+      "prompt_tokens": 2301,
+      "completion_tokens": 1481,
+      "total_tokens": 3782,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1309
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1661
     },
-    "latency_ms": 2468,
+    "latency_ms": 8659,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
+      "claims_checked": 28,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 3675,
-        "completion_tokens": 303,
-        "total_tokens": 3978,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3675
+        "prompt_tokens": 9401,
+        "completion_tokens": 981,
+        "total_tokens": 10382,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9017
       },
-      "latency_ms": 1230,
+      "latency_ms": 5517,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -332,70 +571,181 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定缓震好"
+          "reason": "明确说缓震非常好"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "原文明确说不算轻"
+          "reason": "总结明确提缓震易衰减"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "衰减非耐磨，推断过度"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "说反馈没想象硬属正面"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定抓地"
+          "reason": "明确说包裹很好"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定支撑"
+          "reason": "明确说鞋面贴合脚踝锁住"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文直接肯定稳定"
+          "polarity": "neutral",
+          "reason": "仅评分8分中性描述"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说外观变帅"
+          "reason": "明确说鞋面包裹很好"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确说鞋子不算轻"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅重量评分6分中性"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确利拉德9打分，耐磨6分"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接夸颜值顶"
+          "reason": "明确Dame9，耐磨不错"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确利拉德9，耐磨性好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确利拉德9，外底衰减快"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确利拉德9，透气5分"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确dame9，抓地很不错"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确Dame9，抓地猛不打滑"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确利拉德9，抓地8分"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确dame9，支撑特别好"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确Dame9，支撑让人感动"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说dame9很稳"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "利拉德9稳定评分8"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "利拉德9防侧翻评分8"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "Dame9外观变帅"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "dame9颜值顶"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "Dame9颜值能打"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "利拉德9颜值较高"
+        },
+        "c28": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "仅北卡蓝配色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
-      "config": 0,
+      "perf": 24,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 2,
       "raw": 1
     },
-    "unknown_dims": 4,
-    "perf_claims": 7,
-    "covered_dims": 6,
+    "unknown_dims": 1,
+    "perf_claims": 24,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "耐磨",
-    "透气",
-    "稳定",
     "回弹"
   ]
 }

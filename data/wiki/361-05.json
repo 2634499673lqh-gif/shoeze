@@ -4,7 +4,7 @@
   "brand": "361°",
   "model": "BIG3 4.0 Pro",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:10+0000",
+  "generated_at": "2026-12-08T08:36:50+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "afc4b0167518cd96066207952913b3e6beadd54163b2b4734d6b9228cee49698",
+  "evidence_hash": "ab0336f9c831f34fd66e75636628e2fb518ea08f7c233a79126991a04afdcfed",
   "corpus": {
-    "sources": 5,
-    "chars": 1675,
-    "rich_sources": 3
+    "sources": 9,
+    "chars": 2358,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "361°BIG3 4.0 Pro汇总 5 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、颜值。短板：耐磨。",
+  "summary": "361°BIG3 4.0 Pro汇总 9 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、回弹、颜值。短板：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -29,7 +29,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "缓震脚感处于国产第一梯队",
+          "text": "缓震脚感在国产第一梯队",
           "quote": "颜值、缓震、包裹依旧在国产第一梯队",
           "source_id": "S3",
           "polarity": "pro",
@@ -46,24 +46,32 @@
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "包裹处于国产第一梯队",
+          "text": "包裹性在国产第一梯队",
           "quote": "颜值、缓震、包裹依旧在国产第一梯队",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "包裹性没得说，安全感足",
+          "quote": "包裹性更是没得说，给你满满的安全感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -80,13 +88,13 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "negative",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "纹路薄，后跟外侧已起皮",
+          "text": "纹路薄，外侧已起皮",
           "quote": "唯一的问题就是不耐磨 纹路太薄了，后张外侧纹路已经起皮了",
           "source_id": "S2",
           "polarity": "con",
@@ -94,11 +102,21 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "减震防滑，实战耐磨，让你在球场上如鱼得水🐟。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -163,10 +181,10 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "mixed",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "回弹85%的纯尼龙12超临界材料",
@@ -175,43 +193,11 @@
           "polarity": "neutral",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "或许中意黄蓝相间的配色,或许想体验回弹85%的纯尼龙12超临界材料，或许是期待迭代后的性能。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "颜值处于国产第一梯队",
-          "quote": "颜值、缓震、包裹依旧在国产第一梯队",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         },
         {
-          "text": "雪山实物比图片好看",
-          "quote": "雪山实物比图片好看多了",
-          "source_id": "S2",
+          "text": "回弹性能超强，动力十足",
+          "quote": "回弹性能超强，每一步都动力十足",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -220,27 +206,81 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.6,
+      "trust_weight": 1.75,
       "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "调色水准令人赞叹，Logo惊艳",
+          "quote": "361°的调色水准属实令人赞叹，侧面大3的Logo的设定更是一眼惊艳",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "配色鲜艳好看",
+          "quote": "整个鞋子蓝色为主，加上黄色点缀，非常鲜艳",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "省流看法：颜值、缓震、包裹依旧在国产第一梯队，其他方面仍可加强。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "而且也是真的好看，整个鞋子蓝色为主，加上黄色点缀，非常鲜艳！",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "Nike44、李宁43.5，此鞋44码刚好",
+      "text": "Nike44码此鞋44码刚好",
       "quote": "Nike 44，李宁43.5，而这双44码的BIG3 Pro对我来说刚刚好",
       "source_id": "S3"
     },
     {
-      "text": "左右鞋楦宽度合适，前掌无压迫",
+      "text": "鞋楦宽度合适，前掌无压迫",
       "quote": "BIG3 4.0 Pro左右鞋楦宽度合适。前段部分上下的空间不至于“让拇指弹钢琴”，也毫无压迫感",
       "source_id": "S3"
+    },
+    {
+      "text": "大拇指内侧弯折处卡脚趾，需磨合",
+      "quote": "但在大拇指内侧的弯折处会有卡脚趾的现象发生",
+      "source_id": "S4"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
     "抓地",
+    "回弹",
     "颜值"
   ],
   "not_for": [
@@ -257,7 +297,8 @@
       "published_at": "2023-06",
       "title": "BIG3 4.0Pro版❗️脚感炸裂，改变巨大❗️超新星&big4pro实战测评",
       "chars": 547,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -268,7 +309,8 @@
       "published_at": "2023-06",
       "title": "纯Peba！！年度卷王力争Top？细节可以做的更舒服！｜361°Big3 4.0 Pro 拆解",
       "chars": 279,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -279,10 +321,35 @@
       "published_at": "2023-10",
       "title": "究竟是什么鞋让我这么喜欢？——BIG3 4.0 Pro长测体验",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3739655",
+      "platform": "识货",
+      "author": "郫县Neddy",
+      "author_id": "",
+      "published_at": "2023-10",
+      "title": "「 Big4 Pro 助攻未来 』希望的传承❗️",
+      "chars": 327,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4718342",
+      "platform": "识货",
+      "author": "Wang JR‘s",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "助攻未来！",
+      "chars": 141,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1am4y1x7LA",
       "platform": "B站",
       "author": "布拉格方程0",
@@ -290,10 +357,11 @@
       "published_at": "2023-08",
       "title": "【布拉格方程】361度BIG3 4.0 PRO双配色『开箱+上脚初体验』｜颜值即正义！？『有进步，但还能更好！』361度球鞋的耐磨性急需加强！",
       "chars": 173,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1vw411v7uh",
       "platform": "B站",
       "author": "我是花针",
@@ -301,35 +369,60 @@
       "published_at": "2023-09",
       "title": "361联手cba历史助攻王一起助攻未来！big3 4.0pro双色开箱！",
       "chars": 73,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3908367",
+      "platform": "识货",
+      "author": "TOERO",
+      "author_id": "",
+      "published_at": "2024-01",
+      "title": "永不言弃，助攻未来",
+      "chars": 108,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4364544",
+      "platform": "识货",
+      "author": "悟空0824",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "这配色名字有意思！",
+      "chars": 107,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 1,
+    "verified_claims": 9,
+    "dropped_claims": 8,
     "usage": {
-      "prompt_tokens": 1905,
-      "completion_tokens": 880,
-      "total_tokens": 2785,
+      "prompt_tokens": 2439,
+      "completion_tokens": 1329,
+      "total_tokens": 3768,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1024
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1905
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 1415
     },
-    "latency_ms": 2995,
+    "latency_ms": 5114,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 1,
+      "claims_checked": 17,
+      "dropped": 8,
       "usage": {
-        "prompt_tokens": 3398,
-        "completion_tokens": 270,
-        "total_tokens": 3668,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3398
+        "prompt_tokens": 5775,
+        "completion_tokens": 585,
+        "total_tokens": 6360,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 5519
       },
-      "latency_ms": 1007,
+      "latency_ms": 2914,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -341,43 +434,97 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确肯定缓震"
+          "reason": "长测明确肯定缓震"
         },
         "c3": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确肯定包裹"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "实为Switch Pro非目标款"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说不耐磨"
+          "polarity": "pro",
+          "reason": "长测明确肯定包裹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说抓地好"
+          "reason": "明确肯定包裹性"
         },
         "c6": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述材料参数"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "实为Switch Pro非目标款"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确肯定颜值"
+          "polarity": "con",
+          "reason": "评论指不耐磨起皮"
         },
         "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "标题泛称361度非本款"
+        },
+        "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定雪山配色颜值"
+          "reason": "评论肯定抓地好"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "实为Switch Pro非目标款"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "碳板配置不能推出提升战斗力"
+        },
+        "c12": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指Switch pro非目标款"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述材料回弹率"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定回弹"
+        },
+        "c15": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "评论指Big3p非目标款"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定配色"
         }
       }
     },
@@ -387,8 +534,8 @@
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 1
+      "off_dim": 2,
+      "raw": 3
     },
     "unknown_dims": 4,
     "perf_claims": 7,

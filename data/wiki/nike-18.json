@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Tatum 2",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:16+0000",
+  "generated_at": "2026-12-08T08:38:08+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,44 +12,60 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "1f3e7708cf2b39bb07f157feeda4e96da303138c52aaae7120c2ad82cca6f032",
+  "evidence_hash": "1e297afaf5254f5d060e128fc88ba7147c0a2c1869f4f2ff2547e879bddb053b",
   "corpus": {
-    "sources": 3,
-    "chars": 814,
-    "rich_sources": 3
+    "sources": 6,
+    "chars": 2241,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "耐克Tatum 2汇总 3 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：颜值。短板：缓震、抓地。存在分歧：支撑。",
+  "summary": "耐克Tatum 2汇总 6 个真实来源、20 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、透气、稳定、颜值。短板：耐磨、回弹。存在分歧：缓震、抓地、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "缓震偏闷，吸震为主，缺乏zoom互动感",
-          "quote": "缓震比较闷，没有zoom那种强互动，更多得是吸震",
+          "text": "缓震偏闷，缺乏Zoom互动感，久穿腿累",
+          "quote": "缓震比较闷，没有zoom那种强互动，更多得是吸震，鞋子穿久了会觉得像在跑沙，腿很累",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "缓震反馈拉满，起跳落地不震脚",
+          "quote": "全掌Air Strobel气垫，缓震反馈直接拉满，起跳落地不震脚",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "neutral",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "鞋面保护性出色，全方位兜得住脚",
+          "quote": "鞋面保护性非常出色，全方位的兜得住脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
         {
           "text": "包裹一般般，80分水平",
           "quote": "包裹一般般，80分水平",
@@ -57,39 +73,65 @@
           "polarity": "neutral",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "半掌内靴+后跟填充，包裹贴合不掉跟",
+          "quote": "半掌内靴+后跟填充恰到好处，包裹贴合不掉跟",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "42.5码单只381克，轻量级选手",
+          "quote": "42.5码单只仅381克，对比一代虽略重，但依然是Jordan实战鞋中的“轻量级选手”",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "negative",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "橡胶硬度偏软，水泥地慎选",
+          "quote": "橡胶硬度偏软，水泥地实战党慎选",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "实战测评：Jordan Tatum 2 总的来说配置反向升级的同时也改掉了不耐磨的缺点，但是却带了超级板脚的跑动感受，有进步的同时也有退步！",
@@ -98,34 +140,29 @@
           "kind": "raw",
           "from_comment": false,
           "verified": false
+        },
+        {
+          "quote": "加宽外底+防滑纹路，室内木地板抓地力稳如老狗，防侧翻直接给足安全感。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         }
       ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "negative",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "抓地不行，无橡胶部分非常滑",
-          "quote": "抓地不行，外底采用模块橡胶的方式算是对一代的继承，但是没有橡胶的部分非常的滑",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "工程网布鞋面保证透气性",
+          "quote": "鞋面采用工程网布+块状泡绵支撑，既保证透气性",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -133,18 +170,56 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "人字纹外底抓地力优秀",
+          "quote": "人字纹外底抓地力优秀",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地不行，无橡胶部分非常滑",
+          "quote": "抓地不行，外底采用模块橡胶的方式算是对一代的继承，但是没有橡胶的部分非常的滑",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "室内木地板抓地力稳如老狗",
+          "quote": "加宽外底+防滑纹路，室内木地板抓地力稳如老狗",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "中足抗扭刚性非常强，像钢板",
+          "text": "中足抗扭像钢板一样",
           "quote": "刚性非常强，中足抗扭像一个钢板一样",
           "source_id": "S3",
           "polarity": "pro",
@@ -158,6 +233,14 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "足弓支撑挑人，扁平足或高足弓可能卡脚",
+          "quote": "中底上翻的支撑框架对正常足弓友好，但扁平足或高足弓人群可能感到卡脚",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
         }
       ],
       "coverage": "conflict",
@@ -168,41 +251,15 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值非常的高",
-          "quote": "颜值非常的高",
-          "source_id": "S3",
+          "text": "加宽外底防侧翻给足安全感",
+          "quote": "加宽外底+防滑纹路，室内木地板抓地力稳如老狗，防侧翻直接给足安全感",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -211,11 +268,115 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底反馈偏韧弹，落地缓冲够用",
+          "quote": "实测中底反馈偏「韧弹」，落地缓冲够用",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "爆发力党可能觉得不够炸",
+          "quote": "但爆发力党可能会觉得不够「炸」",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "实测中底反馈偏「韧弹」，落地缓冲够用，但爆发力党可能会觉得不够「炸」。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "颜值非常的高",
+          "quote": "颜值非常的高",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "荧光绿配色吸睛，场下穿搭潮流",
+          "quote": "荧光绿配色的Vortex设计更是吸睛利器，场下穿搭也能轻松拿捏潮流感",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "白绿配色上脚帅出好几个档次",
+          "quote": "白绿配色自带清冷感，上脚比同价位的实战鞋帅出好几个档次",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     }
   },
   "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "全掌Air Strobel气垫，缓震反馈直接拉满，起跳落地不震脚",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "缓震比较闷，没有zoom那种强互动，更多得是吸震，鞋子穿久了会觉得像在跑沙，腿很累",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "人字纹外底抓地力优秀",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "抓地不行，外底采用模块橡胶的方式算是对一代的继承，但是没有橡胶的部分非常的滑",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
     {
       "dim": "support",
       "topic": "支撑",
@@ -232,19 +393,25 @@
   ],
   "fit_notes": [
     {
-      "text": "需要一段时间磨合",
-      "quote": "需要一段时间的磨合",
-      "source_id": "S3"
+      "text": "前掌空间充裕，瘦脚建议选小半码",
+      "quote": "前掌空间充裕，瘦脚建议选小半码",
+      "source_id": "S5"
     }
   ],
   "best_for": [
+    "包裹",
+    "轻量",
+    "透气",
+    "稳定",
     "颜值"
   ],
   "not_for": [
-    "缓震",
-    "抓地"
+    "耐磨",
+    "回弹"
   ],
   "caveats": [
+    "缓震",
+    "抓地",
     "支撑"
   ],
   "sources": [
@@ -257,7 +424,8 @@
       "published_at": "2024-04",
       "title": "【Sunzz潮课】Jordan Tatum 2 反向升级也有优点！",
       "chars": 290,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -268,7 +436,8 @@
       "published_at": "2024-05",
       "title": "【ENZO】塔图姆2代 (Tatum2) 实战测评：原本期待细节优化 结果变成推倒重来",
       "chars": 314,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -279,122 +448,214 @@
       "published_at": "2025-01",
       "title": "塔图姆2实战测评：颜值很高，但抓地拉胯",
       "chars": 210,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4280786",
+      "platform": "识货",
+      "author": "阿涛ATX",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "老爸私房钱给我买的",
+      "chars": 209,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5458008",
+      "platform": "识货",
+      "author": "挽韧yxw",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "Jordan Tatum 2 实战测评",
+      "chars": 982,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5842567",
+      "platform": "识货",
+      "author": "张先生cA3",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "球场杀器｜塔图姆2代，白绿配色才是隐藏王炸",
+      "chars": 236,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
-    "dropped_claims": 5,
+    "verified_claims": 20,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1183,
-      "completion_tokens": 990,
-      "total_tokens": 2173,
+      "prompt_tokens": 2194,
+      "completion_tokens": 1643,
+      "total_tokens": 3837,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 512
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 799
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1682
     },
-    "latency_ms": 3197,
+    "latency_ms": 5770,
     "verifier": {
       "ok": true,
-      "claims_checked": 11,
-      "dropped": 5,
+      "claims_checked": 21,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2926,
-        "completion_tokens": 378,
-        "total_tokens": 3304,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 2670
+        "prompt_tokens": 9799,
+        "completion_tokens": 763,
+        "total_tokens": 10562,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9415
       },
-      "latency_ms": 1890,
+      "latency_ms": 3936,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说缓震闷缺互动"
+          "reason": "明确塔图姆2测评，直接负面"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "结论混入配置升级非缓震"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "塔图姆2代，直接正面"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "保护性非包裹维度"
+          "reason": "塔图姆2优点，直接肯定"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "直接描述包裹一般"
+          "reason": "包裹一般般，中性偏描述"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论非正文且非耐磨"
+          "reason": "塔图姆2，包裹贴合肯定"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "直接说抓地不行"
+          "polarity": "pro",
+          "reason": "塔图姆2，轻量级肯定"
         },
         "c7": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "抗扭刚性直接描述"
+          "reason": "评论非正文，且未提改掉缺点"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "侧面支撑负面描述"
+          "reason": "塔图姆2，耐磨负面"
         },
         "c9": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论非正文且非稳定"
+          "reason": "塔图姆2，透气肯定"
         },
         "c10": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "支撑部件非稳定维度"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "塔图姆2，抓地优秀"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确塔图姆2测评，直接否定抓地"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "标题与引文明确指塔图姆2且肯定颜值"
+          "reason": "塔图姆2代白绿配色，直接肯定抓地"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文优点，直接描述抗扭"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文缺点，直接否定侧撑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文缺点，足弓支撑挑人"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定防侧翻安全感"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述韧弹与够用，中性偏述"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文指出爆发力党不足"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文优点，直接肯定颜值"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定配色吸睛潮流"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说塔图姆2白绿配色颜值高"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 0,
-      "advice": 0,
-      "fit": 0,
+      "perf": 15,
+      "config": 2,
+      "advice": 1,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 1
+      "off_dim": 1,
+      "raw": 3
     },
-    "unknown_dims": 4,
-    "perf_claims": 6,
-    "covered_dims": 6,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "轻量",
-    "透气",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

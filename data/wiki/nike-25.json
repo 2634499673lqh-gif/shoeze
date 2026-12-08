@@ -9,7 +9,7 @@
     "cut 4",
     "cut4"
   ],
-  "generated_at": "2026-12-03T07:51:25+0000",
+  "generated_at": "2026-12-08T08:37:12+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,52 +17,52 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ecba78847223c3bfd580117aa56f9807bed6d6b756f8b39a9542b9561b7811f5",
+  "evidence_hash": "70a095689e90afbd412b41e45e650d36ad3493eeffe919d698948fdbd4fbc41a",
   "corpus": {
-    "sources": 8,
-    "chars": 1957,
-    "rich_sources": 6
+    "sources": 11,
+    "chars": 2401,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克G.T. Cut 4汇总 8 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：缓震、轻量、抓地、颜值。短板：包裹。存在分歧：支撑、稳定、回弹。",
+  "summary": "耐克G.T. Cut 4汇总 11 个真实来源、14 条可核验说法（覆盖 10/10 维）。优势：轻量、耐磨、抓地、支撑、稳定、回弹、颜值。短板：包裹。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌世界级，后跟偏软",
-          "quote": "后跟太软 前掌世界级",
-          "source_id": "S4",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "软弹脚感，有滚动感",
-          "quote": "上脚真的非常舒服，软弹，甚至还有滚动感",
-          "source_id": "S4",
+          "text": "缓震评分满分，脚感炸裂",
+          "quote": "缓震：10",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "zoomx鞋垫加全掌气垫脚感炸",
+          "text": "zoomx鞋垫加全掌气垫脚感爆炸",
           "quote": "zoomx内嵌式鞋垫+全掌zoom strobel气垫，脚感💥",
-          "source_id": "S7",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "后跟太软，建议做硬一点",
+          "quote": "如果cut4把后跟鞋垫的zoomx做硬一点就好了 后跟太软",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -72,107 +72,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "内侧褶皱压脚背磨脚背",
-          "quote": "内侧褶皱压脚背的问题",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "fit"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "不觉得重，上脚舒服",
-          "quote": "穿这双我不觉得重",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "外底防滑除有水外没滑过",
-          "quote": "外地防滑除了地板上有水外，没滑过",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "力线正，打完膝盖脚踝无不适",
-          "quote": "力线正打完膝盖脚踝没有不适",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "非常容易崴脚，慢跑差点崴",
+          "text": "非常容易崴脚，两场差点崴三次",
           "quote": "这鞋最大的问题在于真的非常容易崴脚",
           "source_id": "S4",
           "polarity": "con",
@@ -182,74 +82,170 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
-    "stability": {
-      "label": "稳定",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 2 负）",
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防守重心偏高吃亏",
-          "quote": "在防守的时候重心偏高比较吃亏",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "外侧橡胶僵硬变向侧登生硬",
-          "quote": "外侧橡胶有点僵硬变向侧登有点生硬",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "步态引导超级炸爽",
-          "quote": "超级炸爽的步态引导",
+          "text": "穿这双不觉得重",
+          "quote": "但穿这双我不觉得重",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨评分9.5",
+          "quote": "耐磨：9.5",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "neutral",
+      "confidence": 0.3,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气评分7分",
+          "quote": "透气：7",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地评分8分",
+          "quote": "抓地：8",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底防滑除地板有水外没滑过",
+          "quote": "外地防滑除了地板上有水外，没滑过",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面强度高，力线正",
+          "quote": "鞋面强度高（90kg） 力线正打完膝盖脚踝没有不适",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "稳定评分9分",
+          "quote": "稳定:9",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "跑动舒适度高，有运动加成",
-          "quote": "跑动舒适度很高 有一定的运动加成",
+          "text": "前掌世界级",
+          "quote": "前掌世界级",
           "source_id": "S4",
           "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "滚动引导走起来拉扯小腿",
-          "quote": "鞋头上翘太狠了，根据它的滚动引导，走起来都感觉小腿被拉扯",
-          "source_id": "S5",
-          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
@@ -260,19 +256,25 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 1.0
+      ]
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋很漂亮，实物质感对得起千元档",
+          "text": "白蓝银配色颜值很帅",
+          "quote": "尤其是白蓝银的那双，颜值真的很帅",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋很漂亮",
           "quote": "鞋很漂亮",
           "source_id": "S5",
           "polarity": "pro",
@@ -280,50 +282,24 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "support",
-      "topic": "支撑",
+      "dim": "cushion",
+      "topic": "缓震",
       "pro": {
-        "quote": "力线正打完膝盖脚踝没有不适",
-        "source_id": "S4"
+        "quote": "缓震：10",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "这鞋最大的问题在于真的非常容易崴脚",
+        "quote": "如果cut4把后跟鞋垫的zoomx做硬一点就好了 后跟太软",
         "source_id": "S4"
-      },
-      "note": "同一来源前后说法不一"
-    },
-    {
-      "dim": "stability",
-      "topic": "稳定",
-      "pro": {
-        "quote": "超级炸爽的步态引导",
-        "source_id": "S4"
-      },
-      "con": {
-        "quote": "在防守的时候重心偏高比较吃亏",
-        "source_id": "S4"
-      },
-      "note": "同一来源前后说法不一"
-    },
-    {
-      "dim": "bounce",
-      "topic": "回弹",
-      "pro": {
-        "quote": "跑动舒适度很高 有一定的运动加成",
-        "source_id": "S4"
-      },
-      "con": {
-        "quote": "鞋头上翘太狠了，根据它的滚动引导，走起来都感觉小腿被拉扯",
-        "source_id": "S5"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -335,262 +311,311 @@
       "source_id": "S4"
     },
     {
-      "text": "脚踝骨裂增生者穿着卡脚踝",
+      "text": "脚踝骨裂过者穿着卡脚踝不适",
       "quote": "现在穿着明显出现卡脚踝脚踝不适现象",
       "source_id": "S4"
     },
     {
-      "text": "小脚趾有点顶",
-      "quote": "刚试穿了也是感觉小脚趾有点顶",
-      "source_id": "S8"
+      "text": "鞋头上翘太狠，走路小腿被拉扯",
+      "quote": "鞋头上翘太狠了，根据它的滚动引导，走起来都感觉小腿被拉扯",
+      "source_id": "S5"
+    },
+    {
+      "text": "优选改良鞋舌后的版本更舒适",
+      "quote": "优选优改良鞋舌之后的版本，舒适度更好以及磨合期都更短",
+      "source_id": "S11"
     }
   ],
   "best_for": [
-    "缓震",
     "轻量",
+    "耐磨",
     "抓地",
+    "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [
     "包裹"
   ],
   "caveats": [
-    "支撑",
-    "稳定",
-    "回弹"
+    "缓震"
   ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1FpkJBtEka",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2026-01",
       "title": "【ENZO】独特的步态引导体验：GT CUT 4实战测评",
       "chars": 390,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1amvZBuEut",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2026-01",
       "title": "有被爽到！G.T.CUT4超详细实战测评：Nike近些年最惊艳的篮球鞋！",
       "chars": 177,
       "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1hK6eBmESW",
       "platform": "B站",
+      "author": "段叉叉本叉",
+      "author_id": "170154639",
       "published_at": "2026-01",
       "title": "GT CUT4实战测评。只买一双，CUT1-4怎么选？",
       "chars": 258,
       "rich": true,
-      "author": "段叉叉本叉",
-      "author_id": "170154639"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1guNu6dEPW",
       "platform": "B站",
+      "author": "我是安择",
+      "author_id": "224320947",
       "published_at": "2026-07",
       "title": "【安择】历史级大反转！夯！GT.CUT4实战长测。",
       "chars": 537,
       "rich": true,
-      "author": "我是安择",
-      "author_id": "224320947"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV1twHL6CEVm",
       "platform": "B站",
+      "author": "Jasper0033",
+      "author_id": "1120982557",
       "published_at": "2026-10",
       "title": "出乎意料的体验 Nike gt cut4实战测评",
       "chars": 201,
       "rich": true,
-      "author": "Jasper0033",
-      "author_id": "1120982557"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV137s56sE7L",
       "platform": "B站",
+      "author": "龙的鞋酷-实战测评",
+      "author_id": "3747566392969858",
       "published_at": "2026-11",
       "title": "给85分！GT Cut 4 真实实战优缺点排雷",
       "chars": 174,
       "rich": true,
-      "author": "龙的鞋酷-实战测评",
-      "author_id": "3747566392969858"
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5801946",
+      "platform": "识货",
+      "author": "卧龙凤雏排队走进会议室",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "新鞋零时差｜一生只有一次耐高？",
+      "chars": 170,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6166872",
+      "platform": "识货",
+      "author": "实战菜鸟",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "耐克GTcut4",
+      "chars": 144,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1CWFGzsEkR",
       "platform": "B站",
+      "author": "川西小汉堡",
+      "author_id": "12874190",
       "published_at": "2026-02",
       "title": "全网首双cut4外场实战！这代cut4球鞋有什么提升呢？",
       "chars": 120,
       "rich": false,
-      "author": "川西小汉堡",
-      "author_id": "12874190"
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1kPAazDEuM",
       "platform": "B站",
+      "author": "小帅也是科比的球迷",
+      "author_id": "44435513",
       "published_at": "2026-02",
       "title": "gtcut4开箱➕实战测评",
       "chars": 100,
       "rich": false,
-      "author": "小帅也是科比的球迷",
-      "author_id": "44435513"
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6160513",
+      "platform": "识货",
+      "author": "不爱后撤步",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "耐高主题+XDR‼️好价配色真香 | CUT4 上脚呈现",
+      "chars": 130,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 14,
     "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2121,
-      "completion_tokens": 1198,
-      "total_tokens": 3319,
+      "prompt_tokens": 2512,
+      "completion_tokens": 1264,
+      "total_tokens": 3776,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2121
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1232
     },
-    "latency_ms": 4997,
+    "latency_ms": 7674,
     "verifier": {
       "ok": true,
-      "claims_checked": 15,
-      "dropped": 1,
+      "claims_checked": 16,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 5868,
-        "completion_tokens": 497,
-        "total_tokens": 6365,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 5868
+        "prompt_tokens": 5180,
+        "completion_tokens": 575,
+        "total_tokens": 5755,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4924
       },
-      "latency_ms": 1717,
+      "latency_ms": 3001,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "前掌正面后跟负面混合"
+          "polarity": "pro",
+          "reason": "引文明确给出缓震10分"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述软弹滚动感"
+          "reason": "配置加脚感爆炸直接支持"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "配置加脚感正面"
+          "polarity": "con",
+          "reason": "后跟太软属负面评价"
         },
         "c4": {
           "about_target": true,
           "entailed": false,
-          "polarity": "pro",
-          "reason": "引文未提宽脚包裹"
+          "polarity": "neutral",
+          "reason": "防侧翻分非包裹结论"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "压脚背磨脚背负面"
+          "reason": "易崴脚属负面评价"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "不觉得重正面"
+          "reason": "不觉得重为正面"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "防滑肯定仅水例外"
+          "reason": "引文明确耐磨9.5"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "力线正无不适正面"
+          "polarity": "neutral",
+          "reason": "仅给分未表态"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "易崴脚负面"
+          "polarity": "pro",
+          "reason": "引文明确抓地8分"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "重心偏高吃亏负面"
+          "polarity": "pro",
+          "reason": "防滑肯定除有水外"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "变向生硬负面"
+          "polarity": "pro",
+          "reason": "评论明确说cut4鞋面强度高力线正"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "步态引导正面"
+          "reason": "打分表稳定9分直接支持"
         },
         "c13": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "跑动舒适正面"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "步态引导非回弹，且未提回弹"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "拉扯小腿负面"
+          "polarity": "pro",
+          "reason": "评论明确说cut4前掌世界级"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "漂亮质感正面"
+          "reason": "明确指GT Cut4白蓝银配色颜值帅"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说cut4鞋很漂亮"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 8,
       "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 9,
+      "off_dim": 5,
       "raw": 1
     },
-    "unknown_dims": 6,
-    "perf_claims": 3,
-    "covered_dims": 4,
+    "unknown_dims": 2,
+    "perf_claims": 8,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
-    "轻量",
-    "耐磨",
-    "透气",
-    "支撑",
-    "颜值"
+    "轻量"
   ]
 }

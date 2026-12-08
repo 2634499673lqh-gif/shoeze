@@ -9,7 +9,7 @@
     "狂潮5 Pro",
     "Shock Wave 5"
   ],
-  "generated_at": "2026-12-04T02:46:14+0000",
+  "generated_at": "2026-12-08T08:45:34+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,24 +17,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "3b18e96743eab036efc43b4b7519aff0dc8c7b723c2071dc157cb356c86c3414",
+  "evidence_hash": "1db46ec687be761f724a82a07d8e51119e1910fb52bf17755df00cf3e246f317",
   "corpus": {
-    "sources": 7,
-    "chars": 1872,
-    "rich_sources": 5
+    "sources": 9,
+    "chars": 2379,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "安踏狂潮5 Pro汇总 7 个真实来源、19 条可核验说法（覆盖 9/10 维）。优势：耐磨、透气、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震、包裹。",
+  "summary": "安踏狂潮5 Pro汇总 9 个真实来源、26 条可核验说法（覆盖 9/10 维）。优势：透气、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震、包裹、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "氮科技中底踩开后软弹，落地不震膝盖",
+          "text": "氮科技中底踩开后软弹，落地不震膝",
           "quote": "氮科技中底踩开后软弹到离谱，抢篮板落地膝盖一点不震",
           "source_id": "S3",
           "polarity": "pro",
@@ -42,23 +42,31 @@
           "kind": "perf"
         },
         {
-          "text": "氮科技缓震对脚反馈好",
-          "quote": "氮科技缓震对🦶反馈也很好",
-          "source_id": "S4",
+          "text": "中底软弹不卸力，调校均衡",
+          "quote": "中底软弹不卸力",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌几乎无缓震，大体重震脚明显",
+          "text": "前掌几乎无缓震，大体重震脚",
           "quote": "前掌几乎无缓震。80kg以上或膝盖有旧伤的兄弟慎选，震脚感明显",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "advice"
+        },
+        {
+          "text": "大体重后跟缓震极限一般",
+          "quote": "大体重起跳落地，后跟缓震极限一般",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "known",
+      "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.8,
@@ -80,17 +88,17 @@
           "kind": "fit"
         },
         {
-          "text": "脚感包裹性也很好",
-          "quote": "这脚感包裹性也很好",
-          "source_id": "S4",
+          "text": "鞋面强度在线，包裹贴合",
+          "quote": "鞋面强度在线，包裹贴合",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌包裹偏松，瘦脚横移易滑动",
-          "quote": "前掌包裹偏松： 前两组鞋带收紧效果有限，瘦脚横移时脚掌容易在鞋内滑动",
-          "source_id": "S5",
+          "text": "前掌包裹偏松，瘦脚易滑动",
+          "quote": "前掌包裹偏松：前两组鞋带收紧效果有限，瘦脚横移时脚掌容易在鞋内滑动",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "fit"
@@ -127,7 +135,7 @@
       "raw_evidence": [
         {
           "quote": "3️⃣ 外场耐磨有保障： “水泥克星”橡胶底，耐磨度不错，油漆地、塑胶场放心造。",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -137,13 +145,13 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "塑胶场打三次全场纹路几乎没磨损",
+          "text": "塑胶场打三次纹路几乎没磨损",
           "quote": "打了3次全场，纹路几乎没磨损",
           "source_id": "S3",
           "polarity": "pro",
@@ -152,57 +160,71 @@
         },
         {
           "text": "水泥克星橡胶底耐磨度不错",
-          "quote": "“水泥克星”橡胶底，耐磨度不错",
-          "source_id": "S5",
+          "quote": "水泥克星”橡胶底，耐磨度不错",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+        },
         {
-          "text": "透气网布打两节没闷脚汗",
-          "quote": "透气网布打满两节都没闷脚汗",
-          "source_id": "S3",
-          "polarity": "pro",
+          "text": "外场耐磨短板明显，前掌磨穿",
+          "quote": "外底耐磨短板很明显，图里前掌已经磨穿",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "水泥地消耗太快，前掌易磨透",
+          "quote": "外场水泥地消耗太快，前掌是发力重灾区，很容易像这双一样磨透",
+          "source_id": "S6",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "• 包裹：宽脚的我穿它刚好锁脚，透气网布打满两节都没闷脚汗，夏天打球终于不用“蒸脚”；",
+          "text": "透气网布打两节不闷脚汗",
+          "quote": "透气网布打满两节都没闷脚汗",
           "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气还行，长时间打球不闷脚",
+          "quote": "透气还行，长时间打球不会闷脚",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
       "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "塑胶场抓地稳，变向不打滑",
@@ -213,18 +235,26 @@
           "kind": "perf"
         },
         {
+          "text": "抓地强",
+          "quote": "最直观感受就是抓地强",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "防滑鞋底对变相突破有帮助",
           "quote": "防滑的鞋底对变相突破很有帮助",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
       "single_source": false
     },
     "support": {
@@ -243,17 +273,47 @@
           "kind": "perf"
         },
         {
-          "text": "外侧大面积TPU加碳板，防侧翻稳",
+          "text": "碳板抗扭很顶，急停支撑到位",
+          "quote": "碳板抗扭很顶，弯折不拖沓，急停落地支撑到位",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外侧TPU加碳板，防侧翻稳",
           "quote": "外侧大面积TPU+碳板，防侧翻很稳",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "碳板加抗扭片，脚腕稳不易崴",
+          "quote": "突破的时候脚腕稳得一批，之前崴脚的老毛病都没犯过",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "text": "整体支撑线对中小体重够用",
-          "quote": "整体支撑线对中小体重也是够的",
-          "source_id": "S4",
+          "text": "急停落地支撑到位，不容易崴脚",
+          "quote": "急停落地支撑到位，不容易崴脚",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -265,64 +325,40 @@
       "trust_weight": 1.8,
       "single_source": false
     },
-    "stability": {
-      "label": "稳定",
+    "bounce": {
+      "label": "回弹",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "外侧大面积TPU加碳板，防侧翻很稳",
-          "quote": "外侧大面积TPU+碳板，防侧翻很稳",
-          "source_id": "S5",
+          "text": "启动干脆，突破变向反馈直接",
+          "quote": "启动干脆，突破、变向的时候反馈直接",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌极薄贴地，第一步干净利落",
+          "quote": "前掌极薄，场地感清晰，配合全掌氮科技与三块碳板，第一步蹬地干净利落",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "• 支撑：碳板+抗扭片，突破的时候脚腕稳得一批，之前崴脚的老毛病都没犯过。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "前掌极薄，场地感清晰，启动不拖沓",
-          "quote": "前掌极薄，场地感清晰",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "上脚体验更绝： • 缓震：氮科技中底踩开后软弹到离谱，抢篮板落地膝盖一点不震，大体重兄弟也能冲；",
-          "source_id": "S3",
-          "polarity": "pro",
+          "quote": "整体脚感调校很均衡，中底软弹不卸力，启动干脆，突破、变向的时候反馈直接；",
+          "source_id": "S6",
+          "polarity": "con",
           "kind": "raw",
           "from_comment": false,
           "verified": false
@@ -337,34 +373,34 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "白蓝配色颜值确实顶",
-          "quote": "白蓝配色的狂潮5 Pro，颜值确实顶",
+          "text": "达拉斯配色好看，比欧文一代好看",
+          "quote": "狂潮5Pro达拉斯配色真的太好看",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "达拉斯配色好看，比欧文一代好看",
-          "quote": "狂潮5Pro达拉斯配色真的太好看",
-          "source_id": "S4",
+          "text": "白蓝配色颜值确实顶",
+          "quote": "白蓝配色的狂潮5 Pro，颜值确实顶",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "橙色渐变主视觉，阳光明媚",
-          "quote": "整体以橙色渐变作为主视觉",
-          "source_id": "S2",
+          "text": "颜值都很高",
+          "quote": "颜值都很高",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
       "single_source": false
     }
   },
@@ -378,7 +414,7 @@
       },
       "con": {
         "quote": "前掌几乎无缓震。80kg以上或膝盖有旧伤的兄弟慎选，震脚感明显",
-        "source_id": "S5"
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -390,8 +426,21 @@
         "source_id": "S3"
       },
       "con": {
-        "quote": "前掌包裹偏松： 前两组鞋带收紧效果有限，瘦脚横移时脚掌容易在鞋内滑动",
-        "source_id": "S5"
+        "quote": "前掌包裹偏松：前两组鞋带收紧效果有限，瘦脚横移时脚掌容易在鞋内滑动",
+        "source_id": "S7"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "打了3次全场，纹路几乎没磨损",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "外底耐磨短板很明显，图里前掌已经磨穿",
+        "source_id": "S6"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -399,32 +448,31 @@
   "fit_notes": [
     {
       "text": "宽脚按正常码选即可",
-      "quote": "宽脚：按正常码选即可",
-      "source_id": "S5"
+      "quote": "宽脚：按正常码选即可，鞋楦对宽脚友好",
+      "source_id": "S7"
     },
     {
-      "text": "瘦脚建议小半码配合厚袜",
+      "text": "瘦脚建议小半码配厚袜",
       "quote": "瘦脚：建议小半码，配合厚袜提升包裹",
-      "source_id": "S5"
+      "source_id": "S7"
     },
     {
-      "text": "不要盲目加大码，会导致后跟不跟脚",
+      "text": "不要盲目加大码，会不跟脚",
       "quote": "不要盲目加大码，会导致后跟不跟脚",
-      "source_id": "S5"
+      "source_id": "S7"
     },
     {
-      "text": "尺码不偏，平时正常尺码",
-      "quote": "尺码不偏，平时正常尺码",
-      "source_id": "S4"
-    },
-    {
-      "text": "高脚背可能被压得生疼，建议试穿",
+      "text": "高脚背可能被压得生疼",
       "quote": "高脚背可能被压得生疼，建议试穿",
+      "source_id": "S7"
+    },
+    {
+      "text": "尺码不偏，正常尺码即可",
+      "quote": "尺码不偏，平时正常尺码",
       "source_id": "S5"
     }
   ],
   "best_for": [
-    "耐磨",
     "透气",
     "抓地",
     "支撑",
@@ -435,7 +483,8 @@
   "not_for": [],
   "caveats": [
     "缓震",
-    "包裹"
+    "包裹",
+    "耐磨"
   ],
   "sources": [
     {
@@ -447,7 +496,8 @@
       "published_at": "2023-09",
       "title": "鞋会开箱 | 安踏 狂潮5 Pro 黑武士 & 传承",
       "chars": 293,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -458,7 +508,8 @@
       "published_at": "2023-12",
       "title": "欧文的狂潮5Pro PE配色—— Sun曜日配色抢鲜开箱",
       "chars": 237,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -469,10 +520,23 @@
       "published_at": "2025-12",
       "title": "狂潮5PRO实战一周：这双欧文同款，把我之前的球鞋全干退役了",
       "chars": 345,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5640780",
+      "platform": "识货",
+      "author": "Inkkxx1722",
+      "author_id": "",
+      "published_at": "2025-12",
+      "title": "2025得物年度鞋王｜狂潮5Pro真的从去年火到了今年❗️",
+      "chars": 157,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6127732",
       "platform": "识货",
       "author": "佐井酱紫",
@@ -480,10 +544,23 @@
       "published_at": "2026-11",
       "title": "🔥放暑假给男朋友买一双超好看的欧文👟",
       "chars": 283,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6131826",
+      "platform": "识货",
+      "author": "阿乐球鞋测评",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "狂潮5 Pro实战测评",
+      "chars": 350,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6154453",
       "platform": "识货",
       "author": "总以为长大了",
@@ -491,10 +568,11 @@
       "published_at": "2026-11",
       "title": "⚡️白蓝太帅！狂潮5 Pro，但这几个坑必须避🔥",
       "chars": 492,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6119791",
       "platform": "识货",
       "author": "洋不乐",
@@ -502,10 +580,11 @@
       "published_at": "2026-11",
       "title": "后卫鞋里的偏科生？欧文0代开箱",
       "chars": 113,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6120183",
       "platform": "识货",
       "author": "Ambition_C",
@@ -513,35 +592,36 @@
       "published_at": "2026-11",
       "title": "狂潮5PRO搭载金色碳板❓有属性加成吗‼️",
       "chars": 109,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 19,
-    "dropped_claims": 1,
+    "verified_claims": 26,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2170,
-      "completion_tokens": 1578,
-      "total_tokens": 3748,
+      "prompt_tokens": 2569,
+      "completion_tokens": 1846,
+      "total_tokens": 4415,
       "prompt_tokens_details": {
-        "cached_tokens": 256
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 1914
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1929
     },
-    "latency_ms": 5470,
+    "latency_ms": 6173,
     "verifier": {
       "ok": true,
-      "claims_checked": 20,
-      "dropped": 1,
+      "claims_checked": 26,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 7861,
-        "completion_tokens": 687,
-        "total_tokens": 8548,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 7221
+        "prompt_tokens": 9996,
+        "completion_tokens": 897,
+        "total_tokens": 10893,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9612
       },
-      "latency_ms": 2828,
+      "latency_ms": 4087,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -553,129 +633,165 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "狂潮5Pro缓震反馈好"
+          "reason": "直接描述中底软弹不卸力"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "前掌无缓震震脚"
+          "reason": "前掌无缓震震脚负面"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "宽脚锁脚正面"
+          "polarity": "con",
+          "reason": "后跟缓震极限一般负面"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "包裹性好正面"
+          "reason": "宽脚锁脚正面包裹"
         },
         "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面强度包裹贴合正面"
+        },
+        "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
           "reason": "前掌包裹偏松负面"
         },
-        "c7": {
+        "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "纹路几乎没磨损"
+          "reason": "三次全场几乎无磨损"
         },
-        "c8": {
+        "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
           "reason": "耐磨度不错正面"
         },
-        "c9": {
-          "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "鞋面鞋型非耐磨维度"
-        },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "透气不闷脚正面"
+          "polarity": "con",
+          "reason": "耐磨短板前掌磨穿负面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说狂潮5PRO塑胶场抓地稳"
+          "polarity": "con",
+          "reason": "明确说狂潮5Pro外场耐磨差"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "达拉斯配色防滑助变相"
+          "reason": "明确透气不闷脚"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "碳板抗扭片脚腕稳"
+          "reason": "明确透气还行不闷脚"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "TPU碳板防侧翻稳"
+          "reason": "明确塑胶场抓地稳"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "支撑线中小体重够用"
+          "reason": "明确说抓地强"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "防侧翻很稳"
+          "reason": "明确防滑助变相"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "前掌薄启动不拖沓"
+          "reason": "明确脚腕稳"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "白蓝配色颜值顶"
+          "reason": "明确抗扭支撑到位"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "达拉斯配色好看"
+          "reason": "明确防侧翻稳"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "橙色渐变阳光明媚"
+          "reason": "明确脚腕稳不崴脚"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确狂潮5 Pro实战，直接支持"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接描述启动反馈"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接描述第一步利落"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "达拉斯配色确指该鞋"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "白蓝配色确指该鞋"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接称颜值高"
         }
       }
     },
     "claim_kinds": {
-      "perf": 12,
-      "config": 1,
+      "perf": 20,
+      "config": 2,
       "advice": 1,
       "fit": 2,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 5
+      "off_dim": 1,
+      "raw": 3
     },
     "unknown_dims": 0,
-    "perf_claims": 12,
+    "perf_claims": 20,
     "covered_dims": 10,
     "thin_reason": null
   },

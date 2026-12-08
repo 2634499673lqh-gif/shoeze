@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "韦德之道11",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:44+0000",
+  "generated_at": "2026-12-08T08:30:52+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,26 +12,51 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "cd651f17abc63e83995e0a02f42c58fc72f15aaae983bf6888a6c04fbe9b7738",
+  "evidence_hash": "9ba9173dfbc6b639c5bff59196c4aa9f174c4464f8b1ab8ad272ab1c41dd641f",
   "corpus": {
-    "sources": 4,
-    "chars": 1360,
-    "rich_sources": 3
+    "sources": 10,
+    "chars": 2299,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "李宁韦德之道11汇总 4 个真实来源、4 条可核验说法（覆盖 2/10 维）。优势：轻量。存在分歧：颜值。",
+  "summary": "李宁韦德之道11汇总 10 个真实来源、9 条可核验说法（覆盖 4/10 维）。优势：回弹。存在分歧：缓震、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底反馈非常不错",
+          "quote": "中底反馈倒是非常不错",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "超低重心",
+          "quote": "超低的重心",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "实战性能一般",
+          "quote": "实战性能是一般的",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
@@ -49,16 +74,16 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "43码单只仅380g，重量很轻",
+          "text": "43码单只380g",
           "quote": "43码单只380g",
           "source_id": "S2",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
@@ -136,77 +161,114 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "启动响应迅速",
+          "quote": "启动响应迅速",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（2 正 / 1 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "外观复古简约",
+          "text": "复古简约外观",
           "quote": "复古简约的外观",
           "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值非常好看",
+          "quote": "颜值也非常的好看",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "闪银配色比WOW10的305还好看",
-          "quote": "感觉比wow10的305还好看",
-          "source_id": "S3",
+          "text": "颜值是真帅",
+          "quote": "颜值是真帅呀",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "整体很帅但鞋面材质掉价",
-          "quote": "整体很帅啊，但是这个鞋面太掉价了",
-          "source_id": "S4",
+          "text": "鞋面太掉价",
+          "quote": "这个鞋面太掉价了",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
       "single_source": false
     }
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "中底反馈倒是非常不错",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "实战性能是一般的",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "复古简约的外观",
-        "source_id": "S2"
+        "quote": "颜值也非常的好看",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "整体很帅啊，但是这个鞋面太掉价了",
-        "source_id": "S4"
+        "quote": "这个鞋面太掉价了",
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "脚踝位置磨脚严重，需磨合",
+      "quote": "脚踝位置磨脚很严重",
+      "source_id": "S8"
+    }
+  ],
   "best_for": [
-    "轻量"
+    "回弹"
   ],
   "not_for": [],
   "caveats": [
+    "缓震",
     "颜值"
   ],
   "sources": [
@@ -219,7 +281,8 @@
       "published_at": "2024-05",
       "title": "【ENZO】韦德之道11 (WOW11) 实战初测简评+对比WOW10",
       "chars": 698,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -230,7 +293,8 @@
       "published_at": "2024-05",
       "title": "【讲真】实战拉了❓WOW11实战测评❗韦德之道11实战性能优缺点",
       "chars": 358,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -241,10 +305,47 @@
       "published_at": "2024-11",
       "title": "【飞侠球鞋】韦德之道11闪银分享：听说有人抢我305的名号？？",
       "chars": 169,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5429212",
+      "platform": "识货",
+      "author": "TTsy22",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "⁉️对腰折5开的韦德之道11 这回跟不跟！",
+      "chars": 151,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5434303",
+      "platform": "识货",
+      "author": "四夕好菜",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "WOW11拉垮的原因，真卖不动啊⁉️",
+      "chars": 266,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5578918",
+      "platform": "识货",
+      "author": "Inkkxx1722",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "南海岸都只要四开❓WOW11现在的价格如此之崩嘛⁉️",
+      "chars": 170,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV16km8YkEFp",
       "platform": "B站",
       "author": "小万小万www",
@@ -252,90 +353,149 @@
       "published_at": "2024-11",
       "title": "韦德之道11 305配色 开箱加上脚分享",
       "chars": 135,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5699867",
+      "platform": "识货",
+      "author": "明明白白S",
+      "author_id": "",
+      "published_at": "2026-01",
+      "title": "WOW11拉了坨大的｜脚踝卡脚非常严重⁉️",
+      "chars": 111,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6080254",
+      "platform": "识货",
+      "author": "阿涛ATX",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "韦德之道 11 现在只要 300 块｜真的划算",
+      "chars": 145,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6094898",
+      "platform": "识货",
+      "author": "我的主题曲A1I4",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "李宁篮球鞋很好",
+      "chars": 96,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 1,
+    "verified_claims": 9,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1577,
-      "completion_tokens": 611,
-      "total_tokens": 2188,
+      "prompt_tokens": 2396,
+      "completion_tokens": 718,
+      "total_tokens": 3114,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1577
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1628
     },
-    "latency_ms": 2078,
+    "latency_ms": 2574,
     "verifier": {
       "ok": true,
-      "claims_checked": 5,
-      "dropped": 1,
+      "claims_checked": 9,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 1554,
-        "completion_tokens": 167,
-        "total_tokens": 1721,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1554
+        "prompt_tokens": 2109,
+        "completion_tokens": 300,
+        "total_tokens": 2409,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1981
       },
-      "latency_ms": 941,
+      "latency_ms": 2118,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确WOW11重量数据"
+          "reason": "明确说WOW11中底反馈不错"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述配置未提稳定"
+          "reason": "描述重心配置，中性"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接描述外观"
+          "polarity": "con",
+          "reason": "明确说实战性能一般"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "闪银配色对比肯定"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说启动响应迅速"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述外观风格"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说颜值好看"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说颜值真帅"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "肯定外观但批评鞋面"
+          "reason": "评论说鞋面掉价"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 6,
       "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
+      "off_dim": 2,
       "raw": 0
     },
-    "unknown_dims": 8,
-    "perf_claims": 3,
-    "covered_dims": 2,
+    "unknown_dims": 6,
+    "perf_claims": 6,
+    "covered_dims": 4,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
     "包裹",
     "耐磨",
     "透气",
     "抓地",
     "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ]
 }

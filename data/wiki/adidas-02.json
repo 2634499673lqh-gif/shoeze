@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Harden Vol. 7",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:24+0000",
+  "generated_at": "2026-12-08T08:34:25+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,41 +12,49 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "832c8953d3569cc8bc99e16b8ca798bfd12cf268e87950ed6d9fab336a256add",
+  "evidence_hash": "0253ffa1f3d3cde9ad933474c8b897931a32daf20ac4d54d07217cdff76efc67",
   "corpus": {
-    "sources": 4,
-    "chars": 1052,
-    "rich_sources": 3
+    "sources": 8,
+    "chars": 1837,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "adidasHarden Vol. 7汇总 4 个真实来源、7 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、抓地、稳定、回弹、颜值。短板：透气。",
+  "summary": "adidasHarden Vol. 7汇总 8 个真实来源、12 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、抓地、支撑、稳定、回弹、颜值。短板：透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "后掌外弹内软，缓震极限乐观不震脑仁",
+          "text": "后掌外弹内软，缓震极限乐观",
           "quote": "后掌踩起来外弹内软，缓震极限很乐观，不震脑仁",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "缓震体验比华子一代更好",
+          "quote": "哈登7，缓震体验更好",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -59,34 +67,43 @@
           "kind": "fit"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "当然这两双鞋都不算是传统的小快灵类型的轻质后卫鞋，所以重量这方面就看你自己了！",
-          "source_id": "S2",
+          "quote": "上脚包裹感不错，鞋面填充厚实，走路的时候脚不会在里面晃，日常压马路、简单打球都能穿。",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量比华子一代更轻一点",
+          "quote": "重量来说更轻一点",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -149,9 +166,18 @@
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻好，重心低几乎不崴脚",
+          "quote": "防侧翻方面，哈登7重心更低，几乎崴不了脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -160,13 +186,13 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "重心更低，几乎崴不了脚",
+          "text": "重心更低，防侧翻稳定",
           "quote": "哈登7重心更低，几乎崴不了脚",
           "source_id": "S3",
           "polarity": "pro",
@@ -174,11 +200,21 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "这个鞋垫不仅重心不变，而且还能改变一定的脚感，真的挺舒服的@US8ACC种草小助手 #开学季球鞋指南 #球鞋真心话 #新鞋零时差 #我的主场 #show鞋创意大赏",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -204,39 +240,72 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "外观设计极具概念",
-          "quote": "除了极具概念的外观设计",
-          "source_id": "S1",
+          "text": "粉色颜值抢眼",
+          "quote": "粉色的颜值真的太抢眼了",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
+        },
+        {
+          "text": "配色柔和，日常搭牛仔裤协调",
+          "quote": "配色不艳，日常搭牛仔裤挺协调",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋型利落，不显脚笨重",
+          "quote": "鞋型看着利落，不会显得脚很笨重",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "鞋楦较宽，宽脚型可穿，扁平足没问题",
+      "text": "鞋楦较宽，扁平足可穿",
       "quote": "鞋楦较宽的哈登7我穿起来两侧有富裕，内侧不顶足弓，扁平足穿着没问题",
       "source_id": "S3"
+    },
+    {
+      "text": "尺码正常选，瘦脚可选小半码",
+      "quote": "尺码正常选择即可，瘦脚也可以选小半码",
+      "source_id": "S5"
+    },
+    {
+      "text": "宽脚型适合",
+      "quote": "哈登7 更适合宽脚型追求场地感",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋舌偏厚，厚袜脚背稍挤",
+      "quote": "鞋舌位置偏厚，穿厚袜子的时候，脚背会稍稍有点挤",
+      "source_id": "S7"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "轻量",
     "抓地",
+    "支撑",
     "稳定",
     "回弹",
     "颜值"
@@ -255,7 +324,8 @@
       "published_at": "2023-01",
       "title": "adidas Harden Vol.7实战测评。铁子们催的哈登7评测来了！除了极具概念的外观设计！它可谓是阿迪近7、8年实战篮球鞋的天！花！板！",
       "chars": 278,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -266,7 +336,8 @@
       "published_at": "2024-07",
       "title": "【Sunzz潮课】Adidas Harden Vol.7和8的对比测评！",
       "chars": 410,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -277,10 +348,59 @@
       "published_at": "2024-07",
       "title": "哈登7与哈登8实战对比：前掌贴地，后掌外弹内软",
       "chars": 211,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3833816",
+      "platform": "识货",
+      "author": "巴南区风说抱抱我",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "颜值超粉嫩！降价之后更值得入手了！",
+      "chars": 151,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3884030",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2024-01",
+      "title": "阿迪达斯别让我做决定",
+      "chars": 269,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5484387",
+      "platform": "识货",
+      "author": "张若曦",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "我求你别再用纸片鞋垫了",
+      "chars": 170,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6095816",
+      "platform": "识货",
+      "author": "猫老大哈基米",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "粉球鞋上脚实录｜好看但要细心打理💗",
+      "chars": 195,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Dw4m1f7kv",
       "platform": "B站",
       "author": "乐福遥",
@@ -288,35 +408,36 @@
       "published_at": "2024-02",
       "title": "【乐福测评】设计back to千禧年❗️阿迪能否荣光重现❓哈登7代(Adidas Harden Vol.7)实战长测",
       "chars": 153,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 0,
+    "verified_claims": 12,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1485,
-      "completion_tokens": 852,
-      "total_tokens": 2337,
+      "prompt_tokens": 2123,
+      "completion_tokens": 1193,
+      "total_tokens": 3316,
       "prompt_tokens_details": {
-        "cached_tokens": 512
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 512,
-      "prompt_cache_miss_tokens": 973
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1483
     },
-    "latency_ms": 2618,
+    "latency_ms": 3907,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 0,
+      "claims_checked": 13,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2083,
-        "completion_tokens": 248,
-        "total_tokens": 2331,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1955
+        "prompt_tokens": 3614,
+        "completion_tokens": 465,
+        "total_tokens": 4079,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3358
       },
-      "latency_ms": 1144,
+      "latency_ms": 3469,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -328,58 +449,92 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确哈登7包裹正面"
+          "reason": "对比华子一代缓震更好"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确哈登7透气负面"
+          "polarity": "pro",
+          "reason": "明确哈登7包裹不掉跟"
         },
         "c4": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确哈登7抓地正面"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确指哈登7"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确哈登7防侧翻正面"
+          "reason": "哈登7比华子一代轻"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确哈登7前掌韧弹"
+          "polarity": "con",
+          "reason": "明确哈登7闷脚"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确哈登7外观正面"
+          "reason": "明确哈登7抓地好"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7防侧翻好"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "重心低防侧翻稳定"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登7前掌韧弹"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确哈登七粉色，直接夸颜值"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "粉黑配色，直接说搭牛仔裤协调"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述鞋型利落不笨重"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 1,
+      "perf": 8,
+      "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 1
+      "off_dim": 3,
+      "raw": 2
     },
-    "unknown_dims": 4,
-    "perf_claims": 5,
-    "covered_dims": 6,
+    "unknown_dims": 2,
+    "perf_claims": 8,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
     "耐磨",
-    "支撑",
-    "颜值"
+    "支撑"
   ]
 }

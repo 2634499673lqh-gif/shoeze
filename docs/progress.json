@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-08",
-  "current": "p3-eval-upgrade",
+  "current": "p4-shihuo-expansion",
   "overall_percent": 99,
   "milestones": [
     {
@@ -671,6 +671,42 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M18",
+      "name": "P4 识货来源扩容（公开页面，价格跳过）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "种子 15→110 双（公开 relatedData/笔记关联图，拒绝衍生款）",
+          "done": true
+        },
+        {
+          "name": "采集：shihuo-notes 53→393，过闸门真实证据 54→391",
+          "done": true
+        },
+        {
+          "name": "覆盖 17→110/152 双；42 双无公开入口如实记录",
+          "done": true
+        },
+        {
+          "name": "93 双新增覆盖跑 llm_extract --force（¥0.78）",
+          "done": true
+        },
+        {
+          "name": "108 双受影响 wiki 重编译，known 113→249",
+          "done": true
+        },
+        {
+          "name": "引文审计 3361 条 miss=0 / unverified=0 / vfail=0",
+          "done": true
+        },
+        {
+          "name": "评估刷新：检索召回 60.8%→72.5%；NDCG 0.912→0.910（未提升）",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -694,8 +730,8 @@
   "checks": {
     "typecheck": "pass",
     "tests": "59/59 pass",
-    "evals": "确定性：解析/硬约束/确定性/完整性/追问 100%；Recall@10 86.5%（346/400），金标Top1进Top10 97.5%；检索召回@10 60.8%；Top10真实证据覆盖100%、平均8.9维；NDCG@10 0.912（40画像，缺失0）；解释有据率100%（100/100，口径含ASR/长评原文）；人工盲评≥200 pair 未做",
-    "pipeline": "152 shoes；DB evidence 3332（真实 1522 / Mock 1810，独立来源 1088；5 条 B 站评论无作者）；向量 152/152；FTS 3332 行/\"篮球鞋\"命中 65 双；Wiki 149 页全部 ok / thin 0（判定未放宽），known 113/1490，perf claim 1000；引文审计 2532 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双；P2 重编译约 ¥0.05，累计约 ¥2.09 / ¥5；3 双无页按数据事实记录",
+    "evals": "确定性：解析/硬约束/确定性/完整性/追问 100%；Recall@10 86.5%（346/400），金标Top1进Top10 97.5%；检索召回@10 72.5%（290/400），Top10召回信号73.8%，平均9.1维；NDCG@10 0.910（40画像，缺失0）；解释有据率100%（100/100，口径含ASR/长评原文）；人工盲评≥200 pair 未做",
+    "pipeline": "152 shoes；DB evidence 3669（真实 1859 / Mock 1810，独立来源 1425；5 条 B 站评论无作者）；识货真实 391/110 双（种子 110，42 双无公开入口）；向量 152/152；FTS 3669 行/\"篮球鞋\"命中 93 双；Wiki 150 页 ok 149 / thin 1（361-11，数据事实），known 249/1500；perf claim 2110；引文审计 3361 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双；P4 约 ¥2.3–2.5，累计约 ¥4.7–4.9 / ¥5",
     "data_health": "pass（文档数字与 DB 一致；告警：5 条无作者评论、1 双无维度信号）",
     "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/feedback 401 守卫；演示级共享令牌"
   }

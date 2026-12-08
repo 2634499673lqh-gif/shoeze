@@ -10,7 +10,7 @@
     "欧文 7",
     "欧文七"
   ],
-  "generated_at": "2026-12-08T05:48:46+0000",
+  "generated_at": "2026-12-08T08:49:23+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,40 +18,40 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "18e3ffec4f9c8eb9b469ee4574717f70885f09f84655986c645d95e3b8a624c0",
+  "evidence_hash": "c463ea3285d359bfa37bc0bd9ee3122fafdf4d55db3cc15da05bb50c7ad49582",
   "corpus": {
-    "sources": 10,
-    "chars": 2344,
-    "rich_sources": 6
+    "sources": 12,
+    "chars": 3371,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克Kyrie 7汇总 10 个真实来源、16 条可核验说法（覆盖 7/10 维）。优势：包裹、轻量、抓地、稳定、颜值。存在分歧：缓震、支撑。",
+  "summary": "耐克Kyrie 7汇总 12 个真实来源、24 条可核验说法（覆盖 9/10 维）。优势：包裹、轻量、抓地、回弹、颜值。短板：透气。存在分歧：缓震、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（1 正 / 2 负 / 1 中性）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（1 正 / 3 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "前掌大气垫，后掌硬",
-          "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "前后掌差变小，脚感更好",
-          "quote": "脚感体验更好，前后掌差变小",
-          "source_id": "S3",
+          "text": "前掌Zoom Turbo软弹，上脚即所得",
+          "quote": "上脚感受前掌zoom要比欧文6的更加软弹，而且不需要踩开什么的，上脚即所得",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后跟缓震很一般，不软",
+          "text": "后掌缓震中规中矩",
+          "quote": "后掌的话就中规中矩",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后掌缓震很一般，不软",
           "quote": "后跟缓震很一般，不软",
           "source_id": "S3",
           "polarity": "con",
@@ -59,69 +59,47 @@
           "kind": "perf"
         },
         {
-          "text": "投手鞋的缓震",
-          "quote": "投手鞋的缓震",
-          "source_id": "S6",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "包裹到位",
-          "quote": "包裹到位",
-          "source_id": "S1",
-          "polarity": "pro",
+          "text": "后跟缓震不足",
+          "quote": "后跟缓震不足",
+          "source_id": "S8",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "捕蝇草设计很好",
-          "quote": "捕蝇草很好",
-          "source_id": "S3",
-          "polarity": "pro",
+          "text": "前掌大气垫，后掌硬",
+          "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
+          "source_id": "S1",
+          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
+      "single_source": false
     },
-    "lightweight": {
-      "label": "轻量",
+    "containment": {
+      "label": "包裹",
       "level": "positive",
       "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋身轻了",
-          "quote": "但是轻了",
-          "source_id": "S3",
+          "text": "包裹感十足，大拇指处包裹好",
+          "quote": "上脚后包裹感十足，我个人比较在意的大拇指处的包裹，欧文7也做的很好",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "轻质的工程网面",
-          "quote": "轻质的工程网面",
-          "source_id": "S6",
+          "text": "包裹到位",
+          "quote": "包裹到位",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -130,46 +108,113 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.9,
       "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "欧文系列最轻的一代",
+          "quote": "应该是欧文系列最轻的一代",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "轻质化，鞋面重量轻",
+          "quote": "欧文7设计的时候很明显把轻质化放到了重要位置",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "【防滑和耐磨】 欧文7搭载XDR大底以及不规则纹路，橡胶厚度也很可观，实际体验抓地满分，耐磨未知，同时大底内侧上翻对变相等侧向蹬地的动作很友好。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气很差",
+          "quote": "但是透气就很差了",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "👖：uzis 运动裤 这方面其实我一般的要求就是比较轻便透气，颜色低调百搭！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "抓地力很好",
           "quote": "抓地力很好",
           "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地满分",
+          "quote": "实际体验抓地满分",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -183,26 +228,26 @@
           "kind": "perf"
         },
         {
-          "text": "变态的抓地性能",
-          "quote": "变态的抓地性能",
-          "source_id": "S6",
+          "text": "抓地优秀",
+          "quote": "抓地优秀",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.5,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.55,
       "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "鞋面支撑优秀",
@@ -227,6 +272,14 @@
           "polarity": "con",
           "verified": true,
           "kind": "fit"
+        },
+        {
+          "text": "祖传没有足弓处tpu，抗扭一般",
+          "quote": "欧文7依旧是欧文系列祖传没有足弓处tpu，所以抗扭一般",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
         }
       ],
       "coverage": "conflict",
@@ -247,33 +300,66 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "有明显的防侧翻设计",
+          "text": "有明显防侧翻设计",
           "quote": "有明显的防侧翻设计",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "防侧翻满分",
+          "quote": "变相急停的时候防侧翻满分",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抗扭不行",
+          "quote": "这鞋每次缺点都一样——抗扭不行",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "抗扭一般，高强度鞋底形变",
+          "quote": "所以抗扭一般，在高强度比赛的时候，鞋底有明显形变",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "突破时前掌气垫助推感十足",
+          "quote": "突破时前掌气垫助推感十足",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -282,13 +368,13 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "设计符合大部分人的审美",
+          "text": "设计符合大部分人审美",
           "quote": "设计符合大部分人的审美",
           "source_id": "S1",
           "polarity": "pro",
@@ -296,11 +382,21 @@
           "kind": "config"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "球场高性价比穿搭指南，欧文7 好穿不贵😄",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -308,12 +404,12 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "脚感体验更好，前后掌差变小",
-        "source_id": "S3"
+        "quote": "上脚感受前掌zoom要比欧文6的更加软弹，而且不需要踩开什么的，上脚即所得",
+        "source_id": "S7"
       },
       "con": {
-        "quote": "前掌的大气垫就感觉就是把后掌的气垫吃了，后掌硬的要死",
-        "source_id": "S1"
+        "quote": "后跟缓震很一般，不软",
+        "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -329,26 +425,47 @@
         "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "有明显的防侧翻设计",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "这鞋每次缺点都一样——抗扭不行",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [
     {
-      "text": "前高后低明显，亚洲蹲不适",
-      "quote": "平常还没感觉明显的前高后低，亚洲蹲直接感觉你在用脚后跟支撑身体",
-      "source_id": "S4"
+      "text": "鞋楦正常，包裹感十足",
+      "quote": "同时鞋楦也是正常鞋楦，上脚后包裹感十足",
+      "source_id": "S7"
+    },
+    {
+      "text": "鞋楦刚刚好",
+      "quote": "鞋楦也是刚刚好",
+      "source_id": "S8"
     }
   ],
   "best_for": [
     "包裹",
     "轻量",
     "抓地",
-    "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "透气"
+  ],
   "caveats": [
     "缓震",
-    "支撑"
+    "支撑",
+    "稳定"
   ],
   "sources": [
     {
@@ -425,6 +542,30 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1088484",
+      "platform": "识货",
+      "author": "小文球鞋大作战",
+      "author_id": "",
+      "published_at": "2021-02",
+      "title": "大道至简-欧文7",
+      "chars": 649,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1878235",
+      "platform": "识货",
+      "author": "一个盐官人",
+      "author_id": "",
+      "published_at": "2022-02",
+      "title": "球场高性价比穿搭指南，欧文7 好穿不贵😄",
+      "chars": 378,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1V54y1a7nZ",
       "platform": "B站",
       "author": "Mimilanlan_",
@@ -436,7 +577,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV14o4y1Q71X",
       "platform": "B站",
       "author": "狂人佐助",
@@ -448,7 +589,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1no4y1D7Jc",
       "platform": "B站",
       "author": "NERVKING666",
@@ -460,7 +601,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1w84y1r7mR",
       "platform": "B站",
       "author": "刘同学测评",
@@ -473,149 +614,193 @@
     }
   ],
   "stats": {
-    "verified_claims": 16,
-    "dropped_claims": 1,
+    "verified_claims": 24,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2434,
-      "completion_tokens": 1036,
-      "total_tokens": 3470,
+      "prompt_tokens": 3193,
+      "completion_tokens": 1436,
+      "total_tokens": 4629,
       "prompt_tokens_details": {
-        "cached_tokens": 768
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 768,
-      "prompt_cache_miss_tokens": 1666
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 1785
     },
-    "latency_ms": 3796,
+    "latency_ms": 4839,
     "verifier": {
       "ok": true,
-      "claims_checked": 16,
+      "claims_checked": 24,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 4871,
-        "completion_tokens": 538,
-        "total_tokens": 5409,
-        "prompt_cache_hit_tokens": 768,
-        "prompt_cache_miss_tokens": 4103
+        "prompt_tokens": 9884,
+        "completion_tokens": 837,
+        "total_tokens": 10721,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9500
       },
-      "latency_ms": 2549,
+      "latency_ms": 3992,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确欧文7后掌硬"
+          "polarity": "pro",
+          "reason": "明确欧文7前掌软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "欧文7脚感更好"
+          "polarity": "neutral",
+          "reason": "中规中矩中性描述"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "后跟缓震一般"
+          "reason": "后跟缓震一般负面"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述缓震类型"
+          "polarity": "con",
+          "reason": "后跟缓震不足负面"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "包裹到位"
+          "polarity": "con",
+          "reason": "后掌硬负面"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "捕蝇草很好"
+          "reason": "包裹感十足正面"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "轻了"
+          "reason": "包裹到位正面"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "轻质网面"
+          "reason": "最轻一代正面"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "抓地力很好"
+          "reason": "轻质化正面"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抓地很好"
+          "polarity": "con",
+          "reason": "透气差负面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文7抓地正面"
+          "reason": "评论明确说欧文7抓地力很好"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文7鞋面支撑优秀"
+          "reason": "实测欧文7抓地满分"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确欧文7足弓缺支撑"
+          "polarity": "pro",
+          "reason": "欧文7实战抓地很好"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确欧文7无足弓支撑"
+          "polarity": "pro",
+          "reason": "上脚欧文7抓地优秀"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文7有防侧翻"
+          "reason": "评论称欧文7鞋面支撑优秀"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "欧文7足弓缺乏支撑"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "欧文7缺点含没有足弓支撑"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "欧文7无足弓tpu抗扭一般"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文7设计符合审美"
+          "reason": "欧文7有明显防侧翻设计"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "欧文7变相急停防侧翻满分"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说欧文7抗扭不行"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称抗扭一般且形变"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定助推感"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称符合多数人审美"
         }
       }
     },
     "claim_kinds": {
-      "perf": 10,
-      "config": 2,
+      "perf": 14,
+      "config": 3,
       "advice": 0,
-      "fit": 2,
+      "fit": 3,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 1
+      "off_dim": 4,
+      "raw": 4
     },
-    "unknown_dims": 5,
-    "perf_claims": 10,
-    "covered_dims": 5,
+    "unknown_dims": 1,
+    "perf_claims": 14,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "耐磨",
-    "透气",
-    "稳定",
-    "回弹",
-    "颜值"
+    "回弹"
   ]
 }

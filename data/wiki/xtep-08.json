@@ -7,7 +7,7 @@
     "游云7",
     "游云 7"
   ],
-  "generated_at": "2026-12-08T04:35:38+0000",
+  "generated_at": "2026-12-08T08:50:19+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,124 +15,124 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9a5f948eb50cd4ed7e64a0f380d3f196392f71b718541a896e32b4cb0126741b",
+  "evidence_hash": "4605b71a98bf979c1c09ca0df4b525f63c34a041edd33a48e525eb57c9bc5d6f",
   "corpus": {
-    "sources": 7,
-    "chars": 6468,
-    "rich_sources": 6
+    "sources": 11,
+    "chars": 7600,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "特步游云7汇总 7 个真实来源、27 条可核验说法（覆盖 10/10 维）。优势：轻量、回弹、颜值。短板：耐磨、透气。存在分歧：缓震、包裹、抓地、支撑、稳定。",
+  "summary": "特步游云7汇总 11 个真实来源、33 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、回弹、颜值。短板：透气。存在分歧：缓震、耐磨、抓地、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 2 负）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "前掌特爆回弹软弹澎湃，脚感像欧文1的zoom",
-          "quote": "软弹澎湃的脚感非常明显",
-          "source_id": "S4",
+          "text": "前掌特爆回弹明显，后掌缓震够用",
+          "quote": "前掌特爆比较明显。启动能感受到回弹丝毫不拖沓，缓震常规情况下够用",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
           "text": "后掌缓震极限不高，160斤以内不震脚",
-          "quote": "缓震极限不高,160斤以内不震角",
+          "quote": "后掌的脚感主要还是来自于熬帐同款的鞋垫,缓震极限不高,160斤以内不震角",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后跟TPU过强包裹让中底形变释放不够充分",
-          "quote": "后跟TPU过强的包裹支撑。让中底的形面释放不够充分",
-          "source_id": "S4",
-          "polarity": "con",
+          "text": "后掌缓震极限够用，170斤以内没问题",
+          "quote": "后掌的缓震极限也够用，170以内是没问题的",
+          "source_id": "S9",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "脚感又弹又稳，不是一踩到底的软",
-          "quote": "又弹又稳 胶感非常舒服。而且不是那种一彩就到底的软",
-          "source_id": "S2",
+          "text": "脚感软弹澎湃，类似欧文1的zoom",
+          "quote": "软弹澎湃的脚感非常明显",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.55,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 2 负）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "包裹性好，动态鞋带和TPU加强提供良好包裹",
-          "quote": "给这双鞋带来了比较良好的包裹感",
+          "text": "包裹感十足，前掌有轻微压迫感",
+          "quote": "上脚爆裹感十足,前掌有轻微的压迫感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "包裹性好，但脚踝锁定不够",
+          "quote": "包裹性不错。但是锁定不够",
           "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹感很强，鞋面能包住脚",
+          "quote": "鞋面包裹性很强",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "脚踝两侧材料软，包裹不错但锁定不够",
-          "quote": "包裹性不错。但是锁定不够",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "后跟包裹生硬，跑动中有掉跟现象",
-          "quote": "在跑动的过程中还是有掉根的现象",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "底楦调教好，足弓包裹到位，整体性优秀",
-          "quote": "足弓部分所提供的包裹感很到位。议题性表现非常优秀",
-          "source_id": "S4",
+          "text": "鞋楦做得好，包裹感和舒适性OK",
+          "quote": "包裹感和舒适性都很OK",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面（另有 2 条中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "42码单支约380克，上脚无负重感",
-          "quote": "42码在388左右。上脚没有负重感",
-          "source_id": "S3",
-          "polarity": "pro",
+          "text": "42码单支约380克，重量控制不错",
+          "quote": "四二码单支重量为380克左右",
+          "source_id": "S4",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "42码单只370克出头，重量非常优秀",
+          "text": "42码单支370克出头，非常优秀",
           "quote": "42码,370克,出头一点点,非常优秀",
           "source_id": "S5",
           "polarity": "pro",
@@ -140,26 +140,34 @@
           "kind": "perf"
         },
         {
-          "text": "41码单只仅370克，重量控制不错",
+          "text": "41码单支仅370克，重量控制不错",
           "quote": "41码单子只有370克",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "45码单支421克",
+          "quote": "45码单支的重量是421克",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.25,
       "single_source": false
     },
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "大底偏软，耐磨估计一般",
@@ -170,34 +178,32 @@
           "kind": "perf"
         },
         {
-          "text": "橡胶偏软，只要不是粗糙水泥地就没问题",
+          "text": "耐磨性很好，场内场外都能适应",
+          "quote": "鞋子的耐磨性很好！场内场外都可以适应",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "橡胶偏软，粗糙水泥地可能不行",
           "quote": "耐磨的话橡胶偏软 只要不是粗糙的水晶地也没什么问题",
           "source_id": "S6",
-          "polarity": "neutral",
+          "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "大底的抓地力也不错 耐磨的话橡胶偏软 只要不是粗糙的水晶地也没什么问题。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.4,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "mixed",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -230,11 +236,11 @@
       "label": "抓地",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "外底抓地不错，会吸灰但未打滑",
+          "text": "抓地不错，会吸灰但未打滑",
           "quote": "外底的抓地也不错。会细灰。但是目前没有出现打滑的情况",
           "source_id": "S3",
           "polarity": "pro",
@@ -242,77 +248,101 @@
           "kind": "perf"
         },
         {
-          "text": "大底配方非常吸灰，差室内和水泥地表现糟糕",
+          "text": "大底配方吸灰，差场地表现糟糕",
           "quote": "这个大底的配方。非常地稀晖在条件较差的室内目的版。或者说水泥地表现有些糟糕",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "大底抓地力不错，耐磨橡胶偏软",
+          "quote": "大底的抓地力也不错 耐磨的话橡胶偏软",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "但是目前没有出现打滑的情况。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（3 正 / 1 负）",
       "evidence_sources": 3,
       "claims": [
         {
           "text": "足弓支撑很足，中后段大面积TPU",
-          "quote": "足弓支撑很足",
+          "quote": "中后段用上了大面积的TPU材质配上楼空的设计,足弓支撑很足",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         },
         {
-          "text": "中底前叉抗扭片偏弱，若改碳板会更好",
-          "quote": "中理前叉的抗扭片。偏弱 如果改成碳板 会更好",
-          "source_id": "S2",
+          "text": "足弓支撑过强，顶足弓导致酸痛",
+          "quote": "游云骑士船鞋给我的感觉就是特别的顶足弓",
+          "source_id": "S1",
           "polarity": "con",
           "verified": true,
-          "kind": "perf"
+          "kind": "fit"
         },
         {
-          "text": "各个方向支撑保护非常到位",
-          "quote": "因此各个方向的支撑保护。都是非常到位的",
+          "text": "足弓部分包裹到位，支撑保护到位",
+          "quote": "足弓部分所提供的包裹感很到位。议题性表现非常优秀",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "fit"
+        },
+        {
+          "text": "抗扭以及足弓支撑都不错",
+          "quote": "抗鸟以及足弓之山也都不错",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "weak",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.75,
-      "single_source": false
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "整体的强度和安全性都过关 鞋权宽窄适中 前面紧制贴合 侧向蹲地很稳。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "可以提供的两好都足够支撑。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "防侧翻能力不行，前掌没有防侧翻角",
+          "text": "防侧翻能力不行，前掌无防侧翻角",
           "quote": "防侧翻的能力不行。这双鞋的前掌没有做防侧翻角",
           "source_id": "S2",
           "polarity": "con",
@@ -320,16 +350,8 @@
           "kind": "perf"
         },
         {
-          "text": "后跟TPU开窗设计防止鞋向两侧偏移",
-          "quote": "这样就能防止鞋向两侧偏移。导致鞋跟的立线偏移",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "侧向蹬地很稳，稳定性不错",
-          "quote": "侧向蹲地很稳",
+          "text": "侧向蹬地很稳，安全性过关",
+          "quote": "整体的强度和安全性都过关 鞋权宽窄适中 前面紧制贴合 侧向蹲地很稳",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
@@ -355,20 +377,12 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 3,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "前掌特爆材料回弹明显，启动舒服",
-          "quote": "其中是能明显感觉到前掌特爆材料的回弹",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "前掌有韧且有一定回弹，但回弹不多",
+          "text": "前掌特爆有回弹，但回弹不多",
           "quote": "前掌给我的感觉就是认,且有一定的回弹,但是回弹的不多",
           "source_id": "S1",
           "polarity": "neutral",
@@ -376,29 +390,45 @@
           "kind": "perf"
         },
         {
-          "text": "前掌脚感软弹澎湃，像欧文1的zoom",
-          "quote": "软弹澎湃的脚感非常明显",
-          "source_id": "S4",
+          "text": "前掌特爆材料回弹明显",
+          "quote": "其中是能明显感觉到前掌特爆材料的回弹",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌特爆回弹丝毫不拖沓",
+          "quote": "启动能感受到回弹丝毫不拖沓",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌以弹为主，回弹效果很不错",
+          "quote": "前掌以弹为主，后掌的缓震极限也够用",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.5,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.3,
       "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "配色漫步云断个人认为很好看",
+          "text": "配色漫步云端，个人认为很好看",
           "quote": "我这双的配色叫漫步云断 我个人认为很好看",
           "source_id": "S2",
           "polarity": "pro",
@@ -406,7 +436,23 @@
           "kind": "perf"
         },
         {
-          "text": "整个特步里面非常漂亮的鞋",
+          "text": "颜值非常好，速度感强",
+          "quote": "颜值非常好，适合速度型后卫",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外形是曹亮老师近期作品中最满意的",
+          "quote": "曹亮老师近期作品中外形最满意的游云7",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "颜值是整个特步里面非常漂亮的",
           "quote": "我个人觉得是整个特步里面是非常漂亮的",
           "source_id": "S5",
           "polarity": "pro",
@@ -414,11 +460,11 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     }
   },
   "controversies": [
@@ -426,27 +472,27 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "软弹澎湃的脚感非常明显",
-        "source_id": "S4"
+        "quote": "前掌特爆比较明显。启动能感受到回弹丝毫不拖沓，缓震常规情况下够用",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "缓震极限不高,160斤以内不震角",
+        "quote": "后掌的脚感主要还是来自于熬帐同款的鞋垫,缓震极限不高,160斤以内不震角",
         "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "containment",
-      "topic": "包裹",
+      "dim": "durability",
+      "topic": "耐磨",
       "pro": {
-        "quote": "给这双鞋带来了比较良好的包裹感",
-        "source_id": "S2"
+        "quote": "鞋子的耐磨性很好！场内场外都可以适应",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "包裹性不错。但是锁定不够",
+        "quote": "但是大底比较偏弱。耐磨成中的估计是一般",
         "source_id": "S2"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     },
     {
       "dim": "grip",
@@ -465,68 +511,68 @@
       "dim": "support",
       "topic": "支撑",
       "pro": {
-        "quote": "足弓支撑很足",
+        "quote": "中后段用上了大面积的TPU材质配上楼空的设计,足弓支撑很足",
         "source_id": "S1"
       },
       "con": {
-        "quote": "中理前叉的抗扭片。偏弱 如果改成碳板 会更好",
-        "source_id": "S2"
+        "quote": "游云骑士船鞋给我的感觉就是特别的顶足弓",
+        "source_id": "S1"
       },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     },
     {
       "dim": "stability",
       "topic": "稳定",
       "pro": {
-        "quote": "这样就能防止鞋向两侧偏移。导致鞋跟的立线偏移",
-        "source_id": "S2"
+        "quote": "整体的强度和安全性都过关 鞋权宽窄适中 前面紧制贴合 侧向蹲地很稳",
+        "source_id": "S6"
       },
       "con": {
         "quote": "防侧翻的能力不行。这双鞋的前掌没有做防侧翻角",
         "source_id": "S2"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "鞋楦偏瘦略长，宽脚和高脚背需试穿",
-      "quote": "鞋炫是偏瘦 略长 鞋面比较矮。正常脚是可以穿着的 宽脚和高脚背要试穿一下",
-      "source_id": "S2"
-    },
-    {
-      "text": "扁平足、低足弓慎选，足弓顶得酸",
+      "text": "扁平足、低足弓慎选，顶足弓明显",
       "quote": "扁平足和低足弓的兄弟慎选",
       "source_id": "S1"
     },
     {
-      "text": "尺码偏大",
-      "quote": "鞋悬正常,尺码偏大",
+      "text": "高脚背可能压迫，需磨合",
+      "quote": "高脚背的小伙伴厌费",
       "source_id": "S1"
     },
     {
-      "text": "正常脚型偏宽可穿，高脚背需磨合",
-      "quote": "正常脚型 偏宽一点脚型的。都能穿。高脚背需要磨合",
-      "source_id": "S3"
+      "text": "鞋楦偏瘦略长，宽脚高脚背试穿",
+      "quote": "鞋炫是偏瘦 略长 鞋面比较矮。正常脚是可以穿着的 宽脚和高脚背要试穿一下",
+      "source_id": "S2"
     },
     {
-      "text": "尺码标准，除大宽脚外兼容大部分脚型",
+      "text": "尺码标准，正常脚型按正常码选",
       "quote": "尺码比较标准",
       "source_id": "S4"
+    },
+    {
+      "text": "尺码偏大，建议选小一码",
+      "quote": "选小一码，码数偏大",
+      "source_id": "S8"
     }
   ],
   "best_for": [
+    "包裹",
     "轻量",
     "回弹",
     "颜值"
   ],
   "not_for": [
-    "耐磨",
     "透气"
   ],
   "caveats": [
     "缓震",
-    "包裹",
+    "耐磨",
     "抓地",
     "支撑",
     "稳定"
@@ -606,6 +652,42 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3540228",
+      "platform": "识货",
+      "author": "Tristan_Li",
+      "author_id": "",
+      "published_at": "2023-05",
+      "title": "游云系列真的是挺好穿的👍",
+      "chars": 201,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3631390",
+      "platform": "识货",
+      "author": "爱运动的迈尔斯",
+      "author_id": "",
+      "published_at": "2023-07",
+      "title": "299💰特步 游云7代 泡沫兰 云端漫步球鞋分享！",
+      "chars": 359,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3632070",
+      "platform": "识货",
+      "author": "小十一u",
+      "author_id": "",
+      "published_at": "2023-08",
+      "title": "侧面看非常帅！游云7代颜值与性能兼备",
+      "chars": 435,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1P14y1F7PW",
       "platform": "B站",
       "author": "篮人球服定制",
@@ -615,216 +697,258 @@
       "chars": 36,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3540229",
+      "platform": "识货",
+      "author": "Tristan_Li",
+      "author_id": "",
+      "published_at": "2023-05",
+      "title": "这个价位算得上性价比篮球鞋了",
+      "chars": 137,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 27,
-    "dropped_claims": 2,
+    "verified_claims": 33,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 5088,
-      "completion_tokens": 2102,
-      "total_tokens": 7190,
+      "prompt_tokens": 5913,
+      "completion_tokens": 2306,
+      "total_tokens": 8219,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 4352
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 5088
+      "prompt_cache_hit_tokens": 4352,
+      "prompt_cache_miss_tokens": 1561
     },
-    "latency_ms": 7405,
+    "latency_ms": 8167,
     "verifier": {
       "ok": true,
-      "claims_checked": 28,
-      "dropped": 1,
+      "claims_checked": 33,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 20880,
-        "completion_tokens": 985,
-        "total_tokens": 21865,
-        "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 20496
+        "prompt_tokens": 21767,
+        "completion_tokens": 1157,
+        "total_tokens": 22924,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 21255
       },
-      "latency_ms": 4248,
+      "latency_ms": 5554,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说前掌软弹澎湃像欧文1zoom"
+          "reason": "明确游云7，前掌回弹后掌够用"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文明确说缓震极限不高"
+          "reason": "明确游云7，缓震极限不高"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文直接描述后跟TPU问题"
+          "polarity": "pro",
+          "reason": "明确游云7，后掌够用"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说又弹又稳非一踩到底"
+          "reason": "明确游云7，软弹澎湃"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说包裹感良好"
+          "reason": "明确游云7，包裹十足"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文说包裹不错但锁定不够"
+          "polarity": "neutral",
+          "reason": "包裹好但锁定不够，中性"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说跑动掉跟"
+          "polarity": "pro",
+          "reason": "明确游云7，包裹性强"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说足弓包裹到位"
+          "reason": "明确游云7，包裹舒适OK"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说无负重感"
+          "polarity": "neutral",
+          "reason": "仅描述重量，未评价"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说重量非常优秀"
+          "reason": "明确游云7，重量优秀"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确游云7实测，重量轻"
+          "reason": "明确游云7，重量控制不错"
         },
         "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
+        },
+        "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
           "reason": "大底偏弱耐磨一般"
         },
-        "c13": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "neutral",
-          "reason": "橡胶偏软但非水泥地无碍"
-        },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "透气一般有捂脚"
+          "polarity": "pro",
+          "reason": "明确称耐磨性很好"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抓地不错未打滑"
+          "polarity": "con",
+          "reason": "橡胶偏软耐磨一般"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "吸灰差场地表现糟"
+          "reason": "透气一般有捂脚"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "足弓支撑很足"
+          "reason": "抓地不错未打滑"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "抗扭片偏弱"
+          "reason": "吸灰差场地糟糕"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "各方向支撑到位"
+          "reason": "抓地不错但橡胶软"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "防侧翻不行"
+          "polarity": "pro",
+          "reason": "足弓支撑很足"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说防止偏移"
+          "polarity": "con",
+          "reason": "明确说游云7顶足弓致酸痛"
         },
         "c22": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说侧向蹬地稳"
+          "reason": "足弓包裹到位支撑保护到位"
         },
         "c23": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确回弹明显"
+          "reason": "抗扭足弓支撑都不错"
         },
         "c24": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "有回弹但不多，中性偏弱"
+          "polarity": "con",
+          "reason": "前掌无防侧翻角能力不行"
         },
         "c25": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确软弹澎湃"
+          "reason": "侧向蹬地稳安全性过关"
         },
         "c26": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "个人认为很好看"
+          "polarity": "neutral",
+          "reason": "有回弹但不多，中性偏弱"
         },
         "c27": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "标题非正文，未直接支持"
+          "reason": "明显感觉到前掌回弹"
         },
         "c28": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说非常漂亮"
+          "reason": "回弹丝毫不拖沓"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌以弹为主回弹不错"
+        },
+        "c30": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "个人认为配色很好看"
+        },
+        "c31": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确说游云7颜值好"
+        },
+        "c32": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接评价外形最满意"
+        },
+        "c33": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值漂亮"
         }
       }
     },
     "claim_kinds": {
-      "perf": 17,
-      "config": 2,
+      "perf": 23,
+      "config": 0,
       "advice": 0,
-      "fit": 2,
+      "fit": 5,
       "comment": 0,
-      "off_dim": 6,
+      "off_dim": 5,
       "raw": 4
     },
     "unknown_dims": 0,
-    "perf_claims": 17,
+    "perf_claims": 23,
     "covered_dims": 10,
     "thin_reason": null
   },

@@ -1,0 +1,499 @@
+{
+  "schema_version": 2,
+  "shoe_id": "xtep-01",
+  "brand": "特步",
+  "model": "游云6",
+  "aliases": [
+    "游云6",
+    "游云 6"
+  ],
+  "generated_at": "2026-12-08T08:50:08+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "47e2686787e8155ff26f282f8deb4611ab46c2ea120b22aa317b05911169ff71",
+  "corpus": {
+    "sources": 4,
+    "chars": 1029,
+    "rich_sources": 3
+  },
+  "status": "ok",
+  "summary": "特步游云6汇总 4 个真实来源、10 条可核验说法（覆盖 6/10 维）。优势：透气、抓地、稳定。短板：耐磨。存在分歧：缓震、支撑。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后跟踩下去有明显回弹感，不震脚",
+          "quote": "后跟踩下去也有明显的回弹感，不震脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "feather form脚感偏硬",
+          "quote": "feather form脚感偏硬",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋带系统的锁定也是足够强+中底，橡胶，还有TPU的上翻。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地不错但应该不耐磨",
+          "quote": "抓地不错，但应该不耐磨",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "双层网纱鞋面，夏天完全可以",
+          "quote": "鞋面是双层网纱，夏天完全可以",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地不错",
+          "quote": "抓地不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地力非常好，没什么打滑现象",
+          "quote": "鞋子的抓地力非常好，没什么打滑现象",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "侧向支撑特别到位",
+          "quote": "整体的侧向支撑是特别的到位",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "足弓支撑感觉不到",
+          "quote": "足弓支撑感觉不到",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "内侧足弓支撑有点偏弱",
+          "quote": "鞋子内侧的足弓支撑有点偏弱",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "当然鞋子也是有缺点的，鞋子内侧的足弓支撑有点偏弱。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底稳定性相当好",
+          "quote": "中底的稳定性相当好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "中底FeatherFoam泡绵并没有超临界材料那种特别软弹的脚感，该有的启动和缓震性完全足够。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "后跟踩下去也有明显的回弹感，不震脚做动作还是比较稳的。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "后跟踩下去也有明显的回弹感，不震脚",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "feather form脚感偏硬",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "整体的侧向支撑是特别的到位",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "足弓支撑感觉不到",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码偏大，建议选小一码",
+      "quote": "选小一码，码数偏大",
+      "source_id": "S3"
+    }
+  ],
+  "best_for": [
+    "透气",
+    "抓地",
+    "稳定"
+  ],
+  "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
+    "缓震",
+    "支撑"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1Pe4y1a7KL",
+      "platform": "B站",
+      "author": "南辞北笙_",
+      "author_id": "525921742",
+      "published_at": "2022-09",
+      "title": "特步游云6代静态脚感展示",
+      "chars": 164,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S2",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2115813",
+      "platform": "识货",
+      "author": "海洋之灾iS3",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "游云6low初上脚体验",
+      "chars": 254,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S3",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3628484",
+      "platform": "识货",
+      "author": "爱运动的迈尔斯",
+      "author_id": "",
+      "published_at": "2023-07",
+      "title": "197💰夏日球鞋分享！特步 游云6代 LOW 宁静蓝",
+      "chars": 497,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1981973",
+      "platform": "识货",
+      "author": "林书豪又帅又能打",
+      "author_id": "",
+      "published_at": "2022-05",
+      "title": "特步的棉花唐",
+      "chars": 114,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 10,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 1364,
+      "completion_tokens": 930,
+      "total_tokens": 2294,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1236
+    },
+    "latency_ms": 3140,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 12,
+      "dropped": 2,
+      "usage": {
+        "prompt_tokens": 4410,
+        "completion_tokens": 425,
+        "total_tokens": 4835,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4154
+      },
+      "latency_ms": 2334,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说游云6代LOW后跟回弹"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说feather form偏硬"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "抓地不错但不耐磨"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "双层网纱夏天可以"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说抓地不错"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说抓地力非常好"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说侧向支撑到位"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "足弓支撑感觉不到"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "内侧足弓支撑偏弱"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接说中底稳定性好"
+        },
+        "c11": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指游云6代LOW低帮版"
+        },
+        "c12": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指游云6代LOW低帮版"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 7,
+      "config": 1,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 0,
+      "raw": 4
+    },
+    "unknown_dims": 3,
+    "perf_claims": 7,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "轻量",
+    "透气",
+    "颜值"
+  ]
+}

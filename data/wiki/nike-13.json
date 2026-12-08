@@ -10,7 +10,7 @@
     "布克一代",
     "布克 1"
   ],
-  "generated_at": "2026-12-03T07:50:23+0000",
+  "generated_at": "2026-12-08T08:48:28+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,14 +18,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "1cb482a2754ca37a80cd39984f57deb6e60071dd82be7259d6ab8410bba0d11e",
+  "evidence_hash": "f645b789fb519a44d0632c942609a928cee02591e807d5f1aec64c3765be94c9",
   "corpus": {
-    "sources": 8,
-    "chars": 2576,
-    "rich_sources": 7
+    "sources": 11,
+    "chars": 3297,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "耐克Book 1汇总 8 个真实来源、22 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、耐磨、抓地、支撑、稳定、回弹、颜值。",
+  "summary": "耐克Book 1汇总 11 个真实来源、31 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、轻量、抓地、回弹。短板：透气。存在分歧：耐磨、支撑、稳定、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -35,7 +35,7 @@
       "evidence_sources": 4,
       "claims": [
         {
-          "text": "后掌zoom缓震明显",
+          "text": "后掌Zoom气垫缓震明显",
           "quote": "后掌zoom",
           "source_id": "S2",
           "polarity": "pro",
@@ -43,42 +43,42 @@
           "kind": "config"
         },
         {
-          "text": "前后双气垫气压足",
-          "quote": "前后双气垫，实战性能直接拉满",
-          "source_id": "S8",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "前掌Zoom+后掌Formula 23，落地不震脚",
-          "quote": "前掌Zoom Air+后掌Formula 23泡棉，落地不震脚",
-          "source_id": "S4",
+          "text": "全掌Cushlon加后掌Zoom脚感软弹",
+          "quote": "全掌Cushlon泡棉+后掌Air Zoom气垫，上脚脚感软弹",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "缓震回弹快准狠",
+          "text": "后掌Zoom配全掌Cushlon 2.0脚感软弹",
+          "quote": "后掌Zoom Air搭配全掌Cushlon 2.0，脚感软弹",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震回弹快准狠启动零延迟",
           "quote": "缓震回弹快准狠，启动零延迟",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "single_source": false,
-      "authors": 2,
-      "trust_weight": 1.8
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
       "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "包裹舒服不大不小",
@@ -89,19 +89,27 @@
           "kind": "perf"
         },
         {
-          "text": "包裹性直接拉满",
+          "text": "包裹性直接拉满鞋面支撑稳",
           "quote": "包裹性直接拉满！鞋面支撑稳如磐石",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "上脚舒适性很好",
+          "quote": "上脚舒适性很好",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.75
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -120,7 +128,7 @@
         },
         {
           "text": "轻便脚感",
-          "quote": "轻便脚感+百搭颜值+超高性价比",
+          "quote": "轻便脚感",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
@@ -129,19 +137,19 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.75
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "XDR外底水泥地一个月坚挺",
+          "text": "XDR外底水泥地刷街一个月依旧坚挺",
           "quote": "XDR外底材质+深纹理沟壑，水泥地刷街一个月依旧坚挺",
           "source_id": "S4",
           "polarity": "pro",
@@ -149,60 +157,75 @@
           "kind": "config"
         },
         {
-          "text": "耐磨橡胶底扛造",
+          "text": "耐磨橡胶底扛造又防滑",
           "quote": "耐磨橡胶底扛造又防滑",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "水晶底耐磨性欠佳",
+          "quote": "水晶底耐磨性欠佳",
+          "source_id": "S9",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.9
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "raw_evidence": [
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "｜2025 年度鞋王｜又是穿搭属性>实战的⁉️ 那我今年的年度鞋王榜中啊肯定要有布克一代了！尤其是众多白色系的啊，基本上都入了个遍！不过这个耐高配色是这种珠光皮的，就非常容易褶皱！鞋面强度透气还是舒适程度，也都没有布料荔枝皮那么好，我是感觉",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "text": "皮质鞋面不是很透气",
+          "quote": "皮质鞋面不是很透气",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐高配色透气不如布料荔枝皮",
+          "quote": "鞋面强度透气还是舒适程度，也都没有布料荔枝皮那么好",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "authors": 1,
-      "trust_weight": 0.9
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "confidence": 0.6,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "外场抓地不错",
-          "quote": "抓地外场不错",
+          "text": "外场抓地不错瓷砖地也不错",
+          "quote": "抓地外场不错，试了试公司的瓷砖儿地，抓地也不错",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "急停跳投不打滑",
+          "text": "外底波浪纹急停跳投不打滑",
           "quote": "外底波浪纹+多向切槽设计，急停跳投不打滑",
           "source_id": "S4",
           "polarity": "pro",
@@ -210,59 +233,83 @@
           "kind": "perf"
         },
         {
-          "text": "防滑内外场无压力",
-          "quote": "耐磨橡胶底扛造又防滑，内外场无缝切换无压力",
-          "source_id": "S7",
+          "text": "抓地力出色",
+          "quote": "抓地力出色",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐磨橡胶底扛造又防滑",
+          "quote": "耐磨橡胶底扛造又防滑",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 3,
-      "single_source": false,
-      "authors": 3,
-      "trust_weight": 2.65
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.55,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "鞋身外侧强度足够",
-          "quote": "鞋身外侧强度足够",
+          "text": "鞋身外侧强度足够转身急停稳",
+          "quote": "鞋身外侧强度足够，所以做转身，急停，横撤步什么的都比较稳",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
+          "text": "中底碳板加TPU变向蹬地稳",
+          "quote": "中底嵌入超大碳板+TPU稳定片，变向蹬地稳如磐石",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
           "text": "鞋面支撑稳如磐石",
           "quote": "鞋面支撑稳如磐石",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "偏低帮防侧翻稳定性相对一般",
+          "quote": "偏低帮设计防侧翻稳定性相对一般",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.75
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "防侧翻角稳定性够用",
+          "text": "加了防侧翻角稳定性够用",
           "quote": "这个配色加了防侧翻角，稳定性我觉得够用的",
           "source_id": "S2",
           "polarity": "pro",
@@ -270,7 +317,7 @@
           "kind": "perf"
         },
         {
-          "text": "防侧翻很稳翻不过去",
+          "text": "防侧翻很稳故意翻都翻不过去",
           "quote": "驭帅和book都很稳，属于故意翻都翻不过去的那种",
           "source_id": "S3",
           "polarity": "pro",
@@ -278,9 +325,39 @@
           "kind": "off_dim"
         },
         {
-          "text": "碳板TPU变向稳如磐石",
-          "quote": "中底嵌入超大碳板+TPU稳定片，变向蹬地稳如磐石",
-          "source_id": "S4",
+          "text": "偏低帮防侧翻稳定性相对一般",
+          "quote": "偏低帮设计防侧翻稳定性相对一般",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "缓震回弹快准狠启动零延迟",
+          "quote": "缓震回弹快准狠，启动零延迟",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感软弹",
+          "quote": "脚感软弹",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -288,41 +365,19 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.75
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "缓震回弹快准狠",
-          "quote": "缓震回弹快准狠，启动零延迟",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.9
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "低帮圆头纯白清爽吸睛",
+          "text": "低帮圆头纯白主体红色点缀清爽吸睛",
           "quote": "低帮圆头设计+纯白主体+红色细节点缀，清爽又吸睛",
           "source_id": "S4",
           "polarity": "pro",
@@ -330,26 +385,44 @@
           "kind": "config"
         },
         {
-          "text": "颜值好看",
-          "quote": "颜值好看",
-          "source_id": "S5",
+          "text": "珠光皮面颜值极高",
+          "quote": "鞋面采用珠光皮面颜值极高",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "config"
         },
         {
-          "text": "适合出街穿搭",
-          "quote": "这个配色会更适合出街来穿",
-          "source_id": "S6",
+          "text": "外型板鞋感运动通勤皆可",
+          "quote": "外型有点板鞋的感觉，无论是运动或者日常通勤都可以",
+          "source_id": "S11",
           "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "耐高配色珠光皮非常容易褶皱",
+          "quote": "这个耐高配色是这种珠光皮的，就非常容易褶皱",
+          "source_id": "S7",
+          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "weak",
       "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
       "single_source": false,
       "raw_evidence": [
+        {
+          "quote": "果断避雷⁉️颜值好看但这用料真一言难尽⁉️",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
         {
           "quote": "包裹：驭帅很紧致，鞋面像曾经的crazyexplosive，包裹跟hd2016low差不多，压脚背的紧。",
           "source_id": "S3",
@@ -358,20 +431,76 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.75
+      ]
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "XDR外底材质+深纹理沟壑，水泥地刷街一个月依旧坚挺",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "水晶底耐磨性欠佳",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "鞋身外侧强度足够，所以做转身，急停，横撤步什么的都比较稳",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "偏低帮设计防侧翻稳定性相对一般",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "这个配色加了防侧翻角，稳定性我觉得够用的",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "偏低帮设计防侧翻稳定性相对一般",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "低帮圆头设计+纯白主体+红色细节点缀，清爽又吸睛",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "这个耐高配色是这种珠光皮的，就非常容易褶皱",
+        "source_id": "S7"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "拇外翻，建议买大半码",
+      "text": "有拇外翻，买大半码刚好",
       "quote": "拇外翻这鞋有，我买了大半码刚好",
       "source_id": "S2"
     },
     {
-      "text": "标准尺码，脚宽可正常选",
+      "text": "前掌偏窄需买大一码",
+      "quote": "前掌设计偏窄需买大一码",
+      "source_id": "S9"
+    },
+    {
+      "text": "标准尺码脚宽可正常选",
       "quote": "标准尺码，脚宽可正常选",
       "source_id": "S4"
     }
@@ -380,280 +509,384 @@
     "缓震",
     "包裹",
     "轻量",
-    "耐磨",
     "抓地",
+    "回弹"
+  ],
+  "not_for": [
+    "透气"
+  ],
+  "caveats": [
+    "耐磨",
     "支撑",
     "稳定",
-    "回弹",
     "颜值"
   ],
-  "not_for": [],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1CQ4y1c7g5",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2024-01",
       "title": "【ENZO】能打现代篮球的Air Force 1？布克一代 (Book 1) 实战测评",
       "chars": 270,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://m.hupu.com/bbs-share/632331689.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/632331689.html",
       "published_at": "2025-05",
       "title": "谈一谈book1实战感受",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/632331689.html"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://m.hupu.com/bbs-share/633517008.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/633517008.html",
       "published_at": "2025-07",
       "title": "新入三双实战鞋：book1，nxxt，驭帅ultralow",
       "chars": 465,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/633517008.html"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5475517",
       "platform": "识货",
+      "author": "握德玛日记888",
+      "author_id": "",
       "published_at": "2025-09",
       "title": "布克首双战靴！Nike Book 1 实战&穿搭双修天花板",
       "chars": 484,
       "rich": true,
-      "author": "握德玛日记888",
-      "author_id": ""
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5510471",
+      "platform": "识货",
+      "author": "哈利爱打球",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "三双实战篮球鞋你选哪双❓",
+      "chars": 330,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5516213",
       "platform": "识货",
+      "author": "金州_curry",
+      "author_id": "",
       "published_at": "2025-10",
       "title": "果断避雷⁉️颜值好看但这用料真一言难尽⁉️",
       "chars": 199,
       "rich": true,
-      "author": "金州_curry",
-      "author_id": ""
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5650938",
       "platform": "识货",
+      "author": "做你的一半E2z4",
+      "author_id": "",
       "published_at": "2025-12",
       "title": "｜2025 年度鞋王｜又是穿搭属性>实战的⁉️ 那我今年的年度鞋王榜中啊肯定要有布克一代了！尤其是众多白色系的啊，基本上都入了个遍！不过这个耐高配色是这种珠光皮的，就非常容易褶皱！鞋面强度透气还是舒适程度，也都没有布料荔枝皮那么好，我是感觉",
       "chars": 280,
       "rich": true,
-      "author": "做你的一半E2z4",
-      "author_id": ""
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5672111",
       "platform": "识货",
+      "author": "i驰小天才",
+      "author_id": "",
       "published_at": "2026-01",
       "title": "「实战党必看！布克一代测评：3招解锁球场霸主模式」",
       "chars": 175,
       "rich": true,
-      "author": "i驰小天才",
-      "author_id": ""
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6042958",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "今日分享耐高限定配色‼️颜值被低估的一款Book 1上脚真香‼️",
+      "chars": 261,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4225052",
       "platform": "识货",
+      "author": "e鞋评",
+      "author_id": "",
       "published_at": "2024-05",
       "title": "这布克一代的气垫气压真是杠杠的，前后双气垫，实战性能直接拉满#原声拆解 #球鞋测评 #实战篮球鞋",
       "chars": 100,
       "rich": false,
-      "author": "e鞋评",
-      "author_id": ""
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6081133",
+      "platform": "识货",
+      "author": "广西大表哥来了",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "4开的布克1能买吗？",
+      "chars": 130,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 22,
-    "dropped_claims": 1,
+    "verified_claims": 31,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2668,
-      "completion_tokens": 1459,
-      "total_tokens": 4127,
+      "prompt_tokens": 3264,
+      "completion_tokens": 2024,
+      "total_tokens": 5288,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2668
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1984
     },
-    "latency_ms": 4410,
+    "latency_ms": 5950,
     "verifier": {
       "ok": true,
-      "claims_checked": 22,
-      "dropped": 0,
+      "claims_checked": 32,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 7710,
-        "completion_tokens": 797,
-        "total_tokens": 8507,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 7710
+        "prompt_tokens": 11458,
+        "completion_tokens": 1085,
+        "total_tokens": 12543,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 10946
       },
-      "latency_ms": 2436,
+      "latency_ms": 6321,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说book1优点含后掌zoom"
+          "reason": "明确book1优点含后掌zoom"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确布克一代前后双气垫"
+          "reason": "布克一代配置及软弹脚感"
         },
         "c3": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Book1配置及落地不震脚"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "配置错误且非直接支持"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代测评称回弹快准狠"
+          "reason": "Book1耐高配色脚感软弹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "book1包裹舒服不大不小"
+          "reason": "布克一代测评正面缓震"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代测评称包裹拉满"
+          "reason": "book1包裹舒服不大不小"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "book1优点含轻便灵活"
+          "reason": "布克一代包裹支撑正面"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Book1总结称轻便脚感"
+          "reason": "布克一代上脚舒适性好"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Book1耐磨水泥地一月坚挺"
+          "reason": "book1优点含轻便灵活"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代耐磨橡胶底扛造"
+          "reason": "布克1代总结轻便脚感"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "book1抓地外场不错"
+          "reason": "明确Book1，引文直述耐磨"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Book1急停跳投不打滑"
+          "reason": "布克一代测评，直述耐磨防滑"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "布克一代防滑内外场无压力"
+          "polarity": "con",
+          "reason": "耐高配色Book1，直述欠佳"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "book1鞋身外侧强度足够"
+          "polarity": "con",
+          "reason": "耐高配色Book1，直述不透气"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "布克一代鞋面支撑稳如磐石"
+          "polarity": "con",
+          "reason": "耐高配色透气不如荔枝皮"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "book1防侧翻稳定性够用"
+          "reason": "book1实战，直述抓地不错"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "book1防侧翻很稳翻不过去"
+          "reason": "Book1，直述急停不打滑"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Book1碳板TPU变向稳如磐石"
+          "reason": "耐高配色Book1，直述出色"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代回弹快准狠"
+          "reason": "布克一代，直述防滑"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Book1配色清爽吸睛"
+          "reason": "book1实战，直述转身稳"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代颜值好看"
+          "reason": "明确Book1且直接支持"
         },
         "c22": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "布克一代配色适合出街穿"
+          "reason": "布克一代测评直接支持"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "耐高配色缺点直接支持"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "book1配色稳定性肯定"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "book防侧翻很稳"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "耐高配色缺点直接支持"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "布克一代回弹肯定"
+        },
+        "c28": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "布克一代脚感软弹"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正白红配色颜值描述"
+        },
+        "c30": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "耐高配色颜值极高"
+        },
+        "c31": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说布克1外型板鞋感可通勤"
+        },
+        "c32": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "耐高配色珠光皮易褶皱，负面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 16,
-      "config": 3,
+      "perf": 21,
+      "config": 4,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
+      "off_dim": 6,
       "raw": 2
     },
     "unknown_dims": 0,
-    "perf_claims": 16,
+    "perf_claims": 21,
     "covered_dims": 10,
     "thin_reason": null
   },

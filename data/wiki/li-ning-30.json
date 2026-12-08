@@ -9,7 +9,7 @@
     "wow9",
     "韦9"
   ],
-  "generated_at": "2026-12-04T02:32:18+0000",
+  "generated_at": "2026-12-08T08:47:49+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,14 +17,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "c92df67f26423f9507bf3de141877afcb4e72e095a55cac7e280fb3b321584cb",
+  "evidence_hash": "a5c7185d24a26b065c52d102de687cdf81c32a167c97c26d5d0b2699ec19df0d",
   "corpus": {
-    "sources": 11,
-    "chars": 2108,
-    "rich_sources": 6
+    "sources": 13,
+    "chars": 2769,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "李宁韦德之道9汇总 11 个真实来源、9 条可核验说法（覆盖 4/10 维）。优势：缓震、颜值。短板：耐磨。存在分歧：抓地。",
+  "summary": "李宁韦德之道9汇总 13 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、抓地、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -34,7 +34,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "95公斤体重感觉缓震还不错",
+          "text": "95公斤穿着缓震还不错",
           "quote": "另外我95公斤，感觉缓震还不错～",
           "source_id": "S3",
           "polarity": "pro",
@@ -52,9 +52,26 @@
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "瘦脚可入，宽脚扁平足别入",
+          "quote": "如果瘦脚 可以入手 宽脚 像我一样的话 扁平足 就别入了",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "脚型合适者包裹特别好",
+          "quote": "刚好拉上拉链，包裹特别好～",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -78,34 +95,9 @@
       "label": "耐磨",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "外层鞋面容易破损",
-          "quote": "外层一脚破",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "缝线位置不合理",
-          "quote": "缝线位置也不合理",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋面感觉特别脆弱",
-          "quote": "鞋面的感受就是艺术品，感觉特别脆弱",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -127,10 +119,10 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "橡胶底抓地很棒",
@@ -139,14 +131,6 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "抓地不行需勤擦",
-          "quote": "韦德9自己擦的勤点还能忍",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -183,15 +167,24 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "碳板弯折轻松且回弹足",
+          "quote": "用手弯折也是wow9更轻松而且回弹更足",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "looks": {
@@ -202,28 +195,20 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "设计比wow10大胆",
-          "quote": "感觉wow9的设计比wow10大胆",
-          "source_id": "S10",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "买韦德9为了颜值和个性",
-          "quote": "买韦徳9就是为了颜值和个性",
-          "source_id": "S10",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "WOW9是艺术品",
-          "quote": "WOW9只是一个艺术品",
+          "text": "外观像艺术品",
+          "quote": "不得不说 WOW9只是一个艺术品",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "买它为了颜值和个性",
+          "quote": "买韦徳9就是为了颜值和个性",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
@@ -243,21 +228,7 @@
       ]
     }
   },
-  "controversies": [
-    {
-      "dim": "grip",
-      "topic": "抓地",
-      "pro": {
-        "quote": "wow9买的冷血是橡胶底抓地就很棒",
-        "source_id": "S5"
-      },
-      "con": {
-        "quote": "韦德9自己擦的勤点还能忍",
-        "source_id": "S2"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [
     {
       "text": "瘦脚可入，宽脚扁平足别入",
@@ -265,21 +236,25 @@
       "source_id": "S3"
     },
     {
-      "text": "脚背压迫感强",
-      "quote": "我的脚背停止供血了",
-      "source_id": "S3"
+      "text": "无限版鞋型难穿，建议买大一码",
+      "quote": "个人感觉韦德之道9无限鞋型不太好穿，还是建议买大一码不然穿不进去真的！！！",
+      "source_id": "S7"
+    },
+    {
+      "text": "脚背高者慎买",
+      "quote": "脚背高的慎买啊 可疼",
+      "source_id": "S8"
     }
   ],
   "best_for": [
     "缓震",
+    "包裹",
+    "抓地",
+    "回弹",
     "颜值"
   ],
-  "not_for": [
-    "耐磨"
-  ],
-  "caveats": [
-    "抓地"
-  ],
+  "not_for": [],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -290,7 +265,8 @@
       "published_at": "2021-02",
       "title": "李宁 韦德之道9 WOW9 全面实战测评丨XCin",
       "chars": 190,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -301,7 +277,8 @@
       "published_at": "2021-03",
       "title": "【ENZO】韦德之道9 实战测评+打分 全网最细致中肯的点评 你想了解的优缺点都在这里",
       "chars": 396,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -312,7 +289,8 @@
       "published_at": "2021-08",
       "title": "李宁 WOW9 韦德之道9 305配色开箱+上脚 我的脚背停止供血了！",
       "chars": 427,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -323,7 +301,8 @@
       "published_at": "2022-02",
       "title": "虎年新春，韦德之道9“回家”红火过大年 | 李宁 WOW9",
       "chars": 157,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -334,7 +313,8 @@
       "published_at": "2022-02",
       "title": "李宁 韦德之道9代 实战测评：韦德不一定知道！",
       "chars": 244,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -345,10 +325,35 @@
       "published_at": "2022-05",
       "title": "韦德之道9尺码选择的参考，直接上脚演示。希望对大家有帮助！",
       "chars": 294,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1585313",
+      "platform": "识货",
+      "author": "兴兴不是星星",
+      "author_id": "",
+      "published_at": "2021-09",
+      "title": "｜👟鞋款名称",
+      "chars": 291,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1612332",
+      "platform": "识货",
+      "author": "爱拍鞋的李清朗",
+      "author_id": "",
+      "published_at": "2021-09",
+      "title": "买鞋送灯，是为了深夜练球吗？",
+      "chars": 370,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV11f4y187Ba",
       "platform": "B站",
       "author": "叁教玖流鞋评",
@@ -356,10 +361,11 @@
       "published_at": "2021-06",
       "title": "wow9韦德之道9 305配色开箱",
       "chars": 83,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1DF411E7pr",
       "platform": "B站",
       "author": "Niko-鞋评",
@@ -367,10 +373,11 @@
       "published_at": "2022-02",
       "title": "韦德之道 9 灰孩子 # 球鞋测评",
       "chars": 40,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1FY4y1G7Ro",
       "platform": "B站",
       "author": "好名字可让朋友记住",
@@ -378,10 +385,11 @@
       "published_at": "2022-06",
       "title": "韦德之道9无限和普通版对比",
       "chars": 32,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV19a411D7Yu",
       "platform": "B站",
       "author": "老李是个打铁匠",
@@ -389,10 +397,11 @@
       "published_at": "2022-07",
       "title": "【测评】韦德之道9vs10｜全方面碾压？",
       "chars": 130,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S11",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1je411g7LU",
       "platform": "B站",
       "author": "拾伍thGear",
@@ -400,104 +409,105 @@
       "published_at": "2022-09",
       "title": "《实战测评》韦德之道9low的初次实战测评",
       "chars": 115,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 9,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2295,
-      "completion_tokens": 811,
-      "total_tokens": 3106,
+      "prompt_tokens": 2766,
+      "completion_tokens": 988,
+      "total_tokens": 3754,
       "prompt_tokens_details": {
-        "cached_tokens": 1024
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 1024,
-      "prompt_cache_miss_tokens": 1271
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1486
     },
-    "latency_ms": 4157,
+    "latency_ms": 2946,
     "verifier": {
       "ok": true,
       "claims_checked": 9,
-      "dropped": 0,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 2811,
-        "completion_tokens": 316,
-        "total_tokens": 3127,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 2299
+        "prompt_tokens": 3004,
+        "completion_tokens": 309,
+        "total_tokens": 3313,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2876
       },
-      "latency_ms": 2392,
+      "latency_ms": 1620,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说wow9缓震不错"
+          "reason": "评论明确说WOW9缓震不错"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论指韦德9外层一脚破"
+          "polarity": "neutral",
+          "reason": "脚型适配建议非性能评价"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论指韦德9缝线不合理"
+          "polarity": "pro",
+          "reason": "评论称包裹特别好"
         },
         "c4": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论称鞋面脆弱"
+          "reason": "引文说鞋面破损非耐磨"
         },
         "c5": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "冷血配色橡胶底抓地棒"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "泛论抓地重要性非评价"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "抓地需勤擦仅能忍"
+          "polarity": "pro",
+          "reason": "橡胶底抓地很棒"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论认为设计比10大胆"
+          "reason": "弯折轻松回弹足"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "买9为颜值个性"
+          "reason": "称WOW9是艺术品"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称WOW9是艺术品"
+          "reason": "为颜值个性购买"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 2,
+      "perf": 4,
+      "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 4,
+      "off_dim": 1,
       "raw": 1
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 6,
+    "perf_claims": 4,
+    "covered_dims": 4,
     "thin_reason": null
   },
   "unknown_dimensions": [
@@ -506,7 +516,6 @@
     "耐磨",
     "透气",
     "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ]
 }

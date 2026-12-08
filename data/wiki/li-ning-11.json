@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "驭帅18",
   "aliases": [],
-  "generated_at": "2026-12-04T06:27:02+0000",
+  "generated_at": "2026-12-08T08:36:31+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,26 +12,34 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ef5160b5bbb5eb3435aad433007d29a89295de933b6b4cc72ad392351b76ddd2",
+  "evidence_hash": "a54169e819ac95b47856f958c648a975a76bc50a6ddead0c60872141190d742d",
   "corpus": {
-    "sources": 3,
-    "chars": 2255,
-    "rich_sources": 3
+    "sources": 7,
+    "chars": 3177,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "李宁驭帅18汇总 3 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、回弹。短板：包裹、透气、支撑、稳定。",
+  "summary": "李宁驭帅18汇总 7 个真实来源、11 条可核验说法（覆盖 8/10 维）。优势：缓震、轻量、耐磨、抓地、颜值。短板：透气。存在分歧：包裹、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "中底脚感整且弹",
-          "quote": "整个中底脚感很整也很弹",
-          "source_id": "S2",
+          "text": "全掌䨻科技减震回弹效果极致",
+          "quote": "同样的全掌䨻科技，让减震回弹效果更加的极致",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "耐磨缓震都还不错",
+          "quote": "耐磨缓震都还不错",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -40,16 +48,24 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "鞋脚一体更加舒适",
+          "quote": "鞋脚一体更加舒适",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
         {
           "text": "原鞋带易掉，包裹松垮",
           "quote": "原鞋带一直掉，反而不勒脚，松松垮垮的感受不到包裹",
@@ -57,14 +73,6 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "鞋面压得很低",
-          "quote": "本身18的鞋面压得很低",
-          "source_id": "S2",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
         }
       ],
       "coverage": "conflict",
@@ -85,29 +93,47 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "延续系列传统并实现轻量化",
+          "quote": "还实现了轻量化",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "negative",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "GCU与TUFF RB提供顶级止滑耐磨",
+          "quote": "打底GCU➕后跟TUFF RB，顶级止滑耐磨",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "个人情况：身高187，体重197，偏宽脚，脚背稍高，双腿膝伤，脚踝有习惯性崴脚先例（程度：膝盖上下楼疼痛无力，无法做垂直缓慢下蹲，关节磨损较重。",
@@ -122,7 +148,7 @@
     "breathability": {
       "label": "透气",
       "level": "negative",
-      "confidence": 0.4,
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -145,9 +171,18 @@
       "label": "抓地",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "GCU与TUFF RB提供顶级止滑",
+          "quote": "打底GCU➕后跟TUFF RB，顶级止滑耐磨",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -156,13 +191,21 @@
     },
     "support": {
       "label": "支撑",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "侧面支撑不够好",
+          "text": "SAS系统稳定支撑并快速启动",
+          "quote": "驭帅独有的SAS同步协调系统，稳定支撑的同时又能快速启动",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "侧面支撑不够好，缺乏安全感",
           "quote": "侧面支撑真的不够好",
           "source_id": "S3",
           "polarity": "con",
@@ -170,69 +213,15 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "侧向运动有不安全感",
-          "quote": "担心在侧向运动怕崴脚的不安全感",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "选鞋目标：中低帮，不影响跑位，缓震较好，球鞋稳定，鞋面偏软，具备一定的包裹性。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "中底脚感整且弹",
-          "quote": "整个中底脚感很整也很弹",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
+      "level": "negative",
       "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
@@ -244,43 +233,113 @@
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "195斤野生篮球爱好者关于驭帅18V2的使用体验分享",
+          "quote": "个人情况：身高187，体重197，偏宽脚，脚背稍高，双腿膝伤，脚踝有习惯性崴脚先例（程度：膝盖上下楼疼痛无力，无法做垂直缓慢下蹲，关节磨损较重。",
           "source_id": "S3",
-          "polarity": "pro",
+          "polarity": "con",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         },
         {
-          "quote": "然后通过网上的各种评测视频开始对这几款球鞋进行深层对比，最终锁定了安踏KT9和驭帅18系列中。",
+          "quote": "脚踝习惯性崴脚，有骨折经历）。",
           "source_id": "S3",
-          "polarity": "pro",
+          "polarity": "con",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值非常不错，不臃肿",
+          "quote": "并不像其他高帮鞋款一样臃肿，颜值非常不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "鞋脚一体更加舒适",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "原鞋带一直掉，反而不勒脚，松松垮垮的感受不到包裹",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "驭帅独有的SAS同步协调系统，稳定支撑的同时又能快速启动",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "侧面支撑真的不够好",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
       "text": "偏宽脚、脚背稍高可穿",
       "quote": "偏宽脚，脚背稍高",
       "source_id": "S3"
+    },
+    {
+      "text": "鞋面压得低，介意可选薄鞋垫",
+      "quote": "本身18的鞋面压得很低，介意这点的话纸片鞋垫也有很好的调整",
+      "source_id": "S2"
     }
   ],
   "best_for": [
     "缓震",
-    "回弹"
+    "轻量",
+    "耐磨",
+    "抓地",
+    "颜值"
   ],
   "not_for": [
-    "包裹",
-    "透气",
-    "支撑",
-    "稳定"
+    "透气"
   ],
-  "caveats": [],
+  "caveats": [
+    "包裹",
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -291,7 +350,8 @@
       "published_at": "2024-07",
       "title": "真好穿❗️驭帅18V2实战测评：高帮低帮都很好，选哪双？",
       "chars": 452,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -302,7 +362,8 @@
       "published_at": "2025-08",
       "title": "［安择］的宝藏球鞋第二期。李宁驭帅18。",
       "chars": 361,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -313,126 +374,181 @@
       "published_at": "2024-09",
       "title": "195斤野生篮球爱好者关于驭帅18V2的使用体验分享",
       "chars": 1442,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4706411",
+      "platform": "识货",
+      "author": "Wolfgang17",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "最能打的驭帅！？",
+      "chars": 228,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4724550",
+      "platform": "识货",
+      "author": "嘿嘿这都不行",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "驭帅18就这么水灵灵的来了",
+      "chars": 281,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5940848",
+      "platform": "识货",
+      "author": "阿涛ATX",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "好看不好穿啊｜李宁制空 1super 不太行",
+      "chars": 271,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5955524",
+      "platform": "识货",
+      "author": "阿涛ATX",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "队服来咯｜甲 B-WWE 正式成立",
+      "chars": 142,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 5,
+    "verified_claims": 11,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2158,
-      "completion_tokens": 916,
-      "total_tokens": 3074,
+      "prompt_tokens": 2883,
+      "completion_tokens": 1046,
+      "total_tokens": 3929,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2158
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 1347
     },
-    "latency_ms": 3042,
+    "latency_ms": 4153,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 5,
+      "claims_checked": 13,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 7206,
-        "completion_tokens": 435,
-        "total_tokens": 7641,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 7078
+        "prompt_tokens": 4881,
+        "completion_tokens": 480,
+        "total_tokens": 5361,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4625
       },
-      "latency_ms": 1762,
+      "latency_ms": 4027,
       "verdicts": {
         "c1": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文指V2且未在上下文出现"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说驭帅18且直接肯定缓震"
         },
         "c2": {
           "about_target": false,
           "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文指V2且未在上下文出现"
+          "polarity": "con",
+          "reason": "引文指驭帅18V2非目标款"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说18中底整且弹"
+          "reason": "上下文提及驭帅18并肯定缓震"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原鞋带掉包裹松垮"
+          "polarity": "pro",
+          "reason": "明确说驭帅18且肯定鞋脚一体"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述鞋面压低配置"
+          "polarity": "con",
+          "reason": "评论指驭帅18包裹松垮"
         },
         "c6": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文指V2非目标款"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说驭帅18实现轻量化"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "透气性一般属负面"
+          "polarity": "pro",
+          "reason": "明确说驭帅18且肯定耐磨"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说侧面支撑不够好"
+          "reason": "评论指驭帅18透气性一般"
         },
         "c9": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文指V2非目标款"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说驭帅18且肯定止滑"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "侧向运动有不安全感"
+          "polarity": "pro",
+          "reason": "明确说驭帅18且肯定支撑"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说驭帅18中底整且弹"
+          "polarity": "con",
+          "reason": "明确说驭帅18侧面支撑不够好"
         },
         "c12": {
-          "about_target": false,
+          "about_target": true,
           "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文在说驭帅18V2非目标款"
+          "polarity": "pro",
+          "reason": "配置描述不能推出回弹极致"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定颜值不臃肿"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 1,
+      "perf": 8,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 5
+      "off_dim": 3,
+      "raw": 4
     },
     "unknown_dims": 2,
-    "perf_claims": 6,
+    "perf_claims": 8,
     "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "抓地"
+    "抓地",
+    "回弹"
   ]
 }

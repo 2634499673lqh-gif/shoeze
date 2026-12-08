@@ -11,7 +11,7 @@
     "詹姆斯21",
     "勒布朗21"
   ],
-  "generated_at": "2026-12-08T04:35:07+0000",
+  "generated_at": "2026-12-08T08:47:57+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,53 +19,53 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ad6db2fdff814e14f7597d04513e620d629fb3e5e1e7a5bd3ed8c780dc487dd8",
+  "evidence_hash": "2fdfca042820868c0518dc6bd200f82d54d8b35a3db2b0e754d3514fc7820cb1",
   "corpus": {
-    "sources": 9,
-    "chars": 7127,
-    "rich_sources": 6
+    "sources": 13,
+    "chars": 7788,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克LeBron 21汇总 9 个真实来源、23 条可核验说法（覆盖 10/10 维）。优势：缓震、耐磨、抓地、支撑、回弹、颜值。短板：透气。存在分歧：包裹、稳定。",
+  "summary": "耐克LeBron 21汇总 13 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：缓震、耐磨、抓地、支撑、回弹、颜值。短板：透气。存在分歧：包裹、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.7,
+      "confidence": 0.75,
       "consensus": "3 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌Zoom Turbo软弹，后掌需大体重才有强反馈",
-          "quote": "前掌会比较的软弹。后掌则需要大体重的选手",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "前后掌Zoom加全掌泡棉，缓震上限很高",
-          "quote": "前后的一个注目加上全掌的这个裤形容的一个配置。我觉得无需担心它的缓震。它的上线是很高的",
+          "text": "前后掌Zoom配置，缓震上限高",
+          "quote": "前后的一个注目加上全掌的这个裤形容的一个配置。我觉得无需担心它的缓震。它的上线是很高的。",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后跟加硬处理，解决上一代偏软问题",
-          "quote": "这一代的后跟位置也做了加硬的处理。像上一代被人诟病的后跟偏软的问题。在 Lebron 21 上得到了很好的解决",
+          "text": "前掌软弹，后掌需大体重才有强反馈",
+          "quote": "前掌会比较的软弹。后掌则需要大体重的选手。才会有比较强的反馈。",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟加硬处理解决上一代偏软问题",
+          "quote": "这一代的后跟位置也做了加硬的处理。像上一代被人诟病的后跟偏软的问题。在 Lebron 21 上得到了很好的解决。",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "后跟泡棉外壳仅增加一点点硬度",
-          "quote": "这确实也增加了后根周围的硬度。但是真的也就只增加了一点点",
-          "source_id": "S1",
-          "polarity": "neutral",
+          "text": "缓震非常软非常舒服",
+          "quote": "Libbon二十一重力皇杰非常软非常舒服",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "off_dim"
         }
       ],
       "coverage": "known",
@@ -78,12 +78,12 @@
       "label": "包裹",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "皮质鞋面静态包裹和支撑无敌",
-          "quote": "它带来的静态包裹和支撑简直无敌了好吗",
+          "quote": "它带来的静态包裹和支撑简直无敌了好吗。",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
@@ -91,25 +91,25 @@
         },
         {
           "text": "网面版本前掌包裹差，仅给7分",
-          "quote": "它的前面包裹。确实是比较差劲的。我只能给到7分",
+          "quote": "它这个。网面版本的。就是工程网版本的。它的前面包裹。确实是比较差劲的。我只能给到7分。",
           "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "鞋面支撑硬直，有上翻和缝线处理",
-          "quote": "非常硬直的鞋面。有上翻的处理。有这种缝线的处理。都是非常的够用的",
-          "source_id": "S5",
+          "text": "磨合后鞋面越来越贴合",
+          "quote": "同时经过磨合之后。整个鞋面部分也会变得越来越贴合。",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
       "single_source": false
     },
     "lightweight": {
@@ -120,7 +120,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "重量比上一代重约15克",
+          "text": "比上一代重约15克",
           "quote": "这个二十一的重量比去年的要整大概15颗左右",
           "source_id": "S4",
           "polarity": "neutral",
@@ -153,7 +153,7 @@
       "claims": [
         {
           "text": "外底耐磨，耐用性给9分",
-          "quote": "然后它耐用性。我给到一个9分的分数。它外底还是比较耐磨的",
+          "quote": "然后它耐用性。我给到一个9分的分数。它外底还是比较耐磨的。",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
@@ -161,7 +161,7 @@
         },
         {
           "text": "内场塑胶耐磨还可以",
-          "quote": "外底抓地没问题,内场塑胶体验耐磨也还可以",
+          "quote": "外底抓地没问题,内场塑胶体验耐磨也还可以。",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -183,7 +183,7 @@
       "claims": [
         {
           "text": "皮质鞋面透气性差点意思",
-          "quote": "就是透气性差点意思",
+          "quote": "就是透气性差点意思。",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
@@ -191,14 +191,14 @@
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
-          "quote": "篮球鞋的透气性真的很重要吗。",
-          "source_id": "S3",
+          "quote": "鞋面透气舒适，长时间打球不闷脚。",
+          "source_id": "S8",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -209,29 +209,29 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
       "claims": [
         {
           "text": "外底抓地非常给力，场地适应性强",
-          "quote": "这双鞋的外底非常的给力。在目的板上表现非常的干脆。并且对于各种场地的适应性很强",
+          "quote": "首先是在抓地力上。这双鞋的外底非常的给力。在目的板上表现非常的干脆。并且对于各种场地的适应性很强。",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "抓地8分，偶有打滑但配方够好",
-          "quote": "它抓地我给到了一个八分",
+          "text": "抓地8分，偶有打滑但配方好",
+          "quote": "它抓地我给到了一个八分。它用的是XDR的。",
           "source_id": "S5",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
           "text": "外底抓地没问题",
-          "quote": "外底抓地没问题",
+          "quote": "外底抓地没问题,内场塑胶体验耐磨也还可以。",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -239,22 +239,30 @@
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
       "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "皮质鞋面支撑无敌",
-          "quote": "它带来的静态包裹和支撑简直无敌了好吗",
-          "source_id": "S3",
+          "text": "鞋面支撑非常硬直够用",
+          "quote": "非常硬直的鞋面。有上翻的处理。有这种缝线的处理。都是非常的够用的。",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "整体包裹支撑都没问题",
+          "quote": "整体包裹支撑都没问题",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -269,51 +277,51 @@
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "中段碳板面积大，稳定状态好",
-          "quote": "所以整个中断就可以很好的跟脚的中断融为一体。从而始终保持一个特别稳定的状态",
+          "text": "中段碳板大面积，稳定状态好",
+          "quote": "所以整个中断就可以很好的跟脚的中断融为一体。从而始终保持一个特别稳定的状态。",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "中段抗扭TPU面积小材质软，脚感不如20整",
-          "quote": "但支撑的材料却换成了面积更小。材质更软的TPU。所以这双鞋在突破当中。中途的脚感就不如这二十来的那么整",
+          "text": "中段脚感不如20代整，有扭动",
+          "quote": "所以这双鞋在突破当中。中途的脚感就不如这二十来的那么整。",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "后跟加硬处理提升保护性",
-          "quote": "但是保护性方面做得更好了",
-          "source_id": "S3",
-          "polarity": "pro",
+          "text": "防侧翻脚会变形",
+          "quote": "还有他的反侧翻这个脚会变形。",
+          "source_id": "S4",
+          "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
       "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "踩开后前掌弯折回弹和推进感扎实",
-          "quote": "它的弯折回弹。还有压缩回弹加在一起。发力的那种推进感还是挺扎烈的",
+          "text": "踩开后前掌弯折回弹推进感强",
+          "quote": "它的弯折回弹。还有压缩回弹加在一起。发力的那种推进感还是挺扎烈的。",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
@@ -321,57 +329,49 @@
         },
         {
           "text": "前掌Zoom Turbo软弹",
-          "quote": "前掌会比较的软弹",
+          "quote": "前掌会比较的软弹。",
           "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "前掌17毫米动态中底弹感明显",
-          "quote": "前掌17毫米动态中,马肘子模弹感明显",
-          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.5,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
       "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观设计像贝壳，简洁得人心",
-          "quote": "它的外观设计我还是很喜欢的。就是像那种贝壳保湿的设计",
+          "text": "外观设计像贝壳，很得我心",
+          "quote": "它的外观设计我还是很喜欢的。就是像那种贝壳保湿的设计。",
           "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "鞋面质感追求科系，外层披马甲",
-          "quote": "21更像追求极致的科系,只是外层披了一套马甲",
-          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
+        {
+          "quote": "整体适配锋线打法，兼顾实战性能与日常穿搭，仅魔术贴长期使用易轻微松垮，是一双颜值与实战兼备的球鞋。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
         {
           "quote": "对了,好哥哥安排的昆扬球衣有点帅。",
           "source_id": "S2",
@@ -388,11 +388,11 @@
       "dim": "containment",
       "topic": "包裹",
       "pro": {
-        "quote": "它带来的静态包裹和支撑简直无敌了好吗",
+        "quote": "它带来的静态包裹和支撑简直无敌了好吗。",
         "source_id": "S3"
       },
       "con": {
-        "quote": "它的前面包裹。确实是比较差劲的。我只能给到7分",
+        "quote": "它这个。网面版本的。就是工程网版本的。它的前面包裹。确实是比较差劲的。我只能给到7分。",
         "source_id": "S5"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -401,11 +401,11 @@
       "dim": "stability",
       "topic": "稳定",
       "pro": {
-        "quote": "所以整个中断就可以很好的跟脚的中断融为一体。从而始终保持一个特别稳定的状态",
+        "quote": "所以整个中断就可以很好的跟脚的中断融为一体。从而始终保持一个特别稳定的状态。",
         "source_id": "S1"
       },
       "con": {
-        "quote": "但支撑的材料却换成了面积更小。材质更软的TPU。所以这双鞋在突破当中。中途的脚感就不如这二十来的那么整",
+        "quote": "所以这双鞋在突破当中。中途的脚感就不如这二十来的那么整。",
         "source_id": "S1"
       },
       "note": "同一来源前后说法不一"
@@ -413,29 +413,29 @@
   ],
   "fit_notes": [
     {
-      "text": "宽脚鞋头两侧有压迫感，瘦脚无压迫",
-      "quote": "宽脚的菲菲觉得鞋头的两侧有一定的压迫感。那么像我这种瘦脚。基本上没有什么压迫及脚的情况",
+      "text": "宽脚鞋头两侧有压迫感",
+      "quote": "宽脚的菲菲觉得鞋头的两侧有一定的压迫感。",
       "source_id": "S3"
     },
     {
-      "text": "中后侧宽脚建议线下试穿",
-      "quote": "如果你脚掌的中后侧比较的宽。那么我建议你去线下试一下这双鞋",
+      "text": "瘦脚基本无压迫，两双袜子更舒服",
+      "quote": "那么像我这种瘦脚。基本上没有什么压迫及脚的情况。常规穿两双袜子的体验感可能比二十代还更舒服一点。",
       "source_id": "S3"
     },
     {
-      "text": "高足弓低脚背正常脚或瘦脚可放心冲",
-      "quote": "而如果你是一个高足弓低脚背的正常脚。甚至瘦脚放心冲就好了",
+      "text": "中后侧宽建议线下试穿",
+      "quote": "首先如果你脚掌的中后侧比较的宽。那么我建议你去线下试一下这双鞋。",
       "source_id": "S3"
     },
     {
-      "text": "宽脚很难建议，拇外翻设计有一定意义",
-      "quote": "至于模外翻的设计,那确实有一定意义,宽脚很难建议",
-      "source_id": "S2"
+      "text": "高足弓低脚背正常脚甚至瘦脚放心冲",
+      "quote": "而如果你是一个高足弓低脚背的正常脚。甚至瘦脚放心冲就好了。",
+      "source_id": "S3"
     },
     {
-      "text": "鞋舌硬包边卡脚脖子，走路都疼",
-      "quote": "真正让我跟这鞋完全无缘的是鞋舌一圈很硬的包边，系上鞋带脚脖子就卡，走路都疼的那种",
-      "source_id": "S8"
+      "text": "鞋舌硬包边卡脚脖子",
+      "quote": "但是真正让我跟这鞋完全无缘的是鞋舌一圈很硬的包边，系上鞋带脚脖子就卡，走路都疼的那种",
+      "source_id": "S10"
     }
   ],
   "best_for": [
@@ -528,6 +528,30 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5844179",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "今日霸气上脚！融入90年代橄榄球鞋元素的复古风詹姆斯21代哪双更好？",
+      "chars": 183,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5860329",
+      "platform": "识货",
+      "author": "wxp小广东",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "换个鞋面，实战体验更佳！",
+      "chars": 222,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1aYytz8E4U",
       "platform": "B站",
       "author": "库拉丽丝",
@@ -539,7 +563,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/read/cv27198505",
       "platform": "B站·专栏",
       "author": "风车五",
@@ -551,7 +575,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1NL5WzhEbq",
       "platform": "B站·评论",
       "author": "SNEAKERTALK",
@@ -561,94 +585,118 @@
       "chars": 100,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5585531",
+      "platform": "识货",
+      "author": "BICHEN023",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "梦回勒布朗 15！你们怎么说他是 KD15?",
+      "chars": 109,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5849914",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "极限二选一Lebron 21 Pri93沉稳vs96炸街我该选哪双？",
+      "chars": 147,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 23,
-    "dropped_claims": 3,
+    "verified_claims": 22,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 5254,
-      "completion_tokens": 1965,
-      "total_tokens": 7219,
+      "prompt_tokens": 5777,
+      "completion_tokens": 1838,
+      "total_tokens": 7615,
       "prompt_tokens_details": {
-        "cached_tokens": 128
+        "cached_tokens": 4352
       },
-      "prompt_cache_hit_tokens": 128,
-      "prompt_cache_miss_tokens": 5126
+      "prompt_cache_hit_tokens": 4352,
+      "prompt_cache_miss_tokens": 1425
     },
-    "latency_ms": 7030,
+    "latency_ms": 5960,
     "verifier": {
       "ok": true,
-      "claims_checked": 26,
-      "dropped": 3,
+      "claims_checked": 24,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 18796,
-        "completion_tokens": 914,
-        "total_tokens": 19710,
+        "prompt_tokens": 16742,
+        "completion_tokens": 854,
+        "total_tokens": 17596,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 18412
+        "prompt_cache_miss_tokens": 16358
       },
-      "latency_ms": 5211,
+      "latency_ms": 4424,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说LBJ21前掌软弹后掌需大体重"
+          "reason": "明确LBJ21，引文支持缓震上限高"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接说缓震上限高"
+          "polarity": "neutral",
+          "reason": "描述前后掌脚感差异，中性"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说后跟加硬解决偏软"
+          "reason": "明确说21代解决后跟偏软"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述硬度增加一点点"
+          "polarity": "pro",
+          "reason": "引文称缓震非常软舒服"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定静态包裹支撑"
+          "reason": "皮质鞋面静态包裹支撑无敌"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文明确说前掌包裹差给7分"
+          "reason": "网面版前掌包裹差给7分"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文描述鞋面支撑够用"
+          "reason": "磨合后鞋面越来越贴合"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "引文说比上代重约15克"
+          "reason": "比上代重15克，中性描述"
         },
         "c9": {
-          "about_target": true,
+          "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "引文未给出具体重量数值"
+          "reason": "引文指20代更轻，非21代"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确耐磨给9分"
+          "reason": "外底耐磨，耐用性9分"
         },
         "c11": {
           "about_target": true,
@@ -666,13 +714,13 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "外底给力适应性强"
+          "reason": "抓地给力适应性强"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "8分偶打滑配方好"
+          "polarity": "pro",
+          "reason": "抓地8分偶打滑配方好"
         },
         "c15": {
           "about_target": true,
@@ -684,81 +732,69 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "静态包裹支撑无敌"
+          "reason": "鞋面硬直支撑够用"
         },
         "c17": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "引文未提支撑鞋垫建议"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹支撑没问题"
         },
         "c18": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未提足弓压力"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中段稳定状态好"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "碳板大保持稳定"
+          "polarity": "con",
+          "reason": "中段不如20整有扭动"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "TPU小软不如20整"
+          "reason": "防侧翻脚会变形"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说后跟加硬保护更好"
+          "reason": "明确LeBron21且引文支持"
         },
         "c22": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "踩开后推进感扎实"
+          "reason": "明确LBJ21前掌软弹"
         },
         "c23": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "前掌软弹直接描述"
+          "reason": "明确LeBron21外观喜欢"
         },
         "c24": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "前掌弹感明显"
-        },
-        "c25": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "喜欢外观设计"
-        },
-        "c26": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "鞋面质感追求科系"
+          "reason": "指Prime93/96衍生款"
         }
       }
     },
     "claim_kinds": {
-      "perf": 15,
-      "config": 3,
+      "perf": 17,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 5,
-      "raw": 3
+      "off_dim": 4,
+      "raw": 4
     },
     "unknown_dims": 0,
-    "perf_claims": 15,
+    "perf_claims": 17,
     "covered_dims": 10,
     "thin_reason": null
   },

@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "韦德之道12",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:54+0000",
+  "generated_at": "2026-12-08T08:34:55+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,61 +12,59 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ae00ce554b3188c7a86d575147cf20ddf79efa23f7590022ae5fb3c080cb54e3",
+  "evidence_hash": "f0a9e336446698d7818e68fb0c3e5f3a7285e1aa329c9d0b7593f13cd4accf3f",
   "corpus": {
-    "sources": 6,
-    "chars": 1221,
-    "rich_sources": 5
+    "sources": 10,
+    "chars": 1976,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "李宁韦德之道12汇总 6 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、轻量、抓地。短板：稳定。",
+  "summary": "李宁韦德之道12汇总 10 个真实来源、17 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、轻量、抓地、支撑、回弹、颜值。存在分歧：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "双层超䨻加碳板与超临界鞋垫，脚感爽炸裂",
-          "quote": "中底首次应用的双层超䨻，中间还夹了一块全掌均衡形的碳板。再加上超临界鞋垫带来的三重缓冲",
+          "text": "双层超䨻加碳板，脚感软弹炸裂",
+          "quote": "中底首次应用的双层超䨻，中间还夹了一块全掌均衡形的碳板",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "前掌软弹突出，有气垫感",
+          "quote": "前掌软弹的够突出，有点气垫的感觉",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌软弹突出，有点气垫感觉",
-          "quote": "前掌软弹的够突出，有点气垫的感觉",
-          "source_id": "S5",
+          "text": "中底软弹又有支撑",
+          "quote": "中底搭载双层超䨻科技和全掌碳板，脚感软弹又有支撑",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "再加上超临界鞋垫带来的三重缓冲，不用怎么磨合，上脚后的脚感的确很爽很炸裂。",
-          "source_id": "S5",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "包裹和鞋脚一体性系列最佳有力竞争者",
@@ -77,26 +75,26 @@
           "kind": "perf"
         },
         {
-          "text": "润而不涩精准锁定",
-          "quote": "那种润而不涩精准锁定的脚感",
-          "source_id": "S5",
+          "text": "包裹舒服",
+          "quote": "灵巧，包裹舒服",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "整体轻量化表现市场独一档",
@@ -105,26 +103,44 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "白色TPU平衡轻量化与支撑",
+          "quote": "白色TPU替代了碳纤维布，让轻量化和支撑性之间取得了不错的平衡",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "GCU大底抓地表现扎实，内场外场都能适应，变向和急停时能感受到稳稳的抓地力。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -142,14 +158,52 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "GCU抓地市场独一档",
+          "quote": "有声噪音版GCU的抓地，都是目前市场上独一档的水平",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "GCU大底抓地扎实，内外场适应",
+          "quote": "GCU大底抓地表现扎实，内场外场都能适应",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "有声噪音版GCU抓地市场独一档",
-          "quote": "有声噪音版GCU的抓地，都是目前市场上独一档的水平",
-          "source_id": "S5",
+          "text": "中底软弹又有支撑",
+          "quote": "中底搭载双层超䨻科技和全掌碳板，脚感软弹又有支撑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "白色TPU平衡轻量化与支撑",
+          "quote": "白色TPU替代了碳纤维布，让轻量化和支撑性之间取得了不错的平衡",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -158,28 +212,15 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "negative",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "稍高重心和偏肉后掌可能让部分人失望",
@@ -188,6 +229,14 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "中底软弹又有支撑",
+          "quote": "中底搭载双层超䨻科技和全掌碳板，脚感软弹又有支撑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -199,52 +248,93 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌软弹突出，有气垫感",
+          "quote": "前掌软弹的够突出，有点气垫的感觉",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "前掌软弹的够突出，有点气垫的感觉。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "浮雕纹理镭射Logo有高级感",
+          "quote": "鞋身采用浮雕纹理搭配镭射Logo，在光线下自带一种低调的高级感",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "纯白镭射干净好搭配",
+          "quote": "纯白镭射太干净了",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "蛇纹配色真帅",
+          "quote": "这是真帅沃日",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "中底搭载双层超䨻科技和全掌碳板，脚感软弹又有支撑",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "稍高的重心和偏肉的后掌，配合触地边缘略直挺的设计，可能会让部分追求WOW10那种极致灵活响应的兄弟们有点失望",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [],
   "best_for": [
     "缓震",
     "包裹",
     "轻量",
-    "抓地"
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
   ],
-  "not_for": [
+  "not_for": [],
+  "caveats": [
     "稳定"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -255,7 +345,8 @@
       "published_at": "2025-10",
       "title": "球鞋春晚的压轴大腕儿！|李宁韦德之道12LUX拆解",
       "chars": 234,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -266,7 +357,8 @@
       "published_at": "2025-10",
       "title": "改进自WOW10！韦德之道12双版本实战报告！",
       "chars": 180,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -277,7 +369,8 @@
       "published_at": "2025-11",
       "title": "【Sunzz潮课】李宁韦德之道12国产旗舰鞋的新高度？",
       "chars": 355,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -288,7 +381,8 @@
       "published_at": "2026-10",
       "title": "【新鞋开箱】开启狂野模式，韦德之道12代蛇纹开箱",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -299,10 +393,35 @@
       "published_at": "2026-05",
       "title": "韦德之道12实战：好穿，但没有吹的那么神",
       "chars": 255,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6171124",
+      "platform": "识货",
+      "author": "惠比斯ESFP",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "韦德之道12「305」配色，把雕塑灵感穿在脚上",
+      "chars": 207,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6171167",
+      "platform": "识货",
+      "author": "毽子绵穷叉叉",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "纯白镭射太干净了，这双WOW12 305配色很韦德",
+      "chars": 286,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV13enR6cEDV",
       "platform": "B站",
       "author": "Niko-鞋评",
@@ -310,110 +429,180 @@
       "published_at": "2026-10",
       "title": "韦德之道12灵蛇",
       "chars": 22,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6123314",
+      "platform": "识货",
+      "author": "SkyLee_US8",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "跟着库里学习防崴脚！秘密全在细节里🫣",
+      "chars": 125,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6140184",
+      "platform": "识货",
+      "author": "SkyLee_US8",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "没别的就是好穿！我的年度鞋王一定有它🫣",
+      "chars": 137,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 2,
+    "verified_claims": 17,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1577,
-      "completion_tokens": 859,
-      "total_tokens": 2436,
+      "prompt_tokens": 2207,
+      "completion_tokens": 1254,
+      "total_tokens": 3461,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 937
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 1311
     },
-    "latency_ms": 2847,
+    "latency_ms": 4419,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 2,
+      "claims_checked": 17,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 2449,
-        "completion_tokens": 304,
-        "total_tokens": 2753,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2321
+        "prompt_tokens": 4451,
+        "completion_tokens": 607,
+        "total_tokens": 5058,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4195
       },
-      "latency_ms": 1139,
+      "latency_ms": 4013,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说脚感爽炸裂"
+          "reason": "引文明确说脚感爽炸裂"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述前掌软弹"
+          "reason": "引文直接描述前掌软弹"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定包裹"
+          "reason": "引文直接说软弹有支撑"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接描述锁定"
+          "reason": "引文直接肯定包裹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称独一档"
+          "reason": "引文直接说包裹舒服"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称抓地独一档"
+          "reason": "引文称轻量化独一档"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "指出重心偏高偏肉"
+          "polarity": "pro",
+          "reason": "引文说取得平衡"
         },
         "c8": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "指LUX版本且为评论"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称抓地独一档"
         },
         "c9": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "蛇纹配色非目标款"
+          "reason": "引文直接说抓地扎实"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说有支撑"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说该鞋TPU平衡轻量与支撑"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文指出重心高后掌肉可能失望"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接称软弹又有支撑"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称前掌软弹突出有气垫感"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称浮雕镭射有高级感"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称纯白干净更好搭配"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称蛇纹配色真帅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
-      "config": 0,
+      "perf": 13,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 2
+      "off_dim": 3,
+      "raw": 1
     },
-    "unknown_dims": 4,
-    "perf_claims": 7,
-    "covered_dims": 6,
+    "unknown_dims": 1,
+    "perf_claims": 13,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "耐磨",
-    "透气",
-    "支撑",
-    "颜值"
+    "透气"
   ]
 }

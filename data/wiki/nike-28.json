@@ -10,7 +10,7 @@
     "kobe 5",
     "zk5"
   ],
-  "generated_at": "2026-12-04T02:32:51+0000",
+  "generated_at": "2026-12-08T08:51:45+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,19 +18,19 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f2afcbdf37c6e2c4bd75e3c1ec49fe9ef6e22c15b21476038036e81ce07f4976",
+  "evidence_hash": "89587c645058d9f0f12a8ec04e3715d466b87dd4080680226650170848b16114",
   "corpus": {
-    "sources": 8,
-    "chars": 1933,
-    "rich_sources": 6
+    "sources": 9,
+    "chars": 2276,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "耐克Kobe 5 Protro汇总 8 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定。短板：颜值。存在分歧：缓震。",
+  "summary": "耐克Kobe 5 Protro汇总 9 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定、颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -117,7 +117,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "有抓地",
+          "text": "有抓地表现",
           "quote": "有脚感，有抓地，有稳定性",
           "source_id": "S3",
           "polarity": "pro",
@@ -183,22 +183,14 @@
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "复刻版本感觉挺臃肿",
-          "quote": "复刻版本感觉挺臃肿的",
+          "text": "道奇配色蓝色加棒球元素，看起来不乱",
+          "quote": "这个设计很直接地呼应了道奇队，但又没有堆太多球队标识，看起来不乱",
           "source_id": "S7",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋面紫色有茄子喷感觉",
-          "quote": "我感觉这个鞋面的紫有当年茄子喷的感觉",
-          "source_id": "S3",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
           "kind": "config"
         }
@@ -239,11 +231,10 @@
   ],
   "best_for": [
     "抓地",
-    "稳定"
-  ],
-  "not_for": [
+    "稳定",
     "颜值"
   ],
+  "not_for": [],
   "caveats": [
     "缓震"
   ],
@@ -257,7 +248,8 @@
       "published_at": "2020-09",
       "title": "科比5 protro 实战测评-时代的符号，一双哪怕减配都想拥有的神鞋",
       "chars": 178,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -268,7 +260,8 @@
       "published_at": "2021-02",
       "title": "「WEN实战」疯狂减配的zk5protro  凭什么还是年度「最强」？",
       "chars": 283,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -279,7 +272,8 @@
       "published_at": "2025-01",
       "title": "【Sunzz潮课】Nike KOBE5 不能看价格的实战利器！",
       "chars": 432,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -290,7 +284,8 @@
       "published_at": "2025-01",
       "title": "开箱｜「画蛇添足」还是「锦上添花」？NIKE KOBE 5 Protro 曼巴之年 值得入手吗？",
       "chars": 226,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -301,7 +296,8 @@
       "published_at": "2026-04",
       "title": "【ENZO】时隔6年！用新体系再次测评 Kobe 5 Protro",
       "chars": 340,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -312,10 +308,23 @@
       "published_at": "2026-11",
       "title": "科比5Protro实战长测｜现如今最强的科比球鞋",
       "chars": 292,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6170887",
+      "platform": "识货",
+      "author": "鬼斯通K3t0",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "科比5道奇队限定，新版本细节和之前不太一样",
+      "chars": 343,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Py4y1S7dz",
       "platform": "B站",
       "author": "阿吴不是啊呜_",
@@ -323,10 +332,11 @@
       "published_at": "2020-12",
       "title": "kobe 5 protro 5rings",
       "chars": 93,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1eD421n7sJ",
       "platform": "B站",
       "author": "猫炳聊鞋",
@@ -334,35 +344,36 @@
       "published_at": "2024-04",
       "title": "【对比分享】Nike Kobe 5 Protro vs  gt cut 1 强行对比",
       "chars": 89,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
+    "verified_claims": 5,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2088,
-      "completion_tokens": 689,
-      "total_tokens": 2777,
+      "prompt_tokens": 2344,
+      "completion_tokens": 655,
+      "total_tokens": 2999,
       "prompt_tokens_details": {
-        "cached_tokens": 896
+        "cached_tokens": 2176
       },
-      "prompt_cache_hit_tokens": 896,
-      "prompt_cache_miss_tokens": 1192
+      "prompt_cache_hit_tokens": 2176,
+      "prompt_cache_miss_tokens": 168
     },
-    "latency_ms": 2435,
+    "latency_ms": 2381,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
+      "claims_checked": 5,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2121,
-        "completion_tokens": 214,
-        "total_tokens": 2335,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1993
+        "prompt_tokens": 1953,
+        "completion_tokens": 183,
+        "total_tokens": 2136,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 1185
       },
-      "latency_ms": 1159,
+      "latency_ms": 1051,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -374,7 +385,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "科5底太软泄力"
+          "reason": "评论说科5底太软泄力"
         },
         "c3": {
           "about_target": true,
@@ -391,14 +402,8 @@
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "复刻zk5臃肿"
-        },
-        "c6": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述紫色像茄子喷"
+          "polarity": "pro",
+          "reason": "道奇配色蓝色棒球元素不乱"
         }
       }
     },
@@ -408,7 +413,7 @@
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 0,
       "raw": 0
     },
     "unknown_dims": 7,

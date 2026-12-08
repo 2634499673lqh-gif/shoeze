@@ -7,7 +7,7 @@
     "狂潮3",
     "狂潮 3"
   ],
-  "generated_at": "2026-12-03T07:50:16+0000",
+  "generated_at": "2026-12-08T08:46:10+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,21 +15,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "3984fca2a271aee59aa62ffd7e7971d7df62bc3409221fa949886fdde28d177f",
+  "evidence_hash": "d6ddffb9f3c20dfb7202dff1ee94f3e7a94bc9b2777df7b33b407a0688476b4e",
   "corpus": {
-    "sources": 10,
-    "chars": 2670,
-    "rich_sources": 6
+    "sources": 12,
+    "chars": 3879,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "安踏狂潮3汇总 10 个真实来源、18 条可核验说法（覆盖 10/10 维）。优势：轻量、耐磨、抓地、颜值。短板：透气、支撑。存在分歧：缓震、包裹、稳定。",
+  "summary": "安踏狂潮3汇总 12 个真实来源、30 条可核验说法（覆盖 10/10 维）。优势：轻量、耐磨、透气、抓地、支撑、回弹、颜值。存在分歧：缓震、包裹、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源说法不一（1 正 / 2 负 / 1 中性）",
-      "evidence_sources": 3,
+      "confidence": 0.8,
+      "consensus": "4 个来源说法不一（2 正 / 2 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "缓震舒适但略有卸力",
@@ -48,34 +48,42 @@
           "kind": "perf"
         },
         {
-          "text": "中底太厚踩不到底",
-          "quote": "确实是太厚了82公斤感觉还踩不到底",
+          "text": "中底过厚感觉踩不到底",
+          "quote": "中底过厚",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "config"
         },
         {
+          "text": "脚感偏软",
+          "quote": "脚感偏软",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "前掌太软影响启动",
           "quote": "前掌太软了，影响启动",
-          "source_id": "S9",
+          "source_id": "S11",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "single_source": false,
-      "authors": 2,
-      "trust_weight": 2.0
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.9,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "包裹满分",
@@ -86,19 +94,35 @@
           "kind": "perf"
         },
         {
-          "text": "前掌鞋面包裹不好脚滑动",
-          "quote": "前掌但鞋面包裹做的不好，在做急停或者侧向蹬地时明显感觉到脚在里面滑动",
+          "text": "前掌鞋面包裹不好脚会滑动",
+          "quote": "前掌但鞋面包裹做的不好",
           "source_id": "S4",
           "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌包裹偏弱",
+          "quote": "前掌包裹偏弱",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "多处侧面TPU增强包裹",
+          "quote": "多处侧面TPU的使用加强支撑的同时也增强了包裹",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "single_source": false,
-      "authors": 2,
-      "trust_weight": 2.0
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.9,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -114,10 +138,20 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "跟前作相比变轻了",
+          "quote": "跟前作相比变轻了",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
@@ -128,19 +162,33 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 1.0
+      ]
     },
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "支撑耐久9分",
+          "text": "水泥克星外底耐磨性高",
+          "quote": "耐磨性确实高过绝大部分球鞋外底",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "橡胶底很耐磨",
+          "quote": "橡胶底很耐磨",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐久9分",
           "quote": "支撑、耐久9分",
           "source_id": "S3",
           "polarity": "pro",
@@ -148,54 +196,52 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.45,
-      "raw_evidence": [
-        {
-          "quote": "评论(113赞)：pro好像模具厂火灾了 延后到11月了 评论(83赞)：水泥克星没问题，橡胶底很耐磨，可问题是你这水晶底啊 评论(40赞)：怎么说168体重110感觉这鞋爽爆了",
-          "source_id": "S8",
-          "polarity": "pro",
-          "kind": "comment",
-          "from_comment": true,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "透气一般",
           "quote": "透气一般",
           "source_id": "S3",
-          "polarity": "con",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "编织鞋面保证透气性能",
+          "quote": "可以很好的保证这双球鞋的透气性能",
+          "source_id": "S8",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 1.0
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.75,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "强悍抓地",
-          "quote": "强悍抓地",
+          "text": "抓地满分",
+          "quote": "抓地包裹满分",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
@@ -210,8 +256,16 @@
           "kind": "perf"
         },
         {
-          "text": "抓地包裹满分",
-          "quote": "抓地包裹满分",
+          "text": "抓地性也不错",
+          "quote": "且抓地性也不错",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "强悍抓地",
+          "quote": "强悍抓地",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
@@ -219,58 +273,64 @@
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "single_source": false,
-      "authors": 2,
-      "trust_weight": 2.0
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.9,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "中底碳板抗扭",
-          "quote": "中底碳板抗扭",
-          "source_id": "S1",
-          "polarity": "neutral",
+          "text": "支撑9分",
+          "quote": "支撑、耐久9分",
+          "source_id": "S3",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
-          "text": "内侧足弓支撑有但较弱",
-          "quote": "内侧足弓支撑有但较弱",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "fit"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "抓地一流，是我穿过抓地力最棒的鞋子之一了，前掌但鞋面包裹做的不好，在做急停或者侧向蹬地时明显感觉到脚在里面滑动，十分影响鞋脚一体性。",
-          "source_id": "S4",
+          "text": "支撑性是该球鞋的优点",
+          "quote": "支撑性也是该球鞋的优点",
+          "source_id": "S7",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "异形TPU提升鞋面支撑",
+          "quote": "以此来提升这双球鞋的鞋面支撑性能",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "authors": 1,
-      "trust_weight": 1.0
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "后跟稳定性欠佳",
+          "quote": "后跟稳定性欠佳",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "后跟中底重心过高",
           "quote": "后跟中底重心过高",
@@ -280,26 +340,26 @@
           "kind": "perf"
         },
         {
-          "text": "过渡设计好不影响场地感",
-          "quote": "从后到前的过渡设计的比较好，没有特别影响场地感",
-          "source_id": "S4",
+          "text": "碳板提升抗扭保证稳定",
+          "quote": "从而极大的提升这双球鞋整体的抗扭性能，进而保证这双球鞋在实战中的稳定表现",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 1.0
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "mixed",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "前掌回弹率59后掌62",
@@ -308,20 +368,28 @@
           "polarity": "neutral",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "脚感软弹性价比极高",
+          "quote": "脚感软弹性价比极高",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 1.0
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "又帅又能打",
@@ -330,13 +398,21 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "颜值看着非常不错",
+          "quote": "使得这双球鞋整体的颜值本就看着非常不错",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     }
   },
   "controversies": [
@@ -348,7 +424,7 @@
         "source_id": "S4"
       },
       "con": {
-        "quote": "确实是太厚了82公斤感觉还踩不到底",
+        "quote": "中底过厚",
         "source_id": "S4"
       },
       "note": "同一来源前后说法不一"
@@ -361,7 +437,7 @@
         "source_id": "S3"
       },
       "con": {
-        "quote": "前掌但鞋面包裹做的不好，在做急停或者侧向蹬地时明显感觉到脚在里面滑动",
+        "quote": "前掌但鞋面包裹做的不好",
         "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -370,17 +446,22 @@
       "dim": "stability",
       "topic": "稳定",
       "pro": {
-        "quote": "从后到前的过渡设计的比较好，没有特别影响场地感",
-        "source_id": "S4"
+        "quote": "从而极大的提升这双球鞋整体的抗扭性能，进而保证这双球鞋在实战中的稳定表现",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "后跟中底重心过高",
-        "source_id": "S4"
+        "quote": "后跟稳定性欠佳",
+        "source_id": "S7"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
+    {
+      "text": "正常尺码按内长购买",
+      "quote": "正常尺码，按内长购买",
+      "source_id": "S7"
+    },
     {
       "text": "鞋楦正常尺码正常",
       "quote": "鞋楦正常尺码正常",
@@ -394,19 +475,19 @@
     {
       "text": "略宽脚刚好",
       "quote": "我这种略宽的脚刚好",
-      "source_id": "S9"
+      "source_id": "S11"
     }
   ],
   "best_for": [
     "轻量",
     "耐磨",
+    "透气",
     "抓地",
+    "支撑",
+    "回弹",
     "颜值"
   ],
-  "not_for": [
-    "透气",
-    "支撑"
-  ],
+  "not_for": [],
   "caveats": [
     "缓震",
     "包裹",
@@ -417,276 +498,373 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1Gf4y1Y7yB",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2021-05",
       "title": "EP747_安踏狂潮3开箱测评：比前作竟然轻了100克？",
       "chars": 185,
       "rich": true,
-      "author": "极客鞋谈",
-      "author_id": "15047978"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1z5411M7cR",
       "platform": "B站",
+      "author": "MannoSports",
+      "author_id": "613836272",
       "published_at": "2021-06",
       "title": "ANTA安踏狂潮3开箱/上脚/我第一个感觉",
       "chars": 175,
       "rich": true,
-      "author": "MannoSports",
-      "author_id": "613836272"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1xB4y1M77Z",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2021-06",
       "title": "EP760_要疯5狂潮3长测+拆解：强悍抓地，持续输出",
       "chars": 388,
       "rich": true,
-      "author": "极客鞋谈",
-      "author_id": "15047978"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1R44y127nu",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-07",
       "title": "【ENZO】安踏要疯5.0 狂潮3 实战测评",
       "chars": 542,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV1B341147Y6",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-12",
       "title": "【ENZO】狂潮3pro实战测评 顶级配置能带来顶级性能吗？",
       "chars": 435,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV1vP4y1P7GZ",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2022-01",
       "title": "EP834_狂潮3Pro长测+拆解：配置大升级，实战也未必给力",
       "chars": 571,
       "rich": true,
-      "author": "极客鞋谈",
-      "author_id": "15047978"
+      "asr": false
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1712837",
+      "platform": "识货",
+      "author": "九方_NOISAM",
+      "author_id": "",
+      "published_at": "2021-11",
+      "title": "🛫️双十一只需300的狂潮3，脚感软弹性价比极高",
+      "chars": 430,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1768287",
+      "platform": "识货",
+      "author": "Leoooo37",
+      "author_id": "",
+      "published_at": "2021-12",
+      "title": "学生党性价比好鞋推荐——狂潮 3",
+      "chars": 779,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1mq4y157cW",
       "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
       "published_at": "2021-06",
       "title": "你们要的安踏狂潮3评测来了！是双好鞋！但是也有一点不足，其实还可以再完美一点！",
       "chars": 84,
       "rich": false,
-      "author": "叶全错_球鞋显V镜",
-      "author_id": "53432014"
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1Kg411E7f5",
       "platform": "B站",
+      "author": "BZ-涅缁",
+      "author_id": "86571676",
       "published_at": "2021-08",
       "title": "狂潮3实战测评：最具性价比实战鞋",
       "chars": 109,
       "rich": false,
-      "author": "BZ-涅缁",
-      "author_id": "86571676"
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1pb4y1h7hn",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2021-10",
       "title": "安踏要疯5 狂潮3代实战测评",
       "chars": 95,
       "rich": false,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1Ad4y1Y7iQ",
       "platform": "B站",
+      "author": "杂聊君",
+      "author_id": "1517281152",
       "published_at": "2022-12",
       "title": "聊聊这双狂潮3穿了半年的感受",
       "chars": 86,
       "rich": false,
-      "author": "杂聊君",
-      "author_id": "1517281152"
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 18,
-    "dropped_claims": 2,
+    "verified_claims": 30,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2640,
-      "completion_tokens": 1242,
-      "total_tokens": 3882,
+      "prompt_tokens": 3531,
+      "completion_tokens": 1713,
+      "total_tokens": 5244,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1664
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2640
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 1867
     },
-    "latency_ms": 3905,
+    "latency_ms": 4781,
     "verifier": {
       "ok": true,
-      "claims_checked": 20,
-      "dropped": 2,
+      "claims_checked": 31,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 6571,
-        "completion_tokens": 700,
-        "total_tokens": 7271,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 6571
+        "prompt_tokens": 12465,
+        "completion_tokens": 1086,
+        "total_tokens": 13551,
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 11185
       },
-      "latency_ms": 2286,
+      "latency_ms": 6318,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "引文为评论总结，明确说狂潮3"
+          "reason": "引文为评论总结，含正反两面"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确狂潮3中底较韧"
+          "reason": "引文直接支持中底较韧"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确狂潮3中底太厚"
+          "reason": "引文明确说中底过厚"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确狂潮3前掌太软"
+          "polarity": "pro",
+          "reason": "引文直接说脚感偏软"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论总结狂潮3包裹满分"
+          "polarity": "con",
+          "reason": "引文说前掌太软影响启动"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确狂潮3前掌包裹不好"
+          "polarity": "pro",
+          "reason": "引文明确包裹满分"
         },
         "c7": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "标题疑问句，非事实陈述"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说前掌包裹不好会滑动"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论总结重量减轻"
+          "polarity": "con",
+          "reason": "引文明确前掌包裹偏弱"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论总结耐久9分"
+          "reason": "引文说TPU增强包裹"
         },
         "c10": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "评论指水晶底，非目标橡胶底"
+          "reason": "标题为疑问句，不能当事实"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论总结透气一般"
+          "polarity": "pro",
+          "reason": "明确说狂潮3重量减轻"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题及评论称强悍抓地"
+          "reason": "明确说狂潮3变轻"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确狂潮3抓地一流"
+          "reason": "水泥克星外底耐磨高"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论总结抓地包裹满分"
+          "reason": "橡胶底耐磨但水晶底差"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述配置，不表态"
+          "polarity": "pro",
+          "reason": "总结称耐久9分"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称足弓支撑较弱"
+          "polarity": "neutral",
+          "reason": "透气一般为中性描述"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称后跟重心过高"
+          "polarity": "pro",
+          "reason": "编织鞋面保证透气"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称过渡设计好"
+          "reason": "总结称抓地满分"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅列回弹率数据"
+          "polarity": "pro",
+          "reason": "评论称抓地一流"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称又帅又能打"
+          "reason": "称抓地性也不错"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确说狂潮3抓地强悍"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确狂潮3支撑9分"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "正文明确支撑是优点"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "异形TPU提升鞋面支撑"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说后跟稳定性欠佳"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确后跟重心过高"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "碳板提升抗扭保证稳定"
+        },
+        "c28": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述回弹率数据"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确脚感软弹性价比高"
+        },
+        "c30": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确又帅又能打"
+        },
+        "c31": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说狂潮3颜值不错"
         }
       }
     },
     "claim_kinds": {
-      "perf": 12,
-      "config": 2,
+      "perf": 27,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 3
+      "off_dim": 2,
+      "raw": 1
     },
     "unknown_dims": 0,
-    "perf_claims": 12,
+    "perf_claims": 27,
     "covered_dims": 10,
     "thin_reason": null
   },

@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "KT9",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:41+0000",
+  "generated_at": "2026-12-08T08:35:09+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,43 +12,35 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "448cca75a6b508176c4c16f423c3a98680efd9a65707922e98a20bed79cdb028",
+  "evidence_hash": "0a0a50022d525b9595ed2ce714df6ae1be1b3d403def62d2c50881e9ef170e78",
   "corpus": {
-    "sources": 4,
-    "chars": 845,
-    "rich_sources": 4
+    "sources": 8,
+    "chars": 1648,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "安踏KT9汇总 4 个真实来源、8 条可核验说法（覆盖 7/10 维）。优势：包裹、支撑、稳定、颜值。短板：缓震、耐磨。",
+  "summary": "安踏KT9汇总 8 个真实来源、8 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、支撑、稳定、颜值。短板：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "后掌脚感偏板正",
-          "quote": "感觉后掌太板正",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "全掌氮中底与Smart S.A.M.结合带来舒适体验",
+          "quote": "全掌氮中底与Smart S.A.M.技术的结合，带来了出色的舒适体验",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "前后掌过渡不如KT8顺畅",
-          "quote": "前后掌过渡也没有kt8顺畅",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
@@ -60,7 +52,7 @@
       "claims": [
         {
           "text": "前掌包裹感相当优秀",
-          "quote": "前掌的灵活性和包裹感方面，是相当优秀的水平",
+          "quote": "特别在前掌的灵活性和包裹感方面，是相当优秀的水平",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
@@ -81,7 +73,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "43码单只约400g",
+          "text": "43码单只吸灰后约400g",
           "quote": "单只43码吸了灰刚好400g",
           "source_id": "S3",
           "polarity": "neutral",
@@ -114,7 +106,7 @@
       "claims": [
         {
           "text": "依旧不耐磨",
-          "quote": "虽然依旧不耐磨",
+          "quote": "虽然依旧不耐磨但是稳中求进",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
@@ -129,16 +121,35 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "采用大面积透气网纱鞋面",
+          "quote": "鞋子采用了大面积透气网纱鞋面",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋子采用了大面积透气网纱鞋面，搭配类似桥梁悬索的TPU支撑，为稳定性提供了额外保障。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
@@ -155,13 +166,35 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "安全感十足",
+          "text": "桥梁悬索TPU为稳定性提供额外保障",
+          "quote": "搭配类似桥梁悬索的TPU支撑，为稳定性提供了额外保障",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "安全感十足的后卫篮球鞋",
           "quote": "属于安全感十足的后卫篮球鞋",
           "source_id": "S2",
           "polarity": "pro",
@@ -169,33 +202,21 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
         {
-          "text": "稳中求进",
-          "quote": "稳中求进",
-          "source_id": "S2",
+          "quote": "鞋子采用了大面积透气网纱鞋面，搭配类似桥梁悬索的TPU支撑，为稳定性提供了额外保障。",
+          "source_id": "S7",
           "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -212,48 +233,48 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "湾区迷雾配色红蓝对撞视觉冲击不错",
-          "quote": "湾区色彩上红蓝对撞，还镶嵌白色，视觉冲击很不错",
-          "source_id": "S1",
+          "text": "湾区迷雾配色是首发中最帅的一个",
+          "quote": "也是我觉得首发配色中最帅的一个",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚可穿但需磨合，可能顶小拇指",
+      "text": "宽脚能穿但需磨合，可能顶小拇指",
       "quote": "宽脚能穿就是需要磨合一下，有点顶小拇指",
       "source_id": "S2"
     },
     {
-      "text": "高脚背鞋带偏短",
+      "text": "高脚背穿鞋带会有些短",
       "quote": "高脚背穿鞋带会有些有点短",
       "source_id": "S2"
     }
   ],
   "best_for": [
+    "缓震",
     "包裹",
     "支撑",
     "稳定",
     "颜值"
   ],
   "not_for": [
-    "缓震",
     "耐磨"
   ],
   "caveats": [],
@@ -267,7 +288,8 @@
       "published_at": "2023-11",
       "title": "安踏KT9湾区迷雾实战测评，他就是最强KT正代！",
       "chars": 216,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -278,7 +300,8 @@
       "published_at": "2025-01",
       "title": "【Sunzz潮课】安踏 KT9 顶配的射手鞋！",
       "chars": 282,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -289,7 +312,8 @@
       "published_at": "2023-08",
       "title": "【叉叉】KT9实战初体验发了，大家随便问",
       "chars": 175,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -300,107 +324,151 @@
       "published_at": "2023-10",
       "title": "KT9 实战体验",
       "chars": 172,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3704850",
+      "platform": "识货",
+      "author": "希德SID",
+      "author_id": "",
+      "published_at": "2023-09",
+      "title": "KT9新配色 抢先看！",
+      "chars": 251,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3830617",
+      "platform": "识货",
+      "author": "爱说鞋的拉梅洛",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "KT9要会选配色！比如这双湾区迷雾🚢",
+      "chars": 227,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4708259",
+      "platform": "识货",
+      "author": "啊Biu二师兄",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "新鞋开箱|安踏KT9,体验不错且细节满满的签名战靴",
+      "chars": 265,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6100780",
+      "platform": "识货",
+      "author": "烨iL6",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "克莱汤普森第九代签名鞋",
+      "chars": 60,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 8,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1226,
-      "completion_tokens": 785,
-      "total_tokens": 2011,
+      "prompt_tokens": 1840,
+      "completion_tokens": 830,
+      "total_tokens": 2670,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1226
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1200
     },
-    "latency_ms": 3039,
+    "latency_ms": 3234,
     "verifier": {
       "ok": true,
       "claims_checked": 8,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2045,
-        "completion_tokens": 271,
-        "total_tokens": 2316,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2045
+        "prompt_tokens": 2040,
+        "completion_tokens": 262,
+        "total_tokens": 2302,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1912
       },
-      "latency_ms": 1072,
+      "latency_ms": 1494,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确说KT9后掌板正"
+          "polarity": "pro",
+          "reason": "明确KT9且正面评价舒适"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称过渡不如KT8"
+          "polarity": "pro",
+          "reason": "KT9前掌包裹优秀"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文肯定前掌包裹优秀"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述重量数据"
+          "polarity": "con",
+          "reason": "明确不耐磨"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原文明确不耐磨"
+          "polarity": "neutral",
+          "reason": "仅描述鞋面配置"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称安全感十足"
+          "reason": "TPU支撑保障稳定"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "稳中求进为正面评价"
+          "reason": "安全感十足正面"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论肯定该配色视觉冲击"
+          "reason": "个人认为最帅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 6,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 5,
-      "raw": 1
+      "off_dim": 1,
+      "raw": 3
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 2,
+    "perf_claims": 6,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "透气",
     "抓地",
-    "支撑",
-    "稳定",
-    "回弹",
-    "颜值"
+    "回弹"
   ]
 }

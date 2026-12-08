@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "音速10",
   "aliases": [],
-  "generated_at": "2026-12-04T06:35:33+0000",
+  "generated_at": "2026-12-08T08:36:23+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,24 +12,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "908f00b3fbd8f7f0c50f29d4954ec0f8991cf0c35f80d6640c8ac1bdc315934f",
+  "evidence_hash": "ff9047284a22a078c1053e5b82484c3f96332e8203a294e841782a1ec0be84e2",
   "corpus": {
-    "sources": 13,
-    "chars": 1960,
-    "rich_sources": 3
+    "sources": 17,
+    "chars": 3977,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "李宁音速10汇总 13 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：耐磨、抓地。短板：缓震、透气、支撑。",
+  "summary": "李宁音速10汇总 17 个真实来源、21 条可核验说法（覆盖 9/10 维）。优势：耐磨、回弹、颜值。存在分歧：缓震、包裹、透气、抓地、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负 / 1 中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌非常薄，缓震是短板",
+          "text": "前掌薄，大拇指发力易磨水泡",
           "quote": "前掌非常薄，大拇指发力时容易磨出水泡",
           "source_id": "S3",
           "polarity": "con",
@@ -37,31 +37,72 @@
           "kind": "off_dim"
         },
         {
-          "text": "后跟偏软，投篮稳定性稍差",
-          "quote": "后跟偏软投篮稳定性稍差",
-          "source_id": "S13",
+          "text": "前掌䨻+全掌LightFoam缓震",
+          "quote": "中底的缓震单元依旧是李宁常见的前掌䨻+全掌lightfoam缓震",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "初期偏韧，踩开后前掌软弹",
+          "quote": "初期脚感偏韧，需一定时间“踩开”后，前掌的䨻材料会逐渐软弹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "长期使用前掌缓震衰减",
+          "quote": "长期使用后，前掌䨻的缓震会出现衰减",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "两段飞线提升包裹，可锁定双脚",
+          "quote": "两段飞线设计提升了包裹性，搭配防滑鞋垫可实现“双脚锁定”",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌飞线压迫感强",
+          "quote": "前掌飞线压迫感较强，需调整鞋带松紧度以缓解不适",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "鞋楦偏窄，宽脚磨脚",
+          "quote": "鞋楦偏窄，对宽脚、扁平足用户不友好",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "lightweight": {
@@ -79,10 +120,10 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "三个月外场磨损不明显",
@@ -91,30 +132,28 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "橡胶大底耐磨性出色",
+          "quote": "橡胶大底耐磨性出色，水泥地、橡胶场等外场实战三个月后损耗仍可控",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "三个月的外场实战下来，鞋底的磨损并不明显，抓地力依然出色，没有出现打滑的情况。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "日常穿着有点闷脚",
@@ -123,52 +162,66 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
+        },
         {
-          "text": "抓地力出色，没有打滑",
-          "quote": "抓地力依然出色，没有出现打滑的情况",
-          "source_id": "S3",
+          "text": "网眼鞋面透气性良好",
+          "quote": "网眼鞋面+镂空设计透气性良好",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "三个月的外场实战下来，鞋底的磨损并不明显，抓地力依然出色，没有出现打滑的情况。",
+          "text": "抓地力出色，未打滑",
+          "quote": "抓地力依然出色，没有出现打滑的情况",
           "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底纹路抓地力强",
+          "quote": "外底纹路（如“十”字与圆环组合）抓地力强",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "内场吸灰后易打滑",
+          "quote": "内场抓地力依赖场地清洁度，吸灰后易打滑",
+          "source_id": "S6",
           "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "低帮设计脚踝锁定不够",
@@ -177,72 +230,244 @@
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "后跟TPU和泡棉提供稳定支撑",
+          "quote": "后跟TPU和泡棉填充提供稳定支撑",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟内侧TPU可能卡脚踝",
+          "quote": "后跟内侧TPU可能卡脚踝",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "后跟TPU和泡棉填充提供稳定支撑，但部分用户反馈后跟内侧TPU可能卡脚踝。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌外侧TPU提升横向稳定性",
+          "quote": "前掌外侧TPU上翻设计+侧墙补强，提升了横向移动的稳定性",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌重心偏高，大体重可能不稳",
+          "quote": "后掌重心偏高，中底脂肪族ETPU材料偏软，大体重用户或脚踝力量不足者可能感到后跟不稳",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌薄重心低，启动迅速",
+          "quote": "前掌设计较薄，重心低，启动迅速",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "樱花配色颜值高",
+          "quote": "樱花配色（淡粉色）等设计广受好评",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "｜鞋子穿起来十分舒服，颜值很高的一款，兼职就是百搭的那种，配什么都十分好看，包裹性很不错，实战起来应该给力。",
+          "source_id": "S17",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "鞋子穿起来十分舒服，颜值很高的一款，兼职就是百搭的那种，配什么都十分好看，包裹性很不错，实战起来应该给力。",
+          "source_id": "S17",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "初期脚感偏韧，需一定时间“踩开”后，前掌的䨻材料会逐渐软弹",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "前掌非常薄，大拇指发力时容易磨出水泡",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "两段飞线设计提升了包裹性，搭配防滑鞋垫可实现“双脚锁定”",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "前掌飞线压迫感较强，需调整鞋带松紧度以缓解不适",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "breathability",
+      "topic": "透气",
+      "pro": {
+        "quote": "网眼鞋面+镂空设计透气性良好",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "日常穿着时还是有点闷脚",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地力依然出色，没有出现打滑的情况",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "内场抓地力依赖场地清洁度，吸灰后易打滑",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "后跟TPU和泡棉填充提供稳定支撑",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "低帮设计导致脚踝处锁定不够",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "前掌外侧TPU上翻设计+侧墙补强，提升了横向移动的稳定性",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "后掌重心偏高，中底脂肪族ETPU材料偏软，大体重用户或脚踝力量不足者可能感到后跟不稳",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
   "fit_notes": [
+    {
+      "text": "鞋楦偏窄，宽脚扁平足不友好",
+      "quote": "鞋楦偏窄，对宽脚、扁平足用户不友好",
+      "source_id": "S6"
+    },
     {
       "text": "鞋楦偏长",
       "quote": "鞋楦偏长",
       "source_id": "S3"
+    },
+    {
+      "text": "建议窄脚高足弓优先选择",
+      "quote": "建议窄脚、高足弓用户优先选择",
+      "source_id": "S6"
     }
   ],
   "best_for": [
     "耐磨",
-    "抓地"
+    "回弹",
+    "颜值"
   ],
-  "not_for": [
+  "not_for": [],
+  "caveats": [
     "缓震",
+    "包裹",
     "透气",
-    "支撑"
+    "抓地",
+    "支撑",
+    "稳定"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -253,7 +478,8 @@
       "published_at": "2022-03",
       "title": "含䨻指数？适合字母哥风格球员，音速10实战初体验",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -264,7 +490,8 @@
       "published_at": "2022-08",
       "title": "颜值超高4开小韦德10？音速10v2实战评测【球鞋网课】",
       "chars": 439,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -275,10 +502,47 @@
       "published_at": "2024-12",
       "title": "李宁音速10三个月使用体验：优缺点全解析",
       "chars": 231,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1943536",
+      "platform": "识货",
+      "author": "阿帅shaw",
+      "author_id": "",
+      "published_at": "2022-04",
+      "title": "音速10上脚分享",
+      "chars": 508,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2121121",
+      "platform": "识货",
+      "author": "逸文说鞋",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "李宁4开5开实战鞋怎么选？听我聊聊",
+      "chars": 343,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4962193",
+      "platform": "识货",
+      "author": "球鞋小白狼",
+      "author_id": "",
+      "published_at": "2025-02",
+      "title": "李宁  音速10樱花配色实战测评",
+      "chars": 1055,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1d3411p7zH",
       "platform": "B站",
       "author": "九方_NOISAM",
@@ -286,10 +550,11 @@
       "published_at": "2022-03",
       "title": "【九方上脚】包裹是亮点，但有个缺点不能忍？| 李宁音速10 团队TD",
       "chars": 112,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1sS4y1N7Ru",
       "platform": "B站",
       "author": "九方_NOISAM",
@@ -297,10 +562,11 @@
       "published_at": "2022-03",
       "title": "配置颜值全升级，但是真的有风险？| 李宁音速10 樱花粉",
       "chars": 106,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1DL411w7bW",
       "platform": "B站",
       "author": "慢慢穿搭日记",
@@ -308,10 +574,11 @@
       "published_at": "2022-03",
       "title": "李宁音速10团队版球鞋测评",
       "chars": 32,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1rZ4y167MR",
       "platform": "B站",
       "author": "PT球鞋",
@@ -319,10 +586,11 @@
       "published_at": "2022-03",
       "title": "李宁音速10上脚初体验",
       "chars": 123,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1P3411s7y3",
       "platform": "B站",
       "author": "叶全错_球鞋显V镜",
@@ -330,10 +598,11 @@
       "published_at": "2022-03",
       "title": "李宁音速10实战测评！音速10的实战性能，完爆字母哥2！另外，这个樱花猛男粉可太得我心了！",
       "chars": 131,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1HY4y1p7Po",
       "platform": "B站",
       "author": "九方_NOISAM",
@@ -341,10 +610,11 @@
       "published_at": "2022-03",
       "title": "差的可不止一个䨻！音速10团队版VS正式版 | 李宁",
       "chars": 73,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1A34y1t7M1",
       "platform": "B站",
       "author": "沸才FC",
@@ -352,10 +622,11 @@
       "published_at": "2022-04",
       "title": "音速10实战测评：音速系列十年磨一剑，这把剑会是你的选择吗？",
       "chars": 103,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://www.bilibili.com/video/BV1TS4y1e7LL",
       "platform": "B站",
       "author": "BZ-涅缁",
@@ -363,10 +634,11 @@
       "published_at": "2022-04",
       "title": "音速10实战初体验：2个致命问题",
       "chars": 79,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S12",
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1t34y1s7sJ",
       "platform": "B站",
       "author": "叶全错_球鞋显V镜",
@@ -374,10 +646,11 @@
       "published_at": "2022-04",
       "title": "李宁音速10TD实战评测！如何给球鞋测评增加点难度？比如和杨皓喆这样的职业球员单挑来评测音速10TD！",
       "chars": 146,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S13",
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1Mr4y1R7aH",
       "platform": "B站",
       "author": "松花江上的蛋",
@@ -385,107 +658,210 @@
       "published_at": "2023-08",
       "title": "音速10半年体验",
       "chars": 127,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4390065",
+      "platform": "识货",
+      "author": "崇拜bC1",
+      "author_id": "",
+      "published_at": "2024-08",
+      "title": "｜鞋子穿起来十分舒服，颜值很高的一款，兼职就是百搭的那种，配什么都十分好看，包裹性很不错，实战起来应该给力。",
+      "chars": 111,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
-    "dropped_claims": 2,
+    "verified_claims": 21,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 2285,
-      "completion_tokens": 738,
-      "total_tokens": 3023,
+      "prompt_tokens": 3789,
+      "completion_tokens": 1651,
+      "total_tokens": 5440,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 1901
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 3149
     },
-    "latency_ms": 2340,
+    "latency_ms": 9795,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 2,
+      "claims_checked": 24,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 1959,
-        "completion_tokens": 289,
-        "total_tokens": 2248,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1831
+        "prompt_tokens": 14103,
+        "completion_tokens": 865,
+        "total_tokens": 14968,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 13719
       },
-      "latency_ms": 1126,
+      "latency_ms": 4148,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说音速10前掌薄"
+          "reason": "明确说音速10前掌薄磨水泡"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论直接说后跟偏软"
+          "polarity": "neutral",
+          "reason": "仅描述中底配置"
         },
         "c3": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "标题为团队TD非目标款"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持踩开后软弹"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说音速10磨损不明显"
+          "polarity": "con",
+          "reason": "直接说前掌缓震衰减"
         },
         "c5": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "con",
-          "reason": "明确说音速10闷脚"
+          "reason": "引文来自评论非正文"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说音速10抓地出色"
+          "reason": "直接支持包裹提升锁定"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说音速10脚踝锁定不够"
+          "reason": "直接说飞线压迫感强"
         },
         "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说鞋楦窄磨脚"
+        },
+        "c9": {
           "about_target": false,
           "entailed": false,
           "polarity": "pro",
-          "reason": "引文指音速10v2非目标款"
+          "reason": "未明确指音速10"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持磨损不明显"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说音速10橡胶大底耐磨出色"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说日常穿着闷脚"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说网眼鞋面透气良好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说抓地出色未打滑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说外底纹路抓地力强"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说内场吸灰易打滑"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说脚踝锁定不够"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说后跟提供稳定支撑"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说TPU可能卡脚踝"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说提升横向稳定性"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说音速10后掌不稳"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持启动迅速"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称樱花配色广受好评"
+        },
+        "c24": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确指音速10"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 14,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 2
+      "off_dim": 5,
+      "raw": 3
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 1,
+    "perf_claims": 14,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "包裹",
-    "轻量",
-    "支撑",
-    "稳定",
-    "回弹",
-    "颜值"
+    "轻量"
   ]
 }

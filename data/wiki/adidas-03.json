@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Harden Vol. 6",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:17+0000",
+  "generated_at": "2026-12-08T08:31:19+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,57 +12,106 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f33a700ca3a4ce8555514f55c288df47ceaf8bd268c9f0a3df033bc9d7ec8911",
+  "evidence_hash": "1e3ec33e1330b1ee2ba0786ca1e052fd68a529590b4494d60761aab619593c09",
   "corpus": {
-    "sources": 4,
-    "chars": 1105,
-    "rich_sources": 4
+    "sources": 9,
+    "chars": 2920,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "adidasHarden Vol. 6汇总 4 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、抓地、稳定。短板：轻量。存在分歧：颜值。",
+  "summary": "adidasHarden Vol. 6汇总 9 个真实来源、24 条可核验说法（覆盖 10/10 维）。优势：缓震、抓地、支撑、稳定、回弹。短板：耐磨、透气。存在分歧：包裹、轻量、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "缓震不错",
-          "quote": "不错的缓震",
+          "text": "全掌BOOST回归，反馈不笨重",
+          "quote": "终于回归的全掌BOOST",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "BOOST感觉不那么厚实，反馈恰到好处",
+          "quote": "这次的BOOST感觉上没有那么厚实，中底的反馈也没以往这么笨重",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "适中的重心，不错的缓震",
+          "quote": "适中的重心，不错的缓震",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋带系统提升脚踝锁定",
+          "quote": "鞋带系统设计能更好的提升脚踝处的锁定",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "六个海绵枕头改善掉跟但锁不住脚",
+          "quote": "这六个枕头实在不怎么扎实，对脚跟的抓力不是很强，锁不住脚",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟内收加海绵填充不再掉跟",
+          "quote": "后跟内收并用了六个蛋仔海绵填充，我认为不需要六个它也不再会掉跟了",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
       "evidence_sources": 2,
       "claims": [
+        {
+          "text": "42码452克，后卫鞋里不算轻",
+          "quote": "单只42码452克的重量在后卫鞋里不算轻",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "重量有点沉但实战无影响",
           "quote": "虽然重量有点沉但是瑕不掩瑜，在实战中丝毫没有影响",
@@ -72,98 +121,203 @@
           "kind": "perf"
         },
         {
-          "text": "换上哈登6后明显感觉重很多",
-          "quote": "换上哈登6后明显感觉重很多",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋子重点也无所谓",
-          "quote": "鞋子重点也无所谓",
-          "source_id": "S2",
-          "polarity": "neutral",
+          "text": "上脚后不感觉有负担",
+          "quote": "上脚以后不会感觉鞋子会带来什么负担",
+          "source_id": "S6",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "浅色部分两场就有磨损趋势",
+          "quote": "浅色部分才打了两场养生局，就隐隐有磨损的趋势",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "近几年阿迪达斯设计的top3级别的篮球鞋，纹路方面回归全掌人字纹，抓地力根本没的说，boost材料的耐久性也不用多说些什么了，经得起时间的考验。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "植绒鞋面透气效果不太行",
+          "quote": "不过透气效果就不太行了",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面用了植绒材质，整体质感很不错，不过透气效果就不太行了，但是鞋面强度过关。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "抓地出色",
-          "quote": "出色的抓地防侧翻",
-          "source_id": "S2",
+          "text": "全掌人字纹抓地力没得说",
+          "quote": "纹路方面回归全掌人字纹，抓地力根本没的说",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "人字纹抓地好但挑场地",
+          "quote": "人字纹堆到底总是没错，抓地力挺好的，就是挑了场地",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "大面积人字纹抓地可靠",
+          "quote": "大面积人字纹抓地无比可靠",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中底TPU上翻提升足弓支撑",
+          "quote": "中底也置入了一块 TPU ，并且做了上翻设计，很好的提升了足弓支撑效果",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "外侧TPU限制BOOST形变",
+          "quote": "外侧的 TPU 设计虽然柔软，但是能够起到限制中底 boost 形变",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "热熔加强塑胶起关键支撑作用",
+          "quote": "鞋身周围的热熔加强塑胶，起到挺关键的作用",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "鞋面用了植绒材质，整体质感很不错，不过透气效果就不太行了，但是鞋面强度过关。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "这次的抗扭也很强大，延伸到前脚掌下方作为支撑，便没有再过渡向前推移，保持了脚趾动作的灵活性。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "防侧翻出色",
+          "text": "锯齿状上翻橡胶TPU侧向支撑稳定",
+          "quote": "贯穿外侧侧墙锯齿状的上翻橡胶TPU，对于侧向的支撑稳定把控的死死的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面绑带设计稳定性出乎想象",
+          "quote": "加上强度非常好的鞋面以及绑带设计整个鞋子的稳定性好的出乎想象",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "出色的抓地防侧翻",
           "quote": "出色的抓地防侧翻",
           "source_id": "S2",
           "polarity": "pro",
@@ -171,66 +325,109 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "极低重心带来极好场地感和启动",
+          "quote": "整个鞋子极低的重心和上下重量配比带来了极好的场地感和突破启动感觉",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上翘鞋头加抗扭片提供跑动感",
+          "quote": "上翘的鞋头高度加上中底抗扭片加持提供非常好的跑动感觉",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "mixed",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "绿色配色丑",
-          "quote": "那个绿的配色真的丑",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "粉色配色颜值超赞",
+          "quote": "粉粉嫩嫩，这双哈登颜值超赞",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "肉粉色带花配色很不错",
-          "quote": "有一双肉粉色带花的，确实很不错",
-          "source_id": "S4",
-          "polarity": "pro",
+          "text": "绿色配色真的丑",
+          "quote": "但是那个绿的配色真的丑",
+          "source_id": "S1",
+          "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     }
   },
   "controversies": [
     {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "鞋带系统设计能更好的提升脚踝处的锁定",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "这六个枕头实在不怎么扎实，对脚跟的抓力不是很强，锁不住脚",
+        "source_id": "S9"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "lightweight",
+      "topic": "轻量",
+      "pro": {
+        "quote": "上脚以后不会感觉鞋子会带来什么负担",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "单只42码452克的重量在后卫鞋里不算轻",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "有一双肉粉色带花的，确实很不错",
-        "source_id": "S4"
+        "quote": "粉粉嫩嫩，这双哈登颜值超赞",
+        "source_id": "S5"
       },
       "con": {
-        "quote": "那个绿的配色真的丑",
+        "quote": "但是那个绿的配色真的丑",
         "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -241,17 +438,27 @@
       "text": "鞋带系紧非常勒脚背",
       "quote": "鞋带系紧了非常勒脚背",
       "source_id": "S2"
+    },
+    {
+      "text": "力量型选手选其他材质配色更好",
+      "quote": "如果你是属于力量型的选手，选其他材质的配色会好些",
+      "source_id": "S9"
     }
   ],
   "best_for": [
     "缓震",
     "抓地",
-    "稳定"
+    "支撑",
+    "稳定",
+    "回弹"
   ],
   "not_for": [
-    "轻量"
+    "耐磨",
+    "透气"
   ],
   "caveats": [
+    "包裹",
+    "轻量",
     "颜值"
   ],
   "sources": [
@@ -264,7 +471,8 @@
       "published_at": "2022-04",
       "title": "Adidas HARDEN VOL 6实战评测！哈登6代，出道即巅峰！可算不掉跟了！到底好不好穿？评测告诉你！",
       "chars": 183,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -275,7 +483,8 @@
       "published_at": "2022-07",
       "title": "【亚当球鞋】重回实战好鞋行列 Adidas Harden VOL.6 哈登6代 实战测评",
       "chars": 385,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -286,7 +495,8 @@
       "published_at": "2022-10",
       "title": "4折❗半年前的阿迪最强签名鞋，哈登6还值得入手吗？Harden vol.6实战测评",
       "chars": 299,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -297,105 +507,262 @@
       "published_at": "2024-05",
       "title": "【Sunzz潮课】Adidas Harden Vol.6 重回实战巅峰！",
       "chars": 238,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2114021",
+      "platform": "识货",
+      "author": "南川区百里玄策",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "粉粉嫩嫩，这双哈登颜值超赞🎈🎈🎈",
+      "chars": 325,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2114027",
+      "platform": "识货",
+      "author": "南川区诡术妖姬",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "色彩搭配，嗨翻球场🥰🥰🥰",
+      "chars": 265,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2183785",
+      "platform": "识货",
+      "author": "何三水丶",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "开学前想买哈登6的先进来看看",
+      "chars": 139,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2187918",
+      "platform": "识货",
+      "author": "樱木花道a",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "哈登6 粉色",
+      "chars": 265,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2420240",
+      "platform": "识货",
+      "author": "Julien Tsai",
+      "author_id": "",
+      "published_at": "2023-02",
+      "title": "ADIDAS HARDEN VOL.6",
+      "chars": 821,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 0,
+    "verified_claims": 24,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1426,
-      "completion_tokens": 707,
-      "total_tokens": 2133,
+      "prompt_tokens": 2735,
+      "completion_tokens": 1664,
+      "total_tokens": 4399,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1426
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1967
     },
-    "latency_ms": 2461,
+    "latency_ms": 6367,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 0,
+      "claims_checked": 25,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2420,
-        "completion_tokens": 276,
-        "total_tokens": 2696,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2420
+        "prompt_tokens": 9059,
+        "completion_tokens": 895,
+        "total_tokens": 9954,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 8675
       },
-      "latency_ms": 1278,
+      "latency_ms": 6397,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说哈登6缓震不错"
+          "reason": "明确说Harden6全掌BOOST反馈不笨重"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "承认沉但称实战无影响"
+          "polarity": "pro",
+          "reason": "引文直接支持不厚实反馈恰到好处"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说哈登6重很多"
+          "polarity": "pro",
+          "reason": "评论明确指哈登6且正面评价"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "个人称重无所谓非性能事实"
+          "polarity": "pro",
+          "reason": "引文直接说提升脚踝锁定"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称抓地出色"
+          "polarity": "con",
+          "reason": "引文说锁不住脚属负面"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称防侧翻出色"
+          "reason": "引文说不再掉跟属正面"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称绿色配色丑"
+          "reason": "引文说后卫鞋里不算轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "承认沉但实战无影响"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论称该配色很不错"
+          "reason": "引文说上脚无负担"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "耐久性非耐磨维度且无直接支撑"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说目标鞋浅色部分磨损"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "植绒鞋面透气不行"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "全掌人字纹抓地好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地好但挑场地"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "大面积人字纹抓地可靠"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU上翻提升足弓支撑"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外侧TPU限制形变"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "热熔塑胶起关键作用"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "上翻TPU侧向稳定好"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面绑带稳定性好"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说哈登6抓地防侧翻出色"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持场地感和启动"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持跑动感"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确夸粉色颜值"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说绿色丑"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 16,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 0
+      "off_dim": 7,
+      "raw": 4
     },
-    "unknown_dims": 5,
-    "perf_claims": 5,
-    "covered_dims": 5,
+    "unknown_dims": 0,
+    "perf_claims": 16,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "耐磨",
-    "透气",
-    "支撑",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

@@ -7,7 +7,7 @@
     "闪击11",
     "闪击 11"
   ],
-  "generated_at": "2026-12-08T02:17:12+0000",
+  "generated_at": "2026-12-08T08:46:31+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,14 +15,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "deb021550f1a76dac76472d1930617cbc6ba28598e137a4ad2558dfd6f50f32c",
+  "evidence_hash": "c0bb06f5e65bdfa88b5bde98cccab92fc2ddfe48672c3892da2e2fd1ad2601ef",
   "corpus": {
-    "sources": 9,
-    "chars": 1840,
+    "sources": 10,
+    "chars": 1966,
     "rich_sources": 8
   },
   "status": "ok",
-  "summary": "李宁闪击11汇总 9 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、回弹。短板：包裹、稳定。",
+  "summary": "李宁闪击11汇总 10 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、回弹。短板：包裹、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -31,14 +31,6 @@
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
-        {
-          "text": "双䨻科技加持下脚感有弹",
-          "quote": "中底采用䨻鞋垫加全掌䨻科技，是闪击11主打的双䨻科技",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
         {
           "text": "双䨻加持下能感受到弹",
           "quote": "且在双䨻的加持下还能感受到弹",
@@ -175,7 +167,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "有用户反映闪击11内扣明显",
+          "text": "有用户反映闪击11内扣厉害",
           "quote": "不知道为啥 闪击11我内扣的厉害",
           "source_id": "S1",
           "polarity": "con",
@@ -228,13 +220,13 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚可穿，正常脚型前掌有多余空间",
+      "text": "宽脚也能穿，正常脚型前掌有多余空间",
       "quote": "这次闪击11宽脚也能穿，我正常脚型前掌还有多余空间",
       "source_id": "S6"
     },
     {
-      "text": "喜欢紧致包裹需穿厚篮球袜",
-      "quote": "喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
+      "text": "包裹不如上一代紧致，建议穿厚篮球袜",
+      "quote": "只是没有上一代那么紧，喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
       "source_id": "S6"
     }
   ],
@@ -258,7 +250,8 @@
       "published_at": "2024-09",
       "title": "李宁闪击11实战测评：闪击11测评来了！你们认为它能排进年度榜单吗？",
       "chars": 166,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -269,7 +262,8 @@
       "published_at": "2024-09",
       "title": "闪击11实战测评！s凹麦测评",
       "chars": 149,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -280,7 +274,8 @@
       "published_at": "2024-12",
       "title": "实测｜依旧是标杆，但有些创新没必要：闪击11 长测拆解",
       "chars": 162,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -291,7 +286,8 @@
       "published_at": "2024-12",
       "title": "上脚实测李宁闪击11，最极致的贴地？最好的后卫鞋？",
       "chars": 160,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -302,7 +298,8 @@
       "published_at": "2025-06",
       "title": "「闪击11」跑起来仍然是闪击的味道！3开后卫实战鞋里的佼佼者",
       "chars": 193,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -313,7 +310,8 @@
       "published_at": "2024-09",
       "title": "闪击11丛林之王配色实战分享",
       "chars": 447,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -324,7 +322,8 @@
       "published_at": "2024-10",
       "title": "闪击11🆚10！同样3张多！教你如何选择‼️",
       "chars": 228,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
@@ -335,7 +334,8 @@
       "published_at": "2024-11",
       "title": "闪击11真那么好穿❓",
       "chars": 230,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S9",
@@ -346,89 +346,96 @@
       "published_at": "2026-10",
       "title": "帅哥闪击11测评【景天雨】",
       "chars": 105,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6004246",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2026-08",
+      "title": "学生党开学好鞋推荐，全都100多！",
+      "chars": 126,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
+    "verified_claims": 7,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2146,
-      "completion_tokens": 955,
-      "total_tokens": 3101,
+      "prompt_tokens": 2262,
+      "completion_tokens": 832,
+      "total_tokens": 3094,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2146
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 726
     },
-    "latency_ms": 2928,
+    "latency_ms": 3040,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
+      "claims_checked": 7,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 3210,
-        "completion_tokens": 276,
-        "total_tokens": 3486,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3210
+        "prompt_tokens": 2809,
+        "completion_tokens": 248,
+        "total_tokens": 3057,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 2681
       },
-      "latency_ms": 1605,
+      "latency_ms": 1540,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说闪击11双䨻脚感弹"
+          "reason": "明确说闪击11双䨻有弹感"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文直接说能感受到弹"
+          "polarity": "neutral",
+          "reason": "描述脚型适配非性能评价"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述脚型适配空间"
+          "polarity": "con",
+          "reason": "包裹不如上代紧致"
         },
         "c4": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "明确说不如上代紧致"
-        },
-        "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
           "reason": "仅陈述重量数据"
         },
-        "c6": {
+        "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说防滑"
+          "reason": "明确说GCU大底防滑"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "用户反映内扣厉害"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "用户反映内扣明显"
-        },
-        "c8": {
-          "about_target": true,
-          "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说能感受到弹"
+          "reason": "明确说双䨻有弹感"
         }
       }
     },
     "claim_kinds": {
       "perf": 4,
-      "config": 1,
+      "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,

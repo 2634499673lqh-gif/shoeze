@@ -7,7 +7,7 @@
     "kt10",
     "kt 10"
   ],
-  "generated_at": "2026-12-08T04:34:47+0000",
+  "generated_at": "2026-12-08T08:45:44+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,43 +15,51 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0bdca9d494be7ec9a93929f0a9421b6787d87b68323b48628701a68b71194c41",
+  "evidence_hash": "bbdb00ee4cdc9edd50bf9d361f4b60c16a08d749888b5f6a020db8110fec1175",
   "corpus": {
-    "sources": 6,
-    "chars": 5413,
-    "rich_sources": 6
+    "sources": 8,
+    "chars": 5792,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "安踏KT10汇总 6 个真实来源、11 条可核验说法（覆盖 8/10 维）。优势：抓地、支撑、稳定、回弹、颜值。短板：轻量、透气。存在分歧：缓震。",
+  "summary": "安踏KT10汇总 8 个真实来源、19 条可核验说法（覆盖 8/10 维）。优势：稳定、回弹、颜值。短板：轻量。存在分歧：缓震、透气、抓地、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌缓震不出色，大体重未必够用",
-          "quote": "前掌的缓震。我觉得并不是特别出色",
+          "text": "前掌缓震不算出色，大体重可能不够用",
+          "quote": "前掌的缓震。我觉得并不是特别出色。如果是大体重的选手。85公斤以上有着不错的弹跳的话。未必够用",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "整体落地缓震满足作者体重需求",
-          "quote": "整体落地的缓战。",
-          "source_id": "S4",
+          "text": "全掌氮科技，上脚偏稳软弹适中且吸震",
+          "quote": "中底则是全掌氮科技，上脚后的感觉依旧是偏稳，软弹适中，而且相当的吸震",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "全掌氮科技脚感很爱",
+          "quote": "中底搭载了全掌氮科技 穿起来脚感很爱",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "containment": {
@@ -111,42 +119,20 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "透气性一般，除夏天外较舒服",
-          "quote": "透气性跟人感觉一般",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
       "raw_evidence": [
         {
-          "quote": "中间透气孔的位置。",
-          "source_id": "S2",
+          "quote": "鞋底则是采用了水晶底，虽然没有相机底那么的防滑耐磨，但和这个配色的调调真的很搭！",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -154,60 +140,112 @@
         }
       ]
     },
+    "breathability": {
+      "label": "透气",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "透气性感觉一般，夏天会热",
+          "quote": "透气性跟人感觉一般。不过除了剩下会很热之外",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "皮革网纱拼接鞋面，上脚透气性不错",
+          "quote": "皮革和网纱的拼接鞋面 上脚透气性不错",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
+    },
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "抓地9分，但水晶底吸灰稍严重",
+          "text": "抓地力过关，内外场表现都很出色",
+          "quote": "首先它的抓地力是过关的。目前在外场和室内游戏地。挥步多的前提下。都能有很出色的表现",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地9分很优秀，但水晶底吸灰稍严重",
           "quote": "它抓地是给到一个9分的分数,还是很优秀的",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "水晶底吸灰稍严重",
+          "quote": "唯一呢就是它水晶底还是它的吸灰还是稍微有点严重",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "水晶大底室内抓地防滑在线",
+          "quote": "还有水晶大底 实战室内抓地力防滑性在线",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "防止脚掌打滑的作用。",
-          "source_id": "S2",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.4,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "保护性在鞋帮高度下非常优秀",
-          "quote": "它的保护性。在鞋帮高度的前提下。已经是做得非常优秀了",
+          "text": "保护性在鞋帮高度前提下已非常优秀",
+          "quote": "但是它的保护性。在鞋帮高度的前提下。已经是做得非常优秀了",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "中底支撑足够，内外TPU偏软",
+          "text": "中底支撑足够，内外TPU偏软避免卡脚",
           "quote": "内外TPU是偏软的。因为整体中底支撑已经足够",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "中底两侧TPU给得太硬，过于保守",
+          "quote": "这个鞋我不满意的点就是中底两侧的tpu给得太硬了，过于保守了",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -219,7 +257,7 @@
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -238,6 +276,14 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "中底支撑足够，整体比较整",
+          "quote": "因为整体中底支撑已经足够",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "known",
@@ -255,7 +301,7 @@
       "claims": [
         {
           "text": "前掌蹬地有一定回弹效果",
-          "quote": "前掌登地。确实有一定的回弹效果",
+          "quote": "而且前掌登地。确实有一定的回弹效果",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
@@ -270,24 +316,32 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "作者给颜值打8分",
-          "quote": "严直方面 减人见智 该有所好。我呢 给8分",
-          "source_id": "S4",
+          "text": "达拉斯配色实物比图片更帅",
+          "quote": "鞋子在图片上已经很帅了，但实物更帅",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "镜面与电镀搭配超绝，有未来感",
+          "quote": "镜面与电镀的搭配真的超绝，不仅很酷而且具有未来感",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
@@ -296,46 +350,85 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "整体落地的缓战。",
-        "source_id": "S4"
+        "quote": "中底则是全掌氮科技，上脚后的感觉依旧是偏稳，软弹适中，而且相当的吸震",
+        "source_id": "S7"
       },
       "con": {
-        "quote": "前掌的缓震。我觉得并不是特别出色",
+        "quote": "前掌的缓震。我觉得并不是特别出色。如果是大体重的选手。85公斤以上有着不错的弹跳的话。未必够用",
         "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "breathability",
+      "topic": "透气",
+      "pro": {
+        "quote": "皮革和网纱的拼接鞋面 上脚透气性不错",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "透气性跟人感觉一般。不过除了剩下会很热之外",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "首先它的抓地力是过关的。目前在外场和室内游戏地。挥步多的前提下。都能有很出色的表现",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "唯一呢就是它水晶底还是它的吸灰还是稍微有点严重",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "但是它的保护性。在鞋帮高度的前提下。已经是做得非常优秀了",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "这个鞋我不满意的点就是中底两侧的tpu给得太硬了，过于保守了",
+        "source_id": "S6"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "正常脚型43码正码穿球袜包裹满意",
+      "text": "正常脚型43码正码，静态包裹非常满意",
       "quote": "我正常脚型。43碗正马穿球袜 静态包裹非常满意",
       "source_id": "S4"
     },
     {
-      "text": "宽脚会觉得稍挤，鞋面允许一定形变",
-      "quote": "宽脚的人就会觉得稍微点挤了",
+      "text": "宽脚会觉得稍挤，鞋面允许正常形变",
+      "quote": "宽脚的人就会觉得稍微点挤了。不过这个鞋面是允许一点正常的形变",
       "source_id": "S4"
     },
     {
       "text": "前掌内侧大拇指位置有轻微挤压感",
-      "quote": "但是一定是有轻微的挤压感的",
+      "quote": "但是一定是有轻微的挤压感的。穿薄袜子的时候。也会感觉到前掌内侧大拇指的位置",
       "source_id": "S2"
     }
   ],
   "best_for": [
-    "抓地",
-    "支撑",
     "稳定",
     "回弹",
     "颜值"
   ],
   "not_for": [
-    "轻量",
-    "透气"
+    "轻量"
   ],
   "caveats": [
-    "缓震"
+    "缓震",
+    "透气",
+    "抓地",
+    "支撑"
   ],
   "sources": [
     {
@@ -409,143 +502,206 @@
       "chars": 462,
       "rich": true,
       "asr": true
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6108322",
+      "platform": "识货",
+      "author": "审判天使不可爱",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "kt10抢先看，依旧是又帅又能打",
+      "chars": 260,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6125102",
+      "platform": "识货",
+      "author": "阿斯玛背时",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "直接爱上！这双KT10 达拉斯太帅了！",
+      "chars": 119,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 11,
-    "dropped_claims": 4,
+    "verified_claims": 19,
+    "dropped_claims": 3,
     "usage": {
-      "prompt_tokens": 4203,
-      "completion_tokens": 1209,
-      "total_tokens": 5412,
+      "prompt_tokens": 4519,
+      "completion_tokens": 1675,
+      "total_tokens": 6194,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 3584
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 4203
+      "prompt_cache_hit_tokens": 3584,
+      "prompt_cache_miss_tokens": 935
     },
-    "latency_ms": 4389,
+    "latency_ms": 5591,
     "verifier": {
       "ok": true,
-      "claims_checked": 15,
-      "dropped": 4,
+      "claims_checked": 22,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 11037,
-        "completion_tokens": 510,
-        "total_tokens": 11547,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 10781
+        "prompt_tokens": 12064,
+        "completion_tokens": 776,
+        "total_tokens": 12840,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 11680
       },
-      "latency_ms": 2705,
+      "latency_ms": 3755,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅描述配置，未评价脚感"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说前掌缓震不出色"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文称前掌缓震不出色"
+          "polarity": "pro",
+          "reason": "直接描述软弹吸震"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称满足体重需求"
+          "reason": "脚感很爱为正面"
         },
         "c4": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "防侧翻非包裹维度"
+          "reason": "引文未提材料不卷边"
         },
         "c5": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "引文未提卷边结论"
+          "reason": "引文未明确指防侧翻脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "450克偏重"
+          "reason": "450克偏重属实"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "透气一般，夏热"
+          "reason": "透气一般夏天热"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未提内外场出色"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "透气性不错为正面"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "抓地9分但吸灰"
+          "reason": "内外场抓地出色"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "保护性优秀"
+          "reason": "9分优秀但吸灰"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确KT10中底支撑足够"
+          "polarity": "con",
+          "reason": "明确说KT10水晶底吸灰稍严重"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接支持立线稳定"
+          "reason": "明确说KT10室内抓地防滑在线"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述框架稳定"
+          "reason": "明确肯定KT10保护性优秀"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接支持前掌回弹"
+          "reason": "明确说中底支撑足够"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确批评TPU太硬"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "作者自评颜值8分"
+          "reason": "明确说立线支撑稳定不错"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说泡棉框架提供基础稳定"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说中底支撑足够"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说前掌蹬地有回弹"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说达拉斯实物更帅"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KT10达拉斯配色，直接肯定颜值"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述配色，未直接评价帅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
-      "config": 0,
+      "perf": 13,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 4
+      "off_dim": 5,
+      "raw": 3
     },
-    "unknown_dims": 2,
-    "perf_claims": 9,
-    "covered_dims": 8,
+    "unknown_dims": 0,
+    "perf_claims": 13,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "耐磨",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

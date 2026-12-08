@@ -11,7 +11,7 @@
     "詹姆斯23",
     "勒布朗23"
   ],
-  "generated_at": "2026-12-08T02:17:33+0000",
+  "generated_at": "2026-12-08T08:37:18+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,36 +19,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "3e65c49d14e35d2f97f19b4e7356c3768966e5f90811ca9f015dac1f86fd7d45",
+  "evidence_hash": "8755961915e16a96f2e4c1b37f5bfd22eac69ac4661885d528447a903b1259d0",
   "corpus": {
-    "sources": 5,
-    "chars": 615,
-    "rich_sources": 2
+    "sources": 8,
+    "chars": 966,
+    "rich_sources": 3
   },
   "status": "ok",
-  "summary": "耐克LeBron 23汇总 5 个真实来源、6 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、回弹、颜值。",
+  "summary": "耐克LeBron 23汇总 8 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、回弹。存在分歧：颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "ZoomX中底带来系列最韧弹脚感",
+          "text": "ZoomX中底带来韧弹统一舒适的脚感",
           "quote": "在ZoomX中底的加持下，LeBron 23绝对是系列历史脚感最韧弹、统一、舒适的一代",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "上脚后缓震反馈明显",
+          "quote": "鞋款本身上脚后缓震反馈明显",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -192,18 +200,26 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "部分配色外观受好评",
-          "quote": "感觉这个配色是目前所有里最好看的",
-          "source_id": "S3",
+          "text": "白色框架配色被评论认为很帅",
+          "quote": "这大框框一换白色就帅死了",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "Bubble Boy配色色调亮点不多",
+          "quote": "但整体的色调亮点不多价格一路下降",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -213,12 +229,26 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "这大框框一换白色就帅死了",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "但整体的色调亮点不多价格一路下降",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "建议发售后线下试穿",
-      "quote": "建议发售后都去线下试穿一下",
-      "source_id": "S1"
+      "text": "鞋头略紧建议选大半码",
+      "quote": "鞋头略紧建议选大半码",
+      "source_id": "S3"
     }
   ],
   "best_for": [
@@ -226,11 +256,12 @@
     "包裹",
     "抓地",
     "支撑",
-    "回弹",
-    "颜值"
+    "回弹"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "颜值"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -241,7 +272,8 @@
       "published_at": "2025-09",
       "title": "【鞋吧FRESH】LeBron 23 极速上脚实战体验分享",
       "chars": 221,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -252,10 +284,23 @@
       "published_at": "2025-10",
       "title": "【ENZO】LeBron23 实战长测总结",
       "chars": 196,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5777443",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-03",
+      "title": "虽然规格纪念意义拉满 但配色缺乏新意难怪人气一般",
+      "chars": 154,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1Tt2pBxEWq",
       "platform": "B站",
       "author": "伦伦伦bruce",
@@ -263,10 +308,11 @@
       "published_at": "2025-12",
       "title": "沉浸式开箱LeBron 23，Grand Opening",
       "chars": 80,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1k9ut6GEJK",
       "platform": "B站",
       "author": "给你Qi桑窝",
@@ -274,10 +320,11 @@
       "published_at": "2026-08",
       "title": "詹姆斯23代（LBJ23）绿军眼中钉配色开箱！！！",
       "chars": 56,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1VSW76KEcF",
       "platform": "B站",
       "author": "满阶梧童",
@@ -285,85 +332,122 @@
       "published_at": "2026-11",
       "title": "LeBron 23 首秀纪念配色开箱｜始于首秀，终于23",
       "chars": 62,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5639885",
+      "platform": "识货",
+      "author": "Niko鞋评",
+      "author_id": "",
+      "published_at": "2025-12",
+      "title": "LeBron 23 Bubble boys",
+      "chars": 93,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5799997",
+      "platform": "识货",
+      "author": "UpdateChen",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "当我买了N双詹姆斯23代…",
+      "chars": 104,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
+    "verified_claims": 8,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1123,
-      "completion_tokens": 729,
-      "total_tokens": 1852,
+      "prompt_tokens": 1403,
+      "completion_tokens": 787,
+      "total_tokens": 2190,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1123
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1147
     },
-    "latency_ms": 2592,
+    "latency_ms": 3080,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
+      "claims_checked": 8,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1492,
-        "completion_tokens": 205,
-        "total_tokens": 1697,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1492
+        "prompt_tokens": 1908,
+        "completion_tokens": 275,
+        "total_tokens": 2183,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 1780
       },
-      "latency_ms": 992,
+      "latency_ms": 1122,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说LeBron 23脚感最韧弹"
+          "reason": "明确说LeBron 23脚感韧弹舒适"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称包裹不错"
+          "reason": "明确说该鞋上脚缓震反馈明显"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称抓地不错"
+          "reason": "明确说包裹不错"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称支撑不错"
+          "reason": "明确说抓地不错"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称脚感韧弹"
+          "reason": "明确说支撑不错"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称该配色最好看"
+          "reason": "明确说脚感韧弹"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称白色框架帅"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "称该配色亮点不多"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
+      "perf": 7,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
+      "off_dim": 1,
       "raw": 0
     },
     "unknown_dims": 4,
-    "perf_claims": 6,
+    "perf_claims": 7,
     "covered_dims": 6,
     "thin_reason": null
   },

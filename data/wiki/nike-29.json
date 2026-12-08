@@ -10,7 +10,7 @@
     "kobe 6",
     "zk6"
   ],
-  "generated_at": "2026-12-08T04:35:25+0000",
+  "generated_at": "2026-12-08T08:49:14+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,35 +18,51 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "84187dbfb68e7dcaf6dbfc2564ddc0072b60f75c692d870e8f0b1304b9231510",
+  "evidence_hash": "b0208eeeeb2a121179bcfb9bbad7cec3212a2c10a283599a6b09dd048611fdef",
   "corpus": {
-    "sources": 5,
-    "chars": 6323,
-    "rich_sources": 5
+    "sources": 9,
+    "chars": 7496,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克Kobe 6 Protro汇总 5 个真实来源、21 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、透气、支撑、颜值。短板：稳定。存在分歧：缓震、耐磨、抓地、回弹。",
+  "summary": "耐克Kobe 6 Protro汇总 9 个真实来源、27 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、透气、回弹、颜值。短板：耐磨。存在分歧：缓震、抓地、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "consensus": "2 个来源说法不一（2 正 / 1 负 / 1 中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "后掌泡棉偏软，适合有体重者",
-          "quote": "后张160斤,踩着没有弹,就是泡棉的软,因为不算薄,所以有一定的缓震效果",
+          "text": "前掌Turbo Zoom弹，起跳反馈猛",
+          "quote": "前掌Turbo Zoom弹，起跳反馈猛",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "复刻版后跟无气垫，大体重落地偏硬",
+          "quote": "复刻版后跟无气垫，大体重落地偏硬",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震比科比5好，前掌落地气垫反馈澎湃",
+          "quote": "缓震方面,比颗屁股要好一些,因为更厚了嘛,所以缓震效果也更软了,前掌落地也没有长地感,完全就是气垫的反馈,超级澎湃,越踩",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌气垫脚感不明显",
-          "quote": "前掌气垫的脚感也不是很明显",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "后掌160斤踩着没有弹，只是泡棉软",
+          "quote": "后张160斤,踩着没有弹,就是泡棉的软",
+          "source_id": "S4",
+          "polarity": "neutral",
           "verified": true,
           "kind": "config"
         }
@@ -54,23 +70,13 @@
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "我现在是实战了15场左右的一个状态,还没有真正把它完全的磨合踩开,但气垫的脚感已经开始逐渐的显现出来了。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.6,
       "consensus": "4 个来源一致偏正面",
       "evidence_sources": 4,
       "claims": [
@@ -83,45 +89,35 @@
           "kind": "off_dim"
         },
         {
-          "text": "静态包裹第一档",
-          "quote": "在目前的球鞋里面是属于第一档的",
+          "text": "静态包裹性目前球鞋第一档",
+          "quote": "这个脚形是为了静态的包裹性,在目前的球鞋里面是属于第一档的",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "勒紧鞋带后包裹超级紧致",
-          "quote": "勒紧鞋带以后超级紧致",
+          "text": "勒紧鞋带超级紧致，鞋面强度强硬",
+          "quote": "勒紧鞋带以后超级紧致,鞋面的强度是温强硬",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "磨合后包裹适合小宽脚",
-          "quote": "磨合开以后这双鞋的包裹也是非常适合小宽脚的",
-          "source_id": "S3",
+          "text": "蛇皮鞋面贴合到极致",
+          "quote": "蛇皮鞋面贴合到极致，贴合脚面",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "鞋面的包裹强度侧向支撑,中底的钢心还有抓地方面都没有掉链子,尽量把鞋垫换一换。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -155,21 +151,29 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "level": "negative",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外底耐磨尚可，不打粗糙水泥地就行",
-          "quote": "这个外底只要不打特别粗糙的水泥地都是还可以的",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "后跟泡棉衰减快，久打支撑下滑",
+          "quote": "后跟泡棉衰减快，久打支撑会下滑",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "水晶底通病，外场几场纹路磨平",
+          "quote": "水晶底通病，内场专属，外场几场纹路就磨平",
+          "source_id": "S6",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "耐磨性不理想",
+          "text": "耐磨性确实不理想",
           "quote": "不过耐磨性确实不是很理想",
           "source_id": "S3",
           "polarity": "con",
@@ -177,10 +181,10 @@
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.75,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "breathability": {
@@ -191,7 +195,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "透气性不错，低帮加网眼鞋舌",
+          "text": "透气性不错，内穴和大网眼鞋舌",
           "quote": "透气性其实不错的,内穴和大网眼的鞋舌提供不错的透气性",
           "source_id": "S2",
           "polarity": "pro",
@@ -209,19 +213,19 @@
       "label": "抓地",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "抓地力满分，有灰场地也稳",
-          "quote": "所以满分10分的抓地,两双球鞋我都给到满分",
+          "text": "元年和Protro抓地满分，无打滑",
+          "quote": "无论是元年还是Proton版本,在我实战过程中没有任何打滑现象",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "有灰场地抓地力非常不错",
+          "text": "有灰场地不滑，抓地力非常不错",
           "quote": "首先就是抓地力非常不错,在有灰的场地都不滑",
           "source_id": "S3",
           "polarity": "pro",
@@ -229,64 +233,88 @@
           "kind": "perf"
         },
         {
-          "text": "抓地不算顶级，有延迟和滑动",
-          "quote": "抓地效果不算顶级",
+          "text": "抓地不算顶级，极限动作有延迟",
+          "quote": "抓地效果不算顶级,在室内叫的声音也不是很响亮,有的时候一些极限的动作会觉得脚下吃不住,有延迟存在一定的流车现象",
           "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "纹路细，沾灰很容易打滑",
+          "quote": "抓地灵敏，但是纹路细，沾灰很容易打滑",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.25,
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.15,
       "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面强度支撑足，侧向支撑不掉链子",
-          "quote": "鞋面的包裹强度侧向支撑,中底的钢心还有抓地方面都没有掉链子",
-          "source_id": "S3",
+          "text": "碳板刚性不错",
+          "quote": "碳板刚性不错",
+          "source_id": "S6",
           "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟泡棉衰减快，久打支撑下滑",
+          "quote": "后跟泡棉衰减快，久打支撑会下滑",
+          "source_id": "S6",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "鞋面强度强硬，对支撑保护有帮助",
-          "quote": "鞋面的强度是温强硬,对支撑和保护起达到大帮助",
-          "source_id": "S4",
+          "text": "鞋面强度支撑件给得挺足",
+          "quote": "鞋面强度支撑件给的也都挺足的",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "known",
+      "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.9,
       "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "防侧翻是隐患，增加翻车风险",
+          "text": "防侧翻是很大隐患，增加翻车风险",
           "quote": "防侧翻方面,是个很大的隐患",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "外底轮廓优化，侧向支撑激进",
+          "quote": "外底轮廓优化，侧向支撑激进，急停横移安全感更强",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -307,63 +335,63 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌气垫反馈澎湃，越踩越弹",
+          "text": "前掌Turbo Zoom弹，起跳反馈猛",
+          "quote": "前掌Turbo Zoom弹，起跳反馈猛",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌落地气垫反馈超级澎湃，越踩越弹",
           "quote": "完全就是气垫的反馈,超级澎湃,越踩越弹",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "前掌气垫弹但跑不动，脚被绑住",
-          "quote": "几乎是没有感受弹色的一个感觉。反而就是把你脚给绑住了",
-          "source_id": "S5",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "蛇鳞鞋面造型酷，颜值不错",
-          "quote": "但是这个肺炮的设计首先造型很酷",
-          "source_id": "S1",
+          "text": "鞋型经典，低帮轮廓观赏性强",
+          "quote": "科6本身的鞋型一直很经典，流畅的低帮轮廓摆在鞋柜里观赏性很强",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "off_dim"
         },
         {
-          "text": "颜值确实很不错",
-          "quote": "不过颜值确实是很不错",
-          "source_id": "S5",
+          "text": "蛇鳞纹理立体，细节到位",
+          "quote": "这双的蛇鳞纹理做得更立体，后跟红色8号和曼巴签名细节也很到位",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
       "raw_evidence": [
         {
           "quote": "…穿久了以后,前隔后地的落差感要更小一些,至于颜值的问题就交给你们了。",
@@ -381,60 +409,65 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "后张160斤,踩着没有弹,就是泡棉的软,因为不算薄,所以有一定的缓震效果",
-        "source_id": "S4"
+        "quote": "前掌Turbo Zoom弹，起跳反馈猛",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "前掌气垫的脚感也不是很明显",
-        "source_id": "S3"
+        "quote": "复刻版后跟无气垫，大体重落地偏硬",
+        "source_id": "S6"
       },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "durability",
-      "topic": "耐磨",
-      "pro": {
-        "quote": "这个外底只要不打特别粗糙的水泥地都是还可以的",
-        "source_id": "S2"
-      },
-      "con": {
-        "quote": "不过耐磨性确实不是很理想",
-        "source_id": "S3"
-      },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     },
     {
       "dim": "grip",
       "topic": "抓地",
       "pro": {
-        "quote": "所以满分10分的抓地,两双球鞋我都给到满分",
+        "quote": "无论是元年还是Proton版本,在我实战过程中没有任何打滑现象",
         "source_id": "S1"
       },
       "con": {
-        "quote": "抓地效果不算顶级",
+        "quote": "抓地效果不算顶级,在室内叫的声音也不是很响亮,有的时候一些极限的动作会觉得脚下吃不住,有延迟存在一定的流车现象",
         "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "bounce",
-      "topic": "回弹",
+      "dim": "support",
+      "topic": "支撑",
       "pro": {
-        "quote": "完全就是气垫的反馈,超级澎湃,越踩越弹",
-        "source_id": "S4"
+        "quote": "碳板刚性不错",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "几乎是没有感受弹色的一个感觉。反而就是把你脚给绑住了",
-        "source_id": "S5"
+        "quote": "后跟泡棉衰减快，久打支撑会下滑",
+        "source_id": "S6"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "外底轮廓优化，侧向支撑激进，急停横移安全感更强",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "防侧翻方面,是个很大的隐患",
+        "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "尺码不偏，鞋楦中等偏窄",
-      "quote": "在宽度上这双鞋属于中等偏窄和圆年差不多,尺码上也是不偏码的",
-      "source_id": "S2"
+      "text": "鞋楦偏瘦，宽脚容易挤",
+      "quote": "鞋楦偏瘦，宽脚容易挤",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋楦偏窄，脚宽朋友选码留意",
+      "quote": "鞋楦偏窄，脚宽朋友选码留意一下",
+      "source_id": "S7"
     },
     {
       "text": "鞋楦偏窄，宽脚建议买大半码",
@@ -442,26 +475,26 @@
       "source_id": "S3"
     },
     {
-      "text": "鞋楦偏窄，正常或偏宽脚建议买大半码",
-      "quote": "鞋楦做的依旧偏窄,以及鞋面的压强比较大,所以正常或者偏宽的角形,建议选择买大半马",
-      "source_id": "S4"
+      "text": "尺码不偏码",
+      "quote": "尺码上也是不偏码的",
+      "source_id": "S2"
     }
   ],
   "best_for": [
     "包裹",
     "轻量",
     "透气",
-    "支撑",
+    "回弹",
     "颜值"
   ],
   "not_for": [
-    "稳定"
+    "耐磨"
   ],
   "caveats": [
     "缓震",
-    "耐磨",
     "抓地",
-    "回弹"
+    "支撑",
+    "稳定"
   ],
   "sources": [
     {
@@ -523,186 +556,258 @@
       "chars": 926,
       "rich": true,
       "asr": true
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6109866",
+      "platform": "识货",
+      "author": "风起南陵sN0",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "宽脚，瘦脚，怎么选科比鞋❓",
+      "chars": 546,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6122554",
+      "platform": "识货",
+      "author": "爱打球的小愿",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "每一个科密心中都有一份执念！Kobe 6「道奇」",
+      "chars": 271,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6166609",
+      "platform": "识货",
+      "author": "终生卟离large",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "蓝白科比6道奇配色，细节质感真的顶",
+      "chars": 224,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6141189",
+      "platform": "识货",
+      "author": "fxxkmood",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "打球续心，咖啡续命☕️",
+      "chars": 132,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 21,
-    "dropped_claims": 4,
+    "verified_claims": 27,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 4804,
-      "completion_tokens": 1751,
-      "total_tokens": 6555,
+      "prompt_tokens": 5730,
+      "completion_tokens": 1989,
+      "total_tokens": 7719,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 4096
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 4804
+      "prompt_cache_hit_tokens": 4096,
+      "prompt_cache_miss_tokens": 1634
     },
-    "latency_ms": 5796,
+    "latency_ms": 6244,
     "verifier": {
       "ok": true,
-      "claims_checked": 23,
-      "dropped": 2,
+      "claims_checked": 27,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 17195,
-        "completion_tokens": 818,
-        "total_tokens": 18013,
+        "prompt_tokens": 17031,
+        "completion_tokens": 962,
+        "total_tokens": 17993,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 16811
+        "prompt_cache_miss_tokens": 16647
       },
-      "latency_ms": 4817,
+      "latency_ms": 4354,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说科比6后掌泡棉软适合体重"
+          "reason": "引文明确说科比6前掌Turbo Zoom弹"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "con",
-          "reason": "引文未提前高后低"
+          "reason": "引文直接支持后跟无气垫偏硬"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说前掌气垫脚感不明显"
+          "polarity": "pro",
+          "reason": "引文明确说比科比5好且澎湃"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说鞋脚一体性历史级别"
+          "polarity": "neutral",
+          "reason": "描述后掌泡棉软，非否定"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说静态包裹第一档"
+          "reason": "引文直接说鞋脚一体性历史级别"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说勒紧鞋带超级紧致"
+          "reason": "引文直接说静态包裹第一档"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说磨合后适合小宽脚"
+          "reason": "引文直接支持紧致强硬"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说365克非常轻"
+          "reason": "引文直接说蛇皮鞋面贴合极致"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说391克算比较轻"
+          "reason": "引文明确365克非常轻"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说外底耐磨尚可"
+          "reason": "引文明确391克算比较轻"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说zk6耐磨不理想"
+          "reason": "明确科比6支撑缺点"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说透气不错"
+          "polarity": "con",
+          "reason": "科比6耐磨差直接描述"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抓地满分有灰也稳"
+          "polarity": "con",
+          "reason": "zk6耐磨不理想"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "有灰场地不滑"
+          "reason": "科比6透气不错"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "抓地不顶级有延迟"
+          "polarity": "pro",
+          "reason": "元年与Protro抓地满分"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "侧向支撑没掉链子"
+          "reason": "zk6有灰场地不滑"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "鞋面强硬助支撑"
+          "polarity": "con",
+          "reason": "科比6抓地非顶级"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "防侧翻是隐患"
+          "reason": "科比6沾灰打滑"
         },
         "c19": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未出现于上下文"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "科比6碳板刚性不错"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "前掌气垫澎湃越踩越弹"
+          "polarity": "con",
+          "reason": "科比6久打支撑下滑"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说前掌弹但跑不动、脚被绑住"
+          "polarity": "pro",
+          "reason": "明确说Kobe6鞋面支撑足"
         },
         "c22": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文说造型很酷，支持颜值不错"
+          "polarity": "con",
+          "reason": "明确指Kobe6防侧翻隐患"
         },
         "c23": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定颜值很不错"
+          "reason": "科比6防侧翻正面评价"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "科比6前掌回弹正面"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "科比6前掌气垫澎湃"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "科6鞋型经典观赏性强"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "科比6道奇蛇鳞细节到位"
         }
       }
     },
     "claim_kinds": {
-      "perf": 15,
-      "config": 2,
+      "perf": 18,
+      "config": 1,
       "advice": 0,
-      "fit": 1,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 4
+      "off_dim": 8,
+      "raw": 2
     },
     "unknown_dims": 0,
-    "perf_claims": 15,
+    "perf_claims": 18,
     "covered_dims": 10,
     "thin_reason": null
   },

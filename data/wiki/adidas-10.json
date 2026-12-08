@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "AE 1",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:20+0000",
+  "generated_at": "2026-12-08T08:31:09+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "b011590184b7b785a7246409058e758e653466488ce80f4f2e3f1c401f35462d",
+  "evidence_hash": "4e5ca60363fc2fea50a90b606f4995b72abb57877c627e984eb8c63e106e2039",
   "corpus": {
-    "sources": 6,
-    "chars": 1730,
-    "rich_sources": 6
+    "sources": 11,
+    "chars": 2693,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "adidasAE 1汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：颜值。短板：包裹、轻量。",
+  "summary": "adidasAE 1汇总 11 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：回弹、颜值。短板：包裹、轻量、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -51,8 +51,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "不系紧鞋带有点掉后跟",
-          "quote": "不系紧鞋带我觉得有点掉后跟",
+          "text": "鞋带易掉，不系紧会掉后跟",
+          "quote": "鞋带得换一换太容易掉了。不系紧鞋带我觉得有点掉后跟",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
@@ -89,16 +89,26 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "评论(1赞)：平时穿耐克45码，这款应该怎么选 评论(1赞)：cut344码这个选什么合适呢 评论(1赞)：这个面会不会很容易磨损 评论(0赞)：掉跟吗",
+          "source_id": "S8",
+          "polarity": "con",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -115,24 +125,43 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "Nike S.T. Flare EP 抓地强悍，亮眼吸睛。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "打半天足底筋膜酸",
+          "quote": "打半天足底筋膜酸死了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -156,9 +185,18 @@
       "label": "回弹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全鞋引导加速突破",
+          "quote": "全鞋都在引导你加速突破",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -168,50 +206,65 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "配色出街打球都没问题，帅",
-          "quote": "这配色出街打球都没问题，实在是帅",
+          "text": "配色出街打球都没问题，很帅",
+          "quote": "这配色出街打球都没问题，实在是帅！",
           "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值质感并存",
+          "quote": "颜值质感并存",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     }
   },
   "controversies": [],
   "fit_notes": [
     {
       "text": "瘦脚穿合适但顶外小脚趾",
-      "quote": "瘦脚穿合适，不过需要大体重加持。为什么说瘦脚穿呢，因为非常顶外小脚趾头",
+      "quote": "非常顶外小脚趾头",
+      "source_id": "S4"
+    },
+    {
+      "text": "低帮正常码掉跟严重",
+      "quote": "正常码掉跟严重",
+      "source_id": "S4"
+    },
+    {
+      "text": "低帮小半码顶脚趾",
+      "quote": "小半码顶脚趾",
       "source_id": "S4"
     },
     {
       "text": "压脚背",
       "quote": "除了压脚背以外就没有明显的缺点了",
       "source_id": "S3"
-    },
-    {
-      "text": "拇外翻顶脚",
-      "quote": "拇外翻顶脚",
-      "source_id": "S6"
     }
   ],
   "best_for": [
+    "回弹",
     "颜值"
   ],
   "not_for": [
     "包裹",
-    "轻量"
+    "轻量",
+    "支撑"
   ],
   "caveats": [],
   "sources": [
@@ -224,7 +277,8 @@
       "published_at": "2024-01",
       "title": "Adidas AE 1实战测评:这双鞋一经发售就引起轩然大波到底什么来路？华子一代为什么能得到球鞋博主和球员们的一致好评？",
       "chars": 198,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -235,7 +289,8 @@
       "published_at": "2024-01",
       "title": "【ENZO】时隔8年 阿迪终于再次走在了前面：华子一代 (AE1) 实战测评",
       "chars": 306,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -246,7 +301,8 @@
       "published_at": "2024-01",
       "title": "【Sunzz潮课】未来战士！Adidas AE1 适合爱突破的后卫们！",
       "chars": 231,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -257,7 +313,8 @@
       "published_at": "2025-04",
       "title": "就打了五分钟，AE1缺点太明显",
       "chars": 223,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -268,7 +325,8 @@
       "published_at": "2026-11",
       "title": "“破格适配”阿迪达斯 AE 1 low实战测评",
       "chars": 169,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -279,35 +337,96 @@
       "published_at": "2025-01",
       "title": "【手工贴】手把手教你改善爱德华兹1代低帮（ae1 low）实战性能",
       "chars": 603,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5302686",
+      "platform": "识货",
+      "author": "球鞋榨汁机1991",
+      "author_id": "",
+      "published_at": "2025-06",
+      "title": "实物居然没有图片好看，不过穿搭完全没问题",
+      "chars": 167,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5321389",
+      "platform": "识货",
+      "author": "Islands梁",
+      "author_id": "",
+      "published_at": "2025-06",
+      "title": "颜值质感并存❗性价比还越来越高🔥AE 1低帮新配色",
+      "chars": 314,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6113171",
+      "platform": "识货",
+      "author": "别打扰我睡觉。",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "我的球场我做主",
+      "chars": 248,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5387157",
+      "platform": "识货",
+      "author": "韭菜oi",
+      "author_id": "",
+      "published_at": "2025-07",
+      "title": "颜值绝了❓Adidas 爱德华兹1代上脚体验❗",
+      "chars": 105,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5517364",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2025-10",
+      "title": "性价比愈发出色 三款颜值在线的低帮版AE1你选哪双？",
+      "chars": 129,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
+    "verified_claims": 7,
     "dropped_claims": 4,
     "usage": {
-      "prompt_tokens": 1926,
-      "completion_tokens": 801,
-      "total_tokens": 2727,
+      "prompt_tokens": 2683,
+      "completion_tokens": 979,
+      "total_tokens": 3662,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1926
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1403
     },
-    "latency_ms": 2829,
+    "latency_ms": 4052,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
+      "claims_checked": 11,
       "dropped": 4,
       "usage": {
-        "prompt_tokens": 3080,
-        "completion_tokens": 291,
-        "total_tokens": 3371,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3080
+        "prompt_tokens": 3841,
+        "completion_tokens": 385,
+        "total_tokens": 4226,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 3329
       },
-      "latency_ms": 1193,
+      "latency_ms": 3243,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -318,20 +437,20 @@
         "c2": {
           "about_target": false,
           "entailed": false,
-          "polarity": "con",
-          "reason": "引文指AE1 Low非目标款"
+          "polarity": "pro",
+          "reason": "说的是AE1 Low非目标款"
         },
         "c3": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "引文指AE1 Low非目标款"
-        },
-        "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称不系紧掉后跟"
+          "reason": "评论指出鞋带易掉掉跟"
+        },
+        "c4": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "说的是AE1 Low非目标款"
         },
         "c5": {
           "about_target": true,
@@ -343,41 +462,57 @@
           "about_target": false,
           "entailed": false,
           "polarity": "con",
-          "reason": "引文指AE1 Low非目标款"
+          "reason": "说的是AE1 Low非目标款"
         },
         "c7": {
           "about_target": false,
           "entailed": false,
           "polarity": "con",
-          "reason": "引文指AE1 Low非目标款"
+          "reason": "说的是AE1 Low非目标款"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "评论称足底筋膜酸"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论称帅且出街打球都行"
+          "reason": "引文正面肯定突破引导"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论夸配色帅"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确AE1低帮，正面评价颜值"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 4,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 0
+      "off_dim": 3,
+      "raw": 2
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
-    "耐磨",
     "透气",
-    "抓地",
     "支撑",
     "稳定",
     "回弹"

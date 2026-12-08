@@ -4,7 +4,7 @@
   "brand": "361°",
   "model": "禅4",
   "aliases": [],
-  "generated_at": "2026-12-04T06:24:59+0000",
+  "generated_at": "2026-12-08T08:31:30+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,48 +12,146 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ada3441c43237b626b0cc66e9748f2a055dd64ffd257f25251bededfbc63c61e",
+  "evidence_hash": "0b93815b9eae73e323b0533c84773d77220ec6cd80b102c071b54646b1ed80c1",
   "corpus": {
-    "sources": 3,
-    "chars": 963,
-    "rich_sources": 3
+    "sources": 8,
+    "chars": 2472,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "361°禅4汇总 3 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、包裹、支撑、稳定、颜值。",
+  "summary": "361°禅4汇总 8 个真实来源、19 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、透气、支撑、稳定、回弹、颜值。短板：轻量、耐磨、抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌Q弹超科技，脚感更澎湃",
-          "quote": "全掌的Q弹超科技，全新升级的中底脚感更为澎湃",
-          "source_id": "S3",
+          "text": "加厚全掌Q弹超，200斤不震脚",
+          "quote": "中底采用加厚的全掌Q弹超，200斤穿不震脚！",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感软弹，落地舒服",
+          "quote": "脚感很软弹",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "魔术贴加强鞋面包裹与支撑",
+          "quote": "魔术贴设计加强鞋面包裹与支撑",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中段魔术贴使包裹大大提升",
+          "quote": "中段加了魔术贴，包裹大大提升",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏负面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "42码480g，重量偏沉",
+          "quote": "42码480g",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "整体重量偏沉",
+          "quote": "其次是重量也偏沉",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重量有点大",
+          "quote": "但是重量有点打",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨差了一点",
+          "quote": "防滑和耐磨差了一点",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面强度可靠，中段绑带设计",
-          "quote": "强度与舒适性都是可靠的，包裹上有在中段做一个绑带设计",
-          "source_id": "S3",
+          "text": "鞋头针织材料更透气",
+          "quote": "鞋头采用针织材料，增强韧性同时更透气",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -62,67 +160,37 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防滑差了一点",
+          "quote": "防滑和耐磨差了一点",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "超大异形TPU抗扭片提供支撑保护",
@@ -133,12 +201,20 @@
           "kind": "perf"
         },
         {
-          "text": "内侧足弓TPU上翻，足弓支撑不错",
-          "quote": "内侧足弓有进行TPU上翻，足弓支撑表现不错",
-          "source_id": "S3",
+          "text": "足弓处超大异形TPU防侧翻更稳",
+          "quote": "足弓处搭载超大块异形TPU，防侧翻更稳更安全！",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
+        },
+        {
+          "text": "保护性很好，安全感强",
+          "quote": "保护性很好，上脚就有很强的安全感",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -151,21 +227,21 @@
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "稳定性比禅三好太多",
-          "quote": "稳定性会比禅三好太多",
+          "quote": "但是稳定性会比禅三好太多",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "整体扎实，大体重实战稳",
-          "quote": "一双稳的是真他奶奶离谱的大体重实战篮球鞋",
-          "source_id": "S3",
+          "text": "大底非常稳",
+          "quote": "而且非常的稳",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -179,38 +255,63 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "首发配色好看",
-          "quote": "都是贼好看的配色",
-          "source_id": "S3",
+          "text": "回弹达到60%以上",
+          "quote": "回弹达到60%以上",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有股Q弹的感觉",
+          "quote": "有股Q弹的感觉还不会震脑阔",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "冰刀配色颜值高",
+          "quote": "颜值上也是361°超高人气的“冰刀”配色",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值很好，出街实战皆可",
+          "quote": "鞋子颜值很好，适合大体重锋线，出街和实战都是不错的选择",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     }
   },
   "controversies": [],
@@ -221,19 +322,30 @@
       "source_id": "S3"
     },
     {
-      "text": "适合窄脚三号位",
-      "quote": "适合窄脚三号位",
-      "source_id": "S3"
+      "text": "不偏码，无半码按整码选",
+      "quote": "鞋子并不偏码，正常选择即可",
+      "source_id": "S4"
+    },
+    {
+      "text": "建议选大一码",
+      "quote": "建议选大一码！",
+      "source_id": "S6"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "透气",
     "支撑",
     "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "轻量",
+    "耐磨",
+    "抓地"
+  ],
   "caveats": [],
   "sources": [
     {
@@ -245,7 +357,8 @@
       "published_at": "2022-07",
       "title": "【庄维】361度禅4实战测评！定位清晰很重要，这代做到了吗？",
       "chars": 165,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -256,7 +369,8 @@
       "published_at": "2022-08",
       "title": "〖361°禅4〗滚筒型肉装锋线的黄金搭档？有点问题但是问题不大",
       "chars": 409,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -267,105 +381,238 @@
       "published_at": "2022-08",
       "title": "【鞋吧SHOW】「重装升级」｜361° 禅4篮球鞋开箱简评",
       "chars": 389,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2143289",
+      "platform": "识货",
+      "author": "DearLeon",
+      "author_id": "",
+      "published_at": "2022-08",
+      "title": "今年相册里的第一双鞋 | 361° 禅4 “冰刀”又帅又能打❗",
+      "chars": 685,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2144514",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2022-08",
+      "title": "酷似水花3？3开的禅4值不值得买？",
+      "chars": 274,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3633180",
+      "platform": "识货",
+      "author": "爱运动的迈尔斯",
+      "author_id": "",
+      "published_at": "2023-08",
+      "title": "239💰学生党夏日实战好鞋分享!!361° 禅4代 篮球鞋 白冰川蓝",
+      "chars": 378,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3715288",
+      "platform": "识货",
+      "author": "不游泳的兰教练",
+      "author_id": "",
+      "published_at": "2023-09",
+      "title": "361篮球鞋！",
+      "chars": 53,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3798208",
+      "platform": "识货",
+      "author": "ishose",
+      "author_id": "",
+      "published_at": "2023-11",
+      "title": "禅4",
+      "chars": 119,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 1,
+    "verified_claims": 19,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 1307,
-      "completion_tokens": 921,
-      "total_tokens": 2228,
+      "prompt_tokens": 2451,
+      "completion_tokens": 1398,
+      "total_tokens": 3849,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1307
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1811
     },
-    "latency_ms": 3261,
+    "latency_ms": 4798,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 1,
+      "claims_checked": 21,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 3073,
-        "completion_tokens": 274,
-        "total_tokens": 3347,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3073
+        "prompt_tokens": 6807,
+        "completion_tokens": 730,
+        "total_tokens": 7537,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 6423
       },
-      "latency_ms": 1045,
+      "latency_ms": 5171,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确禅4中底脚感澎湃"
+          "reason": "引文未提回弹60%"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "鞋面可靠且中段绑带"
+          "reason": "引文直接支持"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅给重量未评偏大"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "软弹落地舒服"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接称支撑保护"
+          "reason": "魔术贴加强包裹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "足弓支撑表现不错"
+          "reason": "包裹大大提升"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确优于禅三"
+          "polarity": "con",
+          "reason": "480g偏沉"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "总结称稳且适合大体重"
+          "polarity": "con",
+          "reason": "重量偏沉"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "重量有点大"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "耐磨差了一点"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "称配色贼好看"
+          "reason": "未明确目标鞋款"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确禅4冰刀配色，直接说更透气"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确禅4，直接说防滑差"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4开箱，直接说支撑保护"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4测评，直接说防侧翻稳"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4实战，直接说保护性好"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4简评，直接对比稳定性"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4分享，大底非常稳"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4冰刀，直接说回弹60%"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4代，直接说Q弹感"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅4冰刀，称超高人气的配色"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确肯定颜值"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 15,
       "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 3,
       "raw": 0
     },
-    "unknown_dims": 5,
-    "perf_claims": 5,
-    "covered_dims": 5,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "轻量",
-    "耐磨",
-    "透气",
-    "抓地",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

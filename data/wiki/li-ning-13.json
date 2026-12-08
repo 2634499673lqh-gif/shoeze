@@ -7,7 +7,7 @@
     "驭帅16",
     "驭帅 16"
   ],
-  "generated_at": "2026-12-03T07:50:42+0000",
+  "generated_at": "2026-12-08T08:46:45+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,52 +15,44 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a7f7a292234a7ece18b3a0aa9aa62ac9b3360dec3798e15ae4e4f4be8ac19c56",
+  "evidence_hash": "cd56d34f5b660e35b1d22a9be7871ebead6cbce31e1d0bc5fa592e8aefc4862c",
   "corpus": {
-    "sources": 7,
-    "chars": 2758,
-    "rich_sources": 7
+    "sources": 10,
+    "chars": 3745,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "李宁驭帅16汇总 7 个真实来源、20 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、耐磨、抓地、支撑、稳定、回弹。存在分歧：颜值。",
+  "summary": "李宁驭帅16汇总 10 个真实来源、24 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、耐磨、支撑、稳定、回弹。存在分歧：抓地、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "中底澎湃，缓震够用",
-          "quote": "我就很喜欢这种中底的澎湃感",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "全掌beng，脚感适合压马路",
-          "quote": "全掌beng 但不确定是哪一种类型的就是了，脚感很适合压马路",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "脚感偏软，缓震够用，适合大体重内线",
-          "quote": "鞋子的脚感整体来说偏软，缓震也够用，很适合大体重内线穿着",
+          "text": "缓震够用，适合大体重内线",
+          "quote": "缓震也够用，很适合大体重内线穿着",
           "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "不是极致缓震但刚刚好",
+          "quote": "不能说是极致的缓震和推进但都是刚刚好的",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 3,
-      "single_source": false,
-      "authors": 3,
-      "trust_weight": 2.85
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -78,16 +70,16 @@
           "kind": "perf"
         },
         {
-          "text": "包裹性鞋脚一体性很不错",
-          "quote": "包裹性鞋脚一体性很不错",
+          "text": "鞋带系紧后包裹很到位",
+          "quote": "鞋子实战过程中，在鞋带系紧之后，包裹很到位，很贴合双脚",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "系紧鞋带后包裹很到位",
-          "quote": "鞋子实战过程中，在鞋带系紧之后，包裹很到位，很贴合双脚",
+          "text": "中段动态绑定提供不错包裹",
+          "quote": "中段有两组动态绑定，拉紧鞋带可以提供很不错的包裹感",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
@@ -96,27 +88,27 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.85
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
       "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "43码421g，中等水平但合理",
+          "text": "43码421g，重量中等合理",
           "quote": "重量 43码421g，中等水平，但这个位置的话，这个重量还是蛮合理的就是了",
           "source_id": "S4",
-          "polarity": "neutral",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "43.5码430克，体感比实际更轻",
+          "text": "体感比实际重量更轻",
           "quote": "驭帅16穿在脚上时给我的重量体感比实际测出来的430克更轻",
           "source_id": "S6",
           "polarity": "pro",
@@ -126,9 +118,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.85
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -138,17 +130,17 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外底耐磨有提升",
-          "quote": "但抓地和耐磨都有提升",
-          "source_id": "S4",
+          "text": "外场半个月实战无明显磨损",
+          "quote": "半个月实战(几乎每天都打)，外底并未出现明显磨损",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "外场半个月无明显磨损",
-          "quote": "半个月实战(几乎每天都打)，外底并未出现明显磨损",
-          "source_id": "S7",
+          "text": "耐磨有提升",
+          "quote": "抓地和耐磨都有提升",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -156,9 +148,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.85
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -169,19 +161,19 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源一致偏正面",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "抓地表现相当棒",
+          "text": "木地板抓地相当棒",
           "quote": "抓地表现相当的棒！在木地板上全程都抓的特别特",
           "source_id": "S6",
           "polarity": "pro",
@@ -189,27 +181,35 @@
           "kind": "perf"
         },
         {
-          "text": "偏滑外场也未打滑",
-          "quote": "驭帅16目前没有发生过，也可能是由于我个人打法原因",
+          "text": "外场抓地好，未打滑",
+          "quote": "抓地也很好，半个月实战没有出现过打滑的现象",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "抓地和耐磨都有提升",
-          "quote": "但抓地和耐磨都有提升",
+          "text": "抓地有提升",
+          "quote": "抓地和耐磨都有提升",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "外底吸灰严重容易打滑",
+          "quote": "除了外底吸灰严重容易打滑",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "known",
-      "source_count": 2,
-      "single_source": false,
-      "authors": 2,
-      "trust_weight": 1.85
+      "coverage": "conflict",
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.6,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -219,17 +219,47 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "保护性整体很不错",
-          "quote": "保护性整体来说很不错",
+          "text": "抗扭很棒，弯折点没问题",
+          "quote": "抗扭灰常棒，而且弯折点没什么问题",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "保护性好，内线敢做动作",
+          "quote": "驭帅16是一双在内线让我很敢去做动作，保护性整体来说很不错",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "侧墙TPU加固，防侧翻没问题",
+          "quote": "侧墙有一整块TPU加固，防侧翻没问题",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         },
         {
-          "text": "抗扭很棒，弯折点没问题",
-          "quote": "抗扭灰常棒，而且弯折点没什么问题",
-          "source_id": "S4",
+          "text": "后掌环绕稳定装置，实战稳",
+          "quote": "后掌也做了环绕式稳定装置，实战中稳得一P",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -237,104 +267,119 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 1.0
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "抗扭很棒，弯折点没问题",
-          "quote": "抗扭灰常棒，而且弯折点没什么问题",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "前掌反馈不错",
-          "quote": "前掌反馈不错，就是后跟有点重",
+          "quote": "前掌反馈不错",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "中底澎湃感强",
+          "quote": "我就很喜欢这种中底的澎湃感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
-      "evidence_sources": 3,
+      "consensus": "4 个来源说法不一（2 正 / 3 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "颜值满分5分打3分",
-          "quote": "颜值 满分5分打分3分",
-          "source_id": "S4",
-          "polarity": "neutral",
+          "text": "颜值被吐槽像童鞋、臃肿",
+          "quote": "酷似童鞋的造型一言难尽，鞋型臃肿没有速度感",
+          "source_id": "S10",
+          "polarity": "con",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         },
         {
-          "text": "大包子屁股太丑",
-          "quote": "大包子屁股可实在是太丑辣！",
+          "text": "大包子屁股丑",
+          "quote": "大包子屁股可实在是太丑辣",
           "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "个人觉得颜值还算不错",
-          "quote": "而且个人觉得颜值也还算不错，并没有那么拉胯",
+          "text": "颜值3分，配色童话",
+          "quote": "颜值 满分5分打分3分，个人认为这个配色有点童话",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "个人觉得颜值还不错",
+          "quote": "个人觉得颜值也还算不错，并没有那么拉胯",
           "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "南海岸配色好看",
+          "quote": "南海岸是真的好看",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 3,
-      "single_source": false,
-      "authors": 3,
-      "trust_weight": 2.7
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.6,
+      "single_source": false
     }
   },
   "controversies": [
     {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地表现相当的棒！在木地板上全程都抓的特别特",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "除了外底吸灰严重容易打滑",
+        "source_id": "S10"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "而且个人觉得颜值也还算不错，并没有那么拉胯",
+        "quote": "个人觉得颜值也还算不错，并没有那么拉胯",
         "source_id": "S7"
       },
       "con": {
-        "quote": "大包子屁股可实在是太丑辣！",
-        "source_id": "S6"
+        "quote": "酷似童鞋的造型一言难尽，鞋型臃肿没有速度感",
+        "source_id": "S10"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -346,14 +391,19 @@
       "source_id": "S4"
     },
     {
+      "text": "窄鞋楦，大宽脚感知明显",
+      "quote": "驭帅16 是1933的窄鞋楦。对于普通人可能感受不大，但对于大宽脚来说感知很明显",
+      "source_id": "S2"
+    },
+    {
+      "text": "原鞋垫偏厚，可能卡小脚趾",
+      "quote": "鞋子的原鞋垫偏厚，初上脚可能会出现卡小脚趾的情况",
+      "source_id": "S7"
+    },
+    {
       "text": "足弓适合正常偏扁",
       "quote": "足弓适合正常偏扁",
       "source_id": "S4"
-    },
-    {
-      "text": "原鞋垫偏厚，初上脚可能卡小脚趾",
-      "quote": "鞋子的原鞋垫偏厚，初上脚可能会出现卡小脚趾的情况",
-      "source_id": "S7"
     }
   ],
   "best_for": [
@@ -361,13 +411,13 @@
     "包裹",
     "轻量",
     "耐磨",
-    "抓地",
     "支撑",
     "稳定",
     "回弹"
   ],
   "not_for": [],
   "caveats": [
+    "抓地",
     "颜值"
   ],
   "sources": [
@@ -375,249 +425,323 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV17L4y1T7ik",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2022-06",
       "title": "驭帅16开箱实战分享：这很安踏！",
       "chars": 256,
       "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1wY411T7sq",
       "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
       "published_at": "2022-06",
       "title": "李宁驭帅16实战评测！驭帅16悄么声儿上市了，“驭帅买单不买双”这个说法到底对不对？今天来带铁子们看一看！",
       "chars": 233,
       "rich": true,
-      "author": "叶全错_球鞋显V镜",
-      "author_id": "53432014"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1eN4y1c7f1",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2022-08",
       "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
       "chars": 322,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/read/cv18340500",
       "platform": "B站·专栏",
+      "author": "啥都会点的课代表Conrad",
+      "author_id": "419751187",
       "published_at": "2022-08",
       "title": "【ENZO】被颜值耽误的优质团队鞋？驭帅16实战测评",
       "chars": 381,
       "rich": true,
-      "author": "啥都会点的课代表Conrad",
-      "author_id": "419751187"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/read/cv17892826",
       "platform": "B站·专栏",
+      "author": "啥都不会的路西法",
+      "author_id": "652554603",
       "published_at": "2022-08",
       "title": "【无恰】驭帅16实战测评｜性能跟颜值一样拉跨？鞋楦改回宽脚",
       "chars": 410,
       "rich": true,
-      "author": "啥都不会的路西法",
-      "author_id": "652554603"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://m.hupu.com/bbs-share/54213960.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/54213960.html",
       "published_at": "2022-06",
       "title": "【球鞋日记】李宁 驭帅16 实战测评——比驭帅15还要水桶的全位置实战鞋",
       "chars": 601,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/54213960.html"
+      "asr": false
     },
     {
       "id": "S7",
       "url": "https://m.hupu.com/bbs-share/55413738.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/55413738.html",
       "published_at": "2022-09",
       "title": "驭帅16半个月外场实战体验",
       "chars": 555,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/55413738.html"
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2026100",
+      "platform": "识货",
+      "author": "爱打球的老师",
+      "author_id": "",
+      "published_at": "2022-05",
+      "title": "驭帅16开箱分享 加厚䨻很爽！全掌高配䨻？",
+      "chars": 407,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2077420",
+      "platform": "识货",
+      "author": "Casual随",
+      "author_id": "",
+      "published_at": "2022-06",
+      "title": "｜我是真没想到啊，16䨻居然越穿越舒服了?怎么难道是需要磨合吗?大家购买的时候注意尺码问题就可以了，继续长测，期待还能更加完美!今天的实战属实给到了惊喜!",
+      "chars": 266,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2095315",
+      "platform": "识货",
+      "author": "D总_说个鞋",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "400+全掌䨻！驭帅16值不值得买？",
+      "chars": 314,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 20,
-    "dropped_claims": 0,
+    "verified_claims": 24,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 2630,
-      "completion_tokens": 1408,
-      "total_tokens": 4038,
+      "prompt_tokens": 3438,
+      "completion_tokens": 1720,
+      "total_tokens": 5158,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2630
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 1390
     },
-    "latency_ms": 4353,
+    "latency_ms": 5995,
     "verifier": {
       "ok": true,
-      "claims_checked": 20,
-      "dropped": 0,
+      "claims_checked": 26,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 7775,
-        "completion_tokens": 702,
-        "total_tokens": 8477,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 7775
+        "prompt_tokens": 10287,
+        "completion_tokens": 886,
+        "total_tokens": 11173,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9903
       },
-      "latency_ms": 2650,
+      "latency_ms": 3758,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论明确说驭帅16中底澎湃"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅述厚度，未提软弹大体重"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "全掌beng且脚感适合压马路"
+          "reason": "原文明确支持"
         },
         "c3": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "原文明确偏软够用适合大体重"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未提前掌反馈"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说包裹与强度不错"
+          "reason": "原文直接支持"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定鞋脚一体性"
+          "reason": "原文直接支持"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说包裹到位"
+          "reason": "原文直接支持"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述重量数据与合理评价"
+          "polarity": "pro",
+          "reason": "原文直接支持"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称体感比430克更轻"
+          "reason": "原文直接支持"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说耐磨有提升"
+          "reason": "原文直接支持"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称外底无明显磨损"
+          "reason": "原文直接支持"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说抓地相当棒"
+          "reason": "明确说驭帅16抓地耐磨提升"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称偏滑外场未打滑"
+          "reason": "明确木地板抓地很棒"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说抓地有提升"
+          "reason": "外场抓地好未打滑"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定保护性"
+          "reason": "明确说抓地有提升"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文直接肯定抗扭弯折"
+          "polarity": "con",
+          "reason": "评论指出吸灰易打滑"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定抗扭弯折"
+          "reason": "抗扭棒弯折点没问题"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接说前掌反馈不错"
+          "reason": "保护性好内线敢做动作"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅给出评分未表褒贬"
+          "polarity": "pro",
+          "reason": "TPU加固防侧翻没问题"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原文直接批评屁股丑"
+          "polarity": "pro",
+          "reason": "后掌稳定装置实战稳"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称颜值还算不错"
+          "reason": "前掌反馈不错"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说喜欢该中底澎湃感"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接吐槽造型臃肿像童鞋"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直言大包子屁股丑"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文给3分并称配色童话"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称颜值还算不错"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称南海岸配色好看"
         }
       }
     },
     "claim_kinds": {
-      "perf": 16,
-      "config": 0,
+      "perf": 20,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 4,
+      "off_dim": 3,
       "raw": 0
     },
-    "unknown_dims": 3,
-    "perf_claims": 16,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 20,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "透气",
-    "稳定",
-    "回弹"
+    "透气"
   ]
 }

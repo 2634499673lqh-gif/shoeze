@@ -9,7 +9,7 @@
     "大三6",
     "big3 six"
   ],
-  "generated_at": "2026-12-08T04:34:42+0000",
+  "generated_at": "2026-12-08T08:44:48+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,34 +17,98 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "8436ca7bb4bfb2ed6f3a4cd39c076b92387d0bcd5dfdd1d855cd18b041ed903a",
+  "evidence_hash": "0a01f4d5d9126b8a82e0a24614f5c6d1a1de8952ac944fae90f568d30e17d67b",
   "corpus": {
-    "sources": 1,
-    "chars": 338,
-    "rich_sources": 1
+    "sources": 3,
+    "chars": 1089,
+    "rich_sources": 3
   },
   "status": "ok",
-  "summary": "361°BIG3 6.0汇总 1 个真实来源、9 条可核验说法（覆盖 5/10 维）。优势：耐磨。短板：支撑、稳定。存在分歧：缓震、抓地。",
+  "summary": "361°BIG3 6.0汇总 3 个真实来源、16 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、耐磨、透气、抓地、支撑、回弹、颜值。短板：缓震。存在分歧：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "缓震极限不高",
-          "quote": "但缓震极限不高",
+          "text": "缓震极限不高，只适合轻体重突破型",
+          "quote": "但缓震极限不高。只适合轻体中突破型选手穿着",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "推进感明确，缓震够用 中底采用三明治结构：全掌 CQT超临界发泡负责回弹，中层尼龙12推进板（DRIVE PLATE） 提供弹射助推，下层 QU!",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻做得不错",
+          "quote": "穿着鞋的防侧翻 做得不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "包裹方面，中段鞋带孔与鞋身热压的配合，在滑步、变向时能提供不错的锁定感。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         },
         {
-          "text": "中底场地感不错",
-          "quote": "中底场地感不错",
-          "source_id": "S1",
+          "quote": "前掌鞋楦偏宽，对宽脚选手相对友好。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "单只约370克，上脚负担小",
+          "quote": "单只重量控制在约 370克，上脚负担小",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -53,160 +117,187 @@
       "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "透气与包裹平衡得不错 鞋面采用高强度绞综材料或八字编织结构，相比前代更轻也更透气，夏季实战不至于过于闷脚。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "耐磨度OK",
+          "text": "外场耐磨度OK",
           "quote": "耐磨度也OK",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "全掌DIAMOND GRIP橡胶应对水泥地",
+          "quote": "全掌 DIAMOND GRIP 超耐磨橡胶",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "外场防滑没问题",
-          "quote": "防滑耐磨在实外场完全没有问题",
-          "source_id": "S1",
+          "text": "鞋面更轻更透气，夏季不闷脚",
+          "quote": "相比前代更轻也更透气，夏季实战不至于过于闷脚",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "内场出现多次大滑",
-          "quote": "但是在实内场我出现很多次大滑现象",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "网布鞋面透气",
+          "quote": "网布鞋面透气",
+          "source_id": "S3",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外场防滑没问题，内场多次打滑",
+          "quote": "防滑耐磨在实外场完全没有问题。耐磨度也OK 但是在实内场我出现很多次大滑现象",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "急停变向抓地表现突出",
+          "quote": "在急停、变向时抓地表现突出",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面多次穿着后明显松散",
-          "quote": "鞋面再多次穿着后 明显出现松散现象",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "后跟没有以前紧致",
-          "quote": "尤其是后跟位置没有以前那么紧致了",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "后跟TPU锁定系统结合港宝防掉跟",
+          "quote": "后跟则用 TPU锁定系统结合内置港宝与猫舌布",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "多区域TPU增强侧向支撑",
+          "quote": "多区域 TPU 的布置进一步增强了侧向支撑",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "稳定性与支撑到位 前掌外侧设有 TPU防侧翻结构，后跟则用 TPU锁定系统结合内置港宝与猫舌布，在牢牢锁住脚跟、减少掉跟的同时，也避免了卡跟腱的不适。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "后跟位置偏高，前低后高",
-          "quote": "但是后跟做的位位有点高了",
+          "text": "后跟偏高，前低后高明显",
+          "quote": "后跟做的位位有点高了。所以明显感觉到前面很低 后跟有点高起",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "明显感觉前面低后跟高",
-          "quote": "所以明显感觉到前面很低 后跟有点高起",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "低落差设计强化场地感",
+          "quote": "低落差的设计也强化了场地感和好跑的特性",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
+        {
+          "quote": "稳定性与支撑到位 前掌外侧设有 TPU防侧翻结构，后跟则用 TPU锁定系统结合内置港宝与猫舌布，在牢牢锁住脚跟、减少掉跟的同时，也避免了卡跟腱的不适。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
         {
           "quote": "穿着鞋的防侧翻 做得不错 但缓震极限不高。",
           "source_id": "S1",
@@ -219,70 +310,94 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌反馈软弹且助推感显著",
+          "quote": "前掌反馈软弹且助推感显著",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "尼龙12推进板提供弹射助推",
+          "quote": "中层尼龙12推进板（DRIVE PLATE） 提供弹射助推",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "仙客来粉、淡果绿两款配色颜值耐看",
+          "quote": "有仙客来粉、淡果绿两款配色，颜值耐看",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
+      "dim": "stability",
+      "topic": "稳定",
       "pro": {
-        "quote": "中底场地感不错",
-        "source_id": "S1"
+        "quote": "低落差的设计也强化了场地感和好跑的特性",
+        "source_id": "S2"
       },
       "con": {
-        "quote": "但缓震极限不高",
+        "quote": "后跟做的位位有点高了。所以明显感觉到前面很低 后跟有点高起",
         "source_id": "S1"
       },
-      "note": "同一来源前后说法不一"
-    },
-    {
-      "dim": "grip",
-      "topic": "抓地",
-      "pro": {
-        "quote": "防滑耐磨在实外场完全没有问题",
-        "source_id": "S1"
-      },
-      "con": {
-        "quote": "但是在实内场我出现很多次大滑现象",
-        "source_id": "S1"
-      },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "前掌鞋楦偏宽，对宽脚选手友好",
+      "quote": "前掌鞋楦偏宽，对宽脚选手相对友好",
+      "source_id": "S2"
+    }
+  ],
   "best_for": [
-    "耐磨"
+    "包裹",
+    "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹",
+    "颜值"
   ],
   "not_for": [
-    "支撑",
-    "稳定"
+    "缓震"
   ],
   "caveats": [
-    "缓震",
-    "抓地"
+    "稳定"
   ],
   "sources": [
     {
@@ -296,117 +411,182 @@
       "chars": 338,
       "rich": true,
       "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6121785",
+      "platform": "识货",
+      "author": "Albus23",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "361big3 6.0",
+      "chars": 559,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S3",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6133371",
+      "platform": "识货",
+      "author": "爱如潮水o0s5",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "百元档实战好鞋！361°Big3 6.0性价比拉满",
+      "chars": 192,
+      "rich": true,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 9,
-    "dropped_claims": 1,
+    "verified_claims": 16,
+    "dropped_claims": 2,
     "usage": {
-      "prompt_tokens": 860,
-      "completion_tokens": 787,
-      "total_tokens": 1647,
+      "prompt_tokens": 1427,
+      "completion_tokens": 1291,
+      "total_tokens": 2718,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 860
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 1171
     },
-    "latency_ms": 5119,
+    "latency_ms": 6141,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
-      "dropped": 1,
+      "claims_checked": 18,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 3177,
-        "completion_tokens": 342,
-        "total_tokens": 3519,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3177
+        "prompt_tokens": 7396,
+        "completion_tokens": 622,
+        "total_tokens": 8018,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 7140
       },
-      "latency_ms": 1261,
+      "latency_ms": 3576,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说大三6.0缓震极限不高"
+          "reason": "明确说缓震极限不高"
         },
         "c2": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "直接评价中底场地感不错"
-        },
-        "c3": {
-          "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "防侧翻非包裹维度"
+          "reason": "配置名词不能推出提升极限"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "配置描述不能推出保护放心"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接说耐磨度OK"
+          "reason": "原文肯定防侧翻不错"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "外场防滑没问题"
+          "reason": "原文直接支持重量轻"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "内场多次大滑"
+          "polarity": "pro",
+          "reason": "原文肯定耐磨度OK"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "鞋面松散属负面"
+          "polarity": "pro",
+          "reason": "原文称可应对水泥地"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "后跟不紧致属负面"
+          "polarity": "pro",
+          "reason": "原文肯定透气不闷脚"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "后跟偏高属负面"
+          "polarity": "pro",
+          "reason": "原文称网布鞋面透气"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "外场好内场滑，态度混合"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说抓地突出"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述后跟锁定"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说增强侧向支撑"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "前低后高属负面"
+          "reason": "引文指后跟偏高"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持低落差"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述前掌反馈"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述推进板"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说颜值耐看"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
-      "config": 1,
+      "perf": 12,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 4,
-      "raw": 1
+      "raw": 7
     },
-    "unknown_dims": 6,
-    "perf_claims": 4,
-    "covered_dims": 4,
+    "unknown_dims": 0,
+    "perf_claims": 12,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "透气",
-    "支撑",
-    "回弹",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "KD 18",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:33+0000",
+  "generated_at": "2026-12-08T08:33:39+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,48 +12,89 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "1d0b0eda57ee155854bd44d98927b02c618d07f93f3bc267724cc06658a1e9e6",
+  "evidence_hash": "a585caced01e98e3d78d00d22231fe10ac93a891c62c7062f9555a950cfc1620",
   "corpus": {
-    "sources": 5,
-    "chars": 1258,
-    "rich_sources": 4
+    "sources": 9,
+    "chars": 2339,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "耐克KD 18汇总 5 个真实来源、4 条可核验说法（覆盖 3/10 维）。优势：缓震、支撑、颜值。",
+  "summary": "耐克KD 18汇总 9 个真实来源、17 条可核验说法（覆盖 9/10 维）。优势：包裹、耐磨、抓地、支撑、稳定、回弹、颜值。短板：透气。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "脚感澎湃，适合喜欢该脚感的人群",
-          "quote": "喜欢脚感澎湃",
-          "source_id": "S1",
+          "text": "全掌Zoom Air缓震很顶，落地不震脑",
+          "quote": "全掌Zoom Air气垫，缓震是真的顶！起跳落地膝盖一点不震脑",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌Zoom加后跟Air，缓震支撑在线",
+          "quote": "前掌 Zoom Air + 后跟 Nike Air",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "评论称KD18配置下滑，非全掌Zoom",
+          "quote": "配置也一直在下滑，从13的前掌加全掌道14的全掌再到15 16 之后的前掌加后张sole",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "包裹提升，不掉跟",
+          "quote": "这次的包裹真的提升了不掉跟了",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹舒服，后跟锁定强",
+          "quote": "上脚的第一感受就是包裹特别舒服，不压脚背，后跟锁定感很强",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "锁定感强，宽脚建议大半码",
+          "quote": "包裹 ⭐⭐⭐⭐☆ 锁定感强，宽脚建议大半码",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "advice"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "lightweight": {
@@ -71,49 +112,76 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外底XDR耐磨，水泥地8小时无明显磨损",
+          "quote": "耐磨 ⭐⭐⭐⭐☆ 水泥地 8 小时+，纹路无明显磨损",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气一般，夏天打久了会闷",
+          "quote": "透气 ⭐⭐⭐☆☆ 夏天打久了会闷",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "水波纹大底抓地力超强，急停稳定",
+          "quote": "水波纹的大底，抓地力超强，急停变向很稳定",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋面两侧支撑和强度比上一代更好",
@@ -122,6 +190,14 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "中足TPU笼式支撑",
+          "quote": "中足 TPU 笼式支撑",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -132,49 +208,15 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面融入Terra Humara设计，复古味道拉满",
-          "quote": "鞋面融入了Terra Humara的设计风格，复古味道拉满",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "外观被形容为赛博机甲，好看",
-          "quote": "好看，赛博机甲",
-          "source_id": "S4",
+          "text": "急停变向稳定，说停就停",
+          "quote": "急停变向很稳定，说走就走说停就停",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -183,25 +225,115 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "启动有弹射感，脚感弹弹的",
+          "quote": "启动有弹射感，落地缓冲到位",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "急停跳投喜欢弹弹的脚感",
+          "quote": "我在做急停跳投的时候就特别喜欢这样弹弹的脚感",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋面融入Terra Humara复古风格，好感度超前作",
+          "quote": "鞋面融入了Terra Humara的设计风格，复古味道拉满",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "EYBL液态银配色很帅",
+          "quote": "液态银色真的很帅也比较少见",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "赛博机甲造型好看",
+          "quote": "好看，赛博机甲，依旧是nike的实战门面",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "全掌Zoom Air气垫，缓震是真的顶！起跳落地膝盖一点不震脑",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "配置也一直在下滑，从13的前掌加全掌道14的全掌再到15 16 之后的前掌加后张sole",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "适合中小型体重、投篮多于突破的锋线或后卫",
-      "quote": "整体适合中小型体重，喜欢脚感澎湃，投篮占比多于突破的锋线或者是后卫们穿着",
-      "source_id": "S1"
+      "text": "宽脚建议大半码",
+      "quote": "宽脚建议大半码",
+      "source_id": "S7"
     }
   ],
   "best_for": [
-    "缓震",
+    "包裹",
+    "耐磨",
+    "抓地",
     "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [],
-  "caveats": [],
+  "not_for": [
+    "透气"
+  ],
+  "caveats": [
+    "缓震"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -212,7 +344,8 @@
       "published_at": "2025-04",
       "title": "【Sunzz潮课】Nike KD18 没活硬整的签名鞋！",
       "chars": 278,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -223,7 +356,8 @@
       "published_at": "2025-05",
       "title": "【ENZO】KD18实战测评 + KD17 KD18对比测评",
       "chars": 259,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -234,7 +368,8 @@
       "published_at": "2025-05",
       "title": "鞋会开箱 Nike KD18 EYBL",
       "chars": 216,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -245,10 +380,47 @@
       "published_at": "2025-06",
       "title": "Nike唯一能打的新鞋？KD18实战测评：好看，赛博机甲，依旧是nike的实战门面",
       "chars": 437,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5210293",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2025-05",
+      "title": "新鞋零时差｜kd18EYBL市售了居然！",
+      "chars": 152,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5591629",
+      "platform": "识货",
+      "author": "Zyllll_阿力",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "KD18 EYBL上脚初体验｜绝美配色和炸裂脚感完美融合体",
+      "chars": 413,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5934395",
+      "platform": "识货",
+      "author": "大大怪真的帅",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "KD18 测评｜300 元价位学生党实战神器，值不值得买？",
+      "chars": 428,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1VpGcz6EdZ",
       "platform": "B站",
       "author": "S凹麦",
@@ -256,83 +428,168 @@
       "published_at": "2025-07",
       "title": "kd18实战测评！打爆二全必备神器！",
       "chars": 68,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6030224",
+      "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "开学6双Nike推荐❗平价好穿❗",
+      "chars": 88,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
+    "verified_claims": 17,
     "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 1458,
-      "completion_tokens": 648,
-      "total_tokens": 2106,
+      "prompt_tokens": 2302,
+      "completion_tokens": 1258,
+      "total_tokens": 3560,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1458
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1534
     },
-    "latency_ms": 2287,
+    "latency_ms": 4819,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
+      "claims_checked": 17,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1282,
-        "completion_tokens": 147,
-        "total_tokens": 1429,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1282
+        "prompt_tokens": 6018,
+        "completion_tokens": 552,
+        "total_tokens": 6570,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 5762
       },
-      "latency_ms": 765,
+      "latency_ms": 2913,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说KD18适合喜欢澎湃脚感"
+          "reason": "明确KD18，直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说支撑强度升级"
+          "reason": "配置加实战评价支持"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说KD18鞋面复古"
+          "polarity": "con",
+          "reason": "评论称配置下滑"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题直接说好看赛博机甲"
+          "reason": "明确KD18包裹提升"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KD18包裹舒服"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "测评明确锁定感强"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "耐磨实测支持"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "透气差为负面"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地力超强直接支持"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑升级直接支持"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定稳定"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定弹射感"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定弹弹脚感"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定颜值"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定配色"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确肯定好看"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
-      "advice": 0,
-      "fit": 0,
+      "perf": 11,
+      "config": 1,
+      "advice": 1,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 3,
       "raw": 0
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 1,
+    "perf_claims": 11,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "耐磨",
-    "透气",
-    "抓地",
-    "稳定",
-    "回弹"
+    "轻量"
   ]
 }

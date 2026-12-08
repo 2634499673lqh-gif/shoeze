@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Kobe 4 Protro",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:29+0000",
+  "generated_at": "2026-12-08T08:34:33+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,21 +12,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "b00ef8f598f8264f48860748a48de521f403734bd5287640aead0d2bb4f27d33",
+  "evidence_hash": "f56a062d81911cf15c697a12157cf7a86749f5d6ce96c4f308f045916d3036a4",
   "corpus": {
-    "sources": 9,
-    "chars": 1811,
-    "rich_sources": 4
+    "sources": 13,
+    "chars": 3008,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克Kobe 4 Protro汇总 9 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：缓震、抓地、回弹。存在分歧：耐磨。",
+  "summary": "耐克Kobe 4 Protro汇总 13 个真实来源、21 条可核验说法（覆盖 8/10 维）。优势：包裹、抓地、支撑、回弹、颜值。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.5,
-      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 3,
+      "level": "mixed",
+      "confidence": 0.7,
+      "consensus": "4 个来源说法不一（3 正 / 1 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "后掌软弹，小体重缓震够用",
@@ -37,74 +37,64 @@
           "kind": "perf"
         },
         {
-          "text": "复刻砍掉前掌lunar，保留后掌马蹄形zoom",
-          "quote": "科4protro是砍掉了前掌的lunar，保留了后掌的马蹄形zoom",
-          "source_id": "S9",
+          "text": "取消前掌Lunar仅保留后掌马蹄形Zoom",
+          "quote": "取消了元年前掌的Lunar仅保留后掌马蹄形Zoom Air气垫",
+          "source_id": "S7",
           "polarity": "neutral",
           "verified": true,
           "kind": "config"
         },
         {
-          "text": "适合对后掌缓震有要求的后卫锋线",
-          "quote": "整体适合有点体重，对后掌缓震有要求",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
-      "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "抓地没问题但断纹路没招",
-          "quote": "抓地真的没问题，但是断纹路真的没招",
-          "source_id": "S4",
+          "text": "后掌缓震软弹适中，前掌贴地反馈直接",
+          "quote": "后掌缓震软弹适中，前掌贴地感极佳反馈直接而且比元年更软",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "麂皮实战三场部分泛白",
-          "quote": "这个鞋子我实战了三场，麂皮就有部分泛白了",
+          "text": "150斤后跟Zoom缓震够用",
+          "quote": "后跟Zoom Air加足弓碳板，我150斤缓震够用",
           "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "前掌衰减后高落差对胫骨前肌压力大",
+          "quote": "科比4前掌衰减后的高落差对胫骨前肌压力大",
+          "source_id": "S4",
           "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "穿开后包裹感十足",
+          "quote": "不过现在穿开后包裹感十足",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋脚一体性强，感觉不到鞋的存在",
+          "quote": "尤其是鞋脚一体性方面，感觉不到鞋的存在，完全是脚的延伸",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
@@ -112,29 +102,125 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 1.0,
       "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "低帮轻量化设计",
+          "quote": "低帮轻量化设计",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "人字纹外底防滑耐磨，室内木地板急停干脆，后跟Zoom Air加足弓碳板，我150斤缓震够用、抗扭在线，前掌贴地启动不拖沓，轻中等体重后卫贴脚首选。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 4,
+      "claims": [
+        {
+          "text": "外底耐磨一般，别死磕水泥地",
+          "quote": "外底耐磨一般，别死磕水泥地",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "人字纹外底防滑耐磨",
+          "quote": "人字纹外底防滑耐磨",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地没问题但断纹路没招",
+          "quote": "抓地真的没问题，但是断纹路真的没招",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐用性是大问题",
+          "quote": "耐用性是大问题",
+          "source_id": "S13",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "上场实测穿着感受不错，面料透气，长时间跑动也不会闷脚。",
+          "source_id": "S5",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "室内木地板急停干脆",
+          "quote": "室内木地板急停干脆",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "抓地真的没问题",
           "quote": "抓地真的没问题",
@@ -144,24 +230,51 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "足弓碳板抗扭在线",
+          "quote": "足弓碳板，我150斤缓震够用、抗扭在线",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "后掌Zoom加足弓碳板",
+          "quote": "后掌Zoom气垫+足弓碳板",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "人字纹外底防滑耐磨，室内木地板急停干脆，后跟Zoom Air加足弓碳板，我150斤缓震够用、抗扭在线，前掌贴地启动不拖沓，轻中等体重后卫贴脚首选。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -190,8 +303,8 @@
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "前掌启动感很好",
@@ -200,57 +313,111 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "启动干脆利落",
+          "quote": "启动干脆利落",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌贴地启动不拖沓",
+          "quote": "前掌贴地启动不拖沓",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "亮黄渐变鞋面够炸，低帮轮廓利落",
+          "quote": "亮黄渐变鞋面够炸，黑色Swoosh压住浮夸，低帮轮廓利落百搭",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "颜值和意义都很行",
+          "quote": "但从颜值依旧意义来说依旧很行",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "后掌软弹 前掌启动感很好 缓震对于我这种小体重也完全够用",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "科比4前掌衰减后的高落差对胫骨前肌压力大",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "抓地真的没问题，但是断纹路真的没招",
-        "source_id": "S4"
+        "quote": "人字纹外底防滑耐磨",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "这个鞋子我实战了三场，麂皮就有部分泛白了",
-        "source_id": "S8"
+        "quote": "外底耐磨一般，别死磕水泥地",
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "鞋舌偏窄，初上脚紧致，穿开后包裹足",
+      "text": "鞋楦偏窄，宽脚高脚背要试穿",
+      "quote": "鞋楦偏窄，宽脚高脚背要试穿",
+      "source_id": "S7"
+    },
+    {
+      "text": "鞋舌偏窄，刚上脚很紧致",
       "quote": "可能是鞋舌偏窄一丢丢吧 我刚上脚是时候很紧致",
       "source_id": "S2"
     }
   ],
   "best_for": [
-    "缓震",
+    "包裹",
     "抓地",
-    "回弹"
+    "支撑",
+    "回弹",
+    "颜值"
   ],
   "not_for": [],
   "caveats": [
+    "缓震",
     "耐磨"
   ],
   "sources": [
@@ -263,7 +430,8 @@
       "published_at": "2019-02",
       "title": "Zoom Kobe4 开箱+拆解：减配实锤，这次耐克复刻的科比4，有什么资格叫Protro?",
       "chars": 378,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -274,7 +442,8 @@
       "published_at": "2019-07",
       "title": "【ENZO】Kobe 4 Protro实战测评——十年前的设计，至今依然难以超越！",
       "chars": 431,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -285,7 +454,8 @@
       "published_at": "2025-07",
       "title": "【Sunzz潮课】Nike Kobe4 曾经的白月光现在的实战真神！",
       "chars": 190,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -296,10 +466,59 @@
       "published_at": "2026-05",
       "title": "【安择】历史最长视频。科比4实战测评。去魅长测。",
       "chars": 352,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6135265",
+      "platform": "识货",
+      "author": "用户27493328",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "鞋袜搭配指南丨尺码表也能当装饰？！",
+      "chars": 197,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6142650",
+      "platform": "识货",
+      "author": "haohao4868",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "✨贝壳头与低帮传奇，两双经典球鞋脚感对比😎👍🔥",
+      "chars": 352,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6159668",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "近年复刻的科比鞋王盘点，为什么 Kobe 4 CHBL必须单独说？",
+      "chars": 381,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6161704",
+      "platform": "识货",
+      "author": "爱球鞋的赵善人",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "鞋王气质藏不住❕Kobe 4 Protro CHBL上脚即是焦点",
+      "chars": 267,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1m4411P7dW",
       "platform": "B站",
       "author": "Jeffrey柯基",
@@ -307,10 +526,11 @@
       "published_at": "2019-06",
       "title": "开箱初潮~KOBE 4 Protro\"及时行乐\"",
       "chars": 73,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1x4411Z7zp",
       "platform": "B站",
       "author": "dddongcy",
@@ -318,10 +538,11 @@
       "published_at": "2019-08",
       "title": "科比Zk4 protro 季后赛配色开箱",
       "chars": 46,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1H4411R7XS",
       "platform": "B站",
       "author": "高胜禹Jammy",
@@ -329,10 +550,11 @@
       "published_at": "2019-08",
       "title": "真的减配？还是十年前的味道？Nike Kobe 4 Protro实战测评",
       "chars": 83,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1gw41177H7",
       "platform": "B站",
       "author": "小帅也是科比的球迷",
@@ -340,10 +562,11 @@
       "published_at": "2024-01",
       "title": "兜兜转转终于满意了，科比4黑曼巴开箱～这是目前可以买到的最便宜的科比4了",
       "chars": 123,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1rehQ6fEyx",
       "platform": "B站",
       "author": "洪哥爱运动",
@@ -351,105 +574,184 @@
       "published_at": "2026-09",
       "title": "科比4 Protro实战测评，耐用性是大问题，很适合投射党",
       "chars": 135,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 21,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2006,
-      "completion_tokens": 803,
-      "total_tokens": 2809,
+      "prompt_tokens": 2915,
+      "completion_tokens": 1484,
+      "total_tokens": 4399,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2006
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 2019
     },
-    "latency_ms": 2882,
+    "latency_ms": 4972,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
+      "claims_checked": 22,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 2181,
-        "completion_tokens": 299,
-        "total_tokens": 2480,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2181
+        "prompt_tokens": 7074,
+        "completion_tokens": 759,
+        "total_tokens": 7833,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 6306
       },
-      "latency_ms": 1311,
+      "latency_ms": 5833,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Kobe4季后赛配色，后掌软弹缓震够用"
+          "reason": "明确Kobe4季后赛配色实战感受"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述配置，未评价性能"
+          "reason": "描述配置，未评价好坏"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说适合对后掌缓震有要求"
+          "reason": "直接描述缓震正面表现"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "标题非正文，评论未提耐用性"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确体重下缓震够用"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抓地没问题，断纹路为负面但结论仅抓地"
+          "polarity": "con",
+          "reason": "指出衰减后落差压力大"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "麂皮泛白属耐用负面"
+          "polarity": "pro",
+          "reason": "穿开后包裹正面评价"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确抓地没问题"
+          "reason": "评论肯定鞋脚一体性"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述低帮轻量配置"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "体重适配非轻量事实"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确耐磨一般负面"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "明确前掌启动感很好"
+          "reason": "明确说该鞋人字纹防滑耐磨"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "抓地好但断纹路负面"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题直指耐用性大问题"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说室内急停干脆"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确抓地没问题"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "碳板抗扭在线正面"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述配置未评价"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称前掌启动感好"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确启动干脆利落"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确前掌启动不拖沓"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确评价该鞋颜值"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定颜值与意义"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 1,
+      "perf": 13,
+      "config": 2,
       "advice": 0,
-      "fit": 0,
+      "fit": 3,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 1
+      "off_dim": 3,
+      "raw": 4
     },
-    "unknown_dims": 5,
-    "perf_claims": 5,
-    "covered_dims": 5,
+    "unknown_dims": 0,
+    "perf_claims": 13,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "透气",
-    "支撑",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

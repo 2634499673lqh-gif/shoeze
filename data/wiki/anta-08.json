@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "轻狂5",
   "aliases": [],
-  "generated_at": "2026-12-04T08:55:15+0000",
+  "generated_at": "2026-12-08T08:35:03+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,62 +12,67 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "49870c9cb7401aea7557733192b677f8974b938c945e742819c2a1fba2e277b3",
+  "evidence_hash": "af3040546d06a3e8910a86125c65c2a1bc66dff50585226e2155a80a1fa6882d",
   "corpus": {
-    "sources": 4,
-    "chars": 869,
+    "sources": 8,
+    "chars": 1280,
     "rich_sources": 3
   },
   "status": "ok",
-  "summary": "安踏轻狂5汇总 4 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：轻量、透气、支撑。短板：包裹、耐磨。",
+  "summary": "安踏轻狂5汇总 8 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：轻量、透气、支撑、颜值。短板：包裹、耐磨、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "氮80中底配置",
+          "quote": "氮80中底，加上黑金狼爪状碳板",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "另外就是中底初上脚稳定性一般，有一定的磨合期！",
+          "source_id": "S7",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "上脚的包裹感很舒服，软弹但不塌，打球的时候蹬地发力很跟脚，抓地力也够，打全场下来脚也不酸。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "取消内衬导致包裹松垮或顶脚磨脚",
-          "quote": "工程网布鞋面取消内衬包裹感受直接烂完，不是松垮就是顶脚磨脚",
+          "text": "取消内衬导致包裹烂",
+          "quote": "工程网布鞋面取消内衬包裹感受直接烂完",
           "source_id": "S2",
           "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "42.5码仅300克出头，重量轻",
-          "quote": "整个42.5码只有300克出头的重量",
-          "source_id": "S1",
-          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -75,18 +80,56 @@
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
+      "trust_weight": 1.65,
       "single_source": false,
       "raw_evidence": [
         {
-          "quote": "然后轻狂5的大底是ltr液态橡胶，比较软，很不耐磨，参考瞬息3。",
-          "source_id": "S3",
-          "polarity": "con",
+          "quote": "上脚的包裹感很舒服，软弹但不塌，打球的时候蹬地发力很跟脚，抓地力也够，打全场下来脚也不酸。",
+          "source_id": "S8",
+          "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面（另有 2 条中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "42.5码仅300克出头",
+          "quote": "整个42.5码只有300克出头的重量",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上脚几乎无负重感",
+          "quote": "上脚几乎感觉不到什么负重感",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "42.5码约300克",
+          "quote": "42.5刚刚300克左右",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -96,7 +139,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "大底液态橡胶较软，很不耐磨",
+          "text": "大底液态橡胶软且很不耐磨",
           "quote": "轻狂5的大底是ltr液态橡胶，比较软，很不耐磨",
           "source_id": "S3",
           "polarity": "con",
@@ -118,8 +161,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面透气性有保证",
-          "quote": "保证了鞋子整体的透气性",
+          "text": "保证整体透气性",
+          "quote": "保证了鞋子整体的透气性的同时也保证了强度没有那么低",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
@@ -134,16 +177,26 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "上脚的包裹感很舒服，软弹但不塌，打球的时候蹬地发力很跟脚，抓地力也够，打全场下来脚也不酸。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
@@ -153,20 +206,12 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "四爪碳板使整体刚性强",
+          "text": "四爪碳板整体刚性强",
           "quote": "四爪型的碳板设计，鞋子整体的刚性是比较强的",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
-        },
-        {
-          "text": "前掌弯折点设计合理",
-          "quote": "没有因为整个球鞋碳板过于刚性，导致弯折点靠前或者靠后",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -195,15 +240,24 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底初上脚稳定性一般",
+          "quote": "中底初上脚稳定性一般，有一定的磨合期",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "bounce": {
@@ -214,14 +268,22 @@
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
           "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "上脚的包裹感很舒服，软弹但不塌，打球的时候蹬地发力很跟脚，抓地力也够，打全场下来脚也不酸。",
+          "source_id": "S8",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -233,9 +295,18 @@
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "白金色鞋面干净百搭",
+          "quote": "白金色的鞋面很干净，日常搭牛仔裤、运动裤都不违和",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -244,15 +315,28 @@
     }
   },
   "controversies": [],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "取消内衬易松垮或顶脚磨脚",
+      "quote": "不是松垮就是顶脚磨脚",
+      "source_id": "S2"
+    },
+    {
+      "text": "全掌碳板刚性强挑选手",
+      "quote": "全掌碳板刚性太过强劲，弯折比较费劲儿挺挑选手的",
+      "source_id": "S7"
+    }
+  ],
   "best_for": [
     "轻量",
     "透气",
-    "支撑"
+    "支撑",
+    "颜值"
   ],
   "not_for": [
     "包裹",
-    "耐磨"
+    "耐磨",
+    "稳定"
   ],
   "caveats": [],
   "sources": [
@@ -265,7 +349,8 @@
       "published_at": "2025-03",
       "title": "安踏轻狂5开箱简评：轻，刚性强，透气",
       "chars": 222,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -276,7 +361,8 @@
       "published_at": "2026-06",
       "title": "安踏轻狂5，避雷",
       "chars": 235,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -287,7 +373,8 @@
       "published_at": "2026-11",
       "title": "#安踏轻狂5， 顶级性价比，顶级弹性，高阶强度，能驾驭的话真的巨好 #篮球鞋打羽毛球",
       "chars": 358,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -298,92 +385,186 @@
       "published_at": "2026-03",
       "title": "篮球鞋跑鞋化到底行不行？安踏轻狂5篮球鞋开箱测评",
       "chars": 54,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5747506",
+      "platform": "识货",
+      "author": "爱说鞋的拉梅洛",
+      "author_id": "",
+      "published_at": "2026-03",
+      "title": "CUBAL主力战靴！谁说轻狂5是小伽马？",
+      "chars": 130,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5935438",
+      "platform": "识货",
+      "author": "第六生产队i",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "百元档轻量球鞋❗️优缺点很明显❓",
+      "chars": 65,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5937626",
+      "platform": "识货",
+      "author": "四夕好菜",
+      "author_id": "",
+      "published_at": "2026-07",
+      "title": "WOW鞋狗来了｜轻狂5不是这么好驾驭⁉️",
+      "chars": 95,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6108198",
+      "platform": "识货",
+      "author": "司空震sour",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "打球通勤都能穿的一双安踏球鞋❗️✨",
+      "chars": 121,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
-    "dropped_claims": 0,
+    "verified_claims": 10,
+    "dropped_claims": 4,
     "usage": {
-      "prompt_tokens": 1312,
-      "completion_tokens": 700,
-      "total_tokens": 2012,
+      "prompt_tokens": 1710,
+      "completion_tokens": 1065,
+      "total_tokens": 2775,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 640
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1312
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1070
     },
-    "latency_ms": 1982,
+    "latency_ms": 3754,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
-      "dropped": 0,
+      "claims_checked": 14,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 1740,
-        "completion_tokens": 198,
-        "total_tokens": 1938,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1612
+        "prompt_tokens": 3238,
+        "completion_tokens": 481,
+        "total_tokens": 3719,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 2982
       },
-      "latency_ms": 787,
+      "latency_ms": 2729,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说轻狂5包裹差"
+          "polarity": "neutral",
+          "reason": "明确说轻狂5配置"
         },
         "c2": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确克重轻"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确鞋款且软弹指包裹"
         },
         "c3": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "明确说不耐磨"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确鞋款"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说透气有保证"
+          "polarity": "con",
+          "reason": "明确轻狂5包裹差"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说刚性强"
+          "polarity": "neutral",
+          "reason": "明确轻狂5重量数据"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说弯折点合理"
+          "reason": "明确轻狂5轻量"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "明确轻狂5重量数据"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确轻狂5不耐磨"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确轻狂5透气"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确鞋款"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说轻狂5碳板刚性强"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "直接说初上脚稳定性一般"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题口号非性能事实"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说白金鞋面干净百搭"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
-      "config": 1,
+      "perf": 6,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 4
+      "off_dim": 2,
+      "raw": 8
     },
-    "unknown_dims": 4,
-    "perf_claims": 4,
-    "covered_dims": 6,
+    "unknown_dims": 1,
+    "perf_claims": 6,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "抓地",
-    "稳定",
     "颜值"
   ]
 }

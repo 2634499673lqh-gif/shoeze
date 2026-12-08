@@ -8,7 +8,7 @@
     "kd15",
     "杜兰特15"
   ],
-  "generated_at": "2026-12-08T02:17:28+0000",
+  "generated_at": "2026-12-08T08:48:20+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,24 +16,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "4cb06c3f1d77f07499e486b0f3d6673d7cf6cb0adcd08f1d7e8a0ac53d0b1c40",
+  "evidence_hash": "735b3f1a71882405ea648199ea67441663832a932d274ca1961bdefbee0b3e8e",
   "corpus": {
-    "sources": 9,
-    "chars": 2246,
-    "rich_sources": 7
+    "sources": 10,
+    "chars": 2968,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克KD 15汇总 9 个真实来源、10 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑。短板：耐磨。存在分歧：稳定。",
+  "summary": "耐克KD 15汇总 10 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：缓震、抓地。短板：耐磨。存在分歧：包裹、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌气垫弹性明显，后掌气垫加react双重缓震",
+          "text": "前掌气垫弹性明显，后掌气垫加React双重缓震",
           "quote": "前掌能明显感觉到气垫的弹性，后掌能感觉到气垫和react泡棉双重缓震",
           "source_id": "S6",
           "polarity": "pro",
@@ -41,54 +41,82 @@
           "kind": "perf"
         },
         {
-          "text": "后跟缓震更舒服",
-          "quote": "后跟缓震更舒服",
-          "source_id": "S6",
+          "text": "全掌ZoomStrobel加全掌React，脚感顶级软弹",
+          "quote": "全掌ZOOMSTROBEL➕全掌REACT，是KD喜欢的软弹脚感",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "急停时没有脚要飞出去的感觉",
-          "quote": "感觉没有脚要飞出去的感觉",
+          "text": "半内靴设计能包住脚，正常横移没问题",
+          "quote": "有半内靴设计，感觉能包住脚，正常横移没啥问题",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
+        },
+        {
+          "text": "后跟包裹锁定不够强，后跟无多余海绵填充",
+          "quote": "KD15的后跟包裹锁定确实不够强！",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这个鞋面的贴合度和舒适的我很喜欢的！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "一个是后跟没有多余的海绵填充，不过是做了内扣处理，我平时穿耐克42.5和43两个尺码，这双直接穿的42.5➕摩擦力强的精英袜，没有掉跟！",
+          "source_id": "S8",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
@@ -98,7 +126,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "纹路比较软，感觉不太耐磨",
+          "text": "鞋底纹路较软，感觉不太耐磨",
           "quote": "纹路比较软，感觉不太耐磨",
           "source_id": "S6",
           "polarity": "con",
@@ -133,7 +161,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "室内塑胶场地抓地稳",
+          "text": "室内塑胶场地抓地稳，摩擦声明显",
           "quote": "抓地在室内塑胶场地稳得一批",
           "source_id": "S6",
           "polarity": "pro",
@@ -141,12 +169,12 @@
           "kind": "perf"
         },
         {
-          "text": "磨合后摩擦声明显，抓地满意",
-          "quote": "KD15在地上蹭两下吱吱吱的声音就出来了，非常悦耳",
+          "text": "抓地表现非常棒，令人满意",
+          "quote": "抓地这次我很满意，非常棒！",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -157,9 +185,9 @@
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
         {
@@ -171,10 +199,10 @@
           "kind": "perf"
         },
         {
-          "text": "半内靴设计能包住脚",
-          "quote": "有半内靴设计，感觉能包住脚",
+          "text": "鞋面强度摸着一般，防侧翻角基本没有",
+          "quote": "防侧翻角基本没有",
           "source_id": "S6",
-          "polarity": "pro",
+          "polarity": "con",
           "verified": true,
           "kind": "config"
         }
@@ -189,24 +217,24 @@
       "label": "稳定",
       "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "整双鞋重心稍微有点高",
-          "quote": "整双鞋的重心稍微有点高",
+          "quote": "整双鞋的重心稍微有点高！",
           "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "正常横移没啥问题",
-          "quote": "正常横移没啥问题",
-          "source_id": "S6",
+          "text": "中底抗扭没毛病，自然弯折点合理",
+          "quote": "中底抗扭KD15也绝对是没毛病的",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -217,57 +245,118 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "👍顶级的缓震配置，近几代惯用的全掌ZOOMSTROBEL➕全掌REACT，是KD喜欢的软弹脚感，对于大众喜欢舒适脚感的小伙伴没有任何可挑或者踩不动的说法！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外观不被大众看好，但好配色能拯救",
+          "quote": "在15如此不被大众看好的外观下，一个好配色调控是真的可以完全拯救一双鞋的",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "stability",
-      "topic": "稳定",
+      "dim": "containment",
+      "topic": "包裹",
       "pro": {
-        "quote": "正常横移没啥问题",
+        "quote": "有半内靴设计，感觉能包住脚，正常横移没啥问题",
         "source_id": "S6"
       },
       "con": {
-        "quote": "整双鞋的重心稍微有点高",
+        "quote": "KD15的后跟包裹锁定确实不够强！",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "鞋底和侧面都有tpu 抗扭片，稳得一批",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "防侧翻角基本没有",
         "source_id": "S6"
       },
       "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "中底抗扭KD15也绝对是没毛病的",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "整双鞋的重心稍微有点高！",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "后跟包裹锁定不够强，建议先行试穿",
+      "quote": "建议先行试穿",
+      "source_id": "S8"
+    },
+    {
+      "text": "瘦脚可适当选择小半码",
+      "quote": "瘦脚可适当选择小半码",
+      "source_id": "S8"
+    },
+    {
+      "text": "正常脚型正常买，有掉跟则劝退",
+      "quote": "其余脚型正常买或者买大半码有掉跟的话那就劝退了吧",
+      "source_id": "S8"
+    }
+  ],
   "best_for": [
     "缓震",
-    "包裹",
-    "抓地",
-    "支撑"
+    "抓地"
   ],
   "not_for": [
     "耐磨"
   ],
   "caveats": [
+    "包裹",
+    "支撑",
     "稳定"
   ],
   "sources": [
@@ -280,7 +369,8 @@
       "published_at": "2022-06",
       "title": "【ENZO】KD15实战测评：杜兰特也要被放弃了吗？",
       "chars": 268,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -291,7 +381,8 @@
       "published_at": "2022-06",
       "title": "KD15实战测评：总的感觉就是平庸甚至有点担忧，借我5分21秒，看完你就知道了！",
       "chars": 254,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -302,7 +393,8 @@
       "published_at": "2022-07",
       "title": "杜兰特最爱的KD15，可能不适合你  |  KD15实战测评",
       "chars": 206,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -313,7 +405,8 @@
       "published_at": "2022-07",
       "title": "Nike KD 15实战测评！网上对KD15的褒贬不一，那今天实战完之后来说说我对它的看法！",
       "chars": 184,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -324,7 +417,8 @@
       "published_at": "2026-09",
       "title": "【Sunzz潮课】有点冤枉 Nike KD15 没有对比就没有伤害！",
       "chars": 260,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -335,7 +429,8 @@
       "published_at": "2022-10",
       "title": "杜兰特最爱的KD15，可能不适合你  |  KD15实战测评",
       "chars": 461,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -346,10 +441,23 @@
       "published_at": "2022-10",
       "title": "Nike KD 15实战测评！网上对KD15的褒贬不一，那今天实战完之后来...",
       "chars": 471,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2292579",
+      "platform": "识货",
+      "author": "剁手TALKSHOE",
+      "author_id": "",
+      "published_at": "2022-11",
+      "title": "KD15乳腺癌上脚｜购买建议",
+      "chars": 722,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1Zr4y1s7eY",
       "platform": "B站",
       "author": "奉天Manu",
@@ -357,10 +465,11 @@
       "published_at": "2022-05",
       "title": "Kd15测评",
       "chars": 18,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1hW4y167Bw",
       "platform": "B站",
       "author": "S凹麦",
@@ -368,123 +477,132 @@
       "published_at": "2022-06",
       "title": "kd15代实战测评：全能战靴！射手御用！",
       "chars": 124,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 10,
+    "verified_claims": 12,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2310,
-      "completion_tokens": 876,
-      "total_tokens": 3186,
+      "prompt_tokens": 2795,
+      "completion_tokens": 1149,
+      "total_tokens": 3944,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2310
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 1259
     },
-    "latency_ms": 3215,
+    "latency_ms": 3728,
     "verifier": {
       "ok": true,
-      "claims_checked": 11,
+      "claims_checked": 13,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 4936,
-        "completion_tokens": 376,
-        "total_tokens": 5312,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 4808
+        "prompt_tokens": 6435,
+        "completion_tokens": 454,
+        "total_tokens": 6889,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6179
       },
-      "latency_ms": 2075,
+      "latency_ms": 2277,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KD15缓震描述"
+          "reason": "明确KD15，引文直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接引用后跟更舒服"
+          "reason": "引文直接支持软弹脚感"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "防侧翻非包裹维度"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持包裹"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "急停脚不飞出属包裹"
+          "polarity": "con",
+          "reason": "引文直接说锁定不够强"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "直接说不太耐磨"
+          "reason": "引文直接说不太耐磨"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "室内塑胶抓地稳"
+          "reason": "引文直接支持抓地稳"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "摩擦声悦耳抓地满意"
+          "reason": "引文直接支持满意"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "TPU抗扭片稳"
+          "reason": "引文直接支持抗扭稳"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "半内靴包脚"
+          "polarity": "con",
+          "reason": "引文直接说防侧翻角没有"
         },
         "c10": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "重心高属负面"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问句非事实陈述"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确说KD15重心高"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说KD15横移没问题"
+          "reason": "明确肯定抗扭与弯折点"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "外观不被看好但配色可救"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 1,
+      "perf": 9,
+      "config": 3,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 0
+      "off_dim": 0,
+      "raw": 3
     },
-    "unknown_dims": 5,
-    "perf_claims": 6,
-    "covered_dims": 5,
+    "unknown_dims": 1,
+    "perf_claims": 9,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "透气",
-    "回弹",
-    "颜值"
+    "透气"
   ]
 }

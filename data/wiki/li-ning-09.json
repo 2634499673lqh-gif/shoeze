@@ -7,7 +7,7 @@
     "闪击10",
     "闪击 10"
   ],
-  "generated_at": "2026-12-03T07:51:01+0000",
+  "generated_at": "2026-12-08T08:38:53+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,20 +15,20 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7aa78c254c981de4c97a88de8321e93818b09657eac0bc7078ed566a26f8337f",
+  "evidence_hash": "075e0e7bef6c20e9574422bb490b7fb89cfa8a15a8e386c279dbe2e0ea547e3e",
   "corpus": {
-    "sources": 9,
-    "chars": 2807,
-    "rich_sources": 7
+    "sources": 13,
+    "chars": 3720,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "李宁闪击10汇总 9 个真实来源、10 条可核验说法（覆盖 6/10 维）。优势：轻量、耐磨、透气、抓地、回弹。存在分歧：缓震。",
+  "summary": "李宁闪击10汇总 13 个真实来源、10 条可核验说法（覆盖 7/10 维）。优势：包裹、轻量、抓地、回弹、颜值。短板：耐磨。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
@@ -40,40 +40,41 @@
           "kind": "perf"
         },
         {
-          "text": "中底太软，卸力明显",
-          "quote": "中底太软，卸力的一批",
+          "text": "中底太软卸力，影响跑跳欲望",
+          "quote": "中底太软，卸力的一批，整场打完没有任何想跑跳的冲动",
           "source_id": "S3",
           "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "缓震表现不错",
-          "quote": "缓震，舒适度都还不错",
-          "source_id": "S3",
-          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.85
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹极度舒适",
+          "quote": "虽然包裹极度舒适",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -93,68 +94,49 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "GCU材质更耐磨",
-          "quote": "同时还更耐磨",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "买就对了❗️除了不耐磨❓闪击10实战测评：违背祖训",
-          "source_id": "S2",
+          "text": "GCU大底竟然不耐磨",
+          "quote": "可是竟然不耐磨",
+          "source_id": "S11",
           "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ],
-      "authors": 2,
-      "trust_weight": 1.85
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "透气性不错",
-          "quote": "透气，缓震，舒适度都还不错",
-          "source_id": "S3",
-          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 1.0
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -177,9 +159,9 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.85
+      "trust_weight": 1.85,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -190,9 +172,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -203,14 +185,14 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
@@ -233,22 +215,31 @@
       ],
       "coverage": "known",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.6
+      "trust_weight": 1.6,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "又帅又能打",
+          "quote": "又帅又能打的鞋子",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     }
   },
   "controversies": [
@@ -260,7 +251,7 @@
         "source_id": "S6"
       },
       "con": {
-        "quote": "中底太软，卸力的一批",
+        "quote": "中底太软，卸力的一批，整场打完没有任何想跑跳的冲动",
         "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -268,19 +259,31 @@
   ],
   "fit_notes": [
     {
-      "text": "包裹可能偏紧，宽脚需考虑尺码",
-      "quote": "包裹会偏紧吗？宽脚要买大一码吗",
-      "source_id": "S8"
+      "text": "42码夹脚，换43码前掌空",
+      "quote": "这双我穿42感觉有点夹脚、但是长短合适",
+      "source_id": "S9"
+    },
+    {
+      "text": "鞋型偏瘦，建议试穿选码",
+      "quote": "感觉这双鞋子比伽马都要瘦",
+      "source_id": "S9"
+    },
+    {
+      "text": "选码不谨慎可能挤脚",
+      "quote": "如果选码不谨慎，可能会有挤脚的情况出现",
+      "source_id": "S11"
     }
   ],
   "best_for": [
+    "包裹",
     "轻量",
-    "耐磨",
-    "透气",
     "抓地",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "耐磨"
+  ],
   "caveats": [
     "缓震"
   ],
@@ -289,131 +292,185 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1Yp4y1F79M",
       "platform": "B站",
+      "author": "Piki的",
+      "author_id": "393126136",
       "published_at": "2023-09",
       "title": "闪击10｜完全解读",
       "chars": 171,
       "rich": true,
-      "author": "Piki的",
-      "author_id": "393126136"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1kF411S7rJ",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2023-09",
       "title": "买就对了❗️除了不耐磨❓闪击10实战测评：违背祖训",
       "chars": 439,
       "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1z84y117xi",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2023-10",
       "title": "【ENZO】闪击10超详尽实战测评：宁子结构终于开窍！但小毛病依然不少～",
       "chars": 426,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1SG411U7QQ",
       "platform": "B站",
+      "author": "Shoes鞋同学",
+      "author_id": "387910090",
       "published_at": "2023-11",
       "title": "闪击10简评，优缺点明显但综合价格来说可以入手",
       "chars": 196,
       "rich": true,
-      "author": "Shoes鞋同学",
-      "author_id": "387910090"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV15H4y1H7VS",
       "platform": "B站",
+      "author": "段叉叉本叉",
+      "author_id": "170154639",
       "published_at": "2024-03",
       "title": "400元以内，闪击6-10怎么选！闪击10Ultra啥水平？闪击大横评，设计师最爱的居然是这一双？",
       "chars": 270,
       "rich": true,
-      "author": "段叉叉本叉",
-      "author_id": "170154639"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://m.hupu.com/bbs-share/62274059.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/62274059.html",
       "published_at": "2023-09",
       "title": "一“闪”而过，李宁闪击10让第一步更快，参与互动，成为闪击10首席体验官",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/62274059.html"
+      "asr": false
     },
     {
       "id": "S7",
       "url": "https://m.hupu.com/bbs-share/62512908.html",
       "platform": "虎扑",
+      "author": "虎扑用户",
+      "author_id": "https://m.hupu.com/bbs-share/62512908.html",
       "published_at": "2023-10",
       "title": "体验更快的第一步，闪击主场球局激活闪击10更强动能",
       "chars": 603,
       "rich": true,
-      "author": "虎扑用户",
-      "author_id": "https://m.hupu.com/bbs-share/62512908.html"
+      "asr": false
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3975043",
+      "platform": "识货",
+      "author": "纳米皮卡",
+      "author_id": "",
+      "published_at": "2024-03",
+      "title": "驭帅17和闪击10的这两个配色⭐等等党别着急入❗",
+      "chars": 230,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4522897",
+      "platform": "识货",
+      "author": "那一年TUT",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "闪击10值得拥有吗",
+      "chars": 282,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5690690",
+      "platform": "识货",
+      "author": "不是小薯",
+      "author_id": "",
+      "published_at": "2026-01",
+      "title": "比板鞋还要百搭😍｜校园白月光战靴，价格真香🔥",
+      "chars": 189,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6123842",
+      "platform": "识货",
+      "author": "沙漠死神不爱美",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "年度最佳后卫鞋竟然不耐磨！匪夷所思！",
+      "chars": 212,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1Rw411i7mm",
       "platform": "B站",
+      "author": "小Q鞋狗",
+      "author_id": "1650520901",
       "published_at": "2023-09",
       "title": "李宁闪击 10 开箱试穿初体验……em 润就一个字？！",
       "chars": 63,
       "rich": false,
-      "author": "小Q鞋狗",
-      "author_id": "1650520901"
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1t71gz6Ebk",
       "platform": "B站",
+      "author": "凌金钰",
+      "author_id": "3546818128382235",
       "published_at": "2026-11",
       "title": "李宁篮球鞋，闪击10，战痕累累",
       "chars": 36,
       "rich": false,
-      "author": "凌金钰",
-      "author_id": "3546818128382235"
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 10,
     "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2707,
-      "completion_tokens": 860,
-      "total_tokens": 3567,
+      "prompt_tokens": 3439,
+      "completion_tokens": 951,
+      "total_tokens": 4390,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1920
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2707
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 1519
     },
-    "latency_ms": 3169,
+    "latency_ms": 3914,
     "verifier": {
       "ok": true,
       "claims_checked": 11,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 4228,
-        "completion_tokens": 386,
-        "total_tokens": 4614,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 4228
+        "prompt_tokens": 4024,
+        "completion_tokens": 398,
+        "total_tokens": 4422,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 3256
       },
-      "latency_ms": 2133,
+      "latency_ms": 2421,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -431,55 +488,55 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称缓震还不错"
+          "reason": "明确说包裹极度舒适"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称上脚巨轻"
+          "reason": "评论明确说上脚巨轻"
         },
         "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说GCU大底不耐磨"
+        },
+        "c6": {
           "about_target": true,
           "entailed": false,
           "polarity": "neutral",
           "reason": "标题疑问句非事实陈述"
         },
-        "c6": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "GCU材质更耐磨"
-        },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称透气还不错"
+          "reason": "明确说前掌GCU抓地快速启动"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "前掌GCU抓地快速启动"
+          "reason": "评论说抓地还不错"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称抓地还不错"
+          "reason": "评论明确说前掌超澎湃"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称前掌超澎湃"
+          "reason": "明确说澎湃动能与回弹"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "全掌䨻带来澎湃动能回弹"
+          "reason": "引文明确说闪击10又帅又能打"
         }
       }
     },
@@ -490,17 +547,16 @@
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 1
+      "raw": 0
     },
-    "unknown_dims": 4,
+    "unknown_dims": 3,
     "perf_claims": 10,
-    "covered_dims": 6,
+    "covered_dims": 7,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
+    "透气",
     "支撑",
-    "稳定",
-    "颜值"
+    "稳定"
   ]
 }

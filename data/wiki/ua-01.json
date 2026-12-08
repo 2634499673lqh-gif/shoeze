@@ -8,7 +8,7 @@
     "curry11",
     "库里11"
   ],
-  "generated_at": "2026-12-08T02:17:59+0000",
+  "generated_at": "2026-12-08T08:37:03+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,14 +16,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0e5e34a4086a9904e479d7d18f7d68255094c721c6d005eb756a55aa75188a38",
+  "evidence_hash": "c3bc41845e20da2c10de0aeffc9cf57c1cfeeb3158175fdc8450c26a3158c46e",
   "corpus": {
-    "sources": 6,
-    "chars": 1349,
-    "rich_sources": 5
+    "sources": 9,
+    "chars": 2101,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "UACurry 11汇总 6 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：支撑、回弹。短板：颜值。存在分歧：缓震、抓地。",
+  "summary": "UACurry 11汇总 9 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：轻量、支撑。短板：耐磨、颜值。存在分歧：缓震、抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -80,28 +80,46 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "球鞋整体非常轻质",
+          "quote": "球鞋整体非常轻质",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场不耐磨像橡皮擦",
+          "quote": "可惜还是橡皮擦 我这种外场穷人根本穿不了",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
@@ -133,7 +151,7 @@
           "kind": "perf"
         },
         {
-          "text": "有灰即溜冰",
+          "text": "室内木地板有灰就溜冰",
           "quote": "室内木地板有一点灰就开始溜冰",
           "source_id": "S4",
           "polarity": "con",
@@ -186,18 +204,9 @@
       "label": "回弹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "非常好跳",
-          "quote": "非常好跳",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -208,24 +217,16 @@
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面拼接设计",
-          "quote": "鞋面采用拼接形式",
-          "source_id": "S2",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "作者不喜欢拼接设计",
-          "quote": "作者个人不太喜欢这种设计",
-          "source_id": "S2",
+          "text": "中国行配色没特色",
+          "quote": "可以说这是我见过最没特色的中国行配色了",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "off_dim"
         }
       ],
       "coverage": "unknown",
@@ -271,10 +272,11 @@
     }
   ],
   "best_for": [
-    "支撑",
-    "回弹"
+    "轻量",
+    "支撑"
   ],
   "not_for": [
+    "耐磨",
     "颜值"
   ],
   "caveats": [
@@ -291,7 +293,8 @@
       "published_at": "2023-09",
       "title": "库里11首发实战测评❗扣篮好鞋，非常好跳！curry11实战优缺点明显",
       "chars": 263,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -302,7 +305,8 @@
       "published_at": "2023-09",
       "title": "EP995_库里11代开箱实战：看似变化不大，实则悬念也不多",
       "chars": 272,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -313,7 +317,8 @@
       "published_at": "2023-11",
       "title": "双密也没新意？！用料和设计有新东西，体验不错，不过总结还是老问题！|安德玛UA库里Curry11拆解",
       "chars": 250,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -324,7 +329,8 @@
       "published_at": "2023-11",
       "title": "【ENZO】库里11 (Curry11) 实战测评：逐渐失去Flow的意义？",
       "chars": 253,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -335,10 +341,47 @@
       "published_at": "2024-02",
       "title": "curry11实战测评！室内抓地还是那么可靠！宽脚、高足弓、投射型后卫必备！",
       "chars": 184,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4811717",
+      "platform": "识货",
+      "author": "wxp小广东",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "喜欢就是真喜欢！",
+      "chars": 223,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4815352",
+      "platform": "识货",
+      "author": "爱说鞋的拉梅洛",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "库里11代越穿越好穿了？！",
+      "chars": 259,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5344145",
+      "platform": "识货",
+      "author": "爱说鞋的小虎",
+      "author_id": "",
+      "published_at": "2025-07",
+      "title": "磨合开后很好穿的后卫鞋🔥一双突破一双投射❗️",
+      "chars": 270,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1BKhZzpEdZ",
       "platform": "B站",
       "author": "瑰来之日",
@@ -346,35 +389,36 @@
       "published_at": "2025-08",
       "title": "UA 库里11 Curry Flow 11实战测评，更灵活不代表更好穿",
       "chars": 127,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 8,
-    "dropped_claims": 0,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1645,
-      "completion_tokens": 761,
-      "total_tokens": 2406,
+      "prompt_tokens": 2197,
+      "completion_tokens": 769,
+      "total_tokens": 2966,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1645
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 1301
     },
-    "latency_ms": 2594,
+    "latency_ms": 3068,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 0,
+      "claims_checked": 9,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2039,
-        "completion_tokens": 272,
-        "total_tokens": 2311,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2039
+        "prompt_tokens": 2209,
+        "completion_tokens": 311,
+        "total_tokens": 2520,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 1697
       },
-      "latency_ms": 1525,
+      "latency_ms": 1076,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -392,57 +436,61 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题称室内抓地可靠"
+          "reason": "明确说球鞋整体轻质"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称有灰即溜冰"
+          "reason": "评论称外场像橡皮擦"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说支撑结构升级"
+          "reason": "标题称室内抓地可靠"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题称非常好跳"
+          "polarity": "con",
+          "reason": "评论称有灰就溜冰"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述鞋面拼接配置"
+          "polarity": "pro",
+          "reason": "明确说支撑结构升级"
         },
         "c8": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题感叹非回弹事实"
+        },
+        "c9": {
+          "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "作者个人不喜欢该设计"
+          "reason": "称中国行配色没特色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 3,
+      "perf": 5,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 2,
       "raw": 1
     },
-    "unknown_dims": 6,
-    "perf_claims": 3,
-    "covered_dims": 4,
+    "unknown_dims": 4,
+    "perf_claims": 5,
+    "covered_dims": 6,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "耐磨",
     "透气",
     "稳定",
     "回弹",

@@ -9,7 +9,7 @@
     "kd17",
     "kd 17"
   ],
-  "generated_at": "2026-12-03T08:43:45+0000",
+  "generated_at": "2026-12-08T08:34:43+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,187 +17,157 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "fd085c41edf20d1dcc4e1472bf75070d30ba0e4ae7611d2421f3ea8774991579",
+  "evidence_hash": "74344fb36052d61e7587e9588ab801e2d3bdd8d5641db40b9d7f57dd2e7d4523",
   "corpus": {
-    "sources": 6,
-    "chars": 1417,
-    "rich_sources": 4
+    "sources": 10,
+    "chars": 3339,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "耐克KD 17汇总 6 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：缓震、回弹、颜值。",
+  "summary": "耐克KD 17汇总 10 个真实来源、9 条可核验说法（覆盖 5/10 维）。优势：缓震、透气、抓地、颜值。短板：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面（另有 2 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "脚感软弹澎湃",
-          "quote": "软弹的脚感",
+          "text": "脚感澎湃，软弹",
+          "quote": "性能均衡，脚感澎湃",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后掌用Air Sole气垫",
-          "quote": "后掌气垫用的竟然是Air Sole",
-          "source_id": "S4",
+          "text": "前掌Zoom加后掌Air缓震",
+          "quote": "前掌Zoom气垫加后掌Air缓震",
+          "source_id": "S7",
           "polarity": "neutral",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "软弹还是泄力存疑",
+          "quote": "是软弹 还是泄力？",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
-      "single_source": false,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
       "raw_evidence": [
         {
-          "quote": "严重的板脚感和尖头鞋型是它最大的缺点！",
-          "source_id": "S2",
-          "polarity": "con",
+          "quote": "鞋面是网眼材质，配合中足固定带，包裹性不错。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "🏀 Nike KD 15 EP 技术亮点：取消了固定带，换成轻量化的中足包裹系统。",
+          "source_id": "S7",
+          "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 2,
-      "trust_weight": 1.75
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      ]
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "同样是全掌Zoom Strobel气垫，但搭配了更轻质的泡棉，整体重量减轻了约10%。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "🏀 Nike KD 15 EP 技术亮点：取消了固定带，换成轻量化的中足包裹系统。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "外场实战党可以放心选，但水晶底区域容易磨损，优先考虑橡胶底版本。",
+          "source_id": "S7",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "外底用了XDR橡胶，耐磨表现很稳。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "跳投确实舒服",
-          "quote": "跳投确实舒服",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值有所回暖",
-          "quote": "颜值有所回暖",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "外观好看合胃口",
-          "quote": "这个外观确实好看，很合我胃口啊",
-          "source_id": "S5",
+          "text": "鞋面工程网眼，透气性进一步优化",
+          "quote": "鞋面是工程网眼，透气性进一步优化",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -205,206 +175,417 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "波浪纹路提升多方向抓地力",
+          "quote": "外底波浪纹路提升了多方向抓地力",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中足TPU增强抗扭",
+          "quote": "中足有TPU增强抗扭",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "足弓支撑一般",
+          "quote": "足弓支撑一般",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面是工程网眼加翻毛皮，鞋笼式TPU强化了侧向支撑。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "按位置和需求简单总结一下： 锋线球员（3/4号位）可以优先考虑KD 18 EP，缓震和支撑很均衡，侧向稳定性也到位；",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "按位置和需求简单总结一下： 锋线球员（3/4号位）可以优先考虑KD 18 EP，缓震和支撑很均衡，侧向稳定性也到位；",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "重量优化后启动更顺畅，快攻或挡拆外弹打法都能驾驭。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "🏀 Nike KD 18 EP 技术亮点：前掌Zoom气垫加后掌Air，搭配Cushlon 3.0泡棉，缓震和回弹更均衡。",
+          "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值有所回暖",
+          "quote": "颜值有所回暖",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值两极分化",
+          "quote": "KD17的颜值两极分化",
+          "source_id": "S10",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "鞋头尖，可能拇外翻",
-      "quote": "试试就知道拇外翻了",
-      "source_id": "S6"
-    },
-    {
-      "text": "鞋头尖",
-      "quote": "鞋头一个比一个尖",
+      "text": "鞋头尖，建议试穿",
+      "quote": "严重的板脚感和尖头鞋型是它最大的缺点",
       "source_id": "S2"
     },
     {
-      "text": "建议买大半码",
-      "quote": "鞋买大半码",
-      "source_id": "S1"
+      "text": "高足弓建议搭配定制鞋垫",
+      "quote": "高足弓建议搭配定制鞋垫",
+      "source_id": "S7"
+    },
+    {
+      "text": "后跟填充偏薄，锁定感不够强",
+      "quote": "后跟填充偏薄，可能会觉得锁定感不够强",
+      "source_id": "S7"
     }
   ],
   "best_for": [
     "缓震",
-    "回弹",
+    "透气",
+    "抓地",
     "颜值"
   ],
-  "not_for": [],
+  "not_for": [
+    "支撑"
+  ],
   "caveats": [],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1uD421G7Mg",
       "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
       "published_at": "2024-05",
       "title": "意外好穿❗KD17实战评测：12之后最好的KD，预定一个top10？性能均衡，脚感澎湃",
       "chars": 322,
       "rich": true,
-      "author": "鞋道馆",
-      "author_id": "12572013"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1Zw4m1v77m",
       "platform": "B站",
+      "author": "Sunzz潮课",
+      "author_id": "307146265",
       "published_at": "2024-06",
       "title": "【Sunzz潮课】夹子球鞋！Nike KD17 失望大于期待！",
       "chars": 315,
       "rich": true,
-      "author": "Sunzz潮课",
-      "author_id": "307146265"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1NE421N7Ga",
       "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
       "published_at": "2024-06",
       "title": "「KD17长测拆解」近期最强耐克？跳投确实舒服，但也有许多不足！",
       "chars": 188,
       "rich": true,
-      "author": "爱打球的三文鱼",
-      "author_id": "18794652"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV17S421R7GW",
       "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
       "published_at": "2024-07",
       "title": "KD17实战测评：兄弟们催更已久的KD17测评终于来了！！你说为啥作为一双正代签名鞋，后掌气垫用的竟然是Air Sole？！",
       "chars": 294,
       "rich": true,
-      "author": "沸才FC",
-      "author_id": "387223182"
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4750395",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2024-11",
+      "title": "上脚体验kd17万圣节真实感受",
+      "chars": 141,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4799769",
+      "platform": "识货",
+      "author": "肥琛_",
+      "author_id": "",
+      "published_at": "2024-11",
+      "title": "又把TPU减配了❓但是这次怎么反而更好穿了⁉️",
+      "chars": 183,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6167157",
+      "platform": "识货",
+      "author": "奈良鹿久泰裤",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "杜兰特系列篮球鞋怎么选？KD14到KD18实战对比指南",
+      "chars": 1468,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV11y411e7Ky",
       "platform": "B站",
+      "author": "Lil-Fundy",
+      "author_id": "355791346",
       "published_at": "2024-08",
       "title": "【实战测评】是软弹 还是泄力？| Nike KD17代 颜值有所回暖 实战表现乏善可陈",
       "chars": 162,
       "rich": false,
-      "author": "Lil-Fundy",
-      "author_id": "355791346"
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1c2p3eDEKS",
       "platform": "B站",
+      "author": "鞋不压正的阿歪",
+      "author_id": "170205855",
       "published_at": "2024-09",
       "title": "KD17目前最好看的配色～为什么我试呢？",
       "chars": 136,
       "rich": false,
-      "author": "鞋不压正的阿歪",
-      "author_id": "170205855"
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4948339",
+      "platform": "识货",
+      "author": "Ambition_C",
+      "author_id": "",
+      "published_at": "2025-02",
+      "title": "让我一眼沦陷的配色🔥🔥🔥",
+      "chars": 130,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 3,
+    "verified_claims": 9,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 1705,
-      "completion_tokens": 754,
-      "total_tokens": 2459,
+      "prompt_tokens": 3093,
+      "completion_tokens": 907,
+      "total_tokens": 4000,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1705
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 2325
     },
-    "latency_ms": 2605,
+    "latency_ms": 3758,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
-      "dropped": 3,
+      "claims_checked": 10,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2085,
-        "completion_tokens": 269,
-        "total_tokens": 2354,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2085
+        "prompt_tokens": 4917,
+        "completion_tokens": 339,
+        "total_tokens": 5256,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 4789
       },
-      "latency_ms": 1023,
+      "latency_ms": 2454,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "KD17评测称软弹脚感"
+          "reason": "标题明确KD17且称脚感澎湃"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "neutral",
-          "reason": "疑问句未定论"
+          "reason": "仅描述配置不表态"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述配置"
+          "reason": "疑问句未定论"
         },
         "c4": {
-          "about_target": false,
-          "entailed": false,
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "说的是KD系列非17代"
+          "reason": "明确称透气性优化"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确KD17跳投舒服"
+          "reason": "明确称抓地力提升"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "标题称颜值回暖"
+          "polarity": "neutral",
+          "reason": "仅描述TPU配置"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称外观好看"
+          "polarity": "con",
+          "reason": "足弓支撑一般属负面"
         },
         "c8": {
           "about_target": false,
           "entailed": false,
-          "polarity": "con",
-          "reason": "评论泛指非特指KD17"
+          "polarity": "pro",
+          "reason": "说的是KD系列非17代"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确KD17颜值回暖"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "两极分化属中性描述"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 1,
+      "perf": 6,
+      "config": 2,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 1
+      "off_dim": 0,
+      "raw": 11
     },
-    "unknown_dims": 8,
-    "perf_claims": 3,
-    "covered_dims": 2,
+    "unknown_dims": 0,
+    "perf_claims": 6,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "耐磨",
-    "透气",
-    "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

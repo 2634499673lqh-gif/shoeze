@@ -9,7 +9,7 @@
     "flash4",
     "flash 4"
   ],
-  "generated_at": "2026-12-04T02:46:50+0000",
+  "generated_at": "2026-12-08T08:35:36+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,20 +17,20 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "6485207ec804ebbcf27474b66dcda5d3b3439fbea319a3db1985e3b8e227b003",
+  "evidence_hash": "7e3b9b1ccca1a6de6671edc95192d6aaeb9d4e23e196b90a97e3bf9e63c36412",
   "corpus": {
-    "sources": 11,
-    "chars": 2855,
-    "rich_sources": 7
+    "sources": 15,
+    "chars": 3935,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "匹克态极闪现4汇总 11 个真实来源、12 条可核验说法（覆盖 9/10 维）。优势：包裹、耐磨、抓地、支撑、稳定。存在分歧：缓震、回弹、颜值。",
+  "summary": "匹克态极闪现4汇总 15 个真实来源、14 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、耐磨、抓地、支撑。存在分歧：稳定、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
@@ -38,14 +38,6 @@
           "quote": "整体调教偏软，但稳定性不算差",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "重心偏高，启动响应偏弱",
-          "quote": "可惜重心有点高，启动响应能力偏弱",
-          "source_id": "S5",
-          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
@@ -58,13 +50,21 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "后跟环抱TPU加小枕头设计，包裹稳固",
+          "text": "后跟内收猫舌布加强贴合限位",
+          "quote": "后跟内收采用了猫舌布材质加强了后跟的贴合限位",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "180度环抱式TPU加小枕头锁定后跟",
           "quote": "有180度环抱式tpu 细节小枕头设计仿佛有一双大手牢牢抓住你的后跟",
           "source_id": "S7",
           "polarity": "pro",
@@ -72,11 +72,11 @@
           "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "鞋码鞋楦的不合理导致大码丧失包裹，小码会顶脚趾。",
@@ -96,7 +96,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "42码单只重量375克",
+          "text": "42码重量375g",
           "quote": "42码375g",
           "source_id": "S7",
           "polarity": "neutral",
@@ -105,14 +105,22 @@
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "可能是迄今为止最好的闪现！| 匹克闪现4代力量版实战初体验！",
-          "source_id": "S9",
+          "source_id": "S12",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "#超级大三角 #霍华德3复刻 #闪现4超轻",
+          "source_id": "S15",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -181,16 +189,24 @@
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面支撑和强度都不错，中后段皮革加强",
-          "quote": "鞋面支撑以及强度都挺不错的，并且在中后段有做皮革进行加强处理",
+          "text": "鞋面支撑及强度都不错",
+          "quote": "鞋面支撑以及强度都挺不错的",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "双层抗扭片拼接，抗扭足够",
+          "quote": "双层抗扭片拼接 由一张H形的异形抗扭片和一块正常的中足抗扭片组成 不用担心抗扭不够",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -201,24 +217,32 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "双层抗扭片拼接，不用担心抗扭不够",
-          "quote": "双层抗扭片拼接 由一张H形的异形抗扭片和一块正常的中足抗扭片组成 不用担心抗扭不够四",
-          "source_id": "S7",
+          "text": "稳定性不算差",
+          "quote": "但稳定性不算差",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
+        },
+        {
+          "text": "重心有点高",
+          "quote": "可惜重心有点高",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "bounce": {
@@ -229,18 +253,18 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "启动不会出现拖沓",
-          "quote": "启动不会出现拖沓",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
           "text": "启动响应能力偏弱",
           "quote": "启动响应能力偏弱",
           "source_id": "S5",
           "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "启动不会出现拖沓",
+          "quote": "启动不会出现拖沓",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -259,18 +283,18 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外观很不错",
-          "quote": "闪现4外观很不错",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
           "text": "整体颜值丑了点",
           "quote": "虽然看起来整体颜值丑了点吧",
           "source_id": "S5",
           "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "闪现4外观很不错",
+          "quote": "闪现4外观很不错",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -284,14 +308,14 @@
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
+      "dim": "stability",
+      "topic": "稳定",
       "pro": {
-        "quote": "整体调教偏软，但稳定性不算差",
+        "quote": "但稳定性不算差",
         "source_id": "S5"
       },
       "con": {
-        "quote": "可惜重心有点高，启动响应能力偏弱",
+        "quote": "可惜重心有点高",
         "source_id": "S5"
       },
       "note": "同一来源前后说法不一"
@@ -325,26 +349,26 @@
   ],
   "fit_notes": [
     {
-      "text": "宽脚外建议选小一码，宽脚正常即可",
-      "quote": "宽脚外还是选小一码 宽脚正常就可",
-      "source_id": "S7"
-    },
-    {
       "text": "内长偏长，建议选小一码或半码",
       "quote": "内长总体还是偏长，建议选小一码或半码",
       "source_id": "S1"
+    },
+    {
+      "text": "宽脚外选小一码，宽脚正常即可",
+      "quote": "宽脚外还是选小一码 宽脚正常就可",
+      "source_id": "S7"
     }
   ],
   "best_for": [
+    "缓震",
     "包裹",
     "耐磨",
     "抓地",
-    "支撑",
-    "稳定"
+    "支撑"
   ],
   "not_for": [],
   "caveats": [
-    "缓震",
+    "稳定",
     "回弹",
     "颜值"
   ],
@@ -358,7 +382,8 @@
       "published_at": "2022-07",
       "title": "闪现4全能款：瑕不掩瑜，迭代中进步令人惊喜 | 闪现4开箱实战体验分享",
       "chars": 440,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -369,7 +394,8 @@
       "published_at": "2022-07",
       "title": "【ENZO】闪现4“力量版”实战测评",
       "chars": 257,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -380,7 +406,8 @@
       "published_at": "2022-09",
       "title": "闪现4全能版实战测评：这才是闪现系列该有的样子！",
       "chars": 179,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -391,7 +418,8 @@
       "published_at": "2023-10",
       "title": "闪现4力量版:实战长测！掉到1开一点也不意外！",
       "chars": 311,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -402,7 +430,8 @@
       "published_at": "2022-07",
       "title": "【ENZO】闪现4“力量版”实战测评",
       "chars": 432,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -413,7 +442,8 @@
       "published_at": "2022-08",
       "title": "无硬伤，细节有惊喜，闪现4「力量版」实战测评（内含对比全能版）",
       "chars": 445,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -424,10 +454,47 @@
       "published_at": "2022-08",
       "title": "匹克闪现4实战测评！力量 VS 全能！明人不说暗话，我喜欢",
       "chars": 366,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2135975",
+      "platform": "识货",
+      "author": "Soler球鞋兄弟",
+      "author_id": "",
+      "published_at": "2022-08",
+      "title": "这是闪现4？还是闪现3.5？还是…闪现S1？",
+      "chars": 417,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2242284",
+      "platform": "识货",
+      "author": "福清市索伦之刃",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "这是闪现4？还是闪现3.5？还是…闪现S1?",
+      "chars": 407,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4924732",
+      "platform": "识货",
+      "author": "刺绣H9g",
+      "author_id": "",
+      "published_at": "2025-02",
+      "title": "不只是一双篮球鞋！三个版本你更倾向于哪个呢？",
+      "chars": 151,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1Mr4y1J7NV",
       "platform": "B站",
       "author": "伊川同学",
@@ -435,10 +502,11 @@
       "published_at": "2022-07",
       "title": "匹克闪现4“鹊桥”简单开箱",
       "chars": 54,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1rY4y1A7FC",
       "platform": "B站",
       "author": "鞋荐JMJ",
@@ -446,10 +514,11 @@
       "published_at": "2022-07",
       "title": "可能是迄今为止最好的闪现！| 匹克闪现4代力量版实战初体验！",
       "chars": 152,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1ta411P7xg",
       "platform": "B站",
       "author": "沸才FC",
@@ -457,10 +526,11 @@
       "published_at": "2022-08",
       "title": "闪现4力量版实战测评：这双力量版我觉得对我来说才是一个真正符台我定位的闪现4！",
       "chars": 93,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://www.bilibili.com/video/BV1uK411Z7vd",
       "platform": "B站",
       "author": "S凹麦",
@@ -468,127 +538,151 @@
       "published_at": "2022-11",
       "title": "闪现4 力量版：自费博主的真实测评！",
       "chars": 126,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2229901",
+      "platform": "识货",
+      "author": "庄维老师",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "｜让我们来看看匹克粉丝节有什么新鞋（下）！你最期待哪一双呢？#超级大三角 #霍华德3复刻 #闪现4超轻",
+      "chars": 105,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 12,
-    "dropped_claims": 0,
+    "verified_claims": 14,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2791,
-      "completion_tokens": 1013,
-      "total_tokens": 3804,
+      "prompt_tokens": 3640,
+      "completion_tokens": 1101,
+      "total_tokens": 4741,
       "prompt_tokens_details": {
-        "cached_tokens": 896
+        "cached_tokens": 1792
       },
-      "prompt_cache_hit_tokens": 896,
-      "prompt_cache_miss_tokens": 1895
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 1848
     },
-    "latency_ms": 3847,
+    "latency_ms": 4307,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
+      "claims_checked": 14,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 4782,
-        "completion_tokens": 432,
-        "total_tokens": 5214,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4526
+        "prompt_tokens": 5454,
+        "completion_tokens": 492,
+        "total_tokens": 5946,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 4814
       },
-      "latency_ms": 2164,
+      "latency_ms": 2691,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说闪现4力量版中底偏软稳定不差"
+          "reason": "力量版属闪现4，引文直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原文直接指出重心高启动弱"
+          "polarity": "pro",
+          "reason": "全能款属闪现4，引文直接支持"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文描述后跟TPU小枕头包裹稳固"
+          "reason": "引文直接描述后跟锁定"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅陈述42码375g重量数据"
+          "reason": "仅陈述重量数据"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文推测耐磨度不错"
+          "reason": "引文称耐磨度应该不错"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接肯定抓地力可以"
+          "reason": "引文直接称抓地力可以"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文肯定鞋面支撑强度不错"
+          "reason": "引文直接肯定鞋面支撑"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称双层抗扭片不用担心抗扭"
+          "reason": "引文称不用担心抗扭不够"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称启动不会拖沓"
+          "reason": "引文称稳定性不算差"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "原文指出启动响应偏弱"
+          "reason": "引文指出重心偏高"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说闪现4外观很不错"
+          "polarity": "con",
+          "reason": "明确说闪现4力量版启动偏弱"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持启动不拖沓"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "引文明确说整体颜值丑了点"
+          "reason": "引文直言颜值丑"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直言外观很不错"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
+      "perf": 10,
       "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 2
+      "off_dim": 2,
+      "raw": 3
     },
-    "unknown_dims": 3,
-    "perf_claims": 7,
-    "covered_dims": 7,
+    "unknown_dims": 2,
+    "perf_claims": 10,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",
-    "透气",
-    "稳定"
+    "透气"
   ]
 }

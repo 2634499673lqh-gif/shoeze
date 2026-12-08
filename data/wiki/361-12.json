@@ -6,7 +6,7 @@
   "aliases": [
     "禅3"
   ],
-  "generated_at": "2026-12-08T02:16:52+0000",
+  "generated_at": "2026-12-08T08:45:13+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -14,48 +14,48 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "acdc10fb25ca01f215003cf4f28e817ee30a7021b21e754781c4264bd1f371d8",
+  "evidence_hash": "c5e92778aef89941658789c199329d9575356dd00281dc87c603f7ebef9c77e9",
   "corpus": {
-    "sources": 7,
-    "chars": 3240,
-    "rich_sources": 5
+    "sources": 10,
+    "chars": 3917,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "361°禅3汇总 7 个真实来源、20 条可核验说法（覆盖 9/10 维）。优势：轻量、耐磨、透气、抓地、颜值。短板：包裹。存在分歧：缓震、支撑、稳定。",
+  "summary": "361°禅3汇总 10 个真实来源、22 条可核验说法（覆盖 9/10 维）。优势：轻量、耐磨、透气、抓地、颜值。短板：缓震、包裹。存在分歧：支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "缓震可以但重心偏高",
           "quote": "缓震可以，但代价是QU!CKFOAM的厚度很大，重心偏高",
           "source_id": "S2",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "中底软且加厚，结构稳定性差",
-          "quote": "本就较软的中底材质，又有意加厚",
+          "text": "中底太软导致足弓酸",
+          "quote": "鞋底太软，足弓特别酸",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "中底软弹但结构稳定性差",
+          "quote": "本就较软的中底材质，又有意加厚，后跟外侧毫无保护",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "缓震9分",
-          "quote": "缓震 9分",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 2.0,
@@ -63,61 +63,59 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.5,
-      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋面支撑不足，顶小拇指",
-          "quote": "鞋面支撑并不足够，前掌外侧上翻的橡胶会顶小拇指",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋面支撑7分",
-          "quote": "鞋面支撑 7分",
-          "source_id": "S3",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "包裹6分，略有奇怪",
-          "quote": "包裹 6分（略有奇怪）",
-          "source_id": "S3",
+          "text": "包裹中等，实战够用",
+          "quote": "整双鞋的包裹感处于中等水平，没有特别好的点，但是对于实战来讲完全够用",
+          "source_id": "S5",
           "polarity": "neutral",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "包裹评分仅6分",
+          "quote": "包裹 6分（略有奇怪）",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋垫在鞋内晃动",
+          "quote": "鞋垫在鞋里晃悠",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 2.0,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "下面我将从防滑、防侧翻、包裹性、耐磨性、支撑性和衰变几个方面来聊一下这双鞋。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "重量8分",
+          "text": "鞋面轻质透气",
+          "quote": "不仅很轻很透气而且有贼猛的支撑和包裹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重量评分8分",
           "quote": "重量 8分",
           "source_id": "S3",
           "polarity": "pro",
@@ -125,11 +123,11 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -139,7 +137,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "8场实战外底几乎无磨损",
+          "text": "外底耐磨，8场无磨损",
           "quote": "8场实战过后，外底基本上除了脏点外没有任何肉眼可见的磨损",
           "source_id": "S5",
           "polarity": "pro",
@@ -147,7 +145,7 @@
           "kind": "perf"
         },
         {
-          "text": "耐用性8分",
+          "text": "耐用性评分8分",
           "quote": "耐用性 8分",
           "source_id": "S3",
           "polarity": "pro",
@@ -164,12 +162,20 @@
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "透气8分",
+          "text": "鞋面透气性好",
+          "quote": "不仅很轻很透气而且有贼猛的支撑和包裹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气评分8分",
           "quote": "透气 8分",
           "source_id": "S3",
           "polarity": "pro",
@@ -177,11 +183,11 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -191,15 +197,15 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "塑胶场地防滑好",
-          "quote": "禅三在塑胶场地的防滑效果要比木地板场地强",
+          "text": "塑胶场地抓地好，木地板略滑",
+          "quote": "在木地板和塑胶两种场地上，经过实战之后，我认为禅三在塑胶场地的防滑效果要比木地板场地强",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "抓地9分",
+          "text": "抓地评分9分",
           "quote": "抓地 9分",
           "source_id": "S3",
           "polarity": "pro",
@@ -221,20 +227,50 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "外侧TPU防外翻效果好",
+          "text": "鞋面支撑不足，顶小拇指",
+          "quote": "鞋面支撑并不足够，前掌外侧上翻的橡胶会顶小拇指",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面支撑评分仅7分",
+          "quote": "鞋面支撑 7分",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "复合TPU纱网面支撑猛",
+          "quote": "不仅很轻很透气而且有贼猛的支撑和包裹",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.9,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "十字引擎和TPU提供稳定",
           "quote": "配合外侧一大片的TPU起到了很好的防外翻效果",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
-        },
-        {
-          "text": "后跟两侧无支撑",
-          "quote": "后跟两侧没支撑，就是后跟正中有一根TPU",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         },
         {
           "text": "后跟外侧毫无保护",
@@ -243,12 +279,20 @@
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "防侧翻差，差点崴脚",
+          "quote": "防侧翻真的垃圾，打全场高强度差点崴脚",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 2.0,
+      "trust_weight": 1.75,
       "single_source": false,
       "raw_evidence": [
         {
@@ -260,44 +304,6 @@
           "verified": false
         }
       ]
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 3,
-      "claims": [
-        {
-          "text": "纵向TPU保证整体稳定",
-          "quote": "在纵向上也保证了这双鞋整体的稳定效果",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "防侧翻差，差点崴脚",
-          "quote": "防侧翻真的垃圾，打全场高强度差点崴脚",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "防侧翻5分",
-          "quote": "防侧翻 5分",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.75,
-      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -333,10 +339,18 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
+        {
+          "text": "鞋型流畅好看",
+          "quote": "Zen3.0鞋型太nm流畅了！太好看了",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "颜值深得我心",
           "quote": "这双鞋从鞋型、颜值和性价比各个方面都深得我心",
@@ -344,46 +358,25 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "设计8分",
-          "quote": "设计 8分",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "缓震可以，但代价是QU!CKFOAM的厚度很大，重心偏高",
-        "source_id": "S2"
-      },
-      "con": {
-        "quote": "本就较软的中底材质，又有意加厚",
-        "source_id": "S3"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
       "dim": "support",
       "topic": "支撑",
       "pro": {
-        "quote": "配合外侧一大片的TPU起到了很好的防外翻效果",
-        "source_id": "S5"
+        "quote": "不仅很轻很透气而且有贼猛的支撑和包裹",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "后跟两侧没支撑，就是后跟正中有一根TPU",
+        "quote": "鞋面支撑并不足够，前掌外侧上翻的橡胶会顶小拇指",
         "source_id": "S2"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -392,19 +385,19 @@
       "dim": "stability",
       "topic": "稳定",
       "pro": {
-        "quote": "在纵向上也保证了这双鞋整体的稳定效果",
+        "quote": "配合外侧一大片的TPU起到了很好的防外翻效果",
         "source_id": "S5"
       },
       "con": {
-        "quote": "防侧翻真的垃圾，打全场高强度差点崴脚",
-        "source_id": "S1"
+        "quote": "后跟外侧毫无保护",
+        "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "宽脚顶小拇指明显",
+      "text": "宽脚可能顶小拇指",
       "quote": "宽脚尤其明显",
       "source_id": "S2"
     }
@@ -417,10 +410,10 @@
     "颜值"
   ],
   "not_for": [
+    "缓震",
     "包裹"
   ],
   "caveats": [
-    "缓震",
     "支撑",
     "稳定"
   ],
@@ -434,7 +427,8 @@
       "published_at": "2021-07",
       "title": "利弊参半！361° 禅3实战测评",
       "chars": 160,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -445,7 +439,8 @@
       "published_at": "2021-07",
       "title": "【ENZO】敢做减法 未来可期——361禅3 实战测评+打分",
       "chars": 451,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -456,7 +451,8 @@
       "published_at": "2021-08",
       "title": "EP786_禅3长测+拆解：把球鞋从图纸中搬出来可没那么容易",
       "chars": 397,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -467,7 +463,8 @@
       "published_at": "2022-11",
       "title": "一双被工厂毁掉的实战好鞋——禅3pro 禅3 禅3MOD的升级优势和开箱分享体验",
       "chars": 225,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -478,10 +475,47 @@
       "published_at": "2021-07",
       "title": "球鞋除草机 国产实战好物推荐&测评---361° 禅3",
       "chars": 1800,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1442961",
+      "platform": "识货",
+      "author": "小小光明",
+      "author_id": "",
+      "published_at": "2021-07",
+      "title": "｜-回上海第一件事就是拆快递！终于收到了361禅3！",
+      "chars": 321,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1490274",
+      "platform": "识货",
+      "author": "疯狂闪电侠21",
+      "author_id": "",
+      "published_at": "2021-07",
+      "title": "禅3怎么样？有点攻强守弱，不过我觉得帅就完事了！",
+      "chars": 209,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5180169",
+      "platform": "识货",
+      "author": "alpha鞋评",
+      "author_id": "",
+      "published_at": "2025-04",
+      "title": "361度禅3mod的优缺点",
+      "chars": 147,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1xB4y1K7iT",
       "platform": "B站",
       "author": "叶全错_球鞋显V镜",
@@ -489,10 +523,11 @@
       "published_at": "2021-06",
       "title": "和张子昊一起跟马重玖练招儿顺便测评禅3，这配色也太藤原浩了吧！",
       "chars": 68,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1PX4y1P7Tb",
       "platform": "B站",
       "author": "亚当球鞋",
@@ -500,175 +535,182 @@
       "published_at": "2021-06",
       "title": "【亚当球鞋】Vol.92 361度 禅叁 禅3 实战测评 外场实战鞋新势力",
       "chars": 139,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 20,
-    "dropped_claims": 1,
+    "verified_claims": 22,
+    "dropped_claims": 0,
     "usage": {
-      "prompt_tokens": 2893,
-      "completion_tokens": 1284,
-      "total_tokens": 4177,
+      "prompt_tokens": 3439,
+      "completion_tokens": 1385,
+      "total_tokens": 4824,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2893
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 1391
     },
-    "latency_ms": 4590,
+    "latency_ms": 4891,
     "verifier": {
       "ok": true,
-      "claims_checked": 21,
-      "dropped": 1,
+      "claims_checked": 22,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 9760,
-        "completion_tokens": 748,
-        "total_tokens": 10508,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 9504
+        "prompt_tokens": 9551,
+        "completion_tokens": 750,
+        "total_tokens": 10301,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 8783
       },
-      "latency_ms": 3613,
+      "latency_ms": 3522,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说禅3缓震可以但重心偏高"
+          "polarity": "neutral",
+          "reason": "明确禅3，缓震可但重心高"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文支持软且加厚致稳定性差"
+          "reason": "禅3评论，软致足弓酸"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评分明确缓震9分"
+          "polarity": "con",
+          "reason": "禅3中底软厚缺保护"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确支撑不足顶小拇指"
+          "polarity": "neutral",
+          "reason": "禅3包裹中等够用"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅列评分7分，中性描述"
+          "polarity": "con",
+          "reason": "禅3包裹仅6分"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅列评分6分，中性描述"
+          "polarity": "con",
+          "reason": "禅3鞋垫晃动"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "重量评分8分属正面"
+          "reason": "禅3鞋面轻透气"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确8场后外底无磨损"
+          "reason": "禅3重量8分"
         },
         "c9": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "抗疲劳非耐磨维度，不直接支持"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "禅3八场无磨损"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "耐用性评分8分属正面"
+          "reason": "禅3耐用性8分"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确给禅3透气8分"
+          "reason": "明确说禅3透气"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说塑胶场地防滑更强"
+          "reason": "评分直接支持"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确给抓地9分"
+          "reason": "塑胶强木地板略滑"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定TPU防外翻"
+          "reason": "评分直接支持"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说后跟两侧无支撑"
+          "reason": "支撑不足顶脚"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说后跟外侧无保护"
+          "reason": "7分属偏低"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定纵向稳定"
+          "reason": "试穿称支撑猛"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确批评防侧翻差"
+          "polarity": "pro",
+          "reason": "TPU防外翻"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "防侧翻5分属低分负面"
+          "reason": "后跟无保护"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确肯定颜值"
+          "polarity": "con",
+          "reason": "防侧翻差差点崴脚"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确给出设计8分"
+          "reason": "明确说禅3鞋型流畅好看"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说禅3颜值深得我心"
         }
       }
     },
     "claim_kinds": {
-      "perf": 14,
-      "config": 2,
+      "perf": 17,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 4
+      "off_dim": 3,
+      "raw": 3
     },
     "unknown_dims": 0,
-    "perf_claims": 14,
+    "perf_claims": 17,
     "covered_dims": 10,
     "thin_reason": null
   },

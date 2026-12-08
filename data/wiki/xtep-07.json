@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "桀骜3",
   "aliases": [],
-  "generated_at": "2026-12-04T06:26:13+0000",
+  "generated_at": "2026-12-08T08:31:02+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,24 +12,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ef32f2709cfa8a1e6661330b151b641e9eb571bf68436b0ee51dd2eb3ac23992",
+  "evidence_hash": "5a374be29b4af221b1b31cebe99810d41c53ed8b464b93e90024bb98a85244a0",
   "corpus": {
-    "sources": 10,
-    "chars": 1696,
-    "rich_sources": 4
+    "sources": 15,
+    "chars": 2463,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "李宁桀骜3汇总 10 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、抓地、颜值。短板：支撑。",
+  "summary": "李宁桀骜3汇总 15 个真实来源、16 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、耐磨、透气、抓地、稳定、回弹、颜值。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "整体脚感舒服，䨻弹性强",
+          "text": "全掌䨻中底，落地缓震扎实",
+          "quote": "全掌䨻科技中底+升级超临界鞋垫 前掌回弹+10%、后掌+3% 蹬地反馈干脆 落地缓震扎实",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感舒服，䨻弹性强",
           "quote": "整体脚感会很舒服，能感觉到䨻的弹性很强",
           "source_id": "S2",
           "polarity": "pro",
@@ -37,40 +45,44 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后跟TPU加RB锁定，包裹在线",
+          "quote": "后跟TPU+上翻RB锁定 贴合度和包裹感都很在线",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹感舒服",
+          "quote": "包裹感也舒服的",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -79,12 +91,12 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "我那个是光滑油漆地面，抓不太住地面我勉强忍，耐磨和宣传的压根不是一个级别，我随随便便任何其他鞋都比它好，血槽掉血特别严重。",
-          "source_id": "S2",
+          "quote": "🫡总结： 可以叫它外场野兽也可以叫它外场耐磨实战利器 总而言之它是水泥地的克星 三维TPU结构组合 抗扭稳定变向不侧翻 实战性能出色 张扬具有个性的颜值 日常穿搭也十分抗打",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -92,30 +104,25 @@
         }
       ]
     },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
+    "durability": {
+      "label": "耐磨",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋底防滑舒服，不算戳脚",
-          "quote": "鞋底防滑也很舒服，不算戳脚",
-          "source_id": "S2",
+          "text": "TUFF OS外底高倍耐磨",
+          "quote": "TUFF OS高倍耐磨橡胶+深纹防滑 高倍抗造 外场野兽磨不烂",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场耐磨实战利器",
+          "quote": "外场耐磨实战利器",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -124,74 +131,160 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "TPU纱线网布鞋面轻薄透气",
+          "quote": "TPU纱线网布鞋面 轻薄透气的同时不闷脚",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "低帮缺乏脚踝绑缚感，感觉不扎实",
-          "quote": "缺点是我本人喜欢高帮对脚踝的绑缚感，但是这双是低帮，然后就总给我一种不扎实的感觉",
+          "text": "鞋底防滑舒服",
+          "quote": "鞋底防滑也很舒服",
           "source_id": "S2",
-          "polarity": "con",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "弯折点靠后，抗扭片无足弓支撑",
-          "quote": "跟二代一个毛病啊，弯折点过于靠后，抗扭片实际也没有足弓支撑的作用",
+          "text": "鞋底抓地力出色",
+          "quote": "鞋底抓地力出色",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "三维TPU结构抗扭稳定",
+          "quote": "三维TPU结构组合 抗扭稳定变向不侧翻",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抗扭片无足弓支撑，弯折点靠后",
+          "quote": "弯折点过于靠后，抗扭片实际也没有足弓支撑的作用",
           "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "fit"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "变向急停不晃脚，发力稳",
+          "quote": "变向、急停不晃脚 对抗时可以做到发力更稳",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟内外侧对等加固，力线正",
+          "quote": "后跟的内外两侧做了对等的加固 前掌大底的弧度是正向前走的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "今天试了下bucket2，感觉脚感软弹，滚动强。",
-          "source_id": "S3",
+          "quote": "🫡总结： 可以叫它外场野兽也可以叫它外场耐磨实战利器 总而言之它是水泥地的克星 三维TPU结构组合 抗扭稳定变向不侧翻 实战性能出色 张扬具有个性的颜值 日常穿搭也十分抗打",
+          "source_id": "S5",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌回弹提升，蹬地反馈干脆",
+          "quote": "前掌回弹+10%、后掌+3% 蹬地反馈干脆",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "䨻弹性很强",
+          "quote": "能感觉到䨻的弹性很强",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -201,8 +294,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观在线，有内有外充满吸引力",
-          "quote": "而且外观也在线，有内有外的属性让它充满了吸引力",
+          "text": "外观在线，野性不浮夸",
+          "quote": "外观也在线",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
@@ -216,17 +309,47 @@
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "三维TPU结构组合 抗扭稳定变向不侧翻",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "弯折点过于靠后，抗扭片实际也没有足弓支撑的作用",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "宽脚慎选，外侧TPU可能顶脚",
+      "quote": "如果碰到宽脚选手的话，外侧",
+      "source_id": "S1"
+    },
+    {
+      "text": "不太推荐脚宽的朋友穿",
+      "quote": "不太推荐脚宽的朋友穿",
+      "source_id": "S12"
+    }
+  ],
   "best_for": [
     "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
     "抓地",
+    "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [
+  "not_for": [],
+  "caveats": [
     "支撑"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -237,7 +360,8 @@
       "published_at": "2026-02",
       "title": "李宁桀骜3既是打户外篮球的外场野兽 也是内场利器实战篮球鞋！",
       "chars": 203,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -248,7 +372,8 @@
       "published_at": "2026-02",
       "title": "桀骜3代实战初测，对比一代二代有什么变化？",
       "chars": 457,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -259,7 +384,8 @@
       "published_at": "2026-03",
       "title": "桀骜3实战体验",
       "chars": 133,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -270,10 +396,23 @@
       "published_at": "2026-03",
       "title": "【Sunzz潮课】李宁桀骜3 野球场的外场利器！",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6130850",
+      "platform": "识货",
+      "author": "雅典娜够意思",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "外场野兽究极进化⁉️李宁桀骜3枯叶蝶“兽性大发”❓",
+      "chars": 450,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1PzfxBfEX7",
       "platform": "B站",
       "author": "鹄途道长爱篮球",
@@ -281,10 +420,11 @@
       "published_at": "2026-02",
       "title": "耐磨狠鞋遇到球场狠人！桀骜3外场实战测评",
       "chars": 74,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1YKf7BEEYK",
       "platform": "B站",
       "author": "SolerBros球鞋兄弟",
@@ -292,10 +432,11 @@
       "published_at": "2026-02",
       "title": "「球鞋兄弟」更野，更狂，能更好穿吗？桀骜3实战测评",
       "chars": 128,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1r2AnzpERe",
       "platform": "B站",
       "author": "鞋吧Sneakersbar",
@@ -303,10 +444,11 @@
       "published_at": "2026-03",
       "title": "【鞋吧SHOW】内外兼修的野兽 | 桀骜3代篮球鞋开箱",
       "chars": 134,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1PsRiB5ELR",
       "platform": "B站",
       "author": "路太肠",
@@ -314,10 +456,11 @@
       "published_at": "2026-05",
       "title": "3点升级！李宁桀骜3实战简评【肠实战】",
       "chars": 103,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV14JR4BdEs2",
       "platform": "B站",
       "author": "我是花针",
@@ -325,10 +468,11 @@
       "published_at": "2026-05",
       "title": "实测｜一个月不打滑！比反伍还好穿！外场之王回归？李宁桀骜3实战测评",
       "chars": 155,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S10",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1D74b6qEhW",
       "platform": "B站",
       "author": "祖祖祖權",
@@ -336,87 +480,202 @@
       "published_at": "2026-11",
       "title": "桀骜2 桀骜3 简单对比",
       "chars": 51,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6130851",
+      "platform": "识货",
+      "author": "虚空行者large",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "🏀球鞋的视觉锋芒｜黑色耐脏又耐穿",
+      "chars": 84,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6155736",
+      "platform": "识货",
+      "author": "晚星未醒",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "李宁桀骜3枯叶蝶配色开箱分享",
+      "chars": 80,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6162013",
+      "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "同样T0耐磨❗安踏李宁怎么选❓❗",
+      "chars": 76,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6162028",
+      "platform": "识货",
+      "author": "L._YH",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "全掌䨻➕立体TPU❗双11性价比的神❓❗",
+      "chars": 77,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 0,
+    "verified_claims": 16,
+    "dropped_claims": 1,
     "usage": {
-      "prompt_tokens": 2052,
-      "completion_tokens": 645,
-      "total_tokens": 2697,
+      "prompt_tokens": 2767,
+      "completion_tokens": 1274,
+      "total_tokens": 4041,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 768
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2052
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 1999
     },
-    "latency_ms": 2374,
+    "latency_ms": 7195,
     "verifier": {
       "ok": true,
-      "claims_checked": 5,
-      "dropped": 0,
+      "claims_checked": 17,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 1905,
-        "completion_tokens": 179,
-        "total_tokens": 2084,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1905
+        "prompt_tokens": 6099,
+        "completion_tokens": 604,
+        "total_tokens": 6703,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 5843
       },
-      "latency_ms": 895,
+      "latency_ms": 3815,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确桀骜3脚感舒服䨻弹"
+          "reason": "明确桀骜3且直接支持"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确桀骜3防滑舒服"
+          "reason": "评论明确说三代脚感"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "低帮不扎实为负面"
+          "polarity": "pro",
+          "reason": "明确桀骜3包裹在线"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "弯折靠后无足弓支撑"
+          "polarity": "pro",
+          "reason": "明确桀骜3包裹舒服"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "外观在线正面评价"
+          "reason": "明确桀骜3耐磨配置"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确桀骜3耐磨利器"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确桀骜3透气"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确说三代防滑"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确桀骜3抓地出色"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确桀骜3抗扭稳定"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确指桀骜3代"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "枯叶蝶配色属桀骜3"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论指桀骜3代力线正"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持回弹提升"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "用户称三代䨻弹性强"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称外观在线"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅说耐脏未提穿搭抗打"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 13,
+      "config": 1,
       "advice": 0,
       "fit": 1,
       "comment": 0,
       "off_dim": 1,
       "raw": 2
     },
-    "unknown_dims": 5,
-    "perf_claims": 3,
-    "covered_dims": 5,
+    "unknown_dims": 0,
+    "perf_claims": 13,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "透气",
-    "支撑",
-    "稳定"
-  ]
+  "unknown_dimensions": []
 }
