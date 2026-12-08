@@ -1,0 +1,351 @@
+{
+  "schema_version": 2,
+  "shoe_id": "361-11",
+  "brand": "361°",
+  "model": "AG2",
+  "aliases": [
+    "ag2",
+    "ag 2",
+    "ag二代"
+  ],
+  "generated_at": "2026-12-08T06:50:26+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "44c5c0b22fc400a3ec8b5535387985ab3e72612aab6cf718701dde1c0823848a",
+  "corpus": {
+    "sources": 1,
+    "chars": 1341,
+    "rich_sources": 1
+  },
+  "status": "ok",
+  "summary": "361°AG2汇总 1 个真实来源、6 条可核验说法（覆盖 5/10 维）。优势：抓地、支撑。短板：颜值。存在分歧：包裹。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "前掌动态飞线可调范围大，包裹紧",
+          "quote": "前掌这一圈,它是动态可调节的,而且范围非常的大",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "新鞋前掌挤脚，撑开后略有虚位",
+          "quote": "新鞋刚上脚的时候,前面非常的假脚",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量与一代相同，44码485克",
+          "quote": "它的重量跟一带一样,去到了485克,完全没有变化",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "橡胶底抓地非常优秀",
+          "quote": "正了八经的橡胶底,非常优秀的抓地",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "足弓支撑明显，有突起感",
+          "quote": "实际上脚足弓这里的支撑还是非常明显的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "飞线拉出过长影响美观",
+          "quote": "太丑了,对不对,太丑了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "前掌这一圈,它是动态可调节的,而且范围非常的大",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "新鞋刚上脚的时候,前面非常的假脚",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "尺码正常，不偏码",
+      "quote": "正常码,你一带穿多大码,二带就是多大码,不偏码",
+      "source_id": "S1"
+    },
+    {
+      "text": "宽脚可穿，高脚背不合适",
+      "quote": "宽脚可以,高脚背不行",
+      "source_id": "S1"
+    }
+  ],
+  "best_for": [
+    "抓地",
+    "支撑"
+  ],
+  "not_for": [
+    "颜值"
+  ],
+  "caveats": [
+    "包裹"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1jh411p72y",
+      "platform": "B站",
+      "author": "高祖讲货",
+      "author_id": "327714547",
+      "published_at": "2021-09",
+      "title": "AG2实战初体验，361还能将精彩继续下去吗？",
+      "chars": 1341,
+      "rich": true,
+      "asr": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 6,
+    "dropped_claims": 0,
+    "usage": {
+      "prompt_tokens": 1478,
+      "completion_tokens": 782,
+      "total_tokens": 2260,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1478
+    },
+    "latency_ms": 3154,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 6,
+      "dropped": 0,
+      "usage": {
+        "prompt_tokens": 4507,
+        "completion_tokens": 235,
+        "total_tokens": 4742,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4507
+      },
+      "latency_ms": 1434,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说前掌动态飞线可调范围大且包裹紧"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说新鞋前掌挤脚、撑开后有虚位"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据，未评价轻重"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定抓地优秀"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说足弓支撑明显有突起"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直言飞线拉出过长太丑"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 0,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 0
+    },
+    "unknown_dims": 7,
+    "perf_claims": 3,
+    "covered_dims": 3,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "缓震",
+    "包裹",
+    "耐磨",
+    "透气",
+    "支撑",
+    "稳定",
+    "回弹"
+  ]
+}

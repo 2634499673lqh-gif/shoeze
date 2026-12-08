@@ -216,7 +216,7 @@ def main() -> None:
             kept.append(line)
             done.add(rec["url"])
         if args.redo_unpunctuated or redo_bvids:
-            OUT.write_text("".join(kept), encoding="utf-8")
+            OUT.write_text("\n".join(kept) + ("\n" if kept else ""), encoding="utf-8")
 
     aliases = load_aliases()
     cands = candidates(shoes, aliases, done, args.max_duration)

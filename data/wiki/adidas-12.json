@@ -1,0 +1,625 @@
+{
+  "schema_version": 2,
+  "shoe_id": "adidas-12",
+  "brand": "adidas",
+  "model": "AE 2",
+  "aliases": [
+    "ae 2",
+    "ae2",
+    "爱德华兹2"
+  ],
+  "generated_at": "2026-12-08T06:50:19+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "0c4771078c2d1dc695703a8d4c0de257c73441a80c27b7881e15d4c27a05ba31",
+  "corpus": {
+    "sources": 4,
+    "chars": 4493,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "adidasAE 2汇总 4 个真实来源、17 条可核验说法（覆盖 9/10 维）。优势：包裹、抓地、回弹。短板：轻量、耐磨、透气。存在分歧：缓震、支撑、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "全掌Jet Boost，缓震够用但上限不高",
+          "quote": "你要指望他绝对的缓震性呢。有多么好。或者说缓震上线都不够。那是不太可能的了啊。",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "初期生硬，小体重觉得板或砖",
+          "quote": "初期上脚会觉得比较生硬, 一些亲体重的朋友甚至会觉得板或者砖",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "95公斤磨合后能踩出一点软弹感",
+          "quote": "回击95公斤,在经过一段时间的磨合还是能踩出一点认坛感的",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中后段包裹和贴合精确性比一代强",
+          "quote": "它的包裹感和贴合的精确性都比一代要强一些",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "尺码选对且磨合后包裹强度和舒适度都有优势",
+          "quote": "他的包裹确实没有什么大的问题。甚至可以说是在强度和舒适度方面。这两个包裹的维度上都很有优势。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "拉紧鞋带锁定体验比一代好",
+          "quote": "它的锁定体验其实是比一代要好了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "4.5码单只快到500克，存在感明显",
+          "quote": "4.5马单只已经快到500克了,上脚后的存在感可以说非常明显了。",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "怎么感觉怎么体感上还是没有感觉轻多少呢。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "打外场不太耐磨",
+          "quote": "打外长还是不太耐磨的",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "…外底采用多相的人字纹,那一侧是较为透明的纹路,而外侧一圈则是材质相对较硬的纹路,当然只是相对,打外长还是不太耐磨的,那场抓地表现还挺不错,算是意外之习。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "几乎没有透气表现",
+          "quote": "加上几乎没有的透气表现",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "外场抓地表现不错",
+          "quote": "那场抓地表现还挺不错,算是意外之习。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中足无上翻支撑，靠适配而非支撑",
+          "quote": "它跟一代一样,也是一个没有明显上翻支撑的设计",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "扁平足外翻严重者不建议选，缺乏外翻限制",
+          "quote": "它肯定给不到你足够的外翻的限制以及矫正的效果",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        },
+        {
+          "text": "中底TPU前插保证防侧翻",
+          "quote": "加上中底TPU还进行了前插设计,保证防侧翻",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "它这么做呢,肯定也是为了匹配后壳两侧的支撑结构,但事实上它这里已经加了硬质的贴片,这一片用软一点的,其实应该没什么问题吧。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "甚至可以说是在强度和舒适度方面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中足外侧外扩充分，整体平衡",
+          "quote": "它在中断的外侧同样是给到了非常充分的外阔以及下方空间,反上去是特别平衡的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "弯折点靠后影响中段锁定",
+          "quote": "同时弯折点非常靠后会影响中断的锁定",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "中底刚性太强不够灵活",
+          "quote": "整体就是中底刚性太强了，不够灵活",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "启动感受爽快，蹬地就走",
+          "quote": "他的这个支线启动的那个感受啊。简直是不要太爽。搜的一下登起来就走啊。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "回击95公斤,在经过一段时间的磨合还是能踩出一点认坛感的",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "你要指望他绝对的缓震性呢。有多么好。或者说缓震上线都不够。那是不太可能的了啊。",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "加上中底TPU还进行了前插设计,保证防侧翻",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "它肯定给不到你足够的外翻的限制以及矫正的效果",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "它在中断的外侧同样是给到了非常充分的外阔以及下方空间,反上去是特别平衡的",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "同时弯折点非常靠后会影响中断的锁定",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋楦偏窄，建议选小半码",
+      "quote": "这双鞋只适合偏受偏窄的脚形相对耐克尺码去选小半马船",
+      "source_id": "S1"
+    },
+    {
+      "text": "尺码容易选错，选对后包裹很好",
+      "quote": "最大的问题就是在出上脚的时候容易让你选错尺码",
+      "source_id": "S1"
+    },
+    {
+      "text": "AE2偏小，灰机从44换44.5",
+      "quote": "所以这双鞋我从4.4缓成了4.5",
+      "source_id": "S4"
+    },
+    {
+      "text": "宽脚磨合后也可穿，无掉跟顶脚",
+      "quote": "我一个宽脚并没有enzo说的那样不合适",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "抓地",
+    "回弹"
+  ],
+  "not_for": [
+    "轻量",
+    "耐磨",
+    "透气"
+  ],
+  "caveats": [
+    "缓震",
+    "支撑",
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1X3C1B9ERH",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-11",
+      "title": "【ENZO】华子二代 (AE2) 实战测评 对比AE1有哪些进步和退步？",
+      "chars": 1465,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1PX9yBPEHP",
+      "platform": "B站",
+      "author": "诺天王的传人",
+      "author_id": "14365255",
+      "published_at": "2026-04",
+      "title": "篮球鞋实战测评：Adidas AE2，尺码相当容易选错的装甲风薄底快靴",
+      "chars": 1410,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1be426DEB4",
+      "platform": "B站",
+      "author": "麦子bro",
+      "author_id": "454269641",
+      "published_at": "2026-08",
+      "title": "爱德华兹2代（AE2）华子2，硬度拉满，上限极高！纯室外实战感受分享！",
+      "chars": 204,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1h5tG6bEQz",
+      "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
+      "published_at": "2026-09",
+      "title": "【灰机实战】缺点很多？终于到阿迪达斯 AE2的时间！",
+      "chars": 1414,
+      "rich": true,
+      "asr": true
+    }
+  ],
+  "stats": {
+    "verified_claims": 17,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 3596,
+      "completion_tokens": 1476,
+      "total_tokens": 5072,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3596
+    },
+    "latency_ms": 5630,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 18,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 13692,
+        "completion_tokens": 647,
+        "total_tokens": 14339,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 13564
+      },
+      "latency_ms": 4392,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说缓震上限不够，结论相符"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持初期生硬板砖"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持95公斤踩出软弹"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确中后段包裹强于一代"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持强度舒适有优势"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持锁定体验好于一代"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文仅重量，未提体感放大"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文支持重量大存在感明显"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持外场不耐磨"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持几乎无透气"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说AE2外场抓地不错"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述无上翻支撑靠适配"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确缺乏外翻限制"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU前插保证防侧翻"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外侧外扩充分平衡"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "弯折点靠后影响锁定"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "中底刚性太强不灵活"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "启动爽快蹬地就走"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 10,
+      "config": 1,
+      "advice": 1,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 4,
+      "raw": 4
+    },
+    "unknown_dims": 2,
+    "perf_claims": 10,
+    "covered_dims": 8,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "稳定",
+    "颜值"
+  ]
+}

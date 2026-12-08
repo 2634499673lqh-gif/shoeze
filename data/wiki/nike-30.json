@@ -1,0 +1,501 @@
+{
+  "schema_version": 2,
+  "shoe_id": "nike-30",
+  "brand": "耐克",
+  "model": "Kobe 8 Protro",
+  "aliases": [
+    "kobe 8 protro",
+    "kobe8 protro",
+    "zk8 protro",
+    "科比8 protro"
+  ],
+  "generated_at": "2026-12-08T06:43:29+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "7a799562d5dd7e685e9f28c76ffb466a21e7c4a3f78be3ddc815471e2925e282",
+  "corpus": {
+    "sources": 4,
+    "chars": 3065,
+    "rich_sources": 4
+  },
+  "status": "ok",
+  "summary": "耐克Kobe 8 Protro汇总 4 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：包裹、支撑、稳定、回弹。短板：透气。存在分歧：缓震。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "React中底密度高，前掌反应快回弹猛",
+          "quote": "前掌的反应非常快,回弹的感觉也相当猛",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "复刻React中底增重，贴地感不如元年",
+          "quote": "体验上贴地感不如元年极致",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "更是加入了内置感饱 提升后跟的支撑稳定性 来到内嵌中底方面元年nuna30克一衰减procill升级为烧响的react 重量对比复刻增重34.2克。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋舌皮质厚实，能把脚背压得很稳",
+          "quote": "它表面是皮质的非常结实,然后技艺海绵材料给的很厚",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "两侧鞋帮加固，整体锁定强度很好",
+          "quote": "再配合上两侧鞋帮的加固材料,整体鞋面部分的锁定强度就非常好了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "2 个来源提及，仅描述/不表态",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "44.5码单支约380-391克，不算轻",
+          "quote": "44.5码右脚单支391克,左脚379克",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "复刻比元年增重约27克",
+          "quote": "鞋身整体增肥约27克",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "透气性普通，鞋头封得较死",
+          "quote": "透气性表现普普通通,前掌鞋头一面封的比较死",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "复刻皮质鞋舌丧失透气功能",
+          "quote": "丧失了透气的功能性",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中足玻璃纤维支撑板，抗扭表现不错",
+          "quote": "这双鞋在横衣当中动态所定侧向支撑,还有中足抗扭的表现都非常不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟加入内置填充提升支撑稳定",
+          "quote": "更是加入了内置感饱 提升后跟的支撑稳定性",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底整体性强，大强度下无串动",
+          "quote": "即使你在大强度极限动作下,也基本感觉不出来整个中底还有外部框架的串动",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "内侧两处上翻也有一点加高 前掌外侧的防侧翻极致值得国产品牌多多学习 不过注重前掌灵活性的兄弟可能不会有太好的体验。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "但我实战下来感觉这种确实是要更好的,前掌的反应非常快,回弹的感觉也相当猛,所以这也就综合掉了他先天结构劣势还有重心提高带来的问题。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "React中底韧性更强，回弹更明显",
+          "quote": "极限更高,韧性更强,回弹也更明显",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "前掌的反应非常快,回弹的感觉也相当猛",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "体验上贴地感不如元年极致",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "扁平足需注意右脚足弓磨损",
+      "quote": "右脚类似足弓有磨损 可能扁平足朋友后去需要注意",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "包裹",
+    "支撑",
+    "稳定",
+    "回弹"
+  ],
+  "not_for": [
+    "透气"
+  ],
+  "caveats": [
+    "缓震"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1fN4y1d74Y",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2023-08",
+      "title": "【ENZO】预定下赛季NBA上脚TOP1？Kobe 8 Protro (科比8复刻) 实战测评",
+      "chars": 1539,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1zu4y1X7HC",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-08",
+      "title": "实际P不P都是科比！！不过目前价格毫不建议｜Nike 科比 Kobe 8 Protro&元年拆解对比！",
+      "chars": 945,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1nvg96LELK",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2026-07",
+      "title": "Ep1057_kobe 8 复刻评测：本体感受之王",
+      "chars": 316,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1VgsA68ER5",
+      "platform": "B站",
+      "author": "Gary0501",
+      "author_id": "294046489",
+      "published_at": "2026-11",
+      "title": "科比8实战长测｜不要奖励自己科比8",
+      "chars": 265,
+      "rich": true,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 12,
+    "dropped_claims": 2,
+    "usage": {
+      "prompt_tokens": 2690,
+      "completion_tokens": 1137,
+      "total_tokens": 3827,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2690
+    },
+    "latency_ms": 4137,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 13,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 9640,
+        "completion_tokens": 453,
+        "total_tokens": 10093,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 9512
+      },
+      "latency_ms": 2390,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说前掌反应快回弹猛"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "复刻贴地感不如元年"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "皮质厚实压脚背稳"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋帮加固锁定好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅列重量数据"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述增重事实"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "透气普通鞋头封死"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "皮质鞋舌丧失透气"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭支撑表现不错"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "内置填充提升后跟稳定"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说中底无串动"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文未提防侧翻脚方正肥厚"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持回弹更明显"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 8,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
+      "comment": 0,
+      "off_dim": 2,
+      "raw": 3
+    },
+    "unknown_dims": 3,
+    "perf_claims": 8,
+    "covered_dims": 7,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "抓地",
+    "颜值"
+  ]
+}

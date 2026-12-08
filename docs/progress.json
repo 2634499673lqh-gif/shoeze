@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-08",
-  "current": "block-3-asr-peak-done-awaiting-deepseek-key",
+  "current": "block-3-key-built-149-pages-ok",
   "overall_percent": 99,
   "milestones": [
     {
@@ -527,8 +527,8 @@
     {
       "id": "M14",
       "name": "接力窗口：peak ASR 补写（建页被 key 阻塞）",
-      "status": "in_progress",
-      "percent": 40,
+      "status": "done",
+      "percent": 100,
       "items": [
         {
           "name": "沙箱重置后重新 clone 到 b941f1e；npm 依赖与 sharp 预构建修复；DB 沿用仓库内置",
@@ -543,12 +543,56 @@
           "done": true
         },
         {
-          "name": "建页阻塞：DEEPSEEK_API_KEY 缺失（沙箱重置丢 .env），未降级生成 thin 页",
-          "done": false
+          "name": "建页阻塞已定位并回报：DEEPSEEK_API_KEY 缺失（沙箱重置丢 .env），未降级生成 thin 页",
+          "done": true
         },
         {
-          "name": "待 key：peak-13/14/15、nike-30、361-10 建页；7 双无页补源；medium 重转",
-          "done": false
+          "name": "待 key 项已由 M15 完成：五页建页、7 双无页补源、medium 重转",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "name": "key 接入：五页建页 + 无页攻坚（149 页 ok / thin 0）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": ".env 接入 DEEPSEEK_API_KEY（chmod 600、gitignore 命中、未提交），HTTP 200 验证",
+          "done": true
+        },
+        {
+          "name": "五页建页全部 ok：peak-13 / peak-14 / peak-15 / nike-30 / 361-10（src 4–9、perf 5–13）",
+          "done": true
+        },
+        {
+          "name": "peak-14 已有 4 条轻灵3.0（非 Pro）长测/拆解，未再补",
+          "done": true
+        },
+        {
+          "name": "无页攻坚 4/7 转 ok：qiaodan-01 锋刺8 / li-ning-22 808 4 Ultra / adidas-12 AE 2 / 361-11 AG2",
+          "done": true
+        },
+        {
+          "name": "3 双不出页（数据事实）：xtep-01 无音轨静态视频、xtep-02 仅发售稿、qiaodan-02 仅 1 条真实开箱且 perf<3",
+          "done": true
+        },
+        {
+          "name": "medium 定向重转 2 条关键长测并重编译 peak-14/15；其余 70 条保持 small",
+          "done": true
+        },
+        {
+          "name": "修复 asr_bili.py --redo 重写 jsonl 丢换行的 bug，并无损恢复 70 条",
+          "done": true
+        },
+        {
+          "name": "最终：149 页 ok / thin 0，known 114/1490，perf 1004；审计 2542 条 miss=0",
+          "done": true
+        },
+        {
+          "name": "自检 tsc ✓ / 45 单测 ✓ / build ✓；花费约 ¥0.37，累计约 ¥2.04/¥5",
+          "done": true
         }
       ]
     }
@@ -575,6 +619,6 @@
     "typecheck": "pass",
     "tests": "45/45 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150+2 shoes；DB evidence 3335（真实 1525，1520 带作者；5 条 B 站评论无作者）；Wiki 140 页全部 ok / thin 0（判定未放宽），known 107/1400；引文审计 2317 条 miss=0 / 0 未核验 / 0 核查失败；ASR 71 条/22 双；本轮 DeepSeek 花费 ¥0（ASR 本地免费），累计约 ¥1.67 / ¥5；建页待 DEEPSEEK_API_KEY"
+    "pipeline": "150+2 shoes；DB evidence 3335（真实 1525，1520 带作者；5 条 B 站评论无作者）；Wiki 149 页全部 ok / thin 0（判定未放宽），known 114/1490，perf claim 1004；引文审计 2542 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双（small 70 / medium 2）；本轮 DeepSeek 约 ¥0.37，累计约 ¥2.04 / ¥5；3 双无页按数据事实记录"
   }
 }

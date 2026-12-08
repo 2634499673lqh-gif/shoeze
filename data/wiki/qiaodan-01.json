@@ -1,0 +1,415 @@
+{
+  "schema_version": 2,
+  "shoe_id": "qiaodan-01",
+  "brand": "中乔体育",
+  "model": "锋刺8",
+  "aliases": [
+    "锋刺8",
+    "锋刺 8"
+  ],
+  "generated_at": "2026-12-08T06:49:59+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "dd985aa680b5fab819ce5463dabdf8d6312c6047a80b66951fdfcac648ec2126",
+  "corpus": {
+    "sources": 3,
+    "chars": 1022,
+    "rich_sources": 2
+  },
+  "status": "ok",
+  "summary": "中乔体育锋刺8汇总 3 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：缓震、支撑、颜值。存在分歧：稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌GULI回弹科技，保持场地感且有不错脚感",
+          "quote": "中底全掌的GULI的回弹科技。在保持一定的场地感同时。还有不错的环节脚感。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "7代媲美利刃3的宽脚好鞋，希望8雄起",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "44码单支425克，重量中规中矩",
+          "quote": "44码单支425克。说实话这个重量中规中矩。",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻球非常突出，中底刚性很足",
+          "quote": "这个防侧翻球。非常的突出 中途的刚性也是很足。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "不只是形式 素质鞋面的强度也是挺高的。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体抗扭不错",
+          "quote": "整体的靠扭还是不错的。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "上脚有溜感，后跟锁定感觉不行",
+          "quote": "刚上脚这有一种溜感。会给你一种后跟锁定不行的感觉。",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "中底全掌的GULI的回弹科技。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "颜值不错，编织鞋面质感好，设计大气",
+          "quote": "个人觉得颜值还是不错的。首先编织的鞋面质感很不错。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "简约线条让整双鞋看着很大气",
+          "quote": "简约的线条让整双鞋子看着很大气。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    }
+  },
+  "controversies": [
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "整体的靠扭还是不错的。",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "刚上脚这有一种溜感。会给你一种后跟锁定不行的感觉。",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "44码鞋宽不到9.5，长度28",
+      "quote": "对于44码 框是不到9.5的。长度的话是28。",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "支撑",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1wzCtYAEct",
+      "platform": "B站",
+      "author": "臭鑫鑫小屁精",
+      "author_id": "256405206",
+      "published_at": "2024-12",
+      "title": "锋刺8 Vs 锋刺8Pro，谁会更胜一筹？",
+      "chars": 259,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1676BYjEPb",
+      "platform": "B站",
+      "author": "洪哥爱运动",
+      "author_id": "1500409665",
+      "published_at": "2025-01",
+      "title": "锋刺8开箱：感觉各个位置都能穿！",
+      "chars": 700,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1QX6NYVEjB",
+      "platform": "B站·评论",
+      "author": "",
+      "author_id": "",
+      "published_at": "",
+      "title": "视频评论",
+      "chars": 63,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 7,
+    "dropped_claims": 1,
+    "usage": {
+      "prompt_tokens": 1343,
+      "completion_tokens": 851,
+      "total_tokens": 2194,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1343
+    },
+    "latency_ms": 2712,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 8,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 4415,
+        "completion_tokens": 297,
+        "total_tokens": 4712,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 4415
+      },
+      "latency_ms": 2119,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说锋刺8中底脚感不错"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "重量数据与中规中矩评价一致"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文仅提鞋面强度，未及防侧翻刚性"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定防侧翻与刚性"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说抗扭不错"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文指出后跟锁定不行"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定颜值与鞋面质感"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说设计大气"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 3,
+      "config": 1,
+      "advice": 0,
+      "fit": 0,
+      "comment": 0,
+      "off_dim": 3,
+      "raw": 3
+    },
+    "unknown_dims": 4,
+    "perf_claims": 3,
+    "covered_dims": 6,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "透气",
+    "抓地",
+    "稳定"
+  ]
+}

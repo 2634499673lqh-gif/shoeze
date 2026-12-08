@@ -1,10 +1,33 @@
 # STATUS
 
-- 当前里程碑：板块三 ASR 扩样后，建页被 DeepSeek key 缺失阻塞；140 页 ok / thin 0、known 107，ASR 累计 71 条
+- 当前里程碑：板块三 key 接入后建页完成：**149 页全部 ok / thin 0、known 114**，ASR 72 条（medium 2）；五页优先 + 4/7 无页转正
 - 更新时间：2026-12-08
 - 总进度：99%（剩价格语义专项 + 公网发布）
 
 ## 已完成
+
+## 2026-12-08 key 接入：五页建页 + 无页攻坚（149 页 ok / thin 0）
+
+- **Key**：`.env` 写入 `DEEPSEEK_API_KEY`（chmod 600；`git check-ignore` 命中 `.gitignore:6`），未写入任何提交；实测 HTTP 200（deepseek-chat）。
+- **五页建页（llm_extract + wiki_compile，最终覆盖后全部 ok）**：
+  - `peak-13` 态极无双：src 7 / claims 21 / perf 11 / 覆盖 9 维（known 1、weak 7、conflict 1）
+  - `peak-14` 态极轻灵3.0：src 4 / claims 17 / perf 7 / 覆盖 7 维（medium 重转长测后 claims 由 9 升至 17）
+  - `peak-15` 态极将军：src 9 / claims 16 / perf 5 / 覆盖 7 维
+  - `nike-30` Kobe 8 Protro：src 4 / claims 12 / perf 8 / 覆盖 7 维（known 3）
+  - `361-10` BIG3 3.0：src 5 / claims 20 / perf 13 / 覆盖 10 维
+- **peak-14 来源**：已含 ENZO、布拉格方程、略懂球鞋的训练师、我是花针 4 条**轻灵3.0（非 Pro）**长测/拆解，未再补。
+- **无页攻坚（4/7 转 ok；型号身份均核实为非衍生款）**：
+  - `qiaodan-01` 锋刺8：src 3 / claims 7 / perf 3 / 5 维（含洪哥开箱 ASR；另两条为评论）
+  - `li-ning-22` 808 4 Ultra：src 3 / claims 11 / perf 3 / 6 维
+  - `adidas-12` AE 2：src 4 / claims 17 / perf 10 / 9 维（known 1）
+  - `361-11` AG2：src 1 / claims 6 / perf 3 / 5 维（高祖讲货 AG2 实战初体验 ASR；AG2X、AG 拖鞋等衍生/无关来源被拒）
+  - **未出页（宁缺毋滥，均为数据事实）**：`xtep-01` 游云6 仅 1 条 22 秒静态展示视频（无音轨，ASR 0 字），0 条可用性能来源；`xtep-02` 游云5 唯一来源是发售/外观稿，7 条“提升抓地/支撑”均为配置推测句、非上脚，按新闻稿剔除；`qiaodan-02` 锋刺7 仅 1 条真实开箱 ASR（perf=2<3），其余 4 条均为 7 PRO 衍生款，拒收。
+- **ASR 质量**：medium（int8, cpu）定向重转 2 条关键长测——`peak-14` BV1HZEvzKEfC 632s → 3260 字、`peak-15` BV1CyrrBZEzr 504s → 3286 字；其余 70 条仍 small，未全量重转。机器转写仍有同音错字（如“青灵3”“假脚”），页面按机器转写标注。
+- **工程修复**：`asr_bili.py --redo-*` 重写 `asr-transcripts.jsonl` 时漏补换行，导致记录粘连为一行；已修为按行写回，并从粘连文件无损恢复 70 条。
+- **覆盖与审计（最终）**：**149 页 ok 149 / thin 0**；known **114/1490**（weak 635 / conflict 169 / unknown 572）；perf claim **1004**；逐字引文 **2542 条 miss=0 / 0 未核验 / 0 核查失败**。
+- **自检**：`npx tsc --noEmit` ✓ · `npm test` 45/45 ✓ · `npm run build` ✓。
+- **花费**：本轮约 **¥0.37**（五页编译 ≈¥0.248 + 两轮抽取 ≈¥0.06 + 7 页编译与 2 页重编译 ≈¥0.06，按 cache-hit ¥0.5/M · miss ¥2/M · output ¥8/M 估算）；累计约 **¥2.04 / ¥5**。
+- **遗留**：3 双无页为数据事实，不硬凑；另发现来源闸门 `HANDS_ON_WORDS` 会把“提到实战”的发售稿放过（xtep-02 因此入库），本轮人工剔除、未改全局闸门（避免影响既有 149 页），记为后续待修。
 
 ## 2026-12-08 接力同步 + peak ASR 补写（建页被 key 阻塞）
 

@@ -1,0 +1,688 @@
+{
+  "schema_version": 2,
+  "shoe_id": "peak-15",
+  "brand": "匹克",
+  "model": "态极将军",
+  "aliases": [
+    "态极将军",
+    "将军",
+    "将军大三角",
+    "peak将军"
+  ],
+  "generated_at": "2026-12-08T07:13:29+0000",
+  "compiler": {
+    "name": "shoozewiki",
+    "version": "0.1",
+    "prompt_version": "wiki-v0",
+    "model": "deepseek-chat",
+    "mode": "llm+verify"
+  },
+  "evidence_hash": "a977919a012cfc0dff6b95efbf83359b64875bf79dbfd910f1b6c167e5cd6529",
+  "corpus": {
+    "sources": 9,
+    "chars": 4767,
+    "rich_sources": 6
+  },
+  "status": "ok",
+  "summary": "匹克态极将军汇总 9 个真实来源、16 条可核验说法（覆盖 7/10 维）。优势：缓震、轻量、支撑、回弹、颜值。存在分歧：包裹、稳定。",
+  "dimensions": {
+    "cushion": {
+      "label": "缓震",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "脚感偏韧弹不软，不会泄力",
+          "quote": "脚感是偏韧的,很弹,但是不软,是不会泄沥的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上脚有QQ弹弹的脚感",
+          "quote": "整体上脚的时候。它会有一种QQ弹弹的感觉",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "当然在后面的几场磨合之后,我发现这个脚感还是会慢慢的变得更柔和一些,也可能是因为我在那段时间体重有95公斤,踩这双鞋会踩的比较快。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌、鞋舱及中后段包裹锁定都很好",
+          "quote": "整体的一个鞋舱包裹,还是整个中后段对于足底脚踝的包裹锁定,将军的表现都是非常的好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "内衬偏薄，包裹质感高级感稍差",
+          "quote": "它的内穴还有内衬做的稍微有点薄",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "…所以它包裹的质感和高级感就稍微差了一点。",
+          "source_id": "S2",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "44码单支约446克，数字偏重",
+          "quote": "我的44码。单支在446克左右。数字上确实比较重",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "实际体感明显轻于数字",
+          "quote": "实际体感明显是要低于这个数字",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "…就是我的体重可能会轻了一点。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "希望能出个将军pro版本，降降体重，在多来点透气面积，那就更完美了。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
+      "single_source": true
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中段两侧和脚背锁得很紧，侧向形变小",
+          "quote": "所以就可以把中段两边还有脚背锁得非常紧",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "抗扭转调教不错，上限高",
+          "quote": "并且抗扭转调教的也不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "足弓支撑到位，中断平衡",
+          "quote": "它的内侧足弓支撑做得也很到位",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "踩起来很稳，触地平面好",
+          "quote": "给到一个很好的触地平面。踩起来很稳",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "双脚极限弹跳时外底触地面小，微微发飘",
+          "quote": "外敌的触地面有一点小。踩起来会微微发飘",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "…在投射表现上,其实将军要分两个阶段去看,在出上脚阶段,将军的前掌的中底材料还没有踩开的时候,弯折没有那么轻松的时候,整体偏滚动的前掌,其实并不利于投篮的稳定性。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌突破蹬地爆发力强",
+          "quote": "它单独前掌的突破登地。爆发力也是相当强的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "滚动结构提供45度向前推力",
+          "quote": "但它就会给到你一个鞋上45度的。一个这个推力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "回弹反应性非常快",
+          "quote": "回弹反应性也是非常快的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "目前匹克最有质感设计的一双鞋",
+          "quote": "是我感觉目前匹克最有感觉。最有质感和设计的一双鞋",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "年度球鞋颜王之一",
+          "quote": "匹克将军可以算得上是今年的球鞋颜王之一",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "之所以它颜值口碑都不错。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    }
+  },
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "整体的一个鞋舱包裹,还是整个中后段对于足底脚踝的包裹锁定,将军的表现都是非常的好",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "它的内穴还有内衬做的稍微有点薄",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "给到一个很好的触地平面。踩起来很稳",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "外敌的触地面有一点小。踩起来会微微发飘",
+        "source_id": "S2"
+      },
+      "note": "同一来源前后说法不一"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "标准匹克码，李宁Nike43码选42码",
+      "quote": "我李宁Nike都是43码,这双42码穿着精英袜的时候刚好",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋头内长有一丁点余量",
+      "quote": "鞋头内长甚至还会有一丁点的余量",
+      "source_id": "S6"
+    },
+    {
+      "text": "微宽鞋楦，需磨合",
+      "quote": "其实它是一个微宽的宣行",
+      "source_id": "S1"
+    },
+    {
+      "text": "建议搭配较厚篮球袜",
+      "quote": "所以穿它最好也是配比较厚的篮球化",
+      "source_id": "S2"
+    }
+  ],
+  "best_for": [
+    "缓震",
+    "轻量",
+    "支撑",
+    "回弹",
+    "颜值"
+  ],
+  "not_for": [],
+  "caveats": [
+    "包裹",
+    "稳定"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1SAUBByE4j",
+      "platform": "B站",
+      "author": "高祖讲货",
+      "author_id": "327714547",
+      "published_at": "2025-11",
+      "title": "匹克将军实战测评，总结下战力值以及颜值设计等方面",
+      "chars": 1187,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV12oqoBcEFA",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2025-12",
+      "title": "【ENZO】直线爆发推进器 匹克将军实战测评",
+      "chars": 1439,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1H6qgB4Ewu",
+      "platform": "B站",
+      "author": "识货说鞋",
+      "author_id": "19360019",
+      "published_at": "2025-12",
+      "title": "年度颜王匹克将军，每个配色细节还有大区别！",
+      "chars": 175,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S4",
+      "url": "https://www.bilibili.com/video/BV1PZmuBHEQ8",
+      "platform": "B站",
+      "author": "打篮球的语文老师",
+      "author_id": "24056089",
+      "published_at": "2025-12",
+      "title": "匹克将军开箱拔草",
+      "chars": 243,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bilibili.com/video/BV1sX2vBoEj4",
+      "platform": "B站",
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023",
+      "published_at": "2025-12",
+      "title": "这将军真的“好穿”吗？",
+      "chars": 166,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1CyrrBZEzr",
+      "platform": "B站",
+      "author": "鞋道馆",
+      "author_id": "12572013",
+      "published_at": "2026-01",
+      "title": "匹克将军｜2个月实战长测报告：帅的有个性，性能也很有个性！",
+      "chars": 1227,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1F3U8BMEvU",
+      "platform": "B站",
+      "author": "黑皮熊猫_",
+      "author_id": "151459664",
+      "published_at": "2025-11",
+      "title": "匹克将军实战体验",
+      "chars": 112,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://www.bilibili.com/video/BV1cWqpBdEsh",
+      "platform": "B站",
+      "author": "爱打球的三文鱼",
+      "author_id": "18794652",
+      "published_at": "2025-12",
+      "title": "「“将军”实战长测」初觉有距离，久处见实力",
+      "chars": 126,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://www.bilibili.com/video/BV1sRqaBxEKv",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2025-12",
+      "title": "【布拉格方程】匹克将军『黑武士』上脚初体验",
+      "chars": 92,
+      "rich": false,
+      "asr": false
+    }
+  ],
+  "stats": {
+    "verified_claims": 16,
+    "dropped_claims": 3,
+    "usage": {
+      "prompt_tokens": 3837,
+      "completion_tokens": 1456,
+      "total_tokens": 5293,
+      "prompt_tokens_details": {
+        "cached_tokens": 2176
+      },
+      "prompt_cache_hit_tokens": 2176,
+      "prompt_cache_miss_tokens": 1661
+    },
+    "latency_ms": 5345,
+    "verifier": {
+      "ok": true,
+      "claims_checked": 19,
+      "dropped": 3,
+      "usage": {
+        "prompt_tokens": 12699,
+        "completion_tokens": 691,
+        "total_tokens": 13390,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 12443
+      },
+      "latency_ms": 3391,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文仅说缓震极限高，未提体重适配"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持韧弹不软不泄力"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持QQ弹弹脚感"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持各段包裹锁定好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文直接支持内衬薄质感差"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文给出重量数据并称偏重"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持体感轻于数字"
+        },
+        "c8": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论未明确指目标鞋款"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持锁紧且侧向形变小"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持抗扭转好上限高"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说将军内侧足弓支撑到位"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述将军踩起来稳"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "指出将军双脚极限弹跳发飘"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定前掌突破爆发力强"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "描述将军滚动结构提供推力"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接肯定回弹反应快"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文无90分打分内容"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接称赞将军质感设计"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接称将军为年度颜王之一"
+        }
+      }
+    },
+    "claim_kinds": {
+      "perf": 5,
+      "config": 2,
+      "advice": 0,
+      "fit": 2,
+      "comment": 0,
+      "off_dim": 7,
+      "raw": 6
+    },
+    "unknown_dims": 2,
+    "perf_claims": 5,
+    "covered_dims": 8,
+    "thin_reason": null
+  },
+  "unknown_dimensions": [
+    "耐磨",
+    "抓地"
+  ]
+}
