@@ -553,3 +553,51 @@ B 站 CC 字幕已确认不可用（`view 0 / player 0 / subtitles 0`，20 个�
 ### 花费
 
 本轮逐维抽取 ≈¥0.09 + 重编译 19 页 ≈¥0.33 ≈ **¥0.42**（硬上限 ¥5）。计量口径：cache-hit ¥0.5/M · miss ¥2/M · output ¥8/M。
+
+# 2026-12-08 接力窗口：peak ASR 补写与建页阻塞
+
+> 本文件此前由 12-04 板块二章节结尾；12-08 上一窗口已完成板块三并推送 b941f1e，但未补文档。本节先核验继承状态，再记录本窗口工作。
+
+## 继承状态（本次实测核验）
+
+| 指标 | 数值 |
+|---|---|
+| Wiki 页 / ok / thin | 140 / **140** / **0** |
+| known / weak / conflict / unknown | **107 / 592 / 157 / 544**（共 1400 维） |
+| 鞋库 | 152 双 |
+| DB 证据 / 真实 | 3335 / **1525**（1520 带作者；5 条 B 站评论天然无作者） |
+| ASR 转写（窗口前） | 62 条 / 19 双 |
+| 逐字引文审计 | **2317 条 miss=0 / 0 未核验 / 0 核查失败** |
+| 自检 | `tsc` ✓ / 45 单测 ✓ / `npm run build` ✓ |
+
+## 本窗口 ASR 补写（本地 faster-whisper small，0 API）
+
+| 鞋 | 条数 | 转写字数 | 选片 |
+|---|---|---|---|
+| peak-13 态极无双 | 3 | 9461 | 高播放实战测评 + 真实长测 + 拆解 |
+| peak-14 态极轻灵3.0 | 3 | 9914 | ENZO 实战、轻灵3长测拆解、上脚初体验 |
+| peak-15 态极将军 | 3 | 9558 | ENZO 实战、实战测评、2 个月长测 |
+
+- 共新增 **9 条，0 失败**；ASR 总量 **71 条 / 22 双**。转写文本原样入库，未改写/纠错；下游引文仍按转写逐字比对。
+- 选片只取正代，`none` 别名继续排除 Pro/EX/低帮等衍生款；带货口播闸门照常生效。
+
+## 阻塞：缺 DEEPSEEK_API_KEY（硬）
+
+沙箱重置后 `.env` 丢失，`DEEPSEEK_API_KEY` 不在环境变量、仓库文件或进程变量中。
+
+- `scripts/llm_extract.py` 直接读 `.env`，文件缺失即 `FileNotFoundError` 退出；
+- `scripts/wiki_compile.py` 无 key 时降级 `deterministic_page`，status 固定 `thin`（只有 raw 摘录，无 claim/第二模型核查）。
+
+为不放宽 known 与「引文逐字 + 第二模型核查」口径，本窗口**未生成任何新页**。恢复 key 后可直接：
+
+```bash
+# 1) 写入 .env（gitignore，不提交）
+#    DEEPSEEK_API_KEY=sk-...
+python3 scripts/llm_extract.py --shoes peak-13,peak-14,peak-15 --force
+# 2) 建页（nike-30/361-10 已有 ASR+extracts，可直接编译）
+python3 scripts/wiki_compile.py --shoes peak-13,peak-14,peak-15,nike-30,361-10 --force
+# 3) 覆盖标注 + 审计
+python3 scripts/wiki_coverage.py --all
+```
+
+预计花费 < ¥1（9 条 ASR 语料 + 5 页编译/核查），累计仍在 ¥5 内。

@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
-  "updated": "2026-12-04",
-  "current": "block-2-ok-rate-95-done-awaiting-push",
+  "updated": "2026-12-08",
+  "current": "block-3-asr-peak-done-awaiting-deepseek-key",
   "overall_percent": 99,
   "milestones": [
     {
@@ -491,6 +491,66 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M13",
+      "name": "板块三 ASR 扩样（继承上一窗口，本次核验）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "140 页 Wiki 全部 ok、thin=0（判定标准未放宽）",
+          "done": true
+        },
+        {
+          "name": "known 107/1400；鞋库 152 双",
+          "done": true
+        },
+        {
+          "name": "本地 whisper ASR 62 条/19 双（0 API），7 个 thin 页转正 + 新增 23 页",
+          "done": true
+        },
+        {
+          "name": "删除 peak-07（速鹰2020 身份不符）；新增 peak-13 无双 / peak-14 轻灵3.0 / peak-15 将军并补源",
+          "done": true
+        },
+        {
+          "name": "前端 ASR 来源徽标；污染源闸门加固（衍生款/仿鞋/真假对比）",
+          "done": true
+        },
+        {
+          "name": "引文审计 2013 条 miss=0；tsc / 45 单测 / build 全绿",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "name": "接力窗口：peak ASR 补写（建页被 key 阻塞）",
+      "status": "in_progress",
+      "percent": 40,
+      "items": [
+        {
+          "name": "沙箱重置后重新 clone 到 b941f1e；npm 依赖与 sharp 预构建修复；DB 沿用仓库内置",
+          "done": true
+        },
+        {
+          "name": "核验继承状态：140 ok / thin 0、known 107、evidence 3335（真实 1525）、审计 2317 miss=0",
+          "done": true
+        },
+        {
+          "name": "peak-13/14/15 ASR 各 3 条（本地 small，0 API）：+9 条、0 失败；ASR 总量 71 条/22 双",
+          "done": true
+        },
+        {
+          "name": "建页阻塞：DEEPSEEK_API_KEY 缺失（沙箱重置丢 .env），未降级生成 thin 页",
+          "done": false
+        },
+        {
+          "name": "待 key：peak-13/14/15、nike-30、361-10 建页；7 双无页补源；medium 重转",
+          "done": false
+        }
+      ]
     }
   ],
   "blockers": [
@@ -515,6 +575,6 @@
     "typecheck": "pass",
     "tests": "45/45 pass",
     "evals": "确定性 100%（40 画像）+ 解释有据率 100% + NDCG@10 0.928（LLM，40 画像）",
-    "pipeline": "150 shoes / 3252 evidence (1429 real)，真实证据 100% 带作者，位置标签 150/150，真实鞋图 150/150，LLM 逐维评分 150/150 双；Wiki 117 页 ok 114 / thin 3（97.4%），60 子集 thin 2，known 维度 80/1170，perf claim 707，claim 合计 1098，1764 条引文 miss=0，0 核查失败 / 0 未核验 claim；本轮花费约 ¥0.42（硬上限 ¥5）"
+    "pipeline": "150+2 shoes；DB evidence 3335（真实 1525，1520 带作者；5 条 B 站评论无作者）；Wiki 140 页全部 ok / thin 0（判定未放宽），known 107/1400；引文审计 2317 条 miss=0 / 0 未核验 / 0 核查失败；ASR 71 条/22 双；本轮 DeepSeek 花费 ¥0（ASR 本地免费），累计约 ¥1.67 / ¥5；建页待 DEEPSEEK_API_KEY"
   }
 }
