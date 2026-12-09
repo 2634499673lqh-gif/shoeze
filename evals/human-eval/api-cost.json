@@ -1,0 +1,412 @@
+{
+  "calls": 150,
+  "promptTokens": 77065,
+  "completionTokens": 19198,
+  "cny": 0.307714,
+  "capCny": 1,
+  "priceInputCnyPerM": 2,
+  "priceOutputCnyPerM": 8,
+  "updatedAt": "2026-12-09T07:51:15.209Z",
+  "callsDetail": [
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 765,
+      "completionTokens": 24,
+      "cny": 0.001722,
+      "at": "2026-12-09T07:50:44.992Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 504,
+      "completionTokens": 24,
+      "cny": 0.0012,
+      "at": "2026-12-09T07:50:45.787Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 863,
+      "completionTokens": 24,
+      "cny": 0.001918,
+      "at": "2026-12-09T07:50:46.292Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 576,
+      "completionTokens": 24,
+      "cny": 0.001344,
+      "at": "2026-12-09T07:50:46.886Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 601,
+      "completionTokens": 24,
+      "cny": 0.001394,
+      "at": "2026-12-09T07:50:47.312Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 511,
+      "completionTokens": 24,
+      "cny": 0.001214,
+      "at": "2026-12-09T07:50:48.161Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 755,
+      "completionTokens": 24,
+      "cny": 0.001702,
+      "at": "2026-12-09T07:50:48.616Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 579,
+      "completionTokens": 24,
+      "cny": 0.00135,
+      "at": "2026-12-09T07:50:49.383Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 544,
+      "completionTokens": 24,
+      "cny": 0.00128,
+      "at": "2026-12-09T07:50:49.806Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 806,
+      "completionTokens": 24,
+      "cny": 0.001804,
+      "at": "2026-12-09T07:50:50.833Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 768,
+      "completionTokens": 24,
+      "cny": 0.001728,
+      "at": "2026-12-09T07:50:51.302Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 835,
+      "completionTokens": 24,
+      "cny": 0.001862,
+      "at": "2026-12-09T07:50:51.886Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 542,
+      "completionTokens": 24,
+      "cny": 0.001276,
+      "at": "2026-12-09T07:50:52.570Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 547,
+      "completionTokens": 24,
+      "cny": 0.001286,
+      "at": "2026-12-09T07:50:53.690Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 827,
+      "completionTokens": 24,
+      "cny": 0.001846,
+      "at": "2026-12-09T07:50:54.581Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 508,
+      "completionTokens": 24,
+      "cny": 0.001208,
+      "at": "2026-12-09T07:50:55.518Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 764,
+      "completionTokens": 24,
+      "cny": 0.00172,
+      "at": "2026-12-09T07:50:56.382Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 823,
+      "completionTokens": 24,
+      "cny": 0.001838,
+      "at": "2026-12-09T07:50:56.944Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 842,
+      "completionTokens": 24,
+      "cny": 0.001876,
+      "at": "2026-12-09T07:50:57.681Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 510,
+      "completionTokens": 24,
+      "cny": 0.001212,
+      "at": "2026-12-09T07:50:57.988Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 584,
+      "completionTokens": 24,
+      "cny": 0.00136,
+      "at": "2026-12-09T07:50:58.772Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 817,
+      "completionTokens": 24,
+      "cny": 0.001826,
+      "at": "2026-12-09T07:50:59.267Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 527,
+      "completionTokens": 24,
+      "cny": 0.001246,
+      "at": "2026-12-09T07:50:59.637Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 862,
+      "completionTokens": 24,
+      "cny": 0.001916,
+      "at": "2026-12-09T07:51:00.257Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 539,
+      "completionTokens": 24,
+      "cny": 0.00127,
+      "at": "2026-12-09T07:51:00.612Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 559,
+      "completionTokens": 24,
+      "cny": 0.00131,
+      "at": "2026-12-09T07:51:01.014Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 505,
+      "completionTokens": 24,
+      "cny": 0.001202,
+      "at": "2026-12-09T07:51:01.458Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 842,
+      "completionTokens": 24,
+      "cny": 0.001876,
+      "at": "2026-12-09T07:51:02.598Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 523,
+      "completionTokens": 24,
+      "cny": 0.001238,
+      "at": "2026-12-09T07:51:03.765Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 844,
+      "completionTokens": 24,
+      "cny": 0.00188,
+      "at": "2026-12-09T07:51:04.618Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 536,
+      "completionTokens": 24,
+      "cny": 0.001264,
+      "at": "2026-12-09T07:51:05.529Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 834,
+      "completionTokens": 24,
+      "cny": 0.00186,
+      "at": "2026-12-09T07:51:06.682Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 525,
+      "completionTokens": 24,
+      "cny": 0.001242,
+      "at": "2026-12-09T07:51:07.027Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 832,
+      "completionTokens": 24,
+      "cny": 0.001856,
+      "at": "2026-12-09T07:51:07.543Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 555,
+      "completionTokens": 24,
+      "cny": 0.001302,
+      "at": "2026-12-09T07:51:08.056Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 536,
+      "completionTokens": 24,
+      "cny": 0.001264,
+      "at": "2026-12-09T07:51:08.472Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 773,
+      "completionTokens": 24,
+      "cny": 0.001738,
+      "at": "2026-12-09T07:51:08.942Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 530,
+      "completionTokens": 24,
+      "cny": 0.001252,
+      "at": "2026-12-09T07:51:09.306Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 774,
+      "completionTokens": 24,
+      "cny": 0.00174,
+      "at": "2026-12-09T07:51:09.696Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 765,
+      "completionTokens": 24,
+      "cny": 0.001722,
+      "at": "2026-12-09T07:51:10.061Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 520,
+      "completionTokens": 24,
+      "cny": 0.001232,
+      "at": "2026-12-09T07:51:10.397Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 844,
+      "completionTokens": 24,
+      "cny": 0.00188,
+      "at": "2026-12-09T07:51:10.794Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 813,
+      "completionTokens": 24,
+      "cny": 0.001818,
+      "at": "2026-12-09T07:51:11.909Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 533,
+      "completionTokens": 24,
+      "cny": 0.001258,
+      "at": "2026-12-09T07:51:12.396Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 522,
+      "completionTokens": 24,
+      "cny": 0.001236,
+      "at": "2026-12-09T07:51:12.847Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 487,
+      "completionTokens": 24,
+      "cny": 0.001166,
+      "at": "2026-12-09T07:51:13.284Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 845,
+      "completionTokens": 24,
+      "cny": 0.001882,
+      "at": "2026-12-09T07:51:13.776Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 845,
+      "completionTokens": 24,
+      "cny": 0.001882,
+      "at": "2026-12-09T07:51:14.227Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 565,
+      "completionTokens": 24,
+      "cny": 0.001322,
+      "at": "2026-12-09T07:51:14.752Z"
+    },
+    {
+      "stage": "judge",
+      "model": "deepseek-chat",
+      "promptTokens": 820,
+      "completionTokens": 24,
+      "cny": 0.001832,
+      "at": "2026-12-09T07:51:15.209Z"
+    }
+  ]
+}

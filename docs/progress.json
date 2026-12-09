@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-09",
-  "current": "p12-interview-docs",
+  "current": "p13-human-eval",
   "overall_percent": 99,
   "milestones": [
     {
@@ -767,6 +767,38 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M21",
+      "name": "P13 人工盲评工具包（100 份 Top-10 / 1000 条结果；待真人填写）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "100 条固定种子需求（seed 20261209），覆盖位置/场地/预算/体重/打法/脚型",
+          "done": true
+        },
+        {
+          "name": "50 系统组 + 50 DeepSeek 直推对照组；行序打乱，key 单独隐藏",
+          "done": true
+        },
+        {
+          "name": "blind-eval.xlsx：盲评表 100 行 + 评分说明 + 20 条编造抽查；另出 CSV",
+          "done": true
+        },
+        {
+          "name": "analyze.py：相关性/有据性/错误包含/排序/编造率/列表级 kappa/badcase + report 模板",
+          "done": true
+        },
+        {
+          "name": "LLM 裁判 100 份（0–3 分）用于 kappa；150 次 DeepSeek 调用约 ¥0.307714",
+          "done": true
+        },
+        {
+          "name": "手册 4.4 + 计划 P3.1 写入样本量/流程/指标/达标线；红线仍标人工盲评未执行",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -790,7 +822,7 @@
   "checks": {
     "typecheck": "pass",
     "tests": "71/71 pass",
-    "evals": "确定性：解析 100% / 硬约束 100% / 确定性 100% / 完整性 100% / 追问 5/5；Recall@10 83.5%（334/400），金标Top1进Top10 97.5%；检索召回@10 78.0%，最终Top10有召回信号 78.7%；平均有效维度 9.5；NDCG@10 0.910（40画像）；解释有据率 100%（100/100，含ASR/长评原文口径）；工具调用（Mock）成功率 100%（78/78）、回答锚定 100%、P95 36.5ms；人工盲评≥200 pair 未做",
+    "evals": "确定性：解析 100% / 硬约束 100% / 确定性 100% / 完整性 100% / 追问 5/5；Recall@10 83.5%（334/400），金标Top1进Top10 97.5%；检索召回@10 78.0%，最终Top10有召回信号 78.7%；平均有效维度 9.5；NDCG@10 0.910（40画像）；解释有据率 100%（100/100，含ASR/长评原文口径）；工具调用（Mock）成功率 100%（78/78）、回答锚定 100%、P95 36.5ms；人工盲评工具包已就绪（100 份 Top-10/1000 条结果，待真人填写），真人结果未回填",
     "pipeline": "152 shoes / 9 brands；DB evidence 4258（真实 2448 / Mock 1810）；B站视频 896 / 热评 439 / 专栏 51 / 虎扑 88 / 识货 601 / 识货讨论 347 / 媒体 26；向量 152/152；Wiki 150 页，known 350 / weak 593 / conflict 290 / unknown 267（1500 维）；ASR 152 条 / 51 双；P10 约 ¥0.51，P11 Mock 0 API + live 冒烟约 ¥0.01–0.02",
     "data_health": "pass（2 条既有告警：5 条评论无作者、2 个 thin 页；72/150 页 evidence_hash 过期见缺口清单）",
     "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/ask + /api/feedback 401 守卫；演示级共享令牌；输入体积/prev 有界"

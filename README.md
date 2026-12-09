@@ -180,7 +180,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 
 > NDCG@10 与解释有据率为 2026-12-08 的 LLM 裁判报告；P10 数据变更后未重跑（省 API）。2026-12-09 重跑的是确定性评估与工具评估（Mock，零成本）。
 
-> 人工盲评 ≥200 pair **未做**（需真人判断），因此上述 NDCG/有据率仍属自动代理，不能替代人工相关性标注。
+> 人工盲评工具包已就绪（100 份 Top-10 / 1000 条结果，50 系统 + 50 直推对照，20 条抽查，见 `evals/human-eval/`），但**尚无真人结果**；因此上述 NDCG/有据率仍属自动代理，不能替代人工相关性标注。
 
 详见 [evals/report.md](evals/report.md)、[evals/llm-report.md](evals/llm-report.md) 与 [evals/ndcg-report.md](evals/ndcg-report.md)。LLM 指标运行：`npm run eval:llm` / `npm run eval:ndcg`（需 .env 中的 DeepSeek key）。
 

@@ -1,0 +1,187 @@
+{
+  "seed": 20261212,
+  "totalCitations": 997,
+  "sampled": 20,
+  "records": [
+    {
+      "blindId": "H029",
+      "demandId": "d032",
+      "demand": "想买双实战鞋：锋线，平时在室内木地板打球，75公斤，预算700以内，每周3次，喜欢快攻，要求支撑、缓震，扁平足。",
+      "shoe": "匹克维金斯1",
+      "quote": "整体的鞋面支撑本性特别的好",
+      "url": "https://www.bilibili.com/video/BV1Vv4y1d7WM",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H033",
+      "demandId": "d054",
+      "demand": "后卫，室内外都打，体重75公斤，预算1500左右，周末打，打法偏背身，最看重抓地，其次支撑，高脚背。",
+      "shoe": "李宁闪击8",
+      "quote": "鞋带导管搭配后跟环抱TPU，锁定效果拉满",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5913702",
+      "platform": "识货"
+    },
+    {
+      "blindId": "H031",
+      "demandId": "d035",
+      "demand": "35岁，打内线，平时在室外水泥地打球，95公斤，预算1400封顶，每周2次，投射为主，颜值和抓地要好，窄脚。",
+      "shoe": "361°AG5",
+      "quote": "缓震前掌生疼",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4937782",
+      "platform": "识货"
+    },
+    {
+      "blindId": "H012",
+      "demandId": "d004",
+      "demand": "想买双实战鞋：锋线，室内外都打，90公斤，预算400以内，每周3次，喜欢背身，要求稳定、透气，正常足弓。",
+      "shoe": "安踏狂潮5",
+      "quote": "一如既往的水泥克星大底，抓地耐磨我不想多说",
+      "url": "https://www.bilibili.com/read/cv24023791",
+      "platform": "B站·专栏"
+    },
+    {
+      "blindId": "H093",
+      "demandId": "d081",
+      "demand": "我是30岁后卫，平时在室内木地板打球，75公斤，预算700以内，主要打背身，想要包裹和缓震，扁平足。",
+      "shoe": "匹克态极轻灵3.0",
+      "quote": "包括中段的八爪鱼锁定结构，整体的包裹锁定到位",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6159674",
+      "platform": "识货"
+    },
+    {
+      "blindId": "H092",
+      "demandId": "d053",
+      "demand": "我是18岁锋线，平时在室外水泥地打球，95公斤，预算750以内，主要打三分，想要透气和颜值，扁平足。",
+      "shoe": "李宁桀骜2",
+      "quote": "升级成了全掌的䨻科技中底，缓震以及回弹表现上要更进一步",
+      "url": "https://m.toutiao.com/a1824664608876809/",
+      "platform": "媒体"
+    },
+    {
+      "blindId": "H020",
+      "demandId": "d095",
+      "demand": "20岁，打内线，平时在室内木地板打球，120公斤，预算900封顶，每周4次，组织为主，稳定和缓震要好，正常足弓。",
+      "shoe": "李宁驭帅16",
+      "quote": "后掌也做了环绕式稳定装置，实战中稳得一P",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2095315",
+      "platform": "识货"
+    },
+    {
+      "blindId": "H069",
+      "demandId": "d023",
+      "demand": "30岁，打内线，室内外都打，90公斤，预算1150封顶，每周3次，快攻为主，抓地和包裹要好，正常足弓。",
+      "shoe": "李宁驭帅17",
+      "quote": "又是一双长在了我的颜值G点的李宁球鞋",
+      "url": "https://www.bilibili.com/video/BV1to4y1J7TP",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H067",
+      "demandId": "d086",
+      "demand": "后卫，平时在室外水泥地打球，体重55公斤，预算1000左右，每周4次，打法偏三分，最看重颜值，其次支撑，宽脚。",
+      "shoe": "安踏水花6",
+      "quote": "水泥克型大底硬度74外产增胜毫无压力",
+      "url": "https://www.bilibili.com/video/BV1iz42167ru",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H098",
+      "demandId": "d014",
+      "demand": "锋线，平时在室内木地板打球，体重95公斤，预算1000左右，每周3次，打法偏防守，最看重耐磨，其次颜值，正常足弓。",
+      "shoe": "李宁桀骜2",
+      "quote": "依然采用了TOPOIS耐磨橡胶结合粗逛俱齿人作文的设计",
+      "url": "https://www.bilibili.com/video/BV1C4k4YtEhP",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H050",
+      "demandId": "d071",
+      "demand": "22岁，打锋线，平时在室外水泥地打球，75公斤，预算400封顶，每周2次，组织为主，透气和稳定要好，窄脚。",
+      "shoe": "安踏狂潮5",
+      "quote": "一如既往的水泥克星大底，抓地耐磨我不想多说",
+      "url": "https://www.bilibili.com/read/cv24023791",
+      "platform": "B站·专栏"
+    },
+    {
+      "blindId": "H065",
+      "demandId": "d070",
+      "demand": "内线，平时在室内木地板打球，体重100公斤，预算1000左右，每周2次，打法偏背身，最看重轻量，其次回弹，窄脚。",
+      "shoe": "李宁驭帅14",
+      "quote": "后掌缓震不错",
+      "url": "https://m.hupu.com/bbs-share/46540709.html",
+      "platform": "虎扑"
+    },
+    {
+      "blindId": "H053",
+      "demandId": "d022",
+      "demand": "锋线，室内外都打，体重75公斤，预算1750左右，周末打，打法偏组织，最看重支撑，其次耐磨，高足弓。",
+      "shoe": "匹克态极将军",
+      "quote": "GCU耐磨大底内场外场抓地表现都是挺不错的",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6118976",
+      "platform": "识货"
+    },
+    {
+      "blindId": "H062",
+      "demandId": "d031",
+      "demand": "28岁，打锋线，平时在室内木地板打球，65公斤，预算350封顶，每周2次，三分为主，回弹和耐磨要好，高脚背。",
+      "shoe": "安踏KT7",
+      "quote": "这次全新升级的缓震材料是这一代最突出的亮点之一",
+      "url": "https://m.hupu.com/bbs-share/45438914.html",
+      "platform": "虎扑"
+    },
+    {
+      "blindId": "H067",
+      "demandId": "d086",
+      "demand": "后卫，平时在室外水泥地打球，体重55公斤，预算1000左右，每周4次，打法偏三分，最看重颜值，其次支撑，宽脚。",
+      "shoe": "安踏水花6",
+      "quote": "楼空的设计减轻了整体鞋身重量",
+      "url": "https://www.bilibili.com/video/BV1iz42167ru",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H082",
+      "demandId": "d099",
+      "demand": "26岁，打内线，平时在室内木地板打球，90公斤，预算500封顶，每周2次，投射为主，稳定和包裹要好，标准脚型。",
+      "shoe": "361°AG3",
+      "quote": "中段的两组鞋带孔采用了动态非议的设计，使得中断的锁定更为紧致",
+      "url": "https://www.bilibili.com/read/cv18524085",
+      "platform": "B站·专栏"
+    },
+    {
+      "blindId": "H003",
+      "demandId": "d077",
+      "demand": "我是30岁内线，平时在室外水泥地打球，130公斤，预算1700以内，主要打组织，想要包裹和回弹，高脚背。",
+      "shoe": "361°AG5",
+      "quote": "突破时前掌有“duang”的弹感，突破启动一刹那会感到脚底有助力",
+      "url": "https://m.hupu.com/bbs-share/628255266.html",
+      "platform": "虎扑"
+    },
+    {
+      "blindId": "H009",
+      "demandId": "d037",
+      "demand": "我是28岁内线，平时在室内木地板打球，80公斤，预算1500以内，主要打三分，想要耐磨和轻量，标准脚型。",
+      "shoe": "耐克LeBron 22",
+      "quote": "相对来说稳定性啊包括直升性啊就要好太多",
+      "url": "https://www.bilibili.com/video/BV1xGc7eQEDU",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H014",
+      "demandId": "d012",
+      "demand": "想买双实战鞋：后卫，平时在室外水泥地打球，65公斤，预算400以内，每周4次，喜欢组织，要求耐磨、支撑，标准脚型。",
+      "shoe": "李宁全城10",
+      "quote": "防侧翻对比上一代有明显的进步",
+      "url": "https://www.bilibili.com/video/BV1uR4y1u7Uz",
+      "platform": "B站"
+    },
+    {
+      "blindId": "H039",
+      "demandId": "d069",
+      "demand": "我是18岁内线，平时在室外水泥地打球，120公斤，预算550以内，主要打快攻，想要支撑和轻量，标准脚型。",
+      "shoe": "李宁驭帅14",
+      "quote": "后掌缓震不错",
+      "url": "https://m.hupu.com/bbs-share/46540709.html",
+      "platform": "虎扑"
+    }
+  ]
+}
