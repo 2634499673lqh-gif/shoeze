@@ -6,27 +6,48 @@
 
 ## 架构
 
-```
-自然语言 / 12 维表单
-        │
-        ▼
-┌─ LangGraph.js 状态图（单 Agent）─────────────┐
-│ intake ──缺关键字段?──▸ clarify（≤2 轮）      │
-│   │                      │ 回答吸收           │
-│   ▼                      ▼                   │
-│ recommend ──▸ verify ──▸ done                │
-└──────┬───────────────────────────────────────┘
-       │ 工具（纯函数，可替换/可多 Agent 化）
-       ▼
-extract_profile → recall(硬约束+FTS5+bge向量) → score_fit(加权) → retrieve_evidence → verify
-       │
-       ▼
-SQLite（152 双 / 9 品牌 · 2448 条真实证据：B站视频 896 + 热评 439 + 专栏 51 + 虎扑 88 + 识货 601 + 识货讨论 347 + 媒体 26 · FTS5 + bge-small-zh 向量召回）
+```mermaid
+flowchart TB
+  U["自然语言 / 12 维表单"] --> A1["POST /api/agent<br/>LangGraph 状态机"]
+  U --> A2["POST /api/ask<br/>工具调用循环"]
+
+  subgraph Agent["Agent 层（确定性骨架 + LLM 只做语言/规划）"]
+    A1 --> IN["intake 解析画像"]
+    IN -->|"缺预算/场地/位置"| CL["clarify ≤2 轮"]
+    CL --> IN
+    IN -->|"字段齐"| RE["recommend：硬约束 → FTS5+bge 召回 → 加权评分 → 多样性 Top10"]
+    RE --> VE["verify 自检"]
+    A2 --> TL["planner：DeepSeek function calling / Mock"]
+    TL --> T1["search_shoes"]
+    TL --> T2["get_evidence"]
+    TL --> T3["compare_shoes"]
+    TL --> T4["get_coverage"]
+    T1 --> TR["trace：planner/tool/final"]
+    T2 --> TR
+    T3 --> TR
+    T4 --> TR
+  end
+
+  VE --> EX["解释层：Wiki·LLM / RAG / 确定性模板"]
+  T1 --> DB
+  T2 --> DB
+  T3 --> DB
+  EX --> DB[("SQLite<br/>152 双 · 2448 条真实证据<br/>FTS5 + bge-small-zh 向量")]
+
+  subgraph Offline["离线数据管线（查询期零成本）"]
+    C["采集 B站 / 识货 / 虎扑 / 专栏 / 评论"] --> G["来源闸门 + 作者去重"]
+    G --> ASR["faster-whisper ASR + 同音错字闸门"]
+    ASR --> LX["DeepSeek 逐条逐维抽取"]
+    LX --> SC["维度子分（向 5 收缩）"]
+    SC --> W["Wiki 页 150 · 逐字引文核查 · 覆盖状态"]
+    W --> DB
+  end
 ```
 
 - **确定性骨架**：过滤 / 召回 / 打分 / 限额全部纯函数，同输入必同输出
-- **LLM 决策层**（DeepSeek，OpenAI 兼容）：追问措辞、解释生成；开发期 MockProvider 零成本
+- **LLM 决策层**（DeepSeek，OpenAI 兼容）：追问措辞、解释生成、工具调用规划；开发期 MockProvider 零成本
 - **解释层双路径**：RAG（Top3 snippet）与 LLM Wiki（写入期编译 + 逐字核查 + 查询期引文护栏），`EXPLAIN_MODE` 切换，默认 hybrid
+- **工具调用层**：4 个只读工具由模型规划调用，工具结果写入 trace；模型不直接产出鞋款/分数
 - **运行护栏**：IP 限流 30 次/分 · 每日 5000 请求封顶 · 10 分钟结果缓存降级
 
 ## 功能
@@ -40,6 +61,23 @@ SQLite（152 双 / 9 品牌 · 2448 条真实证据：B站视频 896 + 热评 43
 - 详情页：10 维拆解、证据清单、按维度筛选、MOCK/真实来源标记
 - 对比页：2–3 双横评，逐维最优高亮
 - 反馈入库：整体反馈与单双调整都写入 `data/feedback.jsonl`（含 `adjustment.profilePatch`），进入评估集
+
+## 工具调用问答（P11，`POST /api/ask`）
+
+把检索、证据、对比、覆盖注册成 4 个只读工具。模型（DeepSeek function calling）只决定「调哪个、调几次」，执行、参数校验、预算/轮数护栏都在服务端；模型不直接产出鞋款或分数。每次运行返回 `trace`（planner/tool/final + 耗时），便于复盘的失败归因。
+
+```bash
+# 零成本：Mock 驱动（确定性脚本：检索 → 证据 → 回答）
+curl -s localhost:3000/api/ask -H 'content-type: application/json' \
+  -d '{"input":"后卫 室外水泥地 预算800 想要耐磨","trace":true}' | jq
+
+# 批量评估 + 单条 demo
+npm run eval:tool
+npm run demo:ask -- "后卫 室外 预算800 想要耐磨"
+npm run demo:ask:live -- "后卫 室外 预算800 想要耐磨"   # 需 .env 里的 DeepSeek key，会消耗少量 token
+```
+
+Mock 驱动的 40 画像评估：工具调用成功率 100%（78/78）、回答锚定工具结果 100%、硬约束 100%、缺字段追问 5/5、非法参数/未知工具拦截 3/3、P95 33ms，报告见 `evals/tool-report.md`。**边界**：Mock 是确定性脚本，只证明工具契约与护栏，不代表真实 LLM 规划质量；live 模式的在线质量尚未做系统评估（仅做冒烟）。
 
 ## 解释层：RAG / LLM Wiki
 
@@ -86,6 +124,9 @@ npm run data:build
 npm run data:health                    # 全量体检（含文档数字一致性）
 python3 scripts/validate_pipeline.py   # 质量报告
 python3 scripts/make_human_check.py    # 生成 Wiki 人工抽检表（data/wiki/human-check.md）
+npm run eval:tool                      # 工具调用闭环评估（Mock，零成本）
+npm run demo:ask -- "后卫 室外 预算800" # 打印工具调用 trace
+npm run repro                          # 一键零 API 复现（安装→建库→体检→测试→评估→demo）
 npm run dev                            # http://localhost:3000
 ```
 
@@ -108,8 +149,9 @@ npm run dev                            # http://localhost:3000
 
 ```bash
 npm run typecheck   # tsc --noEmit
-npm test            # 56 单测（评分/引擎/Agent/护栏/解释层/鉴权/数据完整性）
+npm test            # 71 单测（评分/引擎/Agent/工具调用/护栏/解释层/鉴权/数据完整性）
 npm run eval        # 40 画像确定性评估（含 held-out）→ evals/report.md（Mock，零成本）
+npm run eval:tool   # 工具调用闭环评估 → evals/tool-report.md（Mock，零成本）
 npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/llm-report.md
 ```
 
@@ -127,13 +169,16 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 | 解释有据率（LLM） | 100%（100/100，DeepSeek；引用真实来源原文，无证据时客观声明） |
 | 解释层 A/B（80 case 盲评，严格判定） | Wiki·LLM 96% 完全有据 / 0% 无据 / 100% 引文准确；Wiki·确定性 99% / 0% / 100%（0 token）；RAG·Top3 0% / 69% / 99%；RAG·全文 69% / 1% / 80%（见 `data/wiki/ab-report-phase1b3.md`） |
 | 解释层扩样 A/B（212 case，40 双新鞋） | Wiki·LLM 91% 有据 / 0% 无据 / 100% 引文；Wiki·确定性 94% / 1% / 100%（0 token）；新鞋 7/40 薄页、known 维度 1.8%（见 `data/wiki/ab-report-phase2a.md`） |
-| Recall@10（位置感知金标，40 画像） | 86.5%（346/400；金标=硬约束内按评分+位置加成排序的 Top10） |
+| Recall@10（位置感知金标，40 画像） | 83.5%（334/400；金标=硬约束内按评分+位置加成排序的 Top10） |
 | 金标 Top1 进最终 Top10 | 97.5%（39/40） |
-| 检索召回@10（金标被 FTS/向量命中） | 72.5%（290/400；召回目前只做 tie-break，不是硬候选集） |
-| Top10 真实证据覆盖 | 100%（390/390），平均 9.1 个有效维度 |
+| 检索召回@10（金标被 FTS/向量命中） | 78.0%（312/400；召回目前只做 tie-break，不是硬候选集） |
+| Top10 真实证据覆盖 | 100%（390/390），平均 9.5 个有效维度 |
 | NDCG@10（LLM 评判，40 画像） | 0.910（平均相关性 1.74/3；含 10 个冲突 + 10 个 held-out） |
-| Top10 覆盖 / 品牌多样性 | 31/152 双 · 平均 5.5 个品牌/画像（9 品牌库） |
-| P95 单轮延迟 | ~36 ms（本地 SQLite + 向量召回） |
+| Top10 覆盖 / 品牌多样性 | 41/152 双 · 平均 5.3 个品牌/画像（9 品牌库） |
+| 工具调用闭环（Mock，40 画像） | 工具成功率 100%（78/78）· 回答锚定 100% · 追问 5/5 · 非法参数拦截 3/3 · P95 33ms |
+| P95 单轮延迟 | ~48 ms（本地 SQLite + 向量召回，2026-12-09 本机） |
+
+> NDCG@10 与解释有据率为 2026-12-08 的 LLM 裁判报告；P10 数据变更后未重跑（省 API）。2026-12-09 重跑的是确定性评估与工具评估（Mock，零成本）。
 
 > 人工盲评 ≥200 pair **未做**（需真人判断），因此上述 NDCG/有据率仍属自动代理，不能替代人工相关性标注。
 
@@ -168,7 +213,7 @@ npm run eval:llm    # 解释有据率（需 .env 配 DeepSeek key）→ evals/ll
 SHOOZE_API_TOKEN=<随机长串> npm run start
 ```
 
-- 写入/耗钱接口（`POST /api/agent`、`POST /api/feedback`）校验 `Authorization: Bearer <token>` 或 HttpOnly 会话 cookie；未授权返回 401
+- 写入/耗钱接口（`POST /api/agent`、`POST /api/ask`、`POST /api/feedback`）校验 `Authorization: Bearer <token>` 或 HttpOnly 会话 cookie；未授权返回 401
 - 浏览器访问 `/unlock` 输入令牌会换取 12 小时 HttpOnly / SameSite=Strict 会话 cookie（存 sha256，不存明文），之后正常使用页面
 - 读接口与静态页面不受影响；`GET /api/auth` 返回 `{required, authed}` 便于前端提示
 - 这是**演示级**鉴权：服务端只认环境变量里的单一共享令牌，没有用户体系、审计与令牌轮换；面向公网正式产品应换成真实登录/API key 体系
@@ -182,8 +227,9 @@ SHOOZE_API_TOKEN=<随机长串> npm run start
 ## 文档
 
 - [产品与技术规格](docs/SPEC.md) · [里程碑](docs/ROADMAP.md) · [当前状态](docs/STATUS.md) · [进度表](docs/progress.json)
-- [数据质量报告](docs/quality-report.md)
+- [简历与面试达标手册](docs/简历与面试达标手册.md) · [Agent 面试高频题对照表](docs/Agent面试高频题对照表.md) · [面试补强计划](docs/面试补强计划.md)
+- [数据质量报告](docs/quality-report.md) · [工具调用评估](evals/tool-report.md)
 
 ## 路线图
 
-M0 骨架 ✓ → M1 数据管线（真实采集进行中）→ M2 Agent 循环 ✓ → M3 UI ✓ → M4 评估（确定性 ✓）→ M5 部署（护栏 ✓，公网待账号）→ V2 多 Agent 演进
+M0 骨架 ✓ → M1 数据管线（真实采集进行中）→ M2 Agent 循环 ✓ → M3 UI ✓ → M4 评估（确定性 ✓）→ M5 部署（护栏 ✓，公网待账号）→ P11 工具调用层 ✓ → V2 多 Agent 演进

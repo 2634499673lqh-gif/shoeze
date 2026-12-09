@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
-  "updated": "2026-12-08",
-  "current": "p4-shihuo-expansion",
+  "updated": "2026-12-09",
+  "current": "p11-tool-loop",
   "overall_percent": 99,
   "milestones": [
     {
@@ -707,6 +707,42 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M19",
+      "name": "P10 数据质量 + P11 工具调用层（简历/面试补强）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "P10：ASR 106→152 条 / 34→51 双；定向重编译 22 页，known 313→350/1500（¥0.51）",
+          "done": true
+        },
+        {
+          "name": "P11：4 个只读工具 + Mock/DeepSeek function calling + 全链路 trace",
+          "done": true
+        },
+        {
+          "name": "P11：/api/ask 接口（鉴权/限流/缓存/trace 可选）",
+          "done": true
+        },
+        {
+          "name": "P11 评估：40 画像工具成功率 100%（78/78）、回答锚定 100%、追问 5/5",
+          "done": true
+        },
+        {
+          "name": "单测 65→70；tsc/data:health 通过",
+          "done": true
+        },
+        {
+          "name": "简历与面试达标手册、高频题对照表、P0–P3 计划、Mermaid 架构图、repro 脚本",
+          "done": true
+        },
+        {
+          "name": "live 工具调用冒烟：3 轮 / 2 工具 / 6 真实引用，引文可回溯（≈¥0.01–0.02）",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -729,10 +765,10 @@
   },
   "checks": {
     "typecheck": "pass",
-    "tests": "59/59 pass",
-    "evals": "确定性：解析/硬约束/确定性/完整性/追问 100%；Recall@10 86.5%（346/400），金标Top1进Top10 97.5%；检索召回@10 72.5%（290/400），Top10召回信号73.8%，平均9.1维；NDCG@10 0.910（40画像，缺失0）；解释有据率100%（100/100，口径含ASR/长评原文）；人工盲评≥200 pair 未做",
-    "pipeline": "152 shoes；DB evidence 3669（真实 1859 / Mock 1810，独立来源 1425；5 条 B 站评论无作者）；识货真实 391/110 双（种子 110，42 双无公开入口）；向量 152/152；FTS 3669 行/\"篮球鞋\"命中 93 双；Wiki 150 页 ok 149 / thin 1（361-11，数据事实），known 249/1500；perf claim 2110；引文审计 3361 条 miss=0 / 0 未核验 / 0 核查失败；ASR 72 条/24 双；P4 约 ¥2.3–2.5，累计约 ¥4.7–4.9 / ¥5",
-    "data_health": "pass（文档数字与 DB 一致；告警：5 条无作者评论、1 双无维度信号）",
-    "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/feedback 401 守卫；演示级共享令牌"
+    "tests": "71/71 pass",
+    "evals": "确定性：解析 100% / 硬约束 100% / 确定性 100% / 完整性 100% / 追问 5/5；Recall@10 83.5%（334/400），金标Top1进Top10 97.5%；检索召回@10 78.0%，最终Top10有召回信号 78.7%；平均有效维度 9.5；NDCG@10 0.910（40画像）；解释有据率 100%（100/100，含ASR/长评原文口径）；工具调用（Mock）成功率 100%（78/78）、回答锚定 100%、P95 33ms；人工盲评≥200 pair 未做",
+    "pipeline": "152 shoes / 9 brands；DB evidence 4258（真实 2448 / Mock 1810）；B站视频 896 / 热评 439 / 专栏 51 / 虎扑 88 / 识货 601 / 识货讨论 347 / 媒体 26；向量 152/152；Wiki 150 页，known 350 / weak 593 / conflict 290 / unknown 267（1500 维）；ASR 152 条 / 51 双；P10 约 ¥0.51，P11 Mock 0 API + live 冒烟约 ¥0.01–0.02",
+    "data_health": "pass（2 条既有告警：5 条评论无作者、2 个 thin 页；72/150 页 evidence_hash 过期见缺口清单）",
+    "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/ask + /api/feedback 401 守卫；演示级共享令牌；输入体积/prev 有界"
   }
 }

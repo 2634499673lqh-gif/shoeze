@@ -1,10 +1,30 @@
 # STATUS
 
-- 当前里程碑：P10 数据质量（B站 ASR 扩量 + 定向重编译 22 页；known 313 → 350）
+- 当前里程碑：P11 简历/面试补强（工具调用层 + 两份面试文档 + 评估；P10 数据质量同日完成）
 - 更新时间：2026-12-09
 - 总进度：99%（自动化范围内基本收尾；剩价格语义专项、人工盲评与公网发布）
 
 ## 已完成
+
+## 2026-12-09 P11 简历/面试补强：工具调用层 + trace + 文档 + 评估
+
+- **定位（诚实）**：原系统是「确定性 LangGraph 状态机 + 确定性工具 + LLM 解释」；本轮新增的是**工具调用循环**，不是重写。模型只决定调哪个只读工具、调几次；鞋款/价格/分数仍只来自 SQLite，模型不直接产出。
+- **新增代码**：
+  - `src/lib/agent/tool-loop.ts`：4 个只读工具（`search_shoes` / `get_evidence` / `compare_shoes` / `get_coverage`）；JSON Schema + 服务端运行时校验；每轮最多 4 个调用、最多 3 轮；失败/超限/预算用尽回退确定性回答；全链路 `trace`（planner/tool/final/error + 耗时）。
+  - `src/lib/providers/tool-driver.ts`：DeepSeek function calling（OpenAI 兼容 `tools`/`tool_calls`，超时 30s）。
+  - `src/app/api/ask/route.ts`：问答接口，复用鉴权/限流/缓存；`trace:true` 返回步骤。
+  - `scripts/demo_tool_loop.ts`：命令行 demo（默认 Mock，`--live` 走真实模型）。
+  - `scripts/repro.sh`：零 API 一键复现（npm ci → data:build → health → tsc → 测试 → eval → eval:tool → demo）。
+- **评估**：`evals/tool-eval.ts` + `evals/tool-report.md`。40 画像 + 5 追问 + 3 健壮性用例：工具调用成功率 **100%（78/78）**、回答锚定工具结果 **100%（40/40）**、硬约束 **100%（39/39）**、有结果时带真实引用 **100%（39/39）**、缺字段追问 **5/5**、非法参数/未知工具拦截 **3/3**、P95 **33ms**（Mock，零成本）。
+- **live 冒烟（DeepSeek function calling）**：查询「后卫 室外水泥地 预算800 想要耐磨」→ 3 轮 / 2 个工具 / 6 条真实引用；回答里的耐磨分（狂潮5 8.7、水花6 8.1、Book 1 8.0）与工具返回一致，水花6「全掌氮科技/软弹」可在其 B 站证据原文中逐字找到。**花费约 ¥0.01–0.02**（余额 ¥9.96 → ¥9.96，两位小数未变，按 token 估算）；仅冒烟，未做系统 live 评估。
+- **文档**：
+  - `docs/简历与面试达标手册.md`：定位、3 个亮点、3 条量化 bullet、简历/面试/完成清单、3/10 分钟口述稿、红线。
+  - `docs/Agent面试高频题对照表.md`：28 题（已做 12 / 部分做 12 / 未做 4），每题给文件证据，未做项给最小设计。
+  - `docs/面试补强计划.md`：P0–P3（P0/P1 已完成，P2/P3 未做）。
+  - README 增补 Mermaid 架构图、`/api/ask` 章节、71 单测、工具评估行、复现命令。
+- **自检**：`npx tsc --noEmit` ✓；`npm test` **71/71** ✓（新增 6 条工具循环单测）；`npm run eval` ✓（数字未变）；`npm run eval:tool` ✓；`npm run data:health` ✓（既有告警不变）。
+- **花费**：P0/P1 Mock 部分 **0 元**；live 冒烟约 **¥0.01–0.02**。本轮开始实测余额 **¥9.96**（用户口头 ¥5 与实测不一致，仍按单轮 ≤¥5 控制），结束仍显示 ¥9.96。
+- **诚实边界**：Mock 驱动是确定性脚本，只证明工具契约/护栏/trace，不代表 LLM 规划质量；工具层无多轮记忆（多轮在 `graph.ts` 的 `prev.profile`）；live 未做系统在线评估；72/150 页 `evidence_hash` 过期、known 仅 23.3%、人工盲评未做。
 
 ## 2026-12-09 P10 数据质量：B站 ASR 扩量 + 定向重编译 22 页
 
