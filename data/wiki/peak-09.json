@@ -9,7 +9,7 @@
     "wiggins1",
     "aw1"
   ],
-  "generated_at": "2026-12-09T03:08:26+0000",
+  "generated_at": "2026-12-09T06:01:39+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,56 +17,72 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9a3eab261893eead2eb57160dec92f9b6bc44ec449c366a7d9aea11f0542d237",
+  "evidence_hash": "3332039b37aa6a6ec7ec7728be3fe8db7534be7aef5b74cb324ded1cc6ecfa4a",
   "corpus": {
     "sources": 14,
-    "chars": 6139,
-    "rich_sources": 10
+    "chars": 10130,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "匹克维金斯1汇总 14 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：缓震、透气、支撑、回弹、颜值。短板：包裹、耐磨。存在分歧：抓地。",
+  "summary": "匹克维金斯1汇总 14 个真实来源、20 条可核验说法（覆盖 10/10 维）。优势：轻量、透气、支撑、稳定、回弹、颜值。短板：耐磨。存在分歧：缓震、包裹、抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.7,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "蓬派系统缓震恰到好处",
-          "quote": "落地的缓震又恰到好处",
-          "source_id": "S4",
+          "text": "澎湃鞋垫脚感舒适，缓震恰到好处",
+          "quote": "这套系统给我带来的感觉非常的舒适",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟缓震性可能不太够",
+          "quote": "后跟的一个缓震性可能不太够",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感偏软，弹性不太够",
+          "quote": "它那种脚感会有一点点偏软软的。但是弹性不是怎么样很够",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中前段包裹非常好，不掉跟",
+          "quote": "它没有任何一丝掉根的现象,它中断到前断的包裹非常的好",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "一模双密偏软静态脚感更好",
-          "quote": "我个人感觉会更加的偏软,静态脚感会更好",
-          "source_id": "S4",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "鞋面填充需厚袜才包裹好",
+          "text": "鞋面填充需厚袜才能包裹更好",
           "quote": "鞋面填充这块还是得很厚很厚的袜子才能包裹更好",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -76,42 +92,41 @@
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "你喜欢软一点的包裹。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体轻量化做得非常好",
+          "quote": "整个鞋子清凉化做的非常好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
       "raw_evidence": [
         {
-          "quote": "【Sunzz潮课】惊喜！匹克维金斯 AW1 赢在了抓地和包裹但是尺码却很迷！",
-          "source_id": "S3",
+          "quote": "…另外一个就是一模双密的这个,超级模团加上后掌的轻量化太极的鞋垫。",
+          "source_id": "S1",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         },
         {
-          "quote": "实战测评：匹克维金斯 AW 1 赢在了抓地和包裹但是尺码却很迷！",
-          "source_id": "S3",
+          "quote": "匹克,憋了一年,憋出这么两个好匹,香!",
+          "source_id": "S2",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -122,36 +137,44 @@
     "durability": {
       "label": "耐磨",
       "level": "negative",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外场耐磨令人无语",
-          "quote": "耐磨我无语了！我不应该拿它打外场",
-          "source_id": "S13",
+          "text": "外场耐磨差，前掌外侧和后跟磨损明显",
+          "quote": "前掌外侧这些地方。有很明显这种磨损的情况",
+          "source_id": "S11",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "外底耐磨令人失望，快磨平了",
+          "quote": "这双鞋我竟然把它快磨平了",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
           "text": "鞋面TPU网纱非常透气",
           "quote": "而且非常透气",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -166,22 +189,30 @@
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "干净场地抓地非常好",
           "quote": "在干净的场地上抓地性非常的好",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "水晶底容易吸灰",
-          "quote": "但是水晶体特别容易吸回",
-          "source_id": "S4",
+          "text": "水晶底易吸灰，防滑相对弱",
+          "quote": "这个纹路异常西灰,防滑会相对来说会弱一些",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有灰场地抓地最拉垮之一",
+          "quote": "最拉垮之一。就在有灰的情况下",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -191,29 +222,27 @@
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "都有轻微的打滑现象。",
-          "source_id": "S8",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "鞋面支撑性好，侧向支撑稳固",
+          "quote": "整体的鞋面支撑本性特别的好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "足弓支撑贴合度高",
           "quote": "中间的足弓支撑贴合度很高",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
@@ -223,71 +252,60 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "…再来看看它的安全性,第一,侧向的支撑非常的稳固,第二,加了额外的防侧翻脚,第三,重心非常的低,整体的防侧翻效果大家自己看视频。",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "诶,前面说到中底还藏了一块东西,其实呢,是这个产型结构的抗扭探纤霓龙板,除了起到稳固和支撑的作用外,还提高了滚动感,一形两用,可以。",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "防侧翻做得非常好",
+          "quote": "这双鞋的防侧翻,做得非常的好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "稳定性非常好",
+          "quote": "而且稳定性也非常好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.5,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "…再来看看它的安全性,第一,侧向的支撑非常的稳固,第二,加了额外的防侧翻脚,第三,重心非常的低,整体的防侧翻效果大家自己看视频。",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "到现在基本财专稳定下来。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "启动很快",
-          "quote": "启动很快",
-          "source_id": "S4",
+          "text": "启动感受极佳，适合小快灵",
+          "quote": "启动感受最好的球鞋",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "跑动感受快，突破性好",
+          "quote": "它的跑动感受真的非常的快",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -299,70 +317,111 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "颜值令人满意",
+          "text": "颜值满意，完成度高",
           "quote": "这个颜值我是满意的",
-          "source_id": "S8",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "设计外观颜值值得高分",
+          "quote": "无论是从设计的外观,颜值,还有实战性能,我觉得都是值得给打到一个高分的",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     }
   },
   "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "这套系统给我带来的感觉非常的舒适",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "后跟的一个缓震性可能不太够",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "它没有任何一丝掉根的现象,它中断到前断的包裹非常的好",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "鞋面填充这块还是得很厚很厚的袜子才能包裹更好",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
     {
       "dim": "grip",
       "topic": "抓地",
       "pro": {
         "quote": "在干净的场地上抓地性非常的好",
-        "source_id": "S4"
+        "source_id": "S5"
       },
       "con": {
-        "quote": "但是水晶体特别容易吸回",
-        "source_id": "S4"
+        "quote": "这个纹路异常西灰,防滑会相对来说会弱一些",
+        "source_id": "S2"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "匹克尺码偏大建议选小一码",
-      "quote": "匹克的都大一码，直接买41码就行",
+      "text": "宽脚可比耐克买小半码",
+      "quote": "宽脚的可以比耐克的买小半嘛",
       "source_id": "S1"
     },
     {
-      "text": "鞋楦修长扁平适合多种脚型",
-      "quote": "比较修长 扁平的鞋圈",
-      "source_id": "S2"
+      "text": "瘦脚建议比耐克买小一码",
+      "quote": "我建议你比耐克的篮球鞋买小一嘛",
+      "source_id": "S1"
     },
     {
-      "text": "前掌宽者注意侧向形变不适",
-      "quote": "前掌宽的朋友们要注意这一点",
-      "source_id": "S4"
+      "text": "鞋楦偏长，内长至少偏大两码",
+      "quote": "这个鞋圈的内长长度至少偏大两马",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋垫正常偏宽，宽脚高脚背可选",
+      "quote": "鞋垫是正常且偏宽,宽脚高脚背可选",
+      "source_id": "S2"
     }
   ],
   "best_for": [
-    "缓震",
+    "轻量",
     "透气",
     "支撑",
+    "稳定",
     "回弹",
     "颜值"
   ],
   "not_for": [
-    "包裹",
     "耐磨"
   ],
   "caveats": [
+    "缓震",
+    "包裹",
     "抓地"
   ],
   "sources": [
@@ -374,12 +433,24 @@
       "author_id": "374030948",
       "published_at": "2022-11",
       "title": "维金斯一代开箱&实战初测｜注意尺码选择，上脚非常惊喜！",
-      "chars": 199,
+      "chars": 1315,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1AG4y1377o",
+      "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
+      "published_at": "2022-12",
+      "title": "测评正儿八经的维金斯一代！适合什么类型的球员？可更换中底穿着什么感觉？实战感受如何？铁子们听我逐一跟你们说….…",
+      "chars": 887,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV1iW4y1u7zn",
       "platform": "B站",
       "author": "高祖讲货",
@@ -391,7 +462,7 @@
       "asr": true
     },
     {
-      "id": "S3",
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1Te411K7AD",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -403,7 +474,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1q24y1U7ff",
       "platform": "B站",
       "author": "沸才FC",
@@ -415,19 +486,19 @@
       "asr": true
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1N24y1X7h9",
       "platform": "B站",
       "author": "屑饭馆",
       "author_id": "3493085858236697",
       "published_at": "2022-12",
       "title": "AW1实战党先别急❗三个严重问题你需要了解，维金斯再等等！",
-      "chars": 359,
+      "chars": 1418,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1y24y1Q7bo",
       "platform": "B站",
       "author": "ENZO1204",
@@ -439,7 +510,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Zg411H7X9",
       "platform": "B站",
       "author": "亚当球鞋",
@@ -451,7 +522,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1zg411J7TC",
       "platform": "B站",
       "author": "XCin_",
@@ -463,7 +534,7 @@
       "asr": true
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1x24y1W763",
       "platform": "B站",
       "author": "WEN鞋评",
@@ -475,28 +546,16 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1u84y1A7Qk",
       "platform": "B站",
       "author": "极客鞋谈",
       "author_id": "15047978",
       "published_at": "2023-03",
       "title": "EP939_维金斯1代长测拆解：买来实战不贵，就是缺点球星味儿！",
-      "chars": 169,
+      "chars": 1226,
       "rich": true,
-      "asr": false
-    },
-    {
-      "id": "S11",
-      "url": "https://www.bilibili.com/video/BV1AG4y1377o",
-      "platform": "B站",
-      "author": "叶全错_球鞋显V镜",
-      "author_id": "53432014",
-      "published_at": "2022-12",
-      "title": "测评正儿八经的维金斯一代！适合什么类型的球员？可更换中底穿着什么感觉？实战感受如何？铁子们听我逐一跟你们说….…",
-      "chars": 128,
-      "rich": false,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S12",
@@ -536,118 +595,172 @@
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 4,
+    "verified_claims": 20,
+    "dropped_claims": 1,
     "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 5068,
-      "completion_tokens": 1071,
-      "total_tokens": 6139,
+      "prompt_tokens": 7543,
+      "completion_tokens": 1479,
+      "total_tokens": 9022,
       "prompt_tokens_details": {
-        "cached_tokens": 4864
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 4864,
-      "prompt_cache_miss_tokens": 204
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 7543
     },
-    "latency_ms": 3660,
+    "latency_ms": 5248,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 2,
+      "claims_checked": 21,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 8365,
-        "completion_tokens": 444,
-        "total_tokens": 8809,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 8109
+        "prompt_tokens": 15449,
+        "completion_tokens": 762,
+        "total_tokens": 16211,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 15065
       },
-      "latency_ms": 2478,
+      "latency_ms": 5586,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说落地缓震恰到好处"
+          "reason": "引文明确说舒适且缓震恰到好处"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持偏软静态脚感更好"
+          "polarity": "con",
+          "reason": "引文直接说后跟缓震不太够"
         },
         "c3": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "引文说不挑宽脚但结论加动态包裹强"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说偏软但弹性不够"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文说需厚袜才包裹更好"
+          "polarity": "pro",
+          "reason": "引文直接支持中前段包裹好不掉跟"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "标题明确耐磨差不应打外场"
+          "reason": "引文说需厚袜才能包裹更好"
         },
         "c6": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接说非常透气"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文说鞋垫鞋楦严丝合缝，非鞋脚一体"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说干净场地抓地好"
+          "reason": "引文直接说轻量化做得好"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文说水晶底易吸灰"
+          "reason": "引文明确前掌外侧磨损明显"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接说足弓支撑贴合度高"
+          "polarity": "con",
+          "reason": "引文直接说快磨平了"
         },
         "c10": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文仅说侧向支撑稳固未提防侧翻好"
+          "reason": "引文直接说TPU网纱非常透气"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说启动很快"
+          "reason": "引文明确说干净场地抓地好"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "引文说吸灰防滑弱"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文说有灰最拉垮"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说颜值满意"
+          "reason": "引文肯定鞋面支撑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定足弓支撑"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定防侧翻"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文肯定稳定性"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称启动最好"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称跑动快"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称颜值满意"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说维金斯一代颜值值得高分"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
+      "perf": 14,
       "config": 0,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 8
+      "off_dim": 5,
+      "raw": 2
     },
     "unknown_dims": 0,
-    "perf_claims": 8,
+    "perf_claims": 14,
     "covered_dims": 10,
     "thin_reason": null
   },

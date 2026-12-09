@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "水泥泡泡4",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:28+0000",
+  "generated_at": "2026-12-09T05:47:53+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,153 +12,174 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f9fcaf2c0a2c93a6de60f3f91fc751aa3d55545178f4d96d882e94f74baf1675",
+  "evidence_hash": "663e3e62706df260c21c67cd556a3cfbfdabc61fc6e35b8c2bbf40329bd0670f",
   "corpus": {
-    "sources": 3,
-    "chars": 590,
-    "rich_sources": 3
+    "sources": 7,
+    "chars": 1902,
+    "rich_sources": 5
   },
   "status": "ok",
-  "summary": "安踏水泥泡泡4汇总 3 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：耐磨、抓地、支撑、回弹、颜值。短板：稳定。存在分歧：缓震、包裹。",
+  "summary": "安踏水泥泡泡4汇总 7 个真实来源、27 条可核验说法（覆盖 9/10 维）。优势：包裹、轻量、耐磨、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "缓震韧弹且极限较高",
-          "quote": "缓震韧弹且极限比较高",
-          "source_id": "S3",
+          "text": "全掌泡泡中底，没体重踩不出",
+          "quote": "中底是全掌泡泡，这科技啊没点体重还真踩不出",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "缓震韧弹且极限比较高",
+          "quote": "缓震韧弹且极限比较高，轻体重可能踩不动",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "轻体重可能踩不动",
-          "quote": "轻体重可能踩不动",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "脚感熟悉充分软弹",
+          "quote": "脚感依然是熟悉的充分软弹感",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "后掌重心偏高",
-          "quote": "后掌重心有点高",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.35,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "正常鞋楦且包裹感不错",
-          "quote": "正常的鞋楦和不错的包裹感",
-          "source_id": "S3",
+          "text": "包裹锁定刚刚好",
+          "quote": "包裹锁定刚刚好",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         },
         {
-          "text": "鞋脚一体性对瘦脚不友好",
-          "quote": "鞋脚一体性对瘦脚不友好",
-          "source_id": "S3",
-          "polarity": "con",
+          "text": "包裹支撑没问题",
+          "quote": "包裹支撑没问题",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "拉紧后包裹感受很不错",
+          "quote": "拉紧之后的爆裹感受很不错",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "正常鞋楦和不错的包裹感",
+          "quote": "正常的鞋楦和不错的包裹感",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "fit"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "优点：优秀的鞋面强度+抓地防滑在有灰外场表现的比较优秀+正常的鞋楦和不错的包裹感+水泥克星耐磨还算不错+缓震极限比较高+前掌重心合理+启动和响应速度不错。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "正常鞋楦，抓地防滑还算优秀；",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "缓震韧弹且极限比较高，轻体重可能踩不动；",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "外底使用水泥克星耐磨总体不错。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "水泥克星外底耐磨总体不错",
-          "quote": "外底使用水泥克星耐磨总体不错",
-          "source_id": "S3",
+          "text": "体感真的轻",
+          "quote": "体感真的轻",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "更适合的重量配比",
+          "quote": "更适合的重量配比",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.7,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
+      "claims": [
+        {
+          "text": "水泥克星耐磨五星好评",
+          "quote": "鞋底还是水泥克星，耐磨五星好评",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "不用担心耐磨和抓地",
+          "quote": "不用担心耐磨和抓地",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底扛造不会翻车",
+          "quote": "外敌就没啥好说的了,扛造",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "水泥克星耐磨总体不错",
+          "quote": "外底使用水泥克星耐磨总体不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.35,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -176,44 +197,98 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "抓地防滑还算优秀",
           "quote": "抓地防滑还算优秀",
-          "source_id": "S3",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "有灰外场抓地防滑表现优秀",
+          "text": "有灰外场抓地防滑优秀",
           "quote": "抓地防滑在有灰外场表现的比较优秀",
-          "source_id": "S3",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "不用担心耐磨和抓地",
+          "quote": "不用担心耐磨和抓地",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "4 个来源一致偏正面",
+      "evidence_sources": 4,
+      "claims": [
+        {
+          "text": "外侧泡棉和TPU加固，稳定性没问题",
+          "quote": "外侧还有泡棉和TPU加固，稳定性没啥问题",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "侧向TPU设计，缓震支撑稳定",
+          "quote": "和有点特色的侧向TPU设计。缓震支撑也是稳定实力",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外侧TPU和加强筋，刚性过关",
+          "quote": "外侧TPU满机是中底内侵的靠扭片,还有加强金耳,矿性过关",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "优秀的鞋面强度",
+          "quote": "优秀的鞋面强度",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.6,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面强度优秀",
-          "quote": "优秀的鞋面强度",
-          "source_id": "S3",
+          "text": "稳定性没啥问题",
+          "quote": "稳定性没啥问题",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -222,56 +297,8 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
+      "trust_weight": 0.75,
       "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "中底前低后高结构",
-          "quote": "中底结构呈前低后高",
-          "source_id": "S3",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "后掌重心偏高",
-          "quote": "后掌重心有点高",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "可能卡外脚踝",
-          "quote": "可能会出现卡外脚踝现象",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "优点：优秀的鞋面强度+抓地防滑在有灰外场表现的比较优秀+正常的鞋楦和不错的包裹感+水泥克星耐磨还算不错+缓震极限比较高+前掌重心合理+启动和响应速度不错。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
     },
     "bounce": {
       "label": "回弹",
@@ -281,20 +308,20 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌贴地感不错",
-          "quote": "前掌贴地感不错",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "启动和响应速度不错",
-          "quote": "启动和响应速度不错",
-          "source_id": "S3",
+          "text": "前掌重心合理，启动响应不错",
+          "quote": "前掌重心合理+启动和响应速度不错",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌贴地感不错",
+          "quote": "前掌贴地感不错",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -305,24 +332,48 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "经典复古鞋型",
-          "quote": "经典复古的鞋型",
-          "source_id": "S1",
+          "text": "皮料复古，颜值出挑",
+          "quote": "皮料复古，颜值出挑",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "上脚穿搭很给力",
+          "quote": "上脚穿搭很给力",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "上脚还有点小帅气",
+          "quote": "上脚还有点小帅气",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "全皮质鞋面现在少见，比较喜欢",
+          "quote": "全皮质的鞋面现在真的太少见了,我还是比较喜欢的",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     }
   },
@@ -331,53 +382,79 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "缓震韧弹且极限比较高",
-        "source_id": "S3"
+        "quote": "缓震韧弹且极限比较高，轻体重可能踩不动",
+        "source_id": "S5"
       },
       "con": {
-        "quote": "轻体重可能踩不动",
-        "source_id": "S3"
+        "quote": "中底是全掌泡泡，这科技啊没点体重还真踩不出",
+        "source_id": "S1"
       },
-      "note": "同一来源前后说法不一"
-    },
-    {
-      "dim": "containment",
-      "topic": "包裹",
-      "pro": {
-        "quote": "正常的鞋楦和不错的包裹感",
-        "source_id": "S3"
-      },
-      "con": {
-        "quote": "鞋脚一体性对瘦脚不友好",
-        "source_id": "S3"
-      },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "正常鞋楦，瘦脚可能鞋脚一体性不佳",
+      "text": "正常脚型选小半码，包裹锁定刚好",
+      "quote": "我是正常脚型，选小半码，包裹锁定刚刚好",
+      "source_id": "S1"
+    },
+    {
+      "text": "鞋楦偏宽",
+      "quote": "就是鞋楦是偏宽",
+      "source_id": "S4"
+    },
+    {
+      "text": "正常鞋楦",
+      "quote": "正常鞋楦",
+      "source_id": "S5"
+    },
+    {
+      "text": "鞋脚一体性对瘦脚不友好",
       "quote": "鞋脚一体性对瘦脚不友好",
-      "source_id": "S3"
+      "source_id": "S5"
     }
   ],
   "best_for": [
+    "包裹",
+    "轻量",
     "耐磨",
     "抓地",
     "支撑",
+    "稳定",
     "回弹",
     "颜值"
   ],
-  "not_for": [
-    "稳定"
-  ],
+  "not_for": [],
   "caveats": [
-    "缓震",
-    "包裹"
+    "缓震"
   ],
   "sources": [
     {
       "id": "S1",
+      "url": "https://www.bilibili.com/video/BV11N41177Fc",
+      "platform": "B站",
+      "author": "D总说个鞋",
+      "author_id": "552202187",
+      "published_at": "2023-12",
+      "title": "实战测评！安踏水泥泡泡4到底怎么样？",
+      "chars": 232,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1wC4y1w7Ce",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2023-12",
+      "title": "篮球鞋版本答案的性价比之选！？皮料复古，颜值出挑，耐用性也好|安踏水泥泡泡4代拆解",
+      "chars": 444,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV1tu4y1H7Gp",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -385,21 +462,23 @@
       "published_at": "2023-12",
       "title": "【Sunzz潮课】适合内线！安踏 水泥泡泡4 室外高性价比！",
       "chars": 231,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
-      "id": "S2",
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1vg4y1o72f",
       "platform": "B站",
       "author": "九方_NOISAM",
       "author_id": "10524077",
       "published_at": "2023-12",
       "title": "【九方上脚】踏子的喷泡水泥泡泡4？软弹耐造！",
-      "chars": 146,
-      "rich": true
+      "chars": 624,
+      "rich": true,
+      "asr": true
     },
     {
-      "id": "S3",
+      "id": "S5",
       "url": "https://m.hupu.com/bbs/623894556.html",
       "platform": "虎扑",
       "author": "一云说知解一",
@@ -407,144 +486,247 @@
       "published_at": "2023-12",
       "title": "水泥泡泡4实战测评：缓震韧弹，外场耐磨不错",
       "chars": 213,
-      "rich": true
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1Bw411W7dH",
+      "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
+      "published_at": "2023-11",
+      "title": "【布拉格方程】“国产喷泡”开箱上脚｜安踏水泥泡泡4『宽脚狂喜鞋』",
+      "chars": 101,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://www.bilibili.com/video/BV1Fe411D7LD",
+      "platform": "B站",
+      "author": "贫穷鞋社",
+      "author_id": "20955266",
+      "published_at": "2024-01",
+      "title": "安踏水泥泡泡4极简开箱：国产“风”？",
+      "chars": 57,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 15,
-    "dropped_claims": 0,
+    "verified_claims": 27,
+    "dropped_claims": 2,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 1068,
-      "completion_tokens": 1001,
-      "total_tokens": 2069,
+      "prompt_tokens": 2187,
+      "completion_tokens": 1731,
+      "total_tokens": 3918,
       "prompt_tokens_details": {
-        "cached_tokens": 256
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 256,
-      "prompt_cache_miss_tokens": 812
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2187
     },
-    "latency_ms": 3009,
+    "latency_ms": 5867,
     "verifier": {
       "ok": true,
-      "claims_checked": 15,
-      "dropped": 0,
+      "claims_checked": 28,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 3798,
-        "completion_tokens": 527,
-        "total_tokens": 4325,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 3542
+        "prompt_tokens": 10020,
+        "completion_tokens": 964,
+        "total_tokens": 10984,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9636
       },
-      "latency_ms": 2172,
+      "latency_ms": 4810,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接评价缓震韧弹极限高"
+          "polarity": "con",
+          "reason": "明确说没体重踩不出"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文指出轻体重踩不动"
+          "polarity": "pro",
+          "reason": "直接支持韧弹极限高"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文列为缺点后掌偏高"
+          "polarity": "pro",
+          "reason": "直接说软弹感"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定鞋楦与包裹"
+          "reason": "直接说包裹刚好"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文列为缺点瘦脚不友好"
+          "polarity": "pro",
+          "reason": "直接说包裹没问题"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定水泥克星耐磨"
+          "reason": "直接说包裹不错"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定抓地防滑优秀"
+          "reason": "直接说包裹感不错"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定有灰外场抓地"
+          "reason": "直接说体感轻"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文肯定鞋面强度优秀"
+          "reason": "直接说重量配比好"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述中底结构不表态"
+          "polarity": "pro",
+          "reason": "直接说耐磨好评"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说后掌重心高"
+          "polarity": "pro",
+          "reason": "明确说水泥泡泡4不用担心耐磨抓地"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "缺点列卡外脚踝"
+          "polarity": "pro",
+          "reason": "说外底扛造不会翻车"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "前掌贴地感正面"
+          "reason": "水泥克星耐磨总体不错"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "启动响应列为优点"
+          "reason": "抓地防滑还算优秀"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称经典复古鞋型"
+          "reason": "有灰外场抓地防滑优秀"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说不用担心耐磨抓地"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外侧泡棉TPU加固稳定性没问题"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "侧向TPU缓震支撑稳定"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外侧TPU加强筋刚性过关"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "优点列优秀鞋面强度"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说目标鞋稳定没问题"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "配置描述不能推出稳定实力"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持启动响应好"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持贴地感不错"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题直接肯定颜值出挑"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播直接肯定穿搭给力"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播直接肯定上脚帅气"
+        },
+        "c28": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "口播直接肯定全皮鞋面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
+      "perf": 20,
       "config": 1,
       "advice": 0,
-      "fit": 2,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 5
+      "off_dim": 5,
+      "raw": 0
     },
-    "unknown_dims": 2,
-    "perf_claims": 8,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 20,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "透气",
-    "颜值"
+    "透气"
   ]
 }

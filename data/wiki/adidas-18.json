@@ -9,7 +9,7 @@
     "don issue 3",
     "don3"
   ],
-  "generated_at": "2026-12-03T08:44:51+0000",
+  "generated_at": "2026-12-09T06:01:51+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,25 +17,25 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "6b8c7cd5de884309eae67826ecdbc11d3c5e6a88979a0342208bdad2d3035991",
+  "evidence_hash": "3d19271280e3903fa1bdedf12663108d4abd2b0f9054bc5c22bdff834c9c3ef2",
   "corpus": {
-    "sources": 7,
-    "chars": 1382,
-    "rich_sources": 4
+    "sources": 12,
+    "chars": 4660,
+    "rich_sources": 6
   },
   "status": "ok",
-  "summary": "adidasDon Issue 3汇总 7 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：包裹、耐磨、抓地、支撑、稳定。存在分歧：缓震。",
+  "summary": "adidasDon Issue 3汇总 12 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：包裹、轻量、支撑、稳定。短板：耐磨、颜值。存在分歧：缓震、抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "缓震不行，大体重不太行",
-          "quote": "缓震不行，大体重不太行",
+          "text": "场地感好但缓震不行，大体重不太行",
+          "quote": "场地感好，缓震不行，大体重不太行",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
@@ -48,167 +48,102 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌脚底下有硬物隔着，前后落差悬殊",
+          "quote": "前后落差的悬殊有点大，总感觉前掌脚底下有一块硬物隔着",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "包裹还行，前面略有弹钢琴",
-          "quote": "包裹还行前面略有弹钢琴",
-          "source_id": "S2",
-          "polarity": "neutral",
+          "text": "包裹性无任何问题，鞋面包裹够贴合脚面",
+          "quote": "它的包裹性：无任何问题，但最后一个鞋带孔对脚踝包裹其实没什么大用",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后跟不掉跟",
-          "quote": "后跟不掉跟了",
+          "text": "包裹还行但前面略有弹钢琴，后跟不掉跟",
+          "quote": "包裹还行前面略有弹钢琴，后跟不掉跟了",
           "source_id": "S2",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋带系统和前掌锁定超过预期",
+          "quote": "超过预期的是它的鞋带系统和前掌的锁定",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量比较轻，实际脚感也挺轻",
+          "quote": "还是比较轻的。实际上脚感觉也是挺轻的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐久度是一个问题",
+          "quote": "而且它的耐久度也是一个问题",
+          "source_id": "S1",
+          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "耐磨抓地好",
-          "quote": "耐磨抓地好",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "耐磨抓地好",
-          "quote": "耐磨抓地好",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
-    },
-    "support": {
-      "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "抗扭好支撑好",
-          "quote": "抗扭好支撑好",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "防侧防稳定很好",
-          "quote": "防侧防稳定很好",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "single_source": true,
-      "authors": 1,
-      "trust_weight": 0.75
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -219,22 +154,211 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
-    "looks": {
-      "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
-      "authors": 0,
-      "trust_weight": 0
+      "raw_evidence": [
+        {
+          "quote": "是有透气效果的。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "抓地力无任何问题，不吸灰纹路深",
+          "quote": "抓地力：我都是打内场，木地板/塑胶，无任何问题，而且不吸灰，纹路也深",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外底太吸灰",
+          "quote": "外底太吸灰",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "干净场地抓地力很不错",
+          "quote": "在干净的场地上抓地力还是很不错的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "防侧翻侧面TPU与鞋底相连无问题",
+          "quote": "防侧翻：侧面TPU是跟鞋底相连的，面积几乎也占据了三分之二，无问题",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "2外底太吸灰3场地感好，缓震不行，大体重不太行4脚感很好韧弹中底比较耐久5防侧防稳定很好6场地感很好 7耐磨抓地好 8抗扭好支撑好(女装什么时候安排 )[doge]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "这双鞋的侧向支撑表现肯定是差不了了。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抗扭好支撑好",
+          "quote": "抗扭好支撑好",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "弯折点控制得很好",
+          "quote": "另外弯折点控制的很好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "2外底太吸灰3场地感好，缓震不行，大体重不太行4脚感很好韧弹中底比较耐久5防侧防稳定很好6场地感很好 7耐磨抓地好 8抗扭好支撑好(女装什么时候安排 )[doge]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "2外底太吸灰3场地感好，缓震不行，大体重不太行4脚感很好韧弹中底比较耐久5防侧防稳定很好6场地感很好 7耐磨抓地好 8抗扭好支撑好(女装什么时候安排 )[doge]",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "阿迪的设计不走心（单指颜值）",
+          "quote": "阿迪的设计还是这么这么不走心(单指颜值)",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "识货讨论：怎么说米切尔也越打越好了，阿迪的设计还是这么这么不走心(单指颜值)",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "提问（wooshyK2）：怎么说米切尔也越打越好了，阿迪的设计还是这么这么不走心(单指颜值) 回答： - 虎扑JR0879876803（2021-06-13）：和特雷杨1有点像。",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -246,206 +370,342 @@
         "source_id": "S2"
       },
       "con": {
-        "quote": "缓震不行，大体重不太行",
+        "quote": "场地感好，缓震不行，大体重不太行",
         "source_id": "S2"
       },
       "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地力：我都是打内场，木地板/塑胶，无任何问题，而且不吸灰，纹路也深",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "外底太吸灰",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "宽脚可能合适但鞋面周围有中底上翻，宽脚进去也要撑",
+      "quote": "不过这个空旷的鞋头也可能算得上是宽脚浮阴。不过问题是 它的鞋面周围都是有中底上翻包围的。",
+      "source_id": "S3"
+    },
+    {
+      "text": "外侧硬质TPU部分较窄，宽脚体验无法保证",
+      "quote": "外侧有硬质TPU支撑的部分。这两边也是挺窄的。我真的没法保证宽脚也会有很好的体验。",
+      "source_id": "S3"
+    }
+  ],
   "best_for": [
     "包裹",
-    "耐磨",
-    "抓地",
+    "轻量",
     "支撑",
     "稳定"
   ],
-  "not_for": [],
+  "not_for": [
+    "耐磨",
+    "颜值"
+  ],
   "caveats": [
-    "缓震"
+    "缓震",
+    "抓地"
   ],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1Xv411n7Ye",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2021-06",
       "title": "EP761_米切尔3开箱实战：不用心的鞋，不用心的测",
-      "chars": 219,
+      "chars": 1430,
       "rich": true,
-      "author": "极客鞋谈",
-      "author_id": "15047978"
+      "asr": true
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1r44y1q76M",
       "platform": "B站",
+      "author": "WEN鞋评",
+      "author_id": "358758049",
       "published_at": "2021-07",
       "title": "adidas 米切尔3代实战：性能在线 稳定有余 惊喜不足",
       "chars": 245,
       "rich": true,
-      "author": "WEN鞋评",
-      "author_id": "358758049"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1y64y1s7gf",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2021-08",
       "title": "【ENZO】米切尔3实战测评——在下滑的路上越滑越远",
-      "chars": 354,
+      "chars": 1428,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": true
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1HG4y1p7dN",
       "platform": "B站",
+      "author": "唐水杂货铺",
+      "author_id": "1331113168",
       "published_at": "2022-10",
       "title": "你花过钱买过教训么？米切尔3代4代对比",
       "chars": 239,
       "rich": true,
-      "author": "唐水杂货铺",
-      "author_id": "1331113168"
+      "asr": false
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1636399",
+      "platform": "识货",
+      "author": "球员上脚球鞋",
+      "author_id": "",
+      "published_at": "2021-09",
+      "title": "胡明轩全运会上脚米切尔3",
+      "chars": 433,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1801909",
+      "platform": "识货",
+      "author": "作者阿龙",
+      "author_id": "",
+      "published_at": "2022-01",
+      "title": "米切尔3的3个优缺点",
+      "chars": 232,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1Kq4y1W7CK",
       "platform": "B站",
+      "author": "亚当球鞋",
+      "author_id": "293724370",
       "published_at": "2021-07",
       "title": "【亚当球鞋】Vol.98 阿迪达斯米切尔3代 D.O.N Issue #3实战测评 没有惊喜没有意外",
       "chars": 161,
       "rich": false,
-      "author": "亚当球鞋",
-      "author_id": "293724370"
+      "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1Qh411t7Wb",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2021-11",
       "title": "米切尔3代实战测评：小钢炮推荐",
       "chars": 36,
       "rich": false,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1VD4y1u7mp",
       "platform": "B站",
+      "author": "灰机佳明的球鞋",
+      "author_id": "482352406",
       "published_at": "2023-02",
       "title": "【灰机聊鞋】阿迪达斯米切尔3实战感受来了，250，就值250。",
       "chars": 128,
       "rich": false,
-      "author": "灰机佳明的球鞋",
-      "author_id": "482352406"
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/789964?goodsId=789964&qa=144433",
+      "platform": "识货·讨论",
+      "author": "wooshyK2",
+      "author_id": "",
+      "published_at": "2021-06",
+      "title": "识货讨论：怎么说米切尔也越打越好了，阿迪的设计还是这么这么不走心(单指颜值)",
+      "chars": 131,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/789964?goodsId=789964&qa=143137",
+      "platform": "识货·讨论",
+      "author": "两岸暮成雪",
+      "author_id": "",
+      "published_at": "2021-08",
+      "title": "识货讨论：悄咪咪的变硬然后惊艳所有人😃😃",
+      "chars": 106,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/789964?goodsId=789964&qa=1219950",
+      "platform": "识货·讨论",
+      "author": "巨牙鯊eX3",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "识货讨论：不熟悉的都可以问我，我很熟悉",
+      "chars": 91,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 1,
+    "verified_claims": 15,
+    "dropped_claims": 6,
+    "dropped_asr_suspect": 2,
     "usage": {
-      "prompt_tokens": 1704,
-      "completion_tokens": 698,
-      "total_tokens": 2402,
+      "prompt_tokens": 4011,
+      "completion_tokens": 1511,
+      "total_tokens": 5522,
       "prompt_tokens_details": {
         "cached_tokens": 0
       },
       "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1704
+      "prompt_cache_miss_tokens": 4011
     },
-    "latency_ms": 2096,
+    "latency_ms": 6289,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 1,
+      "claims_checked": 17,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 2310,
-        "completion_tokens": 297,
-        "total_tokens": 2607,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 2310
+        "prompt_tokens": 7204,
+        "completion_tokens": 601,
+        "total_tokens": 7805,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 6948
       },
-      "latency_ms": 1097,
+      "latency_ms": 3683,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说缓震不行"
+          "reason": "引文明确说缓震不行"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "脚感好韧弹耐久"
+          "reason": "引文直接支持脚感好韧弹"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "包裹还行但前掌空"
+          "polarity": "con",
+          "reason": "引文明确说落差大前掌硬物"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "后跟不掉跟"
+          "reason": "引文说包裹无问题贴合"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "中底耐久非外底耐磨"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文说包裹还行后跟不掉跟"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "耐磨抓地好"
+          "reason": "引文说鞋带系统超预期"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "抓地好"
+          "reason": "引文说比较轻脚感轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "抗扭支撑好"
+          "polarity": "con",
+          "reason": "引文说耐久度是问题"
         },
         "c9": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "中底耐久非外底耐磨"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "未明确指目标鞋款"
+        },
+        "c11": {
+          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "防侧翻稳定好"
+          "reason": "明确说米切尔3抓地无问题"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称外底太吸灰"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "干净场地抓地不错"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻TPU相连无问题"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称抗扭支撑好"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "弯折点控制很好"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题批评颜值不走心"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
-      "config": 0,
+      "perf": 8,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 1
+      "off_dim": 5,
+      "raw": 8
     },
-    "unknown_dims": 3,
-    "perf_claims": 7,
-    "covered_dims": 7,
+    "unknown_dims": 0,
+    "perf_claims": 8,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "轻量",
-    "透气",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

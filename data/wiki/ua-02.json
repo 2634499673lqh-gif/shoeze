@@ -4,7 +4,7 @@
   "brand": "UA",
   "model": "Curry 10",
   "aliases": [],
-  "generated_at": "2026-12-08T08:31:39+0000",
+  "generated_at": "2026-12-09T04:26:13+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,67 +12,82 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "e0abb1da18c4b9b59002354cf70c2686cb476050328038e38af17c10a6050ef5",
+  "evidence_hash": "b4e970ab1e10d7fc77427f1986c2843802bee8728188a8177681ab8ed37e7970",
   "corpus": {
-    "sources": 7,
-    "chars": 1850,
-    "rich_sources": 6
+    "sources": 15,
+    "chars": 5652,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "UACurry 10汇总 7 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：缓震、轻量、支撑、回弹。",
+  "summary": "UACurry 10汇总 15 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、轻量、抓地、支撑、稳定、回弹。存在分歧：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "FLOW脚感韧弹，前后掌一致",
-          "quote": "FLOW的脚感还是好评的！前掌落地没有场地感，完全就是材料带来的韧弹",
+          "text": "Flow中底调教平衡，缓震极限好",
+          "quote": "调教是最平衡的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "缓震过度顺畅，脚感自然",
+          "quote": "缓震过度顺畅",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌落地韧弹，后掌同样韧弹",
+          "quote": "完全就是材料带来的韧弹",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.85,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "包裹感扎实，鞋脚一体性好",
+          "quote": "包裹感。又更扎实一些",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "适合亚洲脚型，包覆上可",
+          "quote": "适合亚洲角形的包覆上可的支撑",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "鞋面采用UA Warp2.0科技，延续了系列一贯的透气感，同时增强了鞋面强度，包裹感很到位。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "细节设计也很用心，鞋带处的X型鞋带扣能牢牢锁住鞋带，让鞋舌更贴合脚面，压低重心突破时感觉特别顺畅。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -82,9 +97,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "45码单只408克，大码中较轻",
-          "quote": "我的 45 码单只 408 克左右，在我的大码鞋里算是比较轻的的了",
-          "source_id": "S2",
+          "text": "45码单只约408克，算比较轻",
+          "quote": "45 码单只 408 克左右",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -98,16 +113,43 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "耐磨度不理想，适合室内",
+          "quote": "耐磨度不是非常理想",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面耐久度比九代好",
+          "quote": "这次的耐久度我觉得要比韭带好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "第二点非常顺畅的抓地力,不怎么样的耐磨。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -124,7 +166,7 @@
       "raw_evidence": [
         {
           "quote": "鞋面采用UA Warp2.0科技，延续了系列一贯的透气感，同时增强了鞋面强度，包裹感很到位。",
-          "source_id": "S6",
+          "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -135,94 +177,92 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "抓地力顺畅，室内中上水准",
+          "quote": "抓地力是非常有趣的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "配置上，全新升级的UA Flow中底科技带来了非常细腻的缓震体验，抓地力也明显提升，急停和变向都很稳。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋面强度明显升级",
-          "quote": "鞋面的强度是明显升级的地方",
+          "text": "支撑感受比九代更自然",
+          "quote": "支撑感受比九代更自然",
           "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "比前两代支撑更强",
-          "quote": "明显的区别是比前两代的支撑更强了",
-          "source_id": "S2",
+          "text": "鞋面强度明显升级",
+          "quote": "鞋面的强度是明显升级的地方",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "后跟TPU补强足，无安全隐患",
-          "quote": "后跟的补强比较足，所以不用担心有安全隐患",
-          "source_id": "S2",
+          "text": "比前两代支撑更强",
+          "quote": "比前两代的支撑更强了",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.6,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.6,
       "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "细节设计也很用心，鞋带处的X型鞋带扣能牢牢锁住鞋带，让鞋舌更贴合脚面，压低重心突破时感觉特别顺畅。",
-          "source_id": "S6",
+          "text": "中底上翻和TPU帮助稳定脚位",
+          "quote": "帮助更好的稳定脚和鞋的相对位置",
+          "source_id": "S1",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "鞋底嵌入的TPU进一步增强了整双鞋的抗扭转性，高强度对抗下也能保持稳定。",
-          "source_id": "S6",
+          "text": "防侧翻中上等表现",
+          "quote": "防侧翻是中上等表现",
+          "source_id": "S11",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.45,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
@@ -232,19 +272,37 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前后掌韧弹结合，不如气垫弹但自然",
-          "quote": "后掌我踩着和前掌没区别，依旧韧和弹的结合",
-          "source_id": "S2",
+          "text": "反馈巨快",
+          "quote": "反馈巨快",
+          "source_id": "S11",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "回弹反应也特别迅速。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "编织鞋面的质感很细腻，Flow缓震系统在实战中也能感受到明显的回弹和支撑。",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -260,25 +318,88 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "这次的耐久度我觉得要比韭带好",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "耐磨度不是非常理想",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "尺码正常不偏码，鞋楦不窄，脚型友好",
-      "quote": "尺码正常不偏码，而且鞋楦不窄，所以脚型适配度是友好的",
+      "text": "按正常尺码选即可",
+      "quote": "尺码按照正常尺码选就可以",
+      "source_id": "S1"
+    },
+    {
+      "text": "宽脚不适合",
+      "quote": "除了宽脚不适合之外",
+      "source_id": "S1"
+    },
+    {
+      "text": "扁平足可能顶足弓",
+      "quote": "九代的话如果扁平足穿确实会有点顶",
+      "source_id": "S1"
+    },
+    {
+      "text": "尺码可能偏长，建议小半码",
+      "quote": "我个人猜想小半码会是比较好一点",
       "source_id": "S2"
+    },
+    {
+      "text": "窄脚低脚背扁平足穿正合适",
+      "quote": "我穿 45 的鞋正合适",
+      "source_id": "S4"
     }
   ],
   "best_for": [
     "缓震",
+    "包裹",
     "轻量",
+    "抓地",
     "支撑",
+    "稳定",
     "回弹"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "耐磨"
+  ],
   "sources": [
     {
       "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1NG4y1473p",
+      "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
+      "published_at": "2022-11",
+      "title": "【ENZO】Curry 10 (库里10) 实战测评：UA挤牙膏的姿势像极了亚瑟士",
+      "chars": 1340,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bilibili.com/video/BV1Eg4y1E7nw",
+      "platform": "B站",
+      "author": "大卫的不负责生活方式",
+      "author_id": "179414001",
+      "published_at": "2023-03",
+      "title": "不负责球鞋评测：UA Curry 10",
+      "chars": 1369,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S3",
       "url": "https://www.bilibili.com/video/BV1cr476pEbV",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -290,7 +411,7 @@
       "asr": false
     },
     {
-      "id": "S2",
+      "id": "S4",
       "url": "https://m.hupu.com/bbs-share/643754576.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -302,7 +423,7 @@
       "asr": false
     },
     {
-      "id": "S3",
+      "id": "S5",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2384269",
       "platform": "识货",
       "author": "巾二小子",
@@ -314,7 +435,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2384646",
       "platform": "识货",
       "author": "资讯第一站",
@@ -326,7 +447,19 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2438561",
+      "platform": "识货",
+      "author": "何三水丶",
+      "author_id": "",
+      "published_at": "2023-02",
+      "title": "库里十～带来的思考",
+      "chars": 291,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2479697",
       "platform": "识货",
       "author": "薛北北",
@@ -338,7 +471,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6165570",
       "platform": "识货",
       "author": "惜爱不暧昧",
@@ -350,7 +483,43 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6170768",
+      "platform": "识货",
+      "author": "日向花火干么斯",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "库里同风格穿搭灵感，这双战靴上脚太有赛场感了",
+      "chars": 182,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1997141?goodsId=1997141&qa=1645140",
+      "platform": "识货·讨论",
+      "author": "夜铭昕辰",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "识货讨论：作为一个库里的球迷，体重很大我就不说了，但是说实话，我买它并没有期待什么实战表现，但我真的很惊艳，尺码我喜欢极致包裹耐克42.5，这个建议43，缓震不",
+      "chars": 266,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1VD4y1V7QJ",
+      "platform": "B站",
+      "author": "嘴替实验室",
+      "author_id": "49473740",
+      "published_at": "2023-01",
+      "title": "【十代一剑】150秒带你看完库里10糖果配色｜UA Curry 10 SPK 速度开箱",
+      "chars": 92,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5331034",
       "platform": "识货",
       "author": "森哥球鞋测评",
@@ -360,96 +529,175 @@
       "chars": 79,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1997141?goodsId=1997141&qa=1471063",
+      "platform": "识货·讨论",
+      "author": "answerhK0",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "识货讨论：不考虑换个耐磨点的外底，出个橡胶大底的配色吗？",
+      "chars": 116,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1997141?goodsId=1997141&qa=2328198",
+      "platform": "识货·讨论",
+      "author": "sNing",
+      "author_id": "",
+      "published_at": "2023-11",
+      "title": "识货讨论：库里1flow和库里8-10都入了，并且打过高强度比赛，室内室外都打过，随便问绝对真实",
+      "chars": 146,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 6,
+    "verified_claims": 15,
     "dropped_claims": 5,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1917,
-      "completion_tokens": 977,
-      "total_tokens": 2894,
+      "prompt_tokens": 4663,
+      "completion_tokens": 1371,
+      "total_tokens": 6034,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 4480
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 1533
+      "prompt_cache_hit_tokens": 4480,
+      "prompt_cache_miss_tokens": 183
     },
-    "latency_ms": 3659,
+    "latency_ms": 3902,
     "verifier": {
       "ok": true,
-      "claims_checked": 11,
+      "claims_checked": 20,
       "dropped": 5,
       "usage": {
-        "prompt_tokens": 4075,
-        "completion_tokens": 395,
-        "total_tokens": 4470,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 3819
+        "prompt_tokens": 10804,
+        "completion_tokens": 674,
+        "total_tokens": 11478,
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 9908
       },
-      "latency_ms": 3846,
+      "latency_ms": 3333,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Curry10，前后掌韧弹一致"
+          "reason": "明确Curry10且支持结论"
         },
         "c2": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未明确目标鞋款，仅泛称库里风格"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持缓震顺畅"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确Curry10重量数据"
+          "reason": "前后掌韧弹有据"
         },
         "c4": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未明确目标鞋款"
-        },
-        "c5": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未明确目标鞋款"
-        },
-        "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确Curry10，鞋面强度升级"
+          "reason": "包裹扎实一体性好"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "亚洲脚型包覆上可"
+        },
+        "c6": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确目标鞋款"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确Curry10比前代支撑强"
+          "reason": "重量数据支持"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Curry10后跟补强足"
+          "polarity": "con",
+          "reason": "耐磨不理想"
         },
         "c9": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未明确目标鞋款"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面耐久优于九代"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确Curry10前后掌韧弹"
+          "reason": "室内中上水准"
         },
         "c11": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "未明确指Curry10"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确对比九代支撑"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确鞋面强度升级"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确比前两代支撑强"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确中底TPU稳定"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文仅描述外底宽"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确防侧翻中上等"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现该句"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "提问者称反馈巨快"
+        },
+        "c20": {
           "about_target": false,
           "entailed": false,
           "polarity": "pro",
@@ -458,21 +706,20 @@
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 0,
+      "perf": 10,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 6
+      "off_dim": 3,
+      "raw": 4
     },
-    "unknown_dims": 2,
-    "perf_claims": 5,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 10,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "耐磨",
     "颜值"
   ]
 }

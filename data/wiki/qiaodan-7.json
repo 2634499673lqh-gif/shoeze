@@ -4,7 +4,7 @@
   "brand": "中乔体育",
   "model": "锋刺6 Pro",
   "aliases": [],
-  "generated_at": "2026-12-09T03:22:14+0000",
+  "generated_at": "2026-12-09T04:25:43+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,26 +12,34 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "b5edb69a02eb043563e5307f0b23ba5da8e2f012734c5695d34fdff82ed82717",
+  "evidence_hash": "11dd3adea6addc56aa76e88af71f5fff82475021682887dba6a8866e5396e6b3",
   "corpus": {
     "sources": 14,
-    "chars": 2591,
-    "rich_sources": 9
+    "chars": 4809,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "中乔体育锋刺6 Pro汇总 14 个真实来源、6 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、支撑、稳定、回弹、颜值。",
+  "summary": "中乔体育锋刺6 Pro汇总 14 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：缓震、耐磨、抓地、回弹、颜值。短板：支撑。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "巭材料很弹，韧劲十足，反馈很好",
-          "quote": "巭材料很弹。韧劲十足，反馈很好",
-          "source_id": "S2",
+          "text": "缓震回弹顶级，落地几乎无震感",
+          "quote": "实际上脚的缓震回弹也是顶级的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "吸震能力至少T1级别",
+          "quote": "吸震能力至少是T1级别的水准",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -41,48 +49,37 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "个人感觉脚感不错。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
-      "single_source": false,
-      "raw_evidence": [
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "最大的原因就是在鞋楦和整体的一个强度调教上PE版本会更足！",
-          "source_id": "S6",
+          "text": "鞋身包裹贴合，领口严丝合缝",
+          "quote": "后面还是非常贴合的",
+          "source_id": "S1",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "而且整体这双篮球鞋实战起来还是相当的不错，不管是包裹感还是滚动感各方面。",
-          "source_id": "S13",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "text": "鞋头可能空，需厚袜弥补",
+          "quote": "风刺六婆婆的鞋头可能会比较空",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -99,15 +96,32 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨没问题，室外水泥场扛造",
+          "quote": "耐磨看一下完全没有问题",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底和面料耐久性估计可以",
+          "quote": "这个中底还有这个面料。估计耐久性是可以的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "breathability": {
@@ -126,50 +140,74 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.65,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地、吸灰表现非常好",
-          "quote": "抓地、吸灰表现非常好",
-          "source_id": "S2",
+          "text": "抓地顶级，室内室外都好",
+          "quote": "抓地跟独压Pro SE一样。顶级抓地室内室外都非常好",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地出色，但后跟特定动作可能打滑",
+          "quote": "抓地表非常出色",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前端外底加宽和防侧翻角，有tpu限制材料形变",
-          "quote": "前端外底做了加宽和防侧翻角，有tpu限制材料形变",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "足弓支撑稍差，建议换鞋垫",
+          "quote": "足弓区的支撑稍微差了一些",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "advice"
+        },
+        {
+          "text": "中底有产型TPU连接前后掌",
+          "quote": "还有一块延伸到脚趾的产型TPU",
+          "source_id": "S3",
+          "polarity": "neutral",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
+          "quote": "强度完全没有问题。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
           "quote": "最大的原因就是在鞋楦和整体的一个强度调教上PE版本会更足！",
-          "source_id": "S6",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -179,40 +217,66 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "2 个来源提及，仅描述/不表态",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "整体来说就两个优点材料和稳定",
-          "quote": "整体来说呢，它就两个优点材料和稳定",
+          "text": "防侧翻中性，不会过度外翻",
+          "quote": "这双至少不会柱外",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "前端外底加宽和防侧翻角",
+          "quote": "前端外底做了加宽和防侧翻角",
           "source_id": "S2",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "原本我以为,这种软弹肩背的外地会弱化其中的表现,近代体验时你会感觉前掌重心并不低,属于适中的水平。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "巭材料很弹，韧劲十足，反馈很好，启动不拖沓",
-          "quote": "巭材料很弹。韧劲十足，反馈很好，启动不拖沓",
+          "text": "巭材料很弹，韧劲十足反馈好",
+          "quote": "巭材料很弹。韧劲十足，反馈很好",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌响应迅速甚至有助力",
+          "quote": "其中响应迅速,甚至还有助力的效果",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -223,60 +287,72 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "小熊软糖配色太美",
-          "quote": "整体感受：太美",
-          "source_id": "S4",
+          "text": "青蜂侠配色帅",
+          "quote": "这双真的是帅",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "后面还是非常贴合的",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "风刺六婆婆的鞋头可能会比较空",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
       "text": "鞋楦偏宽但内长刚好，极瘦脚可选小半码",
       "quote": "这一次的鞋楦是偏宽的但是内长又是刚刚好，所以如果你是极瘦脚的小伙伴儿，可以选小半码",
-      "source_id": "S6"
+      "source_id": "S7"
     },
     {
-      "text": "前掌不算宽，正常范围，千万不能买小尺码",
-      "quote": "前掌不算宽，算是正常范围，千万不能买小尺码",
-      "source_id": "S12"
-    },
-    {
-      "text": "瘦脚低脚背需选大码，否则顶脚趾",
+      "text": "瘦脚低脚背建议选大一码，否则顶脚趾",
       "quote": "我是瘦脚低脚背 李宁44 这个必须45 不然顶脚趾",
       "source_id": "S12"
     },
     {
-      "text": "宽脚根本穿不了，且鞋子内倒",
-      "quote": "高脚，宽脚根本穿不了，最严重的是这鞋子内倒",
-      "source_id": "S4"
+      "text": "前掌正常范围，千万不能买小尺码",
+      "quote": "前掌不算宽，算是正常范围，千万不能买小尺码",
+      "source_id": "S12"
     }
   ],
   "best_for": [
     "缓震",
+    "耐磨",
     "抓地",
-    "支撑",
-    "稳定",
     "回弹",
     "颜值"
   ],
-  "not_for": [],
-  "caveats": [],
+  "not_for": [
+    "支撑"
+  ],
+  "caveats": [
+    "包裹"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -286,9 +362,9 @@
       "author_id": "327714547",
       "published_at": "2022-12",
       "title": "锋刺6PRO没一点锋刺的样子，KJ上脚的篮球鞋会是怎样？",
-      "chars": 209,
+      "chars": 1286,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -304,6 +380,18 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1WR4y167HE",
+      "platform": "B站",
+      "author": "XCin_",
+      "author_id": "107130503",
+      "published_at": "2022-12",
+      "title": "年度实战鞋黑马？锋刺6 PRO 实战测评",
+      "chars": 1276,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3505482",
       "platform": "识货",
       "author": "大胡子老魏",
@@ -315,7 +403,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3515905",
       "platform": "识货",
       "author": "木木说鞋",
@@ -327,7 +415,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3527551",
       "platform": "识货",
       "author": "上车就走X",
@@ -339,7 +427,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3631902",
       "platform": "识货",
       "author": "不爱后撤步",
@@ -351,7 +439,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5039591",
       "platform": "识货",
       "author": "zjkiii",
@@ -363,7 +451,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/goodsDetail/2018211?goodsId=2018211&qa=1490446",
       "platform": "识货·讨论",
       "author": "用户1688",
@@ -375,7 +463,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://m.shihuo.cn/page/goodsDetail/2018211?goodsId=2018211&qa=1564005",
       "platform": "识货·讨论",
       "author": "潮到得风湿的John",
@@ -384,18 +472,6 @@
       "title": "识货讨论：兄弟们，这个是PRO的中帮，PRO的低帮比这个更帅（有几个配色标不是很明显）。PRO将来能降到300多，标准版应该是200多。最后，PRO的低帮版12",
       "chars": 237,
       "rich": true,
-      "asr": false
-    },
-    {
-      "id": "S10",
-      "url": "https://www.bilibili.com/video/BV1WR4y167HE",
-      "platform": "B站",
-      "author": "XCin_",
-      "author_id": "107130503",
-      "published_at": "2022-12",
-      "title": "年度实战鞋黑马？锋刺6 PRO 实战测评",
-      "chars": 135,
-      "rich": false,
       "asr": false
     },
     {
@@ -448,119 +524,177 @@
     }
   ],
   "stats": {
-    "verified_claims": 6,
-    "dropped_claims": 5,
+    "verified_claims": 15,
+    "dropped_claims": 7,
     "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2861,
-      "completion_tokens": 1129,
-      "total_tokens": 3990,
+      "prompt_tokens": 4305,
+      "completion_tokens": 1480,
+      "total_tokens": 5785,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 2477
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4305
     },
-    "latency_ms": 3247,
+    "latency_ms": 4463,
     "verifier": {
       "ok": true,
-      "claims_checked": 11,
-      "dropped": 5,
+      "claims_checked": 21,
+      "dropped": 6,
       "usage": {
-        "prompt_tokens": 3206,
-        "completion_tokens": 402,
-        "total_tokens": 3608,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 2694
+        "prompt_tokens": 11429,
+        "completion_tokens": 779,
+        "total_tokens": 12208,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 11045
       },
-      "latency_ms": 2061,
+      "latency_ms": 4200,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说锋刺6pro巭材料弹"
+          "reason": "引文明确说缓震回弹顶级"
         },
         "c2": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅称乔丹，未明确目标鞋款"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持T1吸震"
         },
         "c3": {
           "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "未明确鞋款，仅泛称"
+          "reason": "未明确鞋款，仅泛称乔丹"
         },
         "c4": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "未明确鞋款，仅泛称"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文支持贴合与领口包裹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确锋刺6pro抓地好"
+          "polarity": "con",
+          "reason": "引文指出鞋头空需厚袜"
         },
         "c6": {
           "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "未明确鞋款，仅泛称"
+          "reason": "未明确目标鞋款"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确锋刺6pro配置描述"
+          "reason": "引文支持耐磨室外扛造"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确锋刺6pro稳定为优点"
+          "reason": "引文估计耐久性可以"
         },
         "c9": {
           "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "未明确鞋款，仅泛称"
+          "reason": "未明确目标鞋款"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确锋刺6pro回弹反馈好"
+          "reason": "引文直接支持顶级抓地"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说目标鞋款太美"
+          "reason": "引文明确说锋刺6Pro抓地出色，后跟特定动作可能打滑"
+        },
+        "c12": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确鞋款，仅泛称乔丹"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确足弓支撑稍差"
+        },
+        "c14": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论未明确指目标鞋款"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述TPU配置，不评价性能"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文称中性防侧翻，不会外翻"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述外底加宽和防侧翻角配置"
+        },
+        "c18": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确鞋款，仅泛称乔丹"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确巭材料弹、韧劲足反馈好"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确前掌响应迅速有助力"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说青蜂侠配色帅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 1,
-      "advice": 0,
+      "perf": 8,
+      "config": 2,
+      "advice": 1,
       "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 4
+      "off_dim": 4,
+      "raw": 3
     },
-    "unknown_dims": 4,
-    "perf_claims": 3,
-    "covered_dims": 6,
+    "unknown_dims": 2,
+    "perf_claims": 8,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
-    "耐磨",
-    "透气",
-    "颜值"
+    "透气"
   ]
 }

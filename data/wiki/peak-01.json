@@ -9,7 +9,7 @@
     "flash5",
     "flash 5"
   ],
-  "generated_at": "2026-12-09T03:19:11+0000",
+  "generated_at": "2026-12-09T04:25:35+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,27 +17,73 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "2cb1706a9e9fae124b840c85aa0d971c3b07906e0e109b3f1edcc75355e26fe5",
+  "evidence_hash": "e40a589b35c7b29634f8b46d066ab404f278ad0110d2476e22e7c7c9fcca3223",
   "corpus": {
     "sources": 6,
-    "chars": 842,
-    "rich_sources": 3
+    "chars": 3073,
+    "rich_sources": 4
   },
   "status": "ok",
-  "summary": "匹克态极闪现5汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：缓震、耐磨、抓地。短板：稳定。",
+  "summary": "匹克态极闪现5汇总 6 个真实来源、19 条可核验说法（覆盖 9/10 维）。优势：轻量、耐磨、透气、抓地、支撑、回弹。短板：包裹。存在分歧：缓震、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
+        {
+          "text": "前后掌极限缓冲在后卫鞋里很高",
+          "quote": "它的前后掌极限在后卫鞋里都属于很高的内档",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "缓震正正好，适合小钢炮后卫",
+          "quote": "宽爪感受是觉得它的缓震是正正好",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "偏软弹，适合轻体重",
           "quote": "偏软弹，轻体重！",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "感觉一下就踩穿了",
+          "quote": "然后我感觉一下就踩穿了",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.5,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋垫对足底侧锁定不足，前掌偶尔滑动",
+          "quote": "鞋垫对于足底侧锁定不足,会导致偶尔前掌在鞋内翻转滑动的问题",
+          "source_id": "S1",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
@@ -45,56 +91,20 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "偏软弹，轻体重！",
-          "source_id": "S4",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "耐磨超强",
-          "quote": "还有超强的抓地和耐磨",
-          "source_id": "S6",
+          "text": "43码单支400克，体感很轻",
+          "quote": "43码、右脚、单支、400克正",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -106,48 +116,120 @@
       "trust_weight": 1.0,
       "single_source": true
     },
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底纹路深材质硬，可应付外场",
+          "quote": "外底纹路很深,材质也比较硬,可以应付外场",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌内侧热压材料非常耐磨",
+          "quote": "前掌内侧有热压材料,非常耐磨",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地超强且耐磨",
+          "quote": "还有超强的抓地和耐磨",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
+    },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "两侧开窗和网眼鞋舌透气，不闷热",
+          "quote": "透气性主要是来自两侧的开窗和网眼鞋舌",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地超强",
-          "quote": "还有超强的抓地和耐磨",
-          "source_id": "S6",
+          "text": "抓地给9分，外底像刀一样",
+          "quote": "它的抓地给了9分",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "横移中抓地保持匹克高水平",
+          "quote": "横衣中的抓地力也保持了匹克遗忘的高水平",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中足TPU限制材料，侧边支撑到位",
+          "quote": "中间的部分也是有上面的TPO和中足TPO,把中间材料做个限制",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "前掌内侧上翻加固，发力不引导外翻",
+          "quote": "而在前掌内侧也有足够的上翻加固,发力时也不会引导外翻",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -156,58 +238,71 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "稳定性好，中底形变不大",
+          "quote": "同时稳定性也很好,中底不会有很大的形变造成泄力",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "内扣+压脚背很难磨合解决",
           "quote": "内扣+压脚背很难磨合解决",
-          "source_id": "S3",
+          "source_id": "S4",
           "polarity": "con",
           "verified": true,
           "kind": "fit"
+        },
+        {
+          "text": "左脚感觉被顶得脚踝内翻",
+          "quote": "我穿这些就左脚感觉被顶的有点脚踝内翻",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "偏软弹，轻体重！",
-          "source_id": "S4",
+          "text": "弹跳表现相当猛，适合后滚制动",
+          "quote": "所以在弹跳方面它也是相当猛的",
+          "source_id": "S1",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌P送材料提供优秀回弹和启动感",
+          "quote": "前掌是一块贯穿的P送材料,提供优秀的回弹,提供优秀的启动感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -223,23 +318,66 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "它的前后掌极限在后卫鞋里都属于很高的内档",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "然后我感觉一下就踩穿了",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "同时稳定性也很好,中底不会有很大的形变造成泄力",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "内扣+压脚背很难磨合解决",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
       "text": "瘦脚时间长了小脚趾不舒服，宽脚劝退",
       "quote": "瘦脚时间长了小脚趾也会不舒服。宽脚劝退",
       "source_id": "S2"
+    },
+    {
+      "text": "鞋楦好但内扣压脚背难磨合",
+      "quote": "这个鞋楦很好，一打球就发现内扣",
+      "source_id": "S4"
+    },
+    {
+      "text": "不适合严重外翻、内翻或脚踝稳定性差",
+      "quote": "不适合严重外翻、内翻,还有脚踝稳定性较差的船",
+      "source_id": "S1"
     }
   ],
   "best_for": [
-    "缓震",
+    "轻量",
     "耐磨",
-    "抓地"
+    "透气",
+    "抓地",
+    "支撑",
+    "回弹"
   ],
   "not_for": [
+    "包裹"
+  ],
+  "caveats": [
+    "缓震",
     "稳定"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -249,9 +387,9 @@
       "author_id": "177699597",
       "published_at": "2023-09",
       "title": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
-      "chars": 248,
+      "chars": 1382,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -267,6 +405,18 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Eg4y1X7PZ",
+      "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
+      "published_at": "2023-11",
+      "title": "EP1015_闪现5长测拆解：脱胎换骨！变相狂魔欧文不考虑一下？",
+      "chars": 1219,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1a6421M7Wi",
       "platform": "B站",
       "author": "猫炳聊鞋",
@@ -278,7 +428,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1qj41187s7",
       "platform": "B站",
       "author": "奉天Manu",
@@ -290,7 +440,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV1A84y1m7wg",
       "platform": "B站",
       "author": "布拉格方程0",
@@ -300,97 +450,179 @@
       "chars": 85,
       "rich": false,
       "asr": false
-    },
-    {
-      "id": "S6",
-      "url": "https://www.bilibili.com/video/BV1Eg4y1X7PZ",
-      "platform": "B站",
-      "author": "极客鞋谈",
-      "author_id": "15047978",
-      "published_at": "2023-11",
-      "title": "EP1015_闪现5长测拆解：脱胎换骨！变相狂魔欧文不考虑一下？",
-      "chars": 122,
-      "rich": false,
-      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 1,
-    "dropped_asr_suspect": 0,
+    "verified_claims": 19,
+    "dropped_claims": 4,
+    "dropped_asr_suspect": 2,
     "usage": {
-      "prompt_tokens": 1433,
-      "completion_tokens": 608,
-      "total_tokens": 2041,
+      "prompt_tokens": 2868,
+      "completion_tokens": 1626,
+      "total_tokens": 4494,
       "prompt_tokens_details": {
-        "cached_tokens": 1152
+        "cached_tokens": 128
       },
-      "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 281
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2740
     },
-    "latency_ms": 1885,
+    "latency_ms": 5362,
     "verifier": {
       "ok": true,
-      "claims_checked": 5,
-      "dropped": 1,
+      "claims_checked": 21,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 1113,
-        "completion_tokens": 174,
-        "total_tokens": 1287,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 601
+        "prompt_tokens": 13903,
+        "completion_tokens": 763,
+        "total_tokens": 14666,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 13519
       },
-      "latency_ms": 929,
+      "latency_ms": 4070,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题闪现5测评，直接支持"
+          "reason": "明确说闪现5前后掌极限高"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "长测明确说超强耐磨"
+          "reason": "缓震正正好且适合小钢炮"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "长测明确说超强抓地"
+          "reason": "标题直接描述偏软弹轻体重"
         },
         "c4": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "仅标题口号，非正文事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称踩穿实战打不了"
         },
         "c5": {
           "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "加宽外扩属防侧翻非包裹"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "防侧翻非包裹维度"
+        },
+        "c7": {
+          "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "标题明确负面结论"
+          "reason": "鞋垫锁定不足前掌滑动"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "400克且体感很轻"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "纹路深材质硬可外场"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "热压材料非常耐磨"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说闪现5抓地耐磨强"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确透气来源且不闷热"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文给抓地9分且外底像刀"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "横移抓地保持高水平"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中足TPU限制且侧边支撑到位"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌上翻加固不引导外翻"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称稳定性好形变小"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确内扣压脚背难解决"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称左脚被顶脚踝内翻"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称弹跳猛适合后滚制动"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说前掌P送材料提供优秀回弹"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 0,
+      "perf": 14,
+      "config": 1,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 3
+      "off_dim": 3,
+      "raw": 0
     },
-    "unknown_dims": 4,
-    "perf_claims": 3,
-    "covered_dims": 6,
+    "unknown_dims": 2,
+    "perf_claims": 14,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "透气",
     "支撑",
     "颜值"
   ]

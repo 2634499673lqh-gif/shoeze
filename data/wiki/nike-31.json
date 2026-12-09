@@ -10,7 +10,7 @@
     "kobe 9",
     "zk9"
   ],
-  "generated_at": "2026-12-09T03:18:57+0000",
+  "generated_at": "2026-12-09T04:25:27+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,47 +18,17 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "b40809a49ca6a94f68ef608c952c31ad19da8093cacc4cf6d494f906b797eed1",
+  "evidence_hash": "b206b099bf5b4cb61e5feed5f77a4b1a3d2b8e8d5793f0dd398f11afd935412f",
   "corpus": {
     "sources": 7,
-    "chars": 1862,
+    "chars": 3817,
     "rich_sources": 5
   },
   "status": "ok",
-  "summary": "耐克Kobe 9 Protro汇总 7 个真实来源、7 条可核验说法（覆盖 4/10 维）。优势：回弹。短板：缓震、耐磨。存在分歧：颜值。",
+  "summary": "耐克Kobe 9 Protro汇总 7 个真实来源、11 条可核验说法（覆盖 8/10 维）。优势：抓地。短板：轻量、耐磨、透气、回弹、颜值。存在分歧：支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "后跟制动及缓震是灾难级别",
-          "quote": "后跟制动以及缓震都是灾难级别",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "后跟硬得一批",
-          "quote": "这鞋后跟硬的一批，硬的很",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
       "consensus": "证据不足",
@@ -70,8 +40,8 @@
       "trust_weight": 0,
       "single_source": true
     },
-    "lightweight": {
-      "label": "轻量",
+    "containment": {
+      "label": "包裹",
       "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
@@ -82,6 +52,38 @@
       "authors": 1,
       "trust_weight": 0.75,
       "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "低帮版本的鞋帮做了一个提高和加厚,其实整体的脚踝锁定感是更舒适和可靠的。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "44.5码单只约473克，重量比较重",
+          "quote": "44.5码,右脚单只473克,左脚471克,重量比较重",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "到他这里了说这那都好，是不是耐克给他充钱了，哈哈给钱后说的真好啊！",
@@ -95,24 +97,70 @@
     },
     "durability": {
       "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "纹路很细，完全不适合打外场",
+          "quote": "它的纹路很细,所以完全不适合打外场",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "虽然刚上脚的时候,弯折点的这个位置有点卡,但是这双鞋可以通过打把机场来磨合,鞋底纹路总体是很靠谱的,在灰尘小的室内场抓地卡卡好。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "breathability": {
+      "label": "透气",
       "level": "negative",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "复刻版没有XDR，不耐磨",
-          "quote": "这鞋没有xdr，元年就不耐磨，一学期就没了，复刻版纯压马路用",
-          "source_id": "S6",
+          "text": "透气性很差，实际穿起来非常闷脚",
+          "quote": "然后在透气性上它其实很差",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
-        },
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
         {
-          "text": "外场三场就能磨平鞋底",
-          "quote": "答案是三场外场就够了",
-          "source_id": "S6",
-          "polarity": "con",
+          "text": "鞋底纹路靠谱，灰尘小的室内场抓地好",
+          "quote": "鞋底纹路总体是很靠谱的,在灰尘小的室内场抓地卡卡好",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -123,52 +171,60 @@
       "trust_weight": 0.75,
       "single_source": true
     },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面非常强，整体支撑结构无衰减空间",
+          "quote": "鞋面非常强,整体的支撑结构也没有任何衰减的空间",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "内侧足弓支撑消失，实战久了足底筋膜酸",
+          "quote": "内侧足弓的下线幅度会明显增加,所以实战久了足弓足底筋模糊有点酸",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "整体横移表现不错，侧向支撑锁定好",
+          "quote": "然后整体的横移表现非常不错,无论是边相感受还有支撑锁定",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "跑动中脚部产生不自然形变，足弓支撑关键方向有问题",
+          "quote": "你脚这么一动,它就会在这里产生不自然的形变,并且整体是往外凸的取施",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -177,16 +233,16 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "positive",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌弹跳优秀",
-          "quote": "前掌弹跳优秀",
+          "text": "后跟弹跳感受灾难，非常震脚",
+          "quote": "表现最差的肯定就是弹跳环节了,这个后边的这种感受真的堪称灾难,非常的声音特别的震脚",
           "source_id": "S3",
-          "polarity": "pro",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
@@ -199,13 +255,13 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
+      "level": "negative",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "复刻版外形向当年PT最高版本靠拢",
+          "text": "复刻版外形向当年pt最高版本靠拢",
           "quote": "复刻版外形，有点向当年pt最高版本靠拢",
           "source_id": "S1",
           "polarity": "con",
@@ -213,10 +269,10 @@
           "kind": "off_dim"
         },
         {
-          "text": "本身帅还是挺帅的",
-          "quote": "本身帅还是挺帅的",
+          "text": "本身帅还是挺帅的，但比当年自己差了",
+          "quote": "本身帅还是挺帅的。就是比当年的自己差了",
           "source_id": "S1",
-          "polarity": "pro",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
@@ -230,29 +286,52 @@
   },
   "controversies": [
     {
-      "dim": "looks",
-      "topic": "颜值",
+      "dim": "support",
+      "topic": "支撑",
       "pro": {
-        "quote": "本身帅还是挺帅的",
-        "source_id": "S1"
+        "quote": "鞋面非常强,整体的支撑结构也没有任何衰减的空间",
+        "source_id": "S3"
       },
       "con": {
-        "quote": "复刻版外形，有点向当年pt最高版本靠拢",
-        "source_id": "S1"
+        "quote": "内侧足弓的下线幅度会明显增加,所以实战久了足弓足底筋模糊有点酸",
+        "source_id": "S3"
+      },
+      "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "然后整体的横移表现非常不错,无论是边相感受还有支撑锁定",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "你脚这么一动,它就会在这里产生不自然的形变,并且整体是往外凸的取施",
+        "source_id": "S3"
       },
       "note": "同一来源前后说法不一"
     }
   ],
-  "fit_notes": [],
+  "fit_notes": [
+    {
+      "text": "鞋型更宽，更加适合宽脚",
+      "quote": "这双鞋子的鞋型更宽,更加适合宽脚",
+      "source_id": "S2"
+    }
+  ],
   "best_for": [
-    "回弹"
+    "抓地"
   ],
   "not_for": [
-    "缓震",
-    "耐磨"
+    "轻量",
+    "耐磨",
+    "透气",
+    "回弹",
+    "颜值"
   ],
   "caveats": [
-    "颜值"
+    "支撑",
+    "稳定"
   ],
   "sources": [
     {
@@ -275,9 +354,9 @@
       "author_id": "387223182",
       "published_at": "2024-09",
       "title": "Kobe 9 Elite Protro实战短测：2分钟告诉你这双鞋的实战感受！如果你也喜欢科比球鞋那这双纯白复刻你真别错过！",
-      "chars": 196,
+      "chars": 926,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S3",
@@ -287,9 +366,9 @@
       "author_id": "177699597",
       "published_at": "2024-09",
       "title": "【ENZO】Kobe 9 Protro高帮版 实战测评",
-      "chars": 396,
+      "chars": 1621,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S4",
@@ -341,96 +420,123 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 0,
-    "dropped_asr_suspect": 0,
+    "verified_claims": 11,
+    "dropped_claims": 5,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 2109,
-      "completion_tokens": 675,
-      "total_tokens": 2784,
+      "prompt_tokens": 3325,
+      "completion_tokens": 1430,
+      "total_tokens": 4755,
       "prompt_tokens_details": {
-        "cached_tokens": 1792
+        "cached_tokens": 256
       },
-      "prompt_cache_hit_tokens": 1792,
-      "prompt_cache_miss_tokens": 317
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 3069
     },
-    "latency_ms": 2569,
+    "latency_ms": 4617,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 0,
+      "claims_checked": 12,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 1949,
-        "completion_tokens": 249,
-        "total_tokens": 2198,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 1821
+        "prompt_tokens": 7973,
+        "completion_tokens": 402,
+        "total_tokens": 8375,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 7717
       },
-      "latency_ms": 1436,
+      "latency_ms": 2198,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说Kobe9后跟缓震灾难"
+          "reason": "明确说重量比较重"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引述他人称后跟硬"
+          "reason": "纹路细不适合外场"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称无XDR不耐磨"
+          "reason": "透气差闷脚"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称三场外场磨平"
+          "polarity": "pro",
+          "reason": "室内抓地好"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确前掌弹跳优秀"
+          "reason": "鞋面支撑强"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "外形向PT版靠拢为贬义"
+          "reason": "足弓支撑消失"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称本身帅还是挺帅"
+          "reason": "横移支撑锁定好"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "不自然形变"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "前场非前掌弹跳"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "后跟震脚灾难"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说复刻版外形像pt版"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "褒贬兼有，整体中性"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 7,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
       "off_dim": 2,
-      "raw": 1
+      "raw": 3
     },
-    "unknown_dims": 5,
-    "perf_claims": 5,
-    "covered_dims": 5,
+    "unknown_dims": 2,
+    "perf_claims": 7,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "透气",
-    "抓地",
-    "支撑",
+    "缓震",
     "稳定"
   ]
 }

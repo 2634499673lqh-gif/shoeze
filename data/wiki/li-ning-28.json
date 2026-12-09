@@ -8,7 +8,7 @@
     "利刃 4",
     "利刃四"
   ],
-  "generated_at": "2026-12-09T03:14:08+0000",
+  "generated_at": "2026-12-09T04:25:20+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,24 +16,24 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9a6261560a8b26d2d511f117e9d4ac3f483ea59a0b1ab13f1d9a53a0623bb5a1",
+  "evidence_hash": "22654c9463387eecd443e32a454fdc7e124ebac67383b6b3a80b1787e0c349e8",
   "corpus": {
     "sources": 16,
-    "chars": 3508,
+    "chars": 5822,
     "rich_sources": 10
   },
   "status": "ok",
-  "summary": "李宁利刃4汇总 16 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：包裹、支撑、颜值。短板：透气。存在分歧：缓震。",
+  "summary": "李宁利刃4汇总 16 个真实来源、16 条可核验说法（覆盖 9/10 维）。优势：缓震、轻量、抓地、支撑、稳定、回弹、颜值。存在分歧：包裹、透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 2 负）",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌䨻加超临界中底布，脚感韧弹不卸力",
+          "text": "全掌䨻加超临界中底布和鞋垫，韧弹不卸力",
           "quote": "全掌䨻搭配超临界中底布外加䨻鞋垫，上脚踩起来是韧弹的感受，蹬地不卸力",
           "source_id": "S7",
           "polarity": "pro",
@@ -41,72 +41,87 @@
           "kind": "perf"
         },
         {
-          "text": "运动后右脚外侧中部有酸痛感，需适应",
-          "quote": "但我运动一段时间后有感到右脚外侧中部有酸痛感",
-          "source_id": "S7",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
           "text": "缓震极限一般，适合三四五号位",
           "quote": "缓震极限一般吧，200斤体重以上或者脚踝腿部力量强的兄弟能体会到更好的中底反馈。适合三四五号位。",
           "source_id": "S9",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
-      "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "前掌包裹紧致，瘦脚正常足弓合适",
-          "quote": "鞋楦前掌包裹感就挺紧致",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "fit"
+          "kind": "config"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
+      "single_source": true
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "这双鞋我只能说六边形战士，因为他太无敌了，不管是真好包裹还是鞋底耐磨以及全掌科技！",
-          "source_id": "S8",
+          "text": "中后段包裹锁定极其舒适",
+          "quote": "而中后段的包裹。锁定的极其舒适。在我穿过的这种包裹结构里。可以说是最高级了。",
+          "source_id": "S2",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌包裹紧致",
+          "quote": "鞋楦前掌包裹感就挺紧致",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "鞋面弯折处压脚趾关节",
+          "quote": "前段鞋面压的低，运动中鞋面弯折处会压脚趾关节",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "44码单支约437克，体感非常轻",
+          "quote": "44码右脚单支,437克,左脚434克,数字上并不算特别轻,毕竟是高帮版,但实际体感非常非常轻",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "42码单支380多克",
+          "quote": "42马赛380多克",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
@@ -133,16 +148,46 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "negative",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "透气性相当不错，网纱透气",
+          "quote": "透气性也是相当不错的,因为鞋面上的加物中间留了很多透气开窗,比如鞋头跟两侧,这些网纱都是非常透气的",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "实战中挺闷脚",
+          "quote": "透气：实战中还是挺闷脚的，主要鞋面是针眼透气孔，冬天穿着就当暖脚啦！",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
+      "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "实战中挺闷脚，透气性一般",
-          "quote": "实战中还是挺闷脚的，主要鞋面是针眼透气孔",
-          "source_id": "S7",
-          "polarity": "con",
+          "text": "有灰场地抓地稍粘但依然极好",
+          "quote": "抓地制动到启动的末端感觉。会变得那个粘稠了一点点。但依然贡献出了极好的抓地表现。",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
@@ -150,20 +195,7 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "support": {
@@ -174,7 +206,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "高帮设计对外踝骨折过的人有安全感",
+          "text": "高帮设计对脚踝有安全感",
           "quote": "高帮的设计对我这种外踝骨折过的人群来说有安全感",
           "source_id": "S7",
           "polarity": "pro",
@@ -183,15 +215,23 @@
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "鞋面强度有待考证，后续会通过高强度比赛验证。",
           "source_id": "S9",
           "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "比如说它的抗扭板是一块产型前差PBX版。",
+          "source_id": "S2",
+          "polarity": "con",
           "kind": "raw",
           "from_comment": false,
           "verified": false
@@ -202,9 +242,26 @@
       "label": "稳定",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中段前掌稳定性好，足弓下肢立线稳定",
+          "quote": "整个中段还有前掌的稳定性也非常好,完全不会散",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "跑动中足弓和下肢立线稳定",
+          "quote": "同时在各种跑动状态下,足弓状态和下肢立线都特别稳定,不会有多余内外翻",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -214,25 +271,32 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "三层超临界缓震中底，双模一体TPU，PEBAX弹射板，双螺旋TPU丝鞋面。",
+          "text": "小弧度快回弹特别Q",
+          "quote": "跑动中给到的是一种非常明显的小弧度快回弹特别Q的感受",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感弹得特别快",
+          "quote": "利润4它很弹。脚感是那种弹的特别快的飞游。",
           "source_id": "S2",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 2.0,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -242,7 +306,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "白珍珠配色颜值能给到8分",
+          "text": "白珍珠配色颜值8分",
           "quote": "个人觉得颜值能给到8分",
           "source_id": "S7",
           "polarity": "pro",
@@ -259,28 +323,41 @@
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
+      "dim": "containment",
+      "topic": "包裹",
       "pro": {
-        "quote": "全掌䨻搭配超临界中底布外加䨻鞋垫，上脚踩起来是韧弹的感受，蹬地不卸力",
-        "source_id": "S7"
+        "quote": "而中后段的包裹。锁定的极其舒适。在我穿过的这种包裹结构里。可以说是最高级了。",
+        "source_id": "S2"
       },
       "con": {
-        "quote": "但我运动一段时间后有感到右脚外侧中部有酸痛感",
+        "quote": "前段鞋面压的低，运动中鞋面弯折处会压脚趾关节",
         "source_id": "S7"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "breathability",
+      "topic": "透气",
+      "pro": {
+        "quote": "透气性也是相当不错的,因为鞋面上的加物中间留了很多透气开窗,比如鞋头跟两侧,这些网纱都是非常透气的",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "透气：实战中还是挺闷脚的，主要鞋面是针眼透气孔，冬天穿着就当暖脚啦！",
+        "source_id": "S7"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "瘦脚正常足弓前掌包裹紧致",
-      "quote": "我是正常足弓瘦脚，穿普通勾子的长袜，鞋楦前掌包裹感就挺紧致",
-      "source_id": "S7"
+      "text": "建议比平时李宁大半码",
+      "quote": "我建议是比平时你的利润要大半马。",
+      "source_id": "S2"
     },
     {
-      "text": "宽脚高脚背建议买大半码",
-      "quote": "宽脚高脚背的也建议买大半码",
+      "text": "宽脚高脚背建议大半码",
+      "quote": "宽脚高脚背的也建议买大半码。",
       "source_id": "S7"
     },
     {
@@ -290,15 +367,18 @@
     }
   ],
   "best_for": [
-    "包裹",
+    "缓震",
+    "轻量",
+    "抓地",
     "支撑",
+    "稳定",
+    "回弹",
     "颜值"
   ],
-  "not_for": [
-    "透气"
-  ],
+  "not_for": [],
   "caveats": [
-    "缓震"
+    "包裹",
+    "透气"
   ],
   "sources": [
     {
@@ -309,9 +389,9 @@
       "author_id": "177699597",
       "published_at": "2023-07",
       "title": "【ENZO】利刃4实战测评：今年高性能团队鞋的版本答案！",
-      "chars": 507,
+      "chars": 1738,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -321,9 +401,9 @@
       "author_id": "12572013",
       "published_at": "2023-07",
       "title": "别说我吹❗利刃4实战测评：准满分实战鞋答案",
-      "chars": 307,
+      "chars": 1390,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S3",
@@ -495,100 +575,152 @@
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 1,
-    "dropped_asr_suspect": 0,
+    "verified_claims": 16,
+    "dropped_claims": 2,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 3624,
-      "completion_tokens": 953,
-      "total_tokens": 4577,
+      "prompt_tokens": 5139,
+      "completion_tokens": 1585,
+      "total_tokens": 6724,
       "prompt_tokens_details": {
-        "cached_tokens": 2048
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 2048,
-      "prompt_cache_miss_tokens": 1576
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 5139
     },
-    "latency_ms": 3537,
+    "latency_ms": 5157,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
+      "claims_checked": 17,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 4013,
-        "completion_tokens": 298,
-        "total_tokens": 4311,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 3885
+        "prompt_tokens": 11091,
+        "completion_tokens": 590,
+        "total_tokens": 11681,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 10835
       },
-      "latency_ms": 1388,
+      "latency_ms": 2741,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利刃4实战，引文直述韧弹不卸力"
+          "reason": "明确利刃4，引文支持韧弹不卸力"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文直述酸痛，属负面体验"
+          "polarity": "neutral",
+          "reason": "引文支持极限一般及位置"
         },
         "c3": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "引文直述缓震极限一般"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "配置不能推出弹得快"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直述前掌包裹紧致"
+          "reason": "引文直接肯定中后段包裹"
         },
         "c5": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "属购买尺码建议，非性能事实"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接说前掌紧致"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文直述闷脚透气一般"
+          "reason": "引文明确压脚趾关节"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直述高帮有安全感"
+          "reason": "引文支持重量与体感轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文支持42码380多克"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "引文直述颜值8分"
+          "reason": "引文直接肯定透气不错"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确说闷脚"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确利刃4抓地极好"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "高帮有安全感"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中段前掌稳定好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓立线稳定"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "回弹Q感受"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "脚感弹得快"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "白珍珠颜值8分"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
-      "config": 1,
+      "perf": 10,
+      "config": 3,
       "advice": 0,
-      "fit": 1,
+      "fit": 3,
       "comment": 0,
-      "off_dim": 1,
-      "raw": 4
+      "off_dim": 0,
+      "raw": 3
     },
-    "unknown_dims": 3,
-    "perf_claims": 4,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 10,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "抓地",
     "稳定"
   ]
 }

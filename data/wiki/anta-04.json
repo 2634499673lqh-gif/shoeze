@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "狂潮4 Pro",
   "aliases": [],
-  "generated_at": "2026-12-09T03:19:04+0000",
+  "generated_at": "2026-12-09T04:25:02+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,24 +12,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "9cace9161e4f6797a0ec9e09c3354e3d91f75bdba79516e466cb41711ce0f46c",
+  "evidence_hash": "f7fa1223dd157285b1c1d49105b2d455b7e929e22d819f603f690b8b4eb044ef",
   "corpus": {
     "sources": 6,
-    "chars": 1573,
+    "chars": 4038,
     "rich_sources": 5
   },
   "status": "ok",
-  "summary": "安踏狂潮4 Pro汇总 6 个真实来源、8 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹、颜值。",
+  "summary": "安踏狂潮4 Pro汇总 6 个真实来源、15 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、稳定、回弹、颜值。存在分歧：抓地、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌氮气缓震非常OK",
+          "text": "缓震出色，180斤后跟落地无震脚感",
+          "quote": "依旧出色果180斤的体重。即使单纯用脚后跟着地。也完全不会有正角的感觉出现",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "全掌氮气脚感无特殊，但缓震非常OK",
           "quote": "中底的全掌氮气脚感没有什么特殊之处，缓震非常的ok",
           "source_id": "S5",
           "polarity": "pro",
@@ -47,8 +55,8 @@
       "label": "包裹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋面强度高，侧向动作兜得住",
@@ -59,9 +67,9 @@
           "kind": "off_dim"
         },
         {
-          "text": "Pro版未出现普通版的卷边问题",
-          "quote": "普通版上诟病的这个卷边，我是没有在这双pro上出现过了",
-          "source_id": "S5",
+          "text": "防侧翻加强，侧向很硬不会卷边",
+          "quote": "二式防侧翻脚加强,侧面TPU和外底的硬度都有明显提升,很遗时不会发生捡鞭",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -85,16 +93,35 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "比普通版厚重，42.5码重423g",
+          "quote": "你能明显感觉到它比普通版本的狂潮要厚重不少。但支42.5码的重量也从原来狂潮4代的387g上升至了423g",
+          "source_id": "S2",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 2,
+      "trust_weight": 1.45,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "评论(68赞)：感觉水泥克星好像是换了很多次供应商，好几次材质都有变化[doge] 评论(54赞)：我以为就水晶底拉呢，没想到橡胶底也这样啊。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "comment",
+          "from_comment": true,
+          "verified": false
+        }
+      ]
     },
     "durability": {
       "label": "耐磨",
@@ -104,11 +131,19 @@
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false,
       "raw_evidence": [
+        {
+          "quote": "而且香蕉底的防滑耐磨也很不错,比水晶底要靠谱。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
         {
           "quote": "抓地在外场亲测过，非常稳，内场也没差多少，很不错。",
           "source_id": "S5",
@@ -134,11 +169,19 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "抓地表现拉跨，浪费了鞋的反应性",
+          "quote": "就是它那拉跨的抓地表现。白白浪费了这一双鞋身上。出色的反应性以及场地感",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "外场抓地非常稳，内场也不错",
           "quote": "抓地在外场亲测过，非常稳，内场也没差多少，很不错",
@@ -148,19 +191,27 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "足弓支撑仍不能让人满意",
+          "quote": "虽然在足弓处做出了明显的上单。但是在足弓支撑这一方面。依旧不能让我满意",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "fit"
+        },
         {
           "text": "足弓支撑还可以",
           "quote": "足弓的支撑也还可以",
@@ -168,86 +219,10 @@
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "鞋面强度非常高，侧向动作鞋面非常小，兜得住。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
         },
         {
-          "quote": "而且尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "侧向加强很硬，整体安全感足",
-          "quote": "尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "碳板带来明显抗扭和蹬地弹射感",
-          "quote": "碳板的存在让抗扭和蹬地的弹射感非常的明显",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "质感和颜值很不错",
-          "quote": "在质感和颜值这一块确实很不错",
+          "text": "后跟支撑没问题，有硬质港宝",
+          "quote": "在后跟处的支撑完全没有任何问题。后跟处的鞋面做出了明显的加强处理。并且在内部还有着硬质的港宝加持",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
@@ -259,37 +234,147 @@
       "authors": 1,
       "trust_weight": 1.0,
       "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "稳定型出色，大底宽大重心控制好",
+          "quote": "而在稳定型方面的表现也非常出色。球鞋的大敌面积比较宽大。并且在前掌做出了明显的外阔设计。中底的重心控制的也非常出色",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "侧向加强很硬，整体安全感足",
+          "quote": "尽管重心并不算低，但是侧向的加强非常硬，加上强度拉满了鞋面和不错的包裹，整体的安全感比较足",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前插碳板带来推进力和滚动感",
+          "quote": "提示碳板加长,而且做了前差。启动时能感受到向前的推进力和滚动感",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "碳板让抗扭和蹬地弹射感明显",
+          "quote": "但碳板的存在让抗扭和蹬地的弹射感非常的明显",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "有不俗的外观和不错的鞋面质感",
+          "quote": "有不俗的外观。还有其他的配色。对吧。然后鞋面的质感也不错",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "抓地在外场亲测过，非常稳，内场也没差多少，很不错",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "就是它那拉跨的抓地表现。白白浪费了这一双鞋身上。出色的反应性以及场地感",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "足弓的支撑也还可以",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "虽然在足弓处做出了明显的上单。但是在足弓支撑这一方面。依旧不能让我满意",
+        "source_id": "S2"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
+    {
+      "text": "鞋楦正常宽度，比普通版稍宽",
+      "quote": "球鞋的鞋楦属于正常宽度的鞋楦。比狂超4普通版稍微要宽一点",
+      "source_id": "S2"
+    },
+    {
+      "text": "鞋圈依旧偏窄，宽脚建议拜拜",
+      "quote": "缺点是鞋圈依旧偏窄,到番讲可以说拜拜",
+      "source_id": "S3"
+    },
     {
       "text": "正码选择，后跟稍有滑动",
       "quote": "首先包裹方面还是正码选择后跟稍微有滑动情况",
       "source_id": "S5"
-    },
-    {
-      "text": "有驾驭门槛且挑脚型",
-      "quote": "但有驾驭门槛，而且挑脚型！",
-      "source_id": "S3"
-    },
-    {
-      "text": "宽脚不推荐",
-      "quote": "普通版我正常脚都夹脚，宽脚真心不推荐",
-      "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
-    "抓地",
-    "支撑",
     "稳定",
     "回弹",
     "颜值"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "抓地",
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -299,9 +384,9 @@
       "author_id": "1331113168",
       "published_at": "2023-01",
       "title": "劣势变优势，体验峰回路转 狂潮4PRO 来啦",
-      "chars": 180,
+      "chars": 1259,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -311,9 +396,9 @@
       "author_id": "293724370",
       "published_at": "2023-02",
       "title": "【亚当球鞋】PRO同样不能打 升级仅限强度 安踏狂潮4 PRO 实战测评",
-      "chars": 217,
+      "chars": 1292,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S3",
@@ -323,9 +408,9 @@
       "author_id": "552202187",
       "published_at": "2023-02",
       "title": "遇强则强！狂潮4pro实战如何?适合哪些人？",
-      "chars": 213,
+      "chars": 524,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S4",
@@ -365,99 +450,140 @@
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 0,
+    "verified_claims": 15,
+    "dropped_claims": 1,
     "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1961,
-      "completion_tokens": 883,
-      "total_tokens": 2844,
+      "prompt_tokens": 3552,
+      "completion_tokens": 1424,
+      "total_tokens": 4976,
       "prompt_tokens_details": {
-        "cached_tokens": 1664
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 1664,
-      "prompt_cache_miss_tokens": 297
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3552
     },
-    "latency_ms": 2864,
+    "latency_ms": 4382,
     "verifier": {
       "ok": true,
-      "claims_checked": 8,
+      "claims_checked": 15,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2347,
-        "completion_tokens": 284,
-        "total_tokens": 2631,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 1707
+        "prompt_tokens": 8241,
+        "completion_tokens": 518,
+        "total_tokens": 8759,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 7985
       },
-      "latency_ms": 1390,
+      "latency_ms": 3430,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说缓震非常ok"
+          "reason": "明确说狂潮4Pro缓震出色"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持鞋面强度高"
+          "reason": "直接评价缓震OK"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确Pro未出现卷边"
+          "reason": "鞋面强度高兜得住"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持抓地稳"
+          "reason": "防侧翻加强不卷边"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接说足弓支撑还可以"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持安全感足"
+          "polarity": "con",
+          "reason": "明确说抓地拉跨"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说弹射感明显"
+          "reason": "抓地非常稳"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "足弓支撑不满意"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说颜值质感不错"
+          "reason": "足弓支撑还可以"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "后跟支撑没问题"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说稳定出色、大底宽、重心好"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "侧向加强硬、安全感足"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "碳板前插带来推进滚动感"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "碳板使抗扭弹射感明显"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称外观不俗、鞋面质感不错"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 10,
       "config": 0,
       "advice": 0,
-      "fit": 1,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 2,
+      "off_dim": 3,
       "raw": 4
     },
-    "unknown_dims": 2,
-    "perf_claims": 5,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 10,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
     "透气"
   ]
 }

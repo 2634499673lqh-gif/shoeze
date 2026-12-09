@@ -82,7 +82,7 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.8,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "lightweight": {
@@ -112,7 +112,7 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.8,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "durability": {
@@ -139,7 +139,7 @@
       "raw_evidence": [
         {
           "quote": "编织鞋面包裹贴合，打外场、内场都适配，正常脚选常规尺码。",
-          "source_id": "S20",
+          "source_id": "S22",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -270,7 +270,7 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.9,
+      "trust_weight": 1.65,
       "single_source": false
     },
     "looks": {
@@ -298,14 +298,22 @@
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "现在越做越好看了",
           "source_id": "S7",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "这是我非常喜欢的一双运动篮球鞋～ 颜值各方面都非常的不错！",
+          "source_id": "S23",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -731,7 +739,7 @@
       "fit": 0,
       "comment": 0,
       "off_dim": 2,
-      "raw": 3
+      "raw": 4
     },
     "unknown_dims": 1,
     "perf_claims": 10,

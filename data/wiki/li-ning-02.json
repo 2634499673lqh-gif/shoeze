@@ -61,7 +61,7 @@
       "coverage": "known",
       "source_count": 3,
       "authors": 3,
-      "trust_weight": 2.75,
+      "trust_weight": 2.6,
       "single_source": false
     },
     "containment": {
@@ -326,7 +326,7 @@
       "coverage": "known",
       "source_count": 3,
       "authors": 3,
-      "trust_weight": 2.65,
+      "trust_weight": 2.5,
       "single_source": false
     },
     "looks": {
