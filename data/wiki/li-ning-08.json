@@ -7,7 +7,7 @@
     "闪击11",
     "闪击 11"
   ],
-  "generated_at": "2026-12-08T08:46:31+0000",
+  "generated_at": "2026-12-09T03:22:10+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,14 +15,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "c0bb06f5e65bdfa88b5bde98cccab92fc2ddfe48672c3892da2e2fd1ad2601ef",
+  "evidence_hash": "ea26443c78ea7c70cc202e039a79cfc29f6bfba8ae75b4471987acaebbc4f6fe",
   "corpus": {
-    "sources": 10,
-    "chars": 1966,
-    "rich_sources": 8
+    "sources": 14,
+    "chars": 2634,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "李宁闪击11汇总 10 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、回弹。短板：包裹、稳定。",
+  "summary": "李宁闪击11汇总 14 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、回弹。短板：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -32,8 +32,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "双䨻加持下能感受到弹",
-          "quote": "且在双䨻的加持下还能感受到弹",
+          "text": "双䨻加持下贴地且有弹感",
+          "quote": "非常贴地，且在双䨻的加持下还能感受到弹",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
@@ -48,13 +48,13 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面（另有 1 条中性）",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "宽脚也能穿，前掌有多余空间",
+          "text": "宽脚可穿，包裹不如上代紧致",
           "quote": "这次闪击11宽脚也能穿，我正常脚型前掌还有多余空间",
           "source_id": "S6",
           "polarity": "neutral",
@@ -62,10 +62,10 @@
           "kind": "fit"
         },
         {
-          "text": "包裹不如上一代紧致",
-          "quote": "只是没有上一代那么紧，喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
+          "text": "喜欢紧致包裹需穿厚袜",
+          "quote": "喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
           "source_id": "S6",
-          "polarity": "con",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
@@ -84,7 +84,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "单只41.5码333克，与上一代差不多",
+          "text": "41.5码单只333克，与上代相近",
           "quote": "重量的话单只41.5码333克，跟上一代差不多",
           "source_id": "S6",
           "polarity": "neutral",
@@ -100,16 +100,26 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "识货讨论：各位彦祖大家好，已知小明是14岁的初三学生，53kg172cm，9突1投，膝盖经常痛，打水泥地，希望买一双4开以内的篮球鞋",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
@@ -128,8 +138,8 @@
       "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "全掌GCU大底防滑",
@@ -138,6 +148,14 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "溜冰因场地打蜡，非抓地翻车",
+          "quote": "其实并不是 主要球场打了蜡 所以很滑",
+          "source_id": "S8",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -167,7 +185,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "有用户反映闪击11内扣厉害",
+          "text": "有用户反映内扣明显",
           "quote": "不知道为啥 闪击11我内扣的厉害",
           "source_id": "S1",
           "polarity": "con",
@@ -189,8 +207,8 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "双䨻加持下能感受到弹",
-          "quote": "且在双䨻的加持下还能感受到弹",
+          "text": "双䨻科技带来弹感",
+          "quote": "在双䨻的加持下还能感受到弹",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
@@ -220,12 +238,17 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚也能穿，正常脚型前掌有多余空间",
+      "text": "宽脚可穿，正常脚前掌有空间",
       "quote": "这次闪击11宽脚也能穿，我正常脚型前掌还有多余空间",
       "source_id": "S6"
     },
     {
-      "text": "包裹不如上一代紧致，建议穿厚篮球袜",
+      "text": "尺码与平时李宁内长一致",
+      "quote": "平时李宁我都选择内长260，41.5码，这双也一样",
+      "source_id": "S6"
+    },
+    {
+      "text": "包裹不如上代紧，喜紧致需厚袜",
       "quote": "只是没有上一代那么紧，喜欢紧致包裹感的兄弟，需要穿一双厚篮球袜",
       "source_id": "S6"
     }
@@ -236,7 +259,6 @@
     "回弹"
   ],
   "not_for": [
-    "包裹",
     "稳定"
   ],
   "caveats": [],
@@ -327,6 +349,18 @@
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4720689",
+      "platform": "识货",
+      "author": "肥琛_",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "闪击11竟然溜冰了❓抓地力翻车⁉️事实是这样吗❓",
+      "chars": 222,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4774027",
       "platform": "识货",
       "author": "AREG沙漠鞋汇",
@@ -338,7 +372,19 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/6543926?goodsId=6543926&qa=3795695",
+      "platform": "识货·讨论",
+      "author": "爱飞的公猫猫",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "识货讨论：各位彦祖大家好，已知小明是14岁的初三学生，53kg172cm，9突1投，膝盖经常痛，打水泥地，希望买一双4开以内的篮球鞋",
+      "chars": 203,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV189xE6uEp8",
       "platform": "B站",
       "author": "雨滴-plum",
@@ -350,7 +396,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6004246",
       "platform": "识货",
       "author": "D总_说个鞋",
@@ -360,52 +406,77 @@
       "chars": 126,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/6543926?goodsId=6543926&qa=3782581",
+      "platform": "识货·讨论",
+      "author": "不会放弃的灰太狼",
+      "author_id": "",
+      "published_at": "2024-09",
+      "title": "识货讨论：我身高1米78体重91斤得分后卫瘦脚喜欢投三分包裹性好穿的舒服不会掉跟选什么篮球鞋请问你们？",
+      "chars": 149,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/6543926?goodsId=6543926&qa=4256539",
+      "platform": "识货·讨论",
+      "author": "5e教主",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "识货讨论：长测过了，憋的难受。随便问",
+      "chars": 94,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 8,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2262,
-      "completion_tokens": 832,
-      "total_tokens": 3094,
+      "prompt_tokens": 2989,
+      "completion_tokens": 1005,
+      "total_tokens": 3994,
       "prompt_tokens_details": {
-        "cached_tokens": 1536
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 1536,
-      "prompt_cache_miss_tokens": 726
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1709
     },
-    "latency_ms": 3040,
+    "latency_ms": 3192,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
+      "claims_checked": 8,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2809,
-        "completion_tokens": 248,
-        "total_tokens": 3057,
+        "prompt_tokens": 3057,
+        "completion_tokens": 283,
+        "total_tokens": 3340,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2681
+        "prompt_cache_miss_tokens": 2929
       },
-      "latency_ms": 1540,
+      "latency_ms": 1125,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说闪击11双䨻有弹感"
+          "reason": "明确说闪击11贴地有弹感"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "描述脚型适配非性能评价"
+          "reason": "宽脚可穿且不如上代紧"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "包裹不如上代紧致"
+          "polarity": "neutral",
+          "reason": "建议穿厚袜属穿着建议"
         },
         "c4": {
           "about_target": true,
@@ -417,19 +488,25 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说GCU大底防滑"
+          "reason": "明确称全掌GCU防滑"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "用户反映内扣厉害"
+          "polarity": "neutral",
+          "reason": "归因场地打蜡非鞋问题"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "用户反映内扣明显"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "明确说双䨻有弹感"
+          "reason": "双䨻加持感受到弹"
         }
       }
     },
@@ -439,17 +516,16 @@
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 0
+      "off_dim": 3,
+      "raw": 1
     },
-    "unknown_dims": 6,
+    "unknown_dims": 5,
     "perf_claims": 4,
-    "covered_dims": 4,
+    "covered_dims": 5,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",
-    "耐磨",
     "透气",
     "支撑",
     "稳定",

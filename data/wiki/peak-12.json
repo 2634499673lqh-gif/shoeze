@@ -4,7 +4,7 @@
   "brand": "匹克",
   "model": "维金斯2",
   "aliases": [],
-  "generated_at": "2026-12-08T08:31:47+0000",
+  "generated_at": "2026-12-09T03:12:06+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,21 +12,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "fd68d96a8c0d8adebbd9de0995372f18de6fb5dc1eaf41cc16f41068d4fd4c53",
+  "evidence_hash": "41f8910d33278c5b86ae6a828de065f20353491849b0c22e615fff47b528604c",
   "corpus": {
-    "sources": 13,
-    "chars": 2732,
-    "rich_sources": 9
+    "sources": 18,
+    "chars": 4613,
+    "rich_sources": 14
   },
   "status": "ok",
-  "summary": "匹克维金斯2汇总 13 个真实来源、10 条可核验说法（覆盖 7/10 维）。优势：缓震、耐磨、支撑、稳定、回弹。短板：抓地。存在分歧：包裹。",
+  "summary": "匹克维金斯2汇总 18 个真实来源、16 条可核验说法（覆盖 9/10 维）。优势：缓震、耐磨、支撑、稳定、回弹、颜值。短板：轻量、抓地。存在分歧：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "整体缓震重心调教很棒",
@@ -37,30 +37,38 @@
           "kind": "perf"
         },
         {
-          "text": "缓震还可以，应该不会伤膝盖",
-          "quote": "刚刚试穿感觉缓震还可以，应该不会像有些鞋伤膝盖",
+          "text": "脚感澎湃但重量略重",
+          "quote": "脚感很是澎湃，不过重量略重",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
-          "kind": "advice"
+          "kind": "perf"
+        },
+        {
+          "text": "后跟三明治设计脚感偏软弹",
+          "quote": "后跟三明治的设计，对于新手呢，也是比较友好的脚感偏偏软弹",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 2 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌包裹有点松，鞋带调节不到",
-          "quote": "前掌的包裹有点小问题，鞋带调节不到",
+          "text": "前掌包裹有点小问题，鞋带调节不到",
+          "quote": "目前只感觉前掌的包裹有点小问题，鞋带调节不到",
           "source_id": "S6",
           "polarity": "con",
           "verified": true,
@@ -75,12 +83,20 @@
           "kind": "perf"
         },
         {
-          "text": "二代包裹刚刚好",
-          "quote": "二代包裹刚刚好",
+          "text": "上脚包裹很是不错",
+          "quote": "上脚感觉包裹很是不错",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "跑跳时后跟有一定掉跟",
+          "quote": "在一定的跑跳运动时可以感受到后跟有一定的掉跟情况",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -91,16 +107,25 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "重量略重",
+          "quote": "不过重量略重",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "【Sunzz潮课】性能怪兽！匹克 AW2 弹射感很炸裂！",
@@ -115,9 +140,9 @@
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "鞋面鞋底都耐造，耐磨不错",
@@ -126,13 +151,21 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "可置换版本选澎湃鞋底挺耐磨",
+          "quote": "选澎湃的还挺不错 挺耐磨的",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
@@ -149,29 +182,37 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "mixed",
-      "confidence": 0.5,
+      "level": "positive",
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防滑一般",
-          "quote": "防滑一般",
-          "source_id": "S3",
+          "text": "鞋底有点吸灰更建议内场",
+          "quote": "这双球鞋的鞋底有点吸灰更建议在内场实战",
+          "source_id": "S9",
           "polarity": "con",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "weak",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.65,
       "single_source": false,
       "raw_evidence": [
         {
+          "quote": "缺点:刚性有点过足，挑脚型，防滑一般。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
           "quote": "👟球鞋名称：维金斯二代 🔍设计亮点：维金斯 ⛹️实战感受（缓震/包裹/抓地力）：👍🏼👍🏼👍🏼👍🏼 📃总结评价：👍🏼👍🏼👍🏼",
-          "source_id": "S13",
+          "source_id": "S18",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -187,23 +228,31 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "保护性很足",
-          "quote": "保护性很足",
-          "source_id": "S3",
+          "text": "顶级滚动感与稳定性",
+          "quote": "顶级的滚动感与稳定性",
+          "source_id": "S17",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "存在感极低‼️身边基本没人穿❗️强度局却随处可见🔥",
-          "source_id": "S9",
+          "source_id": "S11",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "识货讨论：已入，两场高强度，维金斯1也有，随便问",
+          "source_id": "S14",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -219,9 +268,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "顶级的滚动感与稳定性",
+          "text": "顶级滚动感与稳定性",
           "quote": "顶级的滚动感与稳定性",
-          "source_id": "S12",
+          "source_id": "S17",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -237,8 +286,8 @@
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "炸裂助推感",
@@ -247,17 +296,33 @@
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "滚动感太强烈",
+          "quote": "这滚动感太强烈了",
+          "source_id": "S17",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "【Sunzz潮课】性能怪兽！匹克 AW2 弹射感很炸裂！",
           "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "脚感很是澎湃，不过重量略重，且重心相对于一代提高了一点。",
+          "source_id": "S7",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -268,19 +333,36 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "用料顶级，质感方面好",
+          "quote": "从用料层面来讲确实是顶级特别是质感方面",
+          "source_id": "S17",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.45,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 0.9,
+      "single_source": false,
       "raw_evidence": [
         {
+          "quote": "比如kd14和kd15同样都是一个全掌气垫，14除了丑之外，性能性能备受好评。",
+          "source_id": "S13",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
           "quote": "评论(5赞)：家人们有人知道这个阿迪叫什么吗，感觉好看哎 评论(2赞)：46的能试试45吗脚有点宽一直不敢买都说大一码",
-          "source_id": "S10",
+          "source_id": "S15",
           "polarity": "pro",
           "kind": "comment",
           "from_comment": true,
@@ -298,13 +380,18 @@
         "source_id": "S6"
       },
       "con": {
-        "quote": "前掌的包裹有点小问题，鞋带调节不到",
+        "quote": "目前只感觉前掌的包裹有点小问题，鞋带调节不到",
         "source_id": "S6"
       },
       "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [
+    {
+      "text": "尺码选择小一码比较合适",
+      "quote": "尺码选择小一码比较合适",
+      "source_id": "S7"
+    },
     {
       "text": "前掌有点宽，偏瘦脚型需注意",
       "quote": "唯独前掌有点宽，本人偏瘦脚型",
@@ -314,11 +401,6 @@
       "text": "刚性有点过足，挑脚型",
       "quote": "刚性有点过足，挑脚型",
       "source_id": "S3"
-    },
-    {
-      "text": "小体重可能没办法驾驭",
-      "quote": "小体重可能没办法驾驭",
-      "source_id": "S12"
     }
   ],
   "best_for": [
@@ -326,9 +408,11 @@
     "耐磨",
     "支撑",
     "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
   "not_for": [
+    "轻量",
     "抓地"
   ],
   "caveats": [
@@ -409,6 +493,18 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3819158",
+      "platform": "识货",
+      "author": "Islands梁",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "维金斯2上脚分享！惊艳脚感但仍需磨合",
+      "chars": 215,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3981962",
       "platform": "识货",
       "author": "ㅤㅤㅤ_BTirzL",
@@ -420,7 +516,19 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5375145",
+      "platform": "识货",
+      "author": "邱森森森",
+      "author_id": "",
+      "published_at": "2025-07",
+      "title": "经典锋线球鞋推荐‼️偏冷门‼️强度局却随处可见🔥",
+      "chars": 350,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5474874",
       "platform": "识货",
       "author": "转寝小春四不四",
@@ -432,7 +540,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5506105",
       "platform": "识货",
       "author": "邱森森森",
@@ -444,7 +552,43 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/4520575?goodsId=4520575&qa=2847161",
+      "platform": "识货·讨论",
+      "author": "soupqU3",
+      "author_id": "",
+      "published_at": "2023-11",
+      "title": "识货讨论：Aw2主场已入实战过分享一下感受。缺点:刚性有点过足，挑脚型，防滑一般。优点:一样是刚性足，鞋面鞋底都耐造，耐磨不错，保护性很足，很适合锋线和腿步力量",
+      "chars": 587,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/4520575?goodsId=4520575&qa=2875471",
+      "platform": "识货·讨论",
+      "author": "暮挽城",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "识货讨论：果然啊，充值重灾区。《韦德10加强版》这是从何方神圣那里传出来的话😂。和朋友一起穿了一段时间了，下面说说我个人的体验吧。先简单来说就是不差，有突出的优",
+      "chars": 313,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/4520575?goodsId=4520575&qa=2919271",
+      "platform": "识货·讨论",
+      "author": "drewhA6",
+      "author_id": "",
+      "published_at": "2024-01",
+      "title": "识货讨论：已入，两场高强度，维金斯1也有，随便问",
+      "chars": 416,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1yQ4y147XR",
       "platform": "B站",
       "author": "沸才FC",
@@ -456,7 +600,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1Ui4y1v7ro",
       "platform": "B站",
       "author": "布拉格方程0",
@@ -468,7 +612,7 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S17",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3853964",
       "platform": "识货",
       "author": "Melody_Ze",
@@ -480,7 +624,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S18",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3856623",
       "platform": "识货",
       "author": "Niko鞋评",
@@ -493,117 +637,160 @@
     }
   ],
   "stats": {
-    "verified_claims": 10,
-    "dropped_claims": 2,
+    "verified_claims": 16,
+    "dropped_claims": 3,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2846,
-      "completion_tokens": 977,
-      "total_tokens": 3823,
+      "prompt_tokens": 4427,
+      "completion_tokens": 1303,
+      "total_tokens": 5730,
       "prompt_tokens_details": {
         "cached_tokens": 1280
       },
       "prompt_cache_hit_tokens": 1280,
-      "prompt_cache_miss_tokens": 1566
+      "prompt_cache_miss_tokens": 3147
     },
-    "latency_ms": 3643,
+    "latency_ms": 3908,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 2,
+      "claims_checked": 19,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 3379,
-        "completion_tokens": 411,
-        "total_tokens": 3790,
+        "prompt_tokens": 4931,
+        "completion_tokens": 693,
+        "total_tokens": 5624,
         "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 2867
+        "prompt_cache_miss_tokens": 4419
       },
-      "latency_ms": 2660,
+      "latency_ms": 2576,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说维金斯2缓震重心好"
+          "reason": "引文明确说维金斯2缓震重心调教很棒"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "试穿称缓震还可以"
+          "reason": "引文直接支持脚感澎湃且重量略重"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "前掌包裹有问题"
+          "polarity": "pro",
+          "reason": "引文说维金斯2后跟三明治脚感软弹"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "中足后跟锁定很棒"
+          "polarity": "con",
+          "reason": "引文直接指出前掌包裹问题"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "二代包裹刚刚好"
+          "reason": "引文直接肯定中足后跟锁定"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称耐磨不错"
+          "reason": "引文直接说包裹不错"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称防滑一般"
+          "reason": "引文直接说跑跳后跟掉跟"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称保护性很足"
+          "polarity": "con",
+          "reason": "引文直接说重量略重"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称顶级滚动感稳定性"
+          "reason": "评论明确说AW2鞋底耐磨不错"
         },
         "c10": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "标题感叹非实测事实"
-        },
-        "c11": {
-          "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确指维金斯2代且为正面评价"
+          "reason": "引文说可置换澎湃鞋底挺耐磨"
+        },
+        "c11": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文评AW2非维金斯2"
         },
         "c12": {
           "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说维金斯2吸灰"
+        },
+        "c13": {
+          "about_target": false,
           "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文说用料质感，非颜值"
+          "polarity": "pro",
+          "reason": "引文评AW2非目标款"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确维金斯2代肯定"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确维金斯2代肯定"
+        },
+        "c16": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "标题评AW2非目标款"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确维金斯2代"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确维金斯2代"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确维金斯2代质感好"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
+      "perf": 10,
       "config": 0,
-      "advice": 1,
+      "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 5
+      "off_dim": 6,
+      "raw": 9
     },
     "unknown_dims": 1,
-    "perf_claims": 7,
+    "perf_claims": 10,
     "covered_dims": 9,
     "thin_reason": null
   },

@@ -4,7 +4,7 @@
   "brand": "匹克",
   "model": "态极大三角2",
   "aliases": [],
-  "generated_at": "2026-12-04T08:54:02+0000",
+  "generated_at": "2026-12-09T03:19:18+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,7 +19,7 @@
     "rich_sources": 4
   },
   "status": "ok",
-  "summary": "匹克态极大三角2汇总 6 个真实来源、9 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定。存在分歧：耐磨。",
+  "summary": "匹克态极大三角2汇总 6 个真实来源、9 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、耐磨、透气、支撑、稳定。存在分歧：抓地。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -29,7 +29,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中底回馈十分不错",
+          "text": "中底回馈不错",
           "quote": "中底回馈也十分的不错",
           "source_id": "S3",
           "polarity": "pro",
@@ -51,7 +51,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "包裹性好，接近1代感受",
+          "text": "包裹性好，接近1代",
           "quote": "包裹性好，整体包裹感受接近1代的感觉",
           "source_id": "S4",
           "polarity": "pro",
@@ -100,9 +100,9 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "外场耐磨有保障",
@@ -111,14 +111,6 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "鞋带接触处鞋面易破损",
-          "quote": "在鞋带绑缚的鞋面接触处，经常容易破损",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "config"
         }
       ],
       "coverage": "conflict",
@@ -162,17 +154,25 @@
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
+      "confidence": 0.5,
+      "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "急停急起无打滑，但灰场吸灰",
+          "text": "急停急起不打滑，但灰场吸灰",
           "quote": "急停急起，丝毫没有打滑情况",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "有灰场地会吸灰",
+          "quote": "但在有灰的场地，也会吸灰",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -292,17 +292,17 @@
   },
   "controversies": [
     {
-      "dim": "durability",
-      "topic": "耐磨",
+      "dim": "grip",
+      "topic": "抓地",
       "pro": {
-        "quote": "在外场的消耗也比较小，整双鞋的耐磨性也有了保障",
+        "quote": "急停急起，丝毫没有打滑情况",
         "source_id": "S4"
       },
       "con": {
-        "quote": "在鞋带绑缚的鞋面接触处，经常容易破损",
-        "source_id": "S3"
+        "quote": "但在有灰的场地，也会吸灰",
+        "source_id": "S4"
       },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     }
   ],
   "fit_notes": [
@@ -312,22 +312,22 @@
       "source_id": "S5"
     },
     {
-      "text": "脚长262宽10试41刚好",
-      "quote": "脚长262，脚宽10，店里试41刚刚好",
+      "text": "脚长262宽10试41刚好，足弓稍紧",
+      "quote": "脚长262，脚宽10，店里试41刚刚好，足弓稍微有点紧",
       "source_id": "S5"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "耐磨",
     "透气",
-    "抓地",
     "支撑",
     "稳定"
   ],
   "not_for": [],
   "caveats": [
-    "耐磨"
+    "抓地"
   ],
   "sources": [
     {
@@ -339,7 +339,8 @@
       "published_at": "2023-01",
       "title": "【亚当球鞋】等降价会是不错的选择 匹克态极大三角2代 实战测评",
       "chars": 231,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -350,7 +351,8 @@
       "published_at": "2023-01",
       "title": "【Sunzz潮课】缺点1个！匹克态极大三角2.0终于正常了！",
       "chars": 227,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -361,7 +363,8 @@
       "published_at": "2023-07",
       "title": "「果子碎碎念」匹克最好穿的实战鞋？态极大三角2.0堪称最被忽视的百搭实战款",
       "chars": 399,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -372,7 +375,8 @@
       "published_at": "2023-02",
       "title": "匹克态极大三角2代实战测评：包裹与稳定性升级",
       "chars": 258,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -383,7 +387,8 @@
       "published_at": "2023-03",
       "title": "态极大三角2实战测评，性能确实提升很大，但码数还是大问题！",
       "chars": 147,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S6",
@@ -394,41 +399,43 @@
       "published_at": "2023-05",
       "title": "太极大三角2代 态极大三角2:实战测评！和大三角1代、闪现4谁更强？对比其他同价位球鞋，什么水平？",
       "chars": 171,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 9,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1761,
-      "completion_tokens": 911,
-      "total_tokens": 2672,
+      "prompt_tokens": 1845,
+      "completion_tokens": 906,
+      "total_tokens": 2751,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 1121
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 309
     },
-    "latency_ms": 5475,
+    "latency_ms": 2692,
     "verifier": {
       "ok": true,
       "claims_checked": 9,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2642,
-        "completion_tokens": 331,
-        "total_tokens": 2973,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2514
+        "prompt_tokens": 2520,
+        "completion_tokens": 322,
+        "total_tokens": 2842,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 2008
       },
-      "latency_ms": 1172,
+      "latency_ms": 1311,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说态极版本中底回馈不错"
+          "reason": "评论明确说态极版本回馈不错"
         },
         "c2": {
           "about_target": true,
@@ -440,31 +447,31 @@
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "仅描述重量数据，不表态"
+          "reason": "仅描述重量数据"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接肯定外场耐磨有保障"
+          "reason": "引文直接肯定外场耐磨"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文指出鞋面接触处易破损"
+          "polarity": "pro",
+          "reason": "引文直接说透气加强"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说透气加强更透气"
+          "reason": "引文肯定不打滑，灰场吸灰为补充"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文支持无打滑但灰场吸灰"
+          "polarity": "con",
+          "reason": "引文指出灰场吸灰缺点"
         },
         "c8": {
           "about_target": true,
@@ -476,17 +483,17 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接说稳定性加强"
+          "reason": "引文直接肯定稳定性加强"
         }
       }
     },
     "claim_kinds": {
       "perf": 7,
-      "config": 1,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 2,
       "raw": 6
     },
     "unknown_dims": 1,

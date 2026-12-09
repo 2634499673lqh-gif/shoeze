@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Harden Vol. 5",
   "aliases": [],
-  "generated_at": "2026-12-08T08:32:34+0000",
+  "generated_at": "2026-12-09T03:13:47+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,35 +12,43 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "f00e95c3faa6e33c3c95fa781f1aac9db7bd076eb7d275e234956645b649d325",
+  "evidence_hash": "45cf916765c0ba7dc7a6140308a419cad2fc14a272813930f4f93d2a6ceca28c",
   "corpus": {
-    "sources": 13,
-    "chars": 3261,
-    "rich_sources": 11
+    "sources": 17,
+    "chars": 4286,
+    "rich_sources": 14
   },
   "status": "ok",
-  "summary": "adidasHarden Vol. 5汇总 13 个真实来源、14 条可核验说法（覆盖 7/10 维）。优势：稳定、颜值。短板：包裹、轻量、支撑、回弹。存在分歧：缓震。",
+  "summary": "adidasHarden Vol. 5汇总 17 个真实来源、20 条可核验说法（覆盖 10/10 维）。优势：稳定、颜值。短板：轻量、耐磨、透气、抓地、支撑、回弹。存在分歧：缓震、包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 2 负 / 1 中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "全掌Boost+Lightstrike组合缓震上限高但脚感奇怪",
-          "quote": "全掌Boost中底+Lightstrike缓震材料的组合缓震上限很高 但脚感确实奇怪",
-          "source_id": "S10",
+          "text": "缓震上限很高但脚感奇怪",
+          "quote": "缓震上限很高 但脚感确实奇怪",
+          "source_id": "S11",
           "polarity": "neutral",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
-          "text": "最优秀的地方是缓震和防侧翻",
+          "text": "最优秀的地方是缓震",
           "quote": "最优秀的地方就是缓震和防侧翻方面",
           "source_id": "S7",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底很拖沓很硬没法穿",
+          "quote": "中底很拖沓很硬实在是没法穿",
+          "source_id": "S10",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
@@ -54,31 +62,47 @@
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "后跟多块海绵加持仍不跟脚",
+          "text": "后跟海绵加持仍不跟脚",
           "quote": "后跟4个异性海绵加持还是不跟脚",
-          "source_id": "S10",
+          "source_id": "S11",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "后跟海绵填充仍掉跟",
-          "quote": "后跟位置虽然做了几块小海绵填充，但上脚后还是不太跟脚，会有掉跟的感觉",
-          "source_id": "S11",
+          "text": "上脚后不太跟脚会掉跟",
+          "quote": "上脚后还是不太跟脚，会有掉跟的感觉",
+          "source_id": "S12",
           "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "磨合开后完全不掉跟",
+          "quote": "必须多穿，穿开后完全不掉",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "越穿越跟脚",
+          "quote": "刚开始不跟脚越穿越跟脚",
+          "source_id": "S13",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
@@ -107,7 +131,7 @@
         {
           "text": "用料扎实但搞得很重",
           "quote": "用料是很扎实但搞得很重",
-          "source_id": "S10",
+          "source_id": "S11",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -123,9 +147,18 @@
       "label": "耐磨",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底耐久有待考量",
+          "quote": "中底的耐久也有待考量",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -134,24 +167,42 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气个人认为蛮差的",
+          "quote": "透气个人认为蛮差的",
+          "source_id": "S17",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋底偏滑",
+          "quote": "唯一的缺点是鞋底偏滑",
+          "source_id": "S17",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -174,9 +225,9 @@
           "kind": "off_dim"
         },
         {
-          "text": "鞋面像刀片一样割脚",
-          "quote": "鞋面跟刀片一样割脚",
-          "source_id": "S7",
+          "text": "鞋面贼垃圾没法弯折",
+          "quote": "鞋面贼垃圾，没法弯折跟那铁打的似的",
+          "source_id": "S10",
           "polarity": "con",
           "verified": true,
           "kind": "config"
@@ -196,7 +247,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防侧翻是最优秀的地方之一",
+          "text": "防侧翻方面表现优秀",
           "quote": "最优秀的地方就是缓震和防侧翻方面",
           "source_id": "S7",
           "polarity": "pro",
@@ -213,7 +264,7 @@
     "bounce": {
       "label": "回弹",
       "level": "negative",
-      "confidence": 0.4,
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
@@ -235,7 +286,7 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.5,
       "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
       "claims": [
@@ -249,8 +300,8 @@
         },
         {
           "text": "鞋还是帅的",
-          "quote": "鞋还是帅的就是实战一般哈哈哈我觉得当穿搭鞋更ok",
-          "source_id": "S10",
+          "quote": "鞋还是帅的就是实战一般",
+          "source_id": "S11",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -258,7 +309,7 @@
         {
           "text": "颜值在线",
           "quote": "颜值在线但挑脚型的一双",
-          "source_id": "S11",
+          "source_id": "S12",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
@@ -280,32 +331,50 @@
         "source_id": "S7"
       },
       "con": {
-        "quote": "没脚感，没回弹",
-        "source_id": "S7"
+        "quote": "中底很拖沓很硬实在是没法穿",
+        "source_id": "S10"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "必须多穿，穿开后完全不掉",
+        "source_id": "S13"
+      },
+      "con": {
+        "quote": "后跟4个异性海绵加持还是不跟脚",
+        "source_id": "S11"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "鞋面压得低，高脚背慎选",
-      "quote": "前掌虽然偏宽，但鞋面压得很低，容易压脚背，脚背高的朋友可能要慎重考虑",
-      "source_id": "S11"
+      "text": "鞋面压得低容易压脚背",
+      "quote": "鞋面压得很低，容易压脚背",
+      "source_id": "S12"
     },
     {
-      "text": "建议买正常码，坚持磨合",
-      "quote": "所以哈登鞋就是要买正常码，坚持磨合好就是双好鞋",
-      "source_id": "S2"
+      "text": "前掌偏宽",
+      "quote": "前掌虽然偏宽",
+      "source_id": "S12"
+    },
+    {
+      "text": "建议买小半码",
+      "quote": "买小半码",
+      "source_id": "S13"
+    },
+    {
+      "text": "哈登5穿42.5明显偏大",
+      "quote": "哈登5 穿42.5明显偏大",
+      "source_id": "S13"
     },
     {
       "text": "适合宽脚型",
       "quote": "适合宽脚型",
       "source_id": "S7"
-    },
-    {
-      "text": "最难磨合，挑脚",
-      "quote": "相比1-9代里确是最难磨合的（说的不好听就是挑脚）",
-      "source_id": "S13"
     }
   ],
   "best_for": [
@@ -313,13 +382,16 @@
     "颜值"
   ],
   "not_for": [
-    "包裹",
     "轻量",
+    "耐磨",
+    "透气",
+    "抓地",
     "支撑",
     "回弹"
   ],
   "caveats": [
-    "缓震"
+    "缓震",
+    "包裹"
   ],
   "sources": [
     {
@@ -432,6 +504,18 @@
     },
     {
       "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1798058",
+      "platform": "识货",
+      "author": "作者阿龙",
+      "author_id": "",
+      "published_at": "2022-01",
+      "title": "哈登5实战铁板？",
+      "chars": 227,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5015400",
       "platform": "识货",
       "author": "庆丰年",
@@ -443,7 +527,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S12",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6167219",
       "platform": "识货",
       "author": "小天dry",
@@ -455,7 +539,31 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/736398?goodsId=736398&qa=41009",
+      "platform": "识货·讨论",
+      "author": "快去题目咯",
+      "author_id": "",
+      "published_at": "2021-02",
+      "title": "识货讨论：真的求穿过的人好好回答，都说有掉脚掉后跟的问题，到底有没有兄弟们",
+      "chars": 531,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/736398?goodsId=736398&qa=1117163",
+      "platform": "识货·讨论",
+      "author": "kd肚腩特",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "识货讨论：求兄弟们说一下到底舒不舒服",
+      "chars": 153,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1gv4y1f7as",
       "platform": "B站",
       "author": "SNEAKERTALK",
@@ -467,7 +575,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S16",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5382166",
       "platform": "识货",
       "author": "分身情人mL5",
@@ -477,151 +585,187 @@
       "chars": 135,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/goodsDetail/736398?goodsId=736398&qa=1431031",
+      "platform": "识货·讨论",
+      "author": "普力马tS4",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "识货讨论：南方冬天当雨鞋穿，会不会冷？",
+      "chars": 114,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 14,
-    "dropped_claims": 4,
+    "verified_claims": 20,
+    "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3126,
-      "completion_tokens": 1293,
-      "total_tokens": 4419,
+      "prompt_tokens": 4004,
+      "completion_tokens": 1344,
+      "total_tokens": 5348,
       "prompt_tokens_details": {
-        "cached_tokens": 1408
+        "cached_tokens": 1920
       },
-      "prompt_cache_hit_tokens": 1408,
-      "prompt_cache_miss_tokens": 1718
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 2084
     },
-    "latency_ms": 7298,
+    "latency_ms": 4424,
     "verifier": {
       "ok": true,
-      "claims_checked": 16,
-      "dropped": 2,
+      "claims_checked": 20,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 4272,
-        "completion_tokens": 574,
-        "total_tokens": 4846,
+        "prompt_tokens": 5264,
+        "completion_tokens": 711,
+        "total_tokens": 5975,
         "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4016
+        "prompt_cache_miss_tokens": 5008
       },
-      "latency_ms": 3422,
+      "latency_ms": 2599,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "明确哈登5，引文直接支持"
+          "reason": "引文直接描述哈登5缓震，但态度褒贬参半"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确哈登5，引文直接肯定"
+          "reason": "引文明确称缓震最优秀"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确指哈登5，负面"
+          "reason": "评论明确说中底拖沓硬"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确哈登5，不跟脚负面"
+          "reason": "评论明确说没脚感没回弹"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确哈登5，掉跟负面"
+          "reason": "引文明确说不跟脚"
         },
         "c6": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "con",
-          "reason": "评论泛谈哈登鞋非特指5"
+          "reason": "引文明确说不太跟脚会掉跟"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "标题明确哈登5，负面"
+          "polarity": "pro",
+          "reason": "引文称穿开后完全不掉"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确哈登5，重为负面"
+          "polarity": "pro",
+          "reason": "引文称越穿越跟脚"
         },
         "c9": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "中底耐久非外底耐磨"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "标题明确称重量问题致命"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "明确哈登5，仅描述刚性"
+          "polarity": "con",
+          "reason": "引文明确说搞得很重"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确指哈登5鞋面割脚"
+          "reason": "明确哈登5中底耐久存疑"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "正文称防侧翻最优秀"
+          "polarity": "con",
+          "reason": "明确哈登5透气差"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确说没回弹"
+          "reason": "明确哈登5鞋底偏滑"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "上脚哈登5称好看"
+          "polarity": "neutral",
+          "reason": "仅描述刚性，双刃剑"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "称鞋帅可当穿搭"
+          "polarity": "con",
+          "reason": "评论明确说哈登5鞋面差"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题正文称颜值在线"
+          "reason": "明确称防侧翻优秀"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说没回弹"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确夸哈登5好看"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋帅"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "标题明确颜值在线"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
+      "perf": 10,
       "config": 2,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 4,
+      "off_dim": 7,
       "raw": 0
     },
-    "unknown_dims": 5,
-    "perf_claims": 7,
-    "covered_dims": 5,
+    "unknown_dims": 4,
+    "perf_claims": 10,
+    "covered_dims": 6,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
     "耐磨",
-    "透气",
     "抓地",
     "支撑"
   ]

@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "KD 16",
   "aliases": [],
-  "generated_at": "2026-12-08T08:35:50+0000",
+  "generated_at": "2026-12-09T03:14:28+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,21 +12,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "505b68e6a516ef06ce02847a4f5f980046f487654def00b26038ed8630f76b97",
+  "evidence_hash": "fe8496516cfad10b12662d7b245b05b6494dd06e2a9d004f268c36430e1c836d",
   "corpus": {
-    "sources": 10,
-    "chars": 2196,
-    "rich_sources": 7
+    "sources": 16,
+    "chars": 3620,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "耐克KD 16汇总 10 个真实来源、17 条可核验说法（覆盖 8/10 维）。优势：支撑、稳定、回弹。存在分歧：缓震、包裹、耐磨、抓地、颜值。",
+  "summary": "耐克KD 16汇总 16 个真实来源、24 条可核验说法（覆盖 9/10 维）。优势：支撑、稳定、回弹。短板：包裹、透气。存在分歧：缓震、耐磨、抓地、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "前掌大zoom软弹适中，反馈明显",
@@ -45,49 +45,65 @@
           "kind": "off_dim"
         },
         {
-          "text": "中底前掌zoom+后半掌air sole",
-          "quote": "中底：前掌zoom+后半掌air sole",
-          "source_id": "S3",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "整体包裹还算可以",
-          "quote": "整体包裹还算可以",
-          "source_id": "S5",
+          "text": "缓震顶级，鞋脚一体性好",
+          "quote": "实战确实很强缓震是顶级的，鞋脚一体性特别好",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌和后跟锁定一般般",
-          "quote": "前掌和后跟锁定一般般，有一点锁不住的感觉",
-          "source_id": "S5",
-          "polarity": "con",
+          "text": "前掌大zoom超级弹，后掌老古董气垫缓震可以但无回弹",
+          "quote": "前掌一块大zoom超级弹就是重心一般场地感模糊后掌虽然是一块老古董气垫但缓震还可以只是没什么回弹",
+          "source_id": "S16",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 3,
+      "authors": 2,
+      "trust_weight": 1.3,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "negative",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面（另有 2 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "整体包裹还算可以",
+          "quote": "整体包裹还算可以",
+          "source_id": "S5",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌和后跟锁定一般般，有一点锁不住",
+          "quote": "不过前掌和后跟锁定一般般，有一点锁不住的感觉",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹评分8分",
+          "quote": "包裹：8",
+          "source_id": "S7",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -105,9 +121,9 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "国内版xdr外底耐磨相当在线",
@@ -119,7 +135,7 @@
         },
         {
           "text": "外面一圈线条纹路易磨掉",
-          "quote": "外面一圈的线条纹路比较容易磨掉",
+          "quote": "不过外面一圈的线条纹路比较容易磨掉",
           "source_id": "S5",
           "polarity": "con",
           "verified": true,
@@ -132,43 +148,50 @@
           "polarity": "con",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "耐磨评分6.5，耐磨一般",
+          "quote": "耐磨：6.5",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "外底抓地还算不错，不过在特别多灰的外场有过几次打滑。",
-          "source_id": "S5",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "透气评分仅5分",
+          "quote": "透气：5",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "外底抓地还算不错",
@@ -179,19 +202,27 @@
           "kind": "perf"
         },
         {
-          "text": "多灰外场有过几次打滑",
-          "quote": "在特别多灰的外场有过几次打滑",
+          "text": "特别多灰的外场有过几次打滑",
+          "quote": "不过在特别多灰的外场有过几次打滑",
           "source_id": "S5",
           "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地评分7.5",
+          "quote": "抓地：7.5",
+          "source_id": "S7",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.85,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -209,7 +240,7 @@
           "kind": "fit"
         },
         {
-          "text": "中段两侧tpu加强整体锁定",
+          "text": "中段两侧tpu配合加强整体锁定",
           "quote": "中段两侧还有tpu配合加强整体的锁",
           "source_id": "S4",
           "polarity": "pro",
@@ -225,43 +256,51 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌加宽明显且保证灵活性",
-          "quote": "前掌加宽明显，并且保证了灵活性",
-          "source_id": "S3",
+          "text": "鞋脚一体性好，不用担心侧翻",
+          "quote": "鞋脚一体性特别好，不用担心侧翻",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "铲型tpu提供推进且不板脚",
-          "quote": "有一个铲型tpu提供前掌的推进，并且不会板脚",
-          "source_id": "S3",
-          "polarity": "pro",
+          "text": "稳定评分7，防侧翻6.5",
+          "quote": "稳定:7",
+          "source_id": "S7",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌气垫反馈明显，突破跳投不泄力",
+          "text": "铲型tpu提供前掌推进且不板脚",
+          "quote": "并且有一个铲型tpu提供前掌的推进，并且不会板脚",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "前掌大zoom无论突破跳投不泄力",
           "quote": "无论突破还是跳投都不会泄力",
           "source_id": "S5",
           "polarity": "pro",
@@ -287,38 +326,46 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "宣传图比较丑，实物精致耐看",
+          "quote": "宣传图确实比较丑，但是实物真的很精致，属于耐看型的",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "鞋型过于臃肿",
           "quote": "一直觉得KD16的鞋型过于臃肿了",
-          "source_id": "S9",
+          "source_id": "S13",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "乳腺癌配色细节到位且好看",
-          "quote": "深粉色里面的那些玫瑰图案，细节非常到位",
-          "source_id": "S7",
+          "text": "乳腺癌配色非常漂亮",
+          "quote": "这个配色果然没有让人失望，真的非常漂亮，非常美",
+          "source_id": "S15",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false,
       "raw_evidence": [
         {
-          "quote": "在远处看的时候，这双鞋也是巨好看的。",
+          "quote": "缺点：掉跟问题（这一代在KD系列算是不错了），耐磨一般，配色很多，颜值一般。",
           "source_id": "S7",
-          "polarity": "pro",
+          "polarity": "con",
           "kind": "raw",
           "from_comment": false,
           "verified": false
@@ -341,19 +388,6 @@
       "note": "同一来源前后说法不一"
     },
     {
-      "dim": "containment",
-      "topic": "包裹",
-      "pro": {
-        "quote": "整体包裹还算可以",
-        "source_id": "S5"
-      },
-      "con": {
-        "quote": "前掌和后跟锁定一般般，有一点锁不住的感觉",
-        "source_id": "S5"
-      },
-      "note": "同一来源前后说法不一"
-    },
-    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
@@ -361,7 +395,7 @@
         "source_id": "S5"
       },
       "con": {
-        "quote": "外面一圈的线条纹路比较容易磨掉",
+        "quote": "不过外面一圈的线条纹路比较容易磨掉",
         "source_id": "S5"
       },
       "note": "同一来源前后说法不一"
@@ -374,7 +408,7 @@
         "source_id": "S5"
       },
       "con": {
-        "quote": "在特别多灰的外场有过几次打滑",
+        "quote": "不过在特别多灰的外场有过几次打滑",
         "source_id": "S5"
       },
       "note": "同一来源前后说法不一"
@@ -383,26 +417,31 @@
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "深粉色里面的那些玫瑰图案，细节非常到位",
-        "source_id": "S7"
+        "quote": "宣传图确实比较丑，但是实物真的很精致，属于耐看型的",
+        "source_id": "S10"
       },
       "con": {
         "quote": "一直觉得KD16的鞋型过于臃肿了",
-        "source_id": "S9"
+        "source_id": "S13"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "鞋头尖，宽脚不推荐",
+      "text": "尺码正常选择即可",
+      "quote": "尺码正常选择即可",
+      "source_id": "S6"
+    },
+    {
+      "text": "尖鞋头，宽脚不推荐",
       "quote": "不太推荐宽脚选择，这个尖尖的鞋楦会让宽脚比较难受",
       "source_id": "S4"
     },
     {
-      "text": "正常脚型穿厚袜大拇指有挤压感",
-      "quote": "以我的脚型穿厚袜子刚上脚大拇指处有明显的挤压感",
-      "source_id": "S4"
+      "text": "瘦脚穿好几个月觉得蛮好穿",
+      "quote": "瘦脚，穿好几个月了",
+      "source_id": "S2"
     }
   ],
   "best_for": [
@@ -410,10 +449,12 @@
     "稳定",
     "回弹"
   ],
-  "not_for": [],
+  "not_for": [
+    "包裹",
+    "透气"
+  ],
   "caveats": [
     "缓震",
-    "包裹",
     "耐磨",
     "抓地",
     "颜值"
@@ -481,6 +522,30 @@
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3823826",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "这鞋底谁看了不迷糊？",
+      "chars": 239,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3891807",
+      "platform": "识货",
+      "author": "鞋市小巴菲特",
+      "author_id": "",
+      "published_at": "2024-01",
+      "title": "kd16-球鞋评分",
+      "chars": 493,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4973997",
       "platform": "识货",
       "author": "小卡的社区",
@@ -492,7 +557,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5685949",
       "platform": "识货",
       "author": "小宝张666",
@@ -504,7 +569,31 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/2435987?goodsId=2435987&qa=2617793",
+      "platform": "识货·讨论",
+      "author": "RickyS05",
+      "author_id": "",
+      "published_at": "2023-08",
+      "title": "识货讨论：说一下,Kd16这双鞋子实战确实很强缓震是顶级的，鞋脚一体性特别好，不用担心侧翻。宣传图确实比较丑，但是实物真的很精致，属于耐看型的，大底是水晶底耐磨",
+      "chars": 248,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/2435987?goodsId=2435987&qa=2979667",
+      "platform": "识货·讨论",
+      "author": "Patrick派大星",
+      "author_id": "",
+      "published_at": "2024-02",
+      "title": "识货讨论：这个，詹20，gt hustle2，gt jump2，aj37，怎么选，油漆地➕通勤，6突4投，85kg，其他的也可以建议，谢谢",
+      "chars": 214,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1maYEe6EqQ",
       "platform": "B站",
       "author": "球鞋评价官",
@@ -516,7 +605,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3796440",
       "platform": "识货",
       "author": "肥琛_",
@@ -528,7 +617,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3822448",
       "platform": "识货",
       "author": "卡比卡比卡比卡比",
@@ -538,157 +627,222 @@
       "chars": 139,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3838302",
+      "platform": "识货",
+      "author": "篮球狂热者啊",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "KD16最美配色",
+      "chars": 116,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/2435987?goodsId=2435987&qa=3570464",
+      "platform": "识货·讨论",
+      "author": "二言目",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "识货讨论：都别喷了这是真的好穿",
+      "chars": 114,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 17,
+    "verified_claims": 24,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2240,
-      "completion_tokens": 1243,
-      "total_tokens": 3483,
+      "prompt_tokens": 3465,
+      "completion_tokens": 1588,
+      "total_tokens": 5053,
       "prompt_tokens_details": {
         "cached_tokens": 1152
       },
       "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 1088
+      "prompt_cache_miss_tokens": 2313
     },
-    "latency_ms": 4646,
+    "latency_ms": 5381,
     "verifier": {
       "ok": true,
-      "claims_checked": 17,
+      "claims_checked": 24,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 4260,
-        "completion_tokens": 613,
-        "total_tokens": 4873,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4004
+        "prompt_tokens": 7001,
+        "completion_tokens": 803,
+        "total_tokens": 7804,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 6233
       },
-      "latency_ms": 3799,
+      "latency_ms": 4471,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KD16前掌zoom软弹反馈"
+          "reason": "明确KD16前掌zoom正面评价"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确KD16后掌只软不弹"
+          "reason": "后掌只软不弹负面"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述中底配置"
+          "polarity": "pro",
+          "reason": "KD16缓震顶级正面"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KD16整体包裹可以"
+          "reason": "前掌弹后掌缓震可"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确KD16锁定一般"
+          "polarity": "neutral",
+          "reason": "包裹还算可以中性偏弱"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确国内版耐磨在线"
+          "polarity": "con",
+          "reason": "锁定一般负面"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确外圈纹路易磨"
+          "polarity": "neutral",
+          "reason": "评分8分中性描述"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确鞋面接缝易磨烂"
+          "polarity": "pro",
+          "reason": "耐磨在线正面"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确外底抓地不错"
+          "polarity": "con",
+          "reason": "纹路易磨负面"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确多灰外场打滑"
+          "reason": "接缝易磨烂负面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说KD16内侧足弓支撑"
+          "polarity": "con",
+          "reason": "评分6.5且称耐磨一般"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说KD16中段TPU加强锁定"
+          "polarity": "con",
+          "reason": "透气仅5分"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说KD16前掌加宽且灵活"
+          "reason": "称抓地还算不错"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说KD16铲型TPU推进不板脚"
+          "polarity": "con",
+          "reason": "灰多外场打滑"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说KD16前掌气垫反馈不泄力"
+          "polarity": "neutral",
+          "reason": "仅列评分7.5"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说KD16鞋型臃肿"
+          "polarity": "pro",
+          "reason": "明确足弓支撑"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说KD16乳腺癌配色细节好"
+          "reason": "TPU加强锁定"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "称不用担心侧翻"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅列评分"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU推进不板脚"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KD16前掌不泄力"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实物精致耐看"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "鞋型臃肿为负面"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "配色漂亮正面"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 5,
+      "perf": 15,
+      "config": 4,
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 5,
-      "raw": 3
+      "off_dim": 4,
+      "raw": 2
     },
-    "unknown_dims": 4,
-    "perf_claims": 6,
-    "covered_dims": 6,
+    "unknown_dims": 2,
+    "perf_claims": 15,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
-    "透气",
-    "支撑",
-    "稳定"
+    "支撑"
   ]
 }

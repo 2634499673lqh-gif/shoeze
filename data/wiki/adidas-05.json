@@ -9,7 +9,7 @@
     "dame8",
     "dame 8"
   ],
-  "generated_at": "2026-12-08T09:39:05+0000",
+  "generated_at": "2026-12-09T03:21:55+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,24 +17,32 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "c50216c253fe1998a5a423a9aff008d32d2cb02706db475c7fec707d78265a96",
+  "evidence_hash": "309b7170e49caa6e402d4eef80eb02fa349f181681c32e2d43c96e69721a6e62",
   "corpus": {
-    "sources": 7,
-    "chars": 1676,
-    "rich_sources": 4
+    "sources": 14,
+    "chars": 3158,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "adidasDame 8汇总 7 个真实来源、9 条可核验说法（覆盖 8/10 维）。优势：包裹、透气、抓地、支撑、稳定、颜值。短板：耐磨。存在分歧：缓震。",
+  "summary": "adidasDame 8汇总 14 个真实来源、12 条可核验说法（覆盖 7/10 维）。优势：包裹、透气、抓地、支撑、颜值。短板：耐磨。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "全掌Bounce pro中底脚感舒适",
+          "text": "Bounce pro缓震极限低，大体重震脚",
+          "quote": "中底缓震效果不佳：Bouncepro的脚感并没有明显提升，缓震极限也较低。对于体重超过160斤的玩家来说，穿着时可能会感",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "全掌Bounce pro脚感舒适",
           "quote": "全掌Bounce pro中底科技，脚感更加舒适。",
           "source_id": "S4",
           "polarity": "pro",
@@ -42,41 +50,49 @@
           "kind": "perf"
         },
         {
-          "text": "Bounce pro缓震极限低，大体重震脚",
-          "quote": "Bouncepro的脚感并没有明显提升，缓震极限也较低。对于体重超过160斤的玩家来说，穿着时可能会感到震脚。",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "130斤初上脚不硬，韧",
+          "quote": "缓震用了阿迪pro科技，我个人刚上脚觉得不硬（本人130斤），韧",
+          "source_id": "S6",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.7,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.6,
       "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "防掉跟设计和包裹感受不错",
+          "text": "包裹感受不错",
           "quote": "虽然它的防掉跟设计和包裹感受不错",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "包裹很好",
+          "quote": "包裹很好",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
@@ -115,7 +131,7 @@
       "raw_evidence": [
         {
           "quote": "[星星眼]UP主，罗斯son of chi ，伦纳德1，OMN1S 选哪个好，打水泥地，对耐磨和脚踝保护性有一定要求，缓震不震腿就行[保佑]",
-          "source_id": "S5",
+          "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -126,12 +142,12 @@
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面材质透气不错",
+          "text": "鞋面透气不错",
           "quote": "鞋面质感透气不错",
           "source_id": "S4",
           "polarity": "pro",
@@ -149,9 +165,17 @@
       "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "抓地力好",
+          "quote": "抓地力当然不用说了",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "橡胶大底耐磨防滑",
           "quote": "橡胶大底也是耐磨防滑。",
@@ -161,18 +185,18 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "支撑稳定性强",
@@ -181,6 +205,14 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "有Y字异性抗扭片，抗扭好",
+          "quote": "还有阿迪祖传Y字异性抗扭片，抗扭杠杠的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -191,24 +223,15 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "支撑稳定性强",
-          "quote": "支撑稳定性强",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "bounce": {
@@ -226,7 +249,7 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
@@ -240,11 +263,21 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "#硬核球鞋实战派 #被这双鞋帅到 #总觉得双11差双鞋 #学生党打球穿什么 #新鞋零时差 #adidas",
+          "source_id": "S7",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -256,7 +289,7 @@
         "source_id": "S4"
       },
       "con": {
-        "quote": "Bouncepro的脚感并没有明显提升，缓震极限也较低。对于体重超过160斤的玩家来说，穿着时可能会感到震脚。",
+        "quote": "中底缓震效果不佳：Bouncepro的脚感并没有明显提升，缓震极限也较低。对于体重超过160斤的玩家来说，穿着时可能会感",
         "source_id": "S2"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -264,9 +297,19 @@
   ],
   "fit_notes": [
     {
-      "text": "宽脚型适用",
-      "quote": "总的来说依旧保持了 宽脚型 的特点",
-      "source_id": "S1"
+      "text": "宽脚型，建议小半码或正常码",
+      "quote": "本人宽脚，正常足弓",
+      "source_id": "S12"
+    },
+    {
+      "text": "偏大，压脚背，包裹好选小半码",
+      "quote": "偏大，压脚背，如果想包裹好一点的建议买小半码或者买小一码",
+      "source_id": "S12"
+    },
+    {
+      "text": "宽脚可选小半码或正常码",
+      "quote": "如果想要包裹好就尽量小半码或者正常码",
+      "source_id": "S6"
     }
   ],
   "best_for": [
@@ -274,7 +317,6 @@
     "透气",
     "抓地",
     "支撑",
-    "稳定",
     "颜值"
   ],
   "not_for": [
@@ -334,6 +376,54 @@
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2109148",
+      "platform": "识货",
+      "author": "Ting1015",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "西凉锦马超| adidas Dame 8",
+      "chars": 326,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2374411",
+      "platform": "识货",
+      "author": "-1摄氏度",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "利拉德8马超配色",
+      "chars": 320,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5598563",
+      "platform": "识货",
+      "author": "Inkkxx1722",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "这是马师傅的Pe⁉️利拉德球鞋中的三国系列是真的经典❗️",
+      "chars": 155,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1449250?goodsId=1449250&qa=2609290",
+      "platform": "识货·讨论",
+      "author": "Javen13",
+      "author_id": "",
+      "published_at": "2023-07",
+      "title": "识货讨论：买了9双，实战半年，有问题随便问",
+      "chars": 431,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1m34y1i79w",
       "platform": "B站",
       "author": "S凹麦",
@@ -345,7 +435,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1u3411G7F2",
       "platform": "B站",
       "author": "亚当球鞋",
@@ -357,7 +447,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1SF411k7nd",
       "platform": "B站",
       "author": "布拉格方程0",
@@ -367,107 +457,169 @@
       "chars": 116,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2382640",
+      "platform": "识货",
+      "author": "-1摄氏度",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "日常穿搭也是非常帅气",
+      "chars": 79,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1449250?goodsId=1449250&qa=1222985",
+      "platform": "识货·讨论",
+      "author": "XuZKai",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "识货讨论：没硬伤真的越踩越爽！xdm这个价格真的无脑冲了",
+      "chars": 108,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1449250?goodsId=1449250&qa=1622923",
+      "platform": "识货·讨论",
+      "author": "櫻iL5",
+      "author_id": "",
+      "published_at": "2022-12",
+      "title": "识货讨论：已买，随便问",
+      "chars": 63,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 9,
-    "dropped_claims": 0,
+    "verified_claims": 12,
+    "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1893,
-      "completion_tokens": 902,
-      "total_tokens": 2795,
+      "prompt_tokens": 3203,
+      "completion_tokens": 1215,
+      "total_tokens": 4418,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 1253
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 2307
     },
-    "latency_ms": 4781,
+    "latency_ms": 3815,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 0,
+      "claims_checked": 13,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 2609,
-        "completion_tokens": 262,
-        "total_tokens": 2871,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2481
+        "prompt_tokens": 4112,
+        "completion_tokens": 448,
+        "total_tokens": 4560,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3856
       },
-      "latency_ms": 1049,
+      "latency_ms": 2386,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "polarity": "con",
+          "reason": "明确说利拉德8缓震极限低震脚"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确利拉德8，直接支持"
+          "polarity": "pro",
+          "reason": "明确说脚感舒适"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "reason": "初上脚不硬韧"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确利拉德8，直接支持"
+          "polarity": "pro",
+          "reason": "明确说包裹感受不错"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "reason": "明确说包裹很好"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "polarity": "con",
+          "reason": "明确说耐磨不佳易起皮"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "reason": "明确说透气不错"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "reason": "抓地力当然不用说即肯定"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利拉德8，直接支持"
+          "reason": "明确说耐磨防滑"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说支撑稳定性强"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确利拉德8，直接肯定抗扭"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确利拉德8，直接肯定外观"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "细节满满未明确指配色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
-      "config": 0,
+      "perf": 11,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 1
+      "raw": 2
     },
-    "unknown_dims": 2,
-    "perf_claims": 9,
-    "covered_dims": 8,
+    "unknown_dims": 3,
+    "perf_claims": 11,
+    "covered_dims": 7,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
+    "稳定",
     "回弹"
   ]
 }

@@ -9,7 +9,7 @@
     "zk3 low protro",
     "科比3 low protro"
   ],
-  "generated_at": "2026-12-08T02:17:36+0000",
+  "generated_at": "2026-12-09T03:19:08+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -42,7 +42,7 @@
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -64,12 +64,12 @@
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "网格状鞋身面料更轻质透气",
+          "text": "网格鞋身面料更轻质透气",
           "quote": "网格状鞋身面料更加轻质透气",
           "source_id": "S4",
           "polarity": "pro",
@@ -99,12 +99,12 @@
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "网格状鞋身面料更轻质透气",
+          "text": "网格鞋身面料更轻质透气",
           "quote": "网格状鞋身面料更加轻质透气",
           "source_id": "S4",
           "polarity": "pro",
@@ -186,7 +186,7 @@
           "kind": "off_dim"
         },
         {
-          "text": "配色灰紫粉不讨喜",
+          "text": "配色灰紫粉混杂不好看",
           "quote": "这颜色好看？灰不灰，紫不紫，粉不粉的",
           "source_id": "S3",
           "polarity": "con",
@@ -236,7 +236,8 @@
       "published_at": "2025-08",
       "title": "【ENZO】全网首发！Kobe 3 Protro实战测评",
       "chars": 334,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -247,7 +248,8 @@
       "published_at": "2025-12",
       "title": "Kobe3Protro竖屏开箱！",
       "chars": 141,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -258,7 +260,8 @@
       "published_at": "2026-03",
       "title": "鞋会开箱 Nike Kobe 3 LowProtro",
       "chars": 256,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -269,7 +272,8 @@
       "published_at": "2026-11",
       "title": "遗憾·错过 科比Kobe 3 Low Protro 黑银黑武士",
       "chars": 432,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -280,7 +284,8 @@
       "published_at": "2026-11",
       "title": "科比3低帮实战长测｜体验反而超出预期？",
       "chars": 162,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -291,35 +296,37 @@
       "published_at": "2026-03",
       "title": "科比3低帮的复刻和元年相比有什么不同？有什么不足？是一双合格的团队实战篮球鞋么？",
       "chars": 86,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
     "verified_claims": 5,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1670,
-      "completion_tokens": 651,
-      "total_tokens": 2321,
+      "prompt_tokens": 1754,
+      "completion_tokens": 637,
+      "total_tokens": 2391,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1670
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 218
     },
-    "latency_ms": 2357,
+    "latency_ms": 2208,
     "verifier": {
       "ok": true,
       "claims_checked": 5,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1948,
-        "completion_tokens": 175,
-        "total_tokens": 2123,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1948
+        "prompt_tokens": 1946,
+        "completion_tokens": 174,
+        "total_tokens": 2120,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 1434
       },
-      "latency_ms": 973,
+      "latency_ms": 921,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -349,7 +356,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论吐槽配色不讨喜"
+          "reason": "评论吐槽该配色难看"
         }
       }
     },

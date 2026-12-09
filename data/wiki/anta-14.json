@@ -10,7 +10,7 @@
     "欧文1代",
     "欧文一代"
   ],
-  "generated_at": "2026-12-04T02:52:45+0000",
+  "generated_at": "2026-12-09T03:09:06+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,14 +18,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "07a6484e702e35e7dd624c53d574e3535118fbeb515719d87509d53781907afd",
+  "evidence_hash": "bb70609a4b431c617406b646586559b34e049965dc6dc71827361762b2a2612b",
   "corpus": {
-    "sources": 15,
-    "chars": 3837,
+    "sources": 18,
+    "chars": 6315,
     "rich_sources": 12
   },
   "status": "ok",
-  "summary": "安踏KAI 1汇总 15 个真实来源、7 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、透气、抓地、支撑、稳定、颜值。",
+  "summary": "安踏KAI 1汇总 18 个真实来源、18 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、轻量、耐磨、透气、抓地、稳定、回弹、颜值。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -35,9 +35,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "全掌氮科技提供卓越缓震",
-          "quote": "采用中底全掌氮科技、中足碳板和大面积TPU支撑包裹，提供卓越的缓震、稳定和安全性能",
-          "source_id": "S9",
+          "text": "缓震形变深、回馈明显，脚感Q弹",
+          "quote": "是那种缓震形变极限比较深。回馈。非常明显的认谈。就是那种QQ谈谈",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -46,20 +46,208 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "containment": {
       "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "鞋舌与后跟加厚包裹，舒适度拉满",
+          "quote": "重点看到鞋舌以及后跟浅蓝色区域。真的是360度无死角的加厚包裹。舒适度是拉满的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中后段锁定完美且可调节",
+          "quote": "中后段锁定完美且可调节",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "43码单支不到430克，体感不轻盈",
+          "quote": "撑中四三码。单支不到430克。并且因为这个宽大的。中大底实际体验。也并不轻盈",
+          "source_id": "S1",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重量均匀，上脚无明显负重感",
+          "quote": "整双鞋子的重量。是比较均匀的。所以上脚之后。不会对重量有什么感觉",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中后段锁定完美且可调节",
-          "quote": "中后段锁定完美且可调节",
-          "source_id": "S8",
+          "text": "大底纹路深度可支撑外场长时间征战",
+          "quote": "整个大地的纹路。深度也都能够支撑。外场的长时间征战。耐磨水平",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "网面版本透气，刺绣版本不透气",
+          "quote": "一个是刺绣版本不透气一个是网面的透气",
+          "source_id": "S17",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "A-Web技术提升透气性",
+          "quote": "A-Web技术提升透气性，确保运动员在比赛中保持足部干爽",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地很好，比狂潮5 Pro好一些",
+          "quote": "抓地表现。很好。比狂潮物Pro要好一些",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "人字形纹路提供优越抓地力",
+          "quote": "鞋底采用人字形纹路设计，提供优越的抓地力和灵活性",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "内侧足弓支撑舒服，不顶足弓",
+          "quote": "内侧的足弓支撑。也是非常的舒服。不存在说。顶到足弓发酸的问题",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "鞋面支撑非常到位",
+          "quote": "尤其是鞋面支撑是非常到位的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚踝支撑不算太好，力量弱者需注意",
+          "quote": "对脚踝的支撑并不算太好",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "中底稳定性没问题，安全感到位",
+          "quote": "中底的稳定性我觉得没有什么问题。大体边缘都比较圆润。但是没有刻意去增加滚动感。并且也比较宽大。中底中心也比较低。整体安全",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟大侧墙包边保证足跟稳定",
+          "quote": "整个后跟来相当于。有一个非常大的侧墙包边。来保证我们足跟的稳定",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -71,154 +259,47 @@
       "trust_weight": 0.75,
       "single_source": true
     },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "‌抓地力强‌：鞋底采用人字形纹路设计，提供优越的抓地力和灵活性，有助于球员在场上更好地控制动作。",
-          "source_id": "S9",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "A-Web技术提升透气性",
-          "quote": "A-Web技术提升透气性，确保运动员在比赛中保持足部干爽",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "人字形纹路抓地力强",
-          "quote": "鞋底采用人字形纹路设计，提供优越的抓地力和灵活性",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "碳板与TPU提供稳定支撑",
-          "quote": "中足碳板和大面积TPU支撑包裹，提供卓越的缓震、稳定和安全性能",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "中足碳板与TPU提升稳定性",
-          "quote": "中足碳板和大面积TPU支撑包裹，提供卓越的缓震、稳定和安全性能",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "脚感舒适，回弹明显",
+          "quote": "脚感舒适。回弹明显",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "设计独特展现欧文风格",
-          "quote": "鞋面绑带、羽毛耳坠等细节展现出欧文的个人风格",
+          "text": "设计独特，展现欧文个人风格",
+          "quote": "设计独特‌：鞋面绑带、羽毛耳坠等细节展现出欧文的个人风格",
           "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "外形设计受认可，用料配得上签名鞋",
+          "quote": "鞋子外形的设计 我很喜欢 包括用料 是配的上 欧文的签名鞋的",
+          "source_id": "S15",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
@@ -231,35 +312,58 @@
       "single_source": true
     }
   },
-  "controversies": [],
-  "fit_notes": [
+  "controversies": [
     {
-      "text": "任何脚型脚背都适配，正码正选",
-      "quote": "任何脚型脚背都适配，正码正选。",
-      "source_id": "S8"
-    },
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "内侧的足弓支撑。也是非常的舒服。不存在说。顶到足弓发酸的问题",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "对脚踝的支撑并不算太好",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
     {
       "text": "宽大鞋楦适配多种脚型",
       "quote": "宽大的鞋楦设计适配多种脚型",
       "source_id": "S9"
     },
     {
-      "text": "黑武士配色前掌鞋面更贴合",
-      "quote": "前掌鞋面儿上方明显更加贴合。",
-      "source_id": "S4"
+      "text": "高脚背可能勒脚，建议试穿",
+      "quote": "高脚背会 勒脚",
+      "source_id": "S1"
+    },
+    {
+      "text": "任何脚型脚背都适配，正码正选",
+      "quote": "任何脚型脚背都适配，正码正选",
+      "source_id": "S8"
+    },
+    {
+      "text": "前掌上方有空间，可用厚袜调节",
+      "quote": "不喜欢前掌有空间的，穿power篮球袜调节",
+      "source_id": "S8"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "轻量",
+    "耐磨",
     "透气",
     "抓地",
-    "支撑",
     "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -269,8 +373,9 @@
       "author_id": "12572013",
       "published_at": "2024-03",
       "title": "买前必看❗【深度】KAI1实战详细测评：找回签名鞋的意义！有啥说啥，好在哪？值不值得买",
-      "chars": 690,
-      "rich": true
+      "chars": 1773,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S2",
@@ -281,7 +386,8 @@
       "published_at": "2024-05",
       "title": "欧文1代实战测评！踏子的全城11？",
       "chars": 270,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -292,7 +398,8 @@
       "published_at": "2024-05",
       "title": "买前需看！KAI1黑武士开箱，夏季实战鞋GET，但…",
       "chars": 286,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -303,7 +410,8 @@
       "published_at": "2024-05",
       "title": "【布拉格方程】安踏欧文1『黑武士』上脚｜最可能破发的欧文1!？",
       "chars": 179,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -314,7 +422,8 @@
       "published_at": "2024-06",
       "title": "【KAI 1 “黑武士”简单开箱】大货 but 简配，属于实战党的配色",
       "chars": 213,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -324,8 +433,9 @@
       "author_id": "18794652",
       "published_at": "2024-07",
       "title": "「安踏欧文1代长测拆解」是不是欧文都能穿的全能后卫款，摆卖了？！",
-      "chars": 298,
-      "rich": true
+      "chars": 1381,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S7",
@@ -336,7 +446,8 @@
       "published_at": "2024-08",
       "title": "鞋会开箱 安踏 KAI1 鸢尾花",
       "chars": 155,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
@@ -347,7 +458,8 @@
       "published_at": "2026-11",
       "title": "2026了，还在穿安踏欧文1实战？ANTA kai1购买建议",
       "chars": 298,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S9",
@@ -358,7 +470,8 @@
       "published_at": "2024-09",
       "title": "｜适合喜欢欧文风格的后卫球员",
       "chars": 517,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S10",
@@ -369,7 +482,8 @@
       "published_at": "2024-10",
       "title": "🆚球鞋对比 欧文1、莫兰特1",
       "chars": 216,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S11",
@@ -380,7 +494,8 @@
       "published_at": "2024-11",
       "title": "欧文1和先驱1有啥区别？该怎么选",
       "chars": 232,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S12",
@@ -391,7 +506,8 @@
       "published_at": "2024-12",
       "title": "欧文1，ja2差距大，别选错了呀？",
       "chars": 171,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S13",
@@ -402,7 +518,8 @@
       "published_at": "2024-05",
       "title": "【布拉格方程】安踏欧文1母亲节配色开箱｜啥时候破发？！",
       "chars": 75,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S14",
@@ -413,7 +530,8 @@
       "published_at": "2024-07",
       "title": "鞋会开箱 安踏 KAI1 白幽灵",
       "chars": 118,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S15",
@@ -424,97 +542,211 @@
       "published_at": "2025-04",
       "title": "欧文一代-实战测评",
       "chars": 119,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3833142?goodsId=3833142&styleId=288195743&qa=3911643",
+      "platform": "识货·讨论",
+      "author": "酷爱打球的boy",
+      "author_id": "",
+      "published_at": "01-09",
+      "title": "识货讨论：与狂潮5pro比起来，性能怎么样，为啥这不是上年度球鞋top",
+      "chars": 120,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3833142?goodsId=3833142&styleId=288195743&qa=3722609",
+      "platform": "识货·讨论",
+      "author": "XXXlH2",
+      "author_id": "",
+      "published_at": "2024-08",
+      "title": "识货讨论：透气吗？",
+      "chars": 124,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S18",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3833142?goodsId=3833142&styleId=288195743&qa=4180352",
+      "platform": "识货·讨论",
+      "author": "26绝不买鞋",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "识货讨论：穿半年随便问",
+      "chars": 68,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 0,
+    "verified_claims": 18,
+    "dropped_claims": 3,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 3641,
-      "completion_tokens": 951,
-      "total_tokens": 4592,
+      "prompt_tokens": 5420,
+      "completion_tokens": 1652,
+      "total_tokens": 7072,
       "prompt_tokens_details": {
-        "cached_tokens": 1792
+        "cached_tokens": 5248
       },
-      "prompt_cache_hit_tokens": 1792,
-      "prompt_cache_miss_tokens": 1849
+      "prompt_cache_hit_tokens": 5248,
+      "prompt_cache_miss_tokens": 172
     },
-    "latency_ms": 3089,
+    "latency_ms": 5020,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
-      "dropped": 0,
+      "claims_checked": 20,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 3070,
-        "completion_tokens": 257,
-        "total_tokens": 3327,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2942
+        "prompt_tokens": 12001,
+        "completion_tokens": 719,
+        "total_tokens": 12720,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 11745
       },
-      "latency_ms": 1164,
+      "latency_ms": 3248,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文1代且直接肯定缓震"
+          "reason": "引文明说KAI1缓震Q弹回馈明显"
         },
         "c2": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确Kai1且直接肯定锁定"
+          "reason": "配置名词不能直接推出卓越缓震"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文1代且肯定透气"
+          "reason": "引文明确加厚包裹舒适拉满"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文1代且肯定抓地"
+          "reason": "引文直接说中后段锁定完美可调"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确欧文1代且肯定稳定支撑"
+          "polarity": "neutral",
+          "reason": "描述重量数据与体感，中性"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文1代且肯定稳定"
+          "reason": "引文说上脚无明显负重感"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确欧文1代且肯定设计"
+          "reason": "引文说纹路深度可支撑外场"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "分版本描述透气差异，中性"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接称A-Web提升透气性"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "购买建议不能当作性能事实"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确KAI1抓地好于狂潮5Pro"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "人字纹提供优越抓地力"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "足弓支撑舒服不顶脚"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋面支撑到位"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "脚踝支撑不算太好"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中底稳定安全感到位"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "侧墙包边保证足跟稳定"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "脚感舒适回弹明显"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "设计独特展现个人风格"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "外形用料配得上签名鞋"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 1,
+      "perf": 15,
+      "config": 2,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
       "off_dim": 0,
-      "raw": 1
+      "raw": 0
     },
-    "unknown_dims": 3,
-    "perf_claims": 6,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 15,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "回弹",
     "颜值"
   ]
 }

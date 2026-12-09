@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "反伍3",
   "aliases": [],
-  "generated_at": "2026-12-08T08:34:49+0000",
+  "generated_at": "2026-12-09T03:14:13+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,39 +12,22 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "ba63f7764b8f1dac3921a44a09a4cd38fbc71198c29bb8540246c2be3cc64c5f",
+  "evidence_hash": "64376ae0340d1c2cfbd72ccdbcfd0e009bb8e9d82f95000c7c0a5dd6b990a564",
   "corpus": {
-    "sources": 11,
-    "chars": 2186,
-    "rich_sources": 6
+    "sources": 16,
+    "chars": 2918,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "李宁反伍3汇总 11 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：抓地、支撑、颜值。短板：轻量。存在分歧：缓震、耐磨。",
+  "summary": "李宁反伍3汇总 16 个真实来源、6 条可核验说法（覆盖 4/10 维）。优势：透气、支撑。短板：轻量。存在分歧：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "高回弹缓震",
-          "quote": "高回弹+防滑耐磨",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "正常选码很快脚酸",
-          "quote": "正常选码情况下很快就会脚酸",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -72,9 +55,9 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋子有点重",
-          "quote": "鞋子有点重",
-          "source_id": "S9",
+          "text": "鞋子有点重，不合适小体重",
+          "quote": "鞋子有点重，不合适小体重",
+          "source_id": "S12",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -94,7 +77,15 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "外场耐磨抗造",
+          "text": "适合水泥地，比较耐磨",
+          "quote": "适合水泥地，比较耐磨",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外场实战耐磨抗造",
           "quote": "外场实战耐磨抗造",
           "source_id": "S6",
           "polarity": "pro",
@@ -102,52 +93,31 @@
           "kind": "perf"
         },
         {
-          "text": "适合水泥地比较耐磨",
-          "quote": "适合水泥地，比较耐磨",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "该配色橡胶底不耐磨",
-          "quote": "这个配色不耐磨的",
-          "source_id": "S7",
+          "text": "这鞋底寿命还不长",
+          "quote": "这鞋底寿命还不长",
+          "source_id": "S8",
           "polarity": "con",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 3,
-      "authors": 3,
-      "trust_weight": 2.55,
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
       "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "防滑",
-          "quote": "高回弹+防滑耐磨",
-          "source_id": "S6",
+          "text": "透气性完全够用，夏天打球脚不会闷汗",
+          "quote": "透气性完全够用，夏天打球脚不会闷汗",
+          "source_id": "S15",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -156,8 +126,31 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
+      "trust_weight": 0.45,
       "single_source": true
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋翻科技加持，高回弹+防滑耐磨，外场实战耐磨抗造；",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "support": {
       "label": "支撑",
@@ -167,7 +160,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "中帮设计给到脚踝支撑",
+          "text": "中帮设计给到脚踝稳稳支撑",
           "quote": "中帮设计给到脚踝稳稳支撑",
           "source_id": "S6",
           "polarity": "pro",
@@ -221,18 +214,9 @@
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "有复古慵懒感",
-          "quote": "有那种复古的感觉，很慵懒",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -242,54 +226,39 @@
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "高回弹+防滑耐磨",
-        "source_id": "S6"
-      },
-      "con": {
-        "quote": "正常选码情况下很快就会脚酸",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "外场实战耐磨抗造",
-        "source_id": "S6"
+        "quote": "适合水泥地，比较耐磨",
+        "source_id": "S12"
       },
       "con": {
-        "quote": "这个配色不耐磨的",
-        "source_id": "S7"
+        "quote": "这鞋底寿命还不长",
+        "source_id": "S8"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "宽脚高脚背偏平足慎选",
+      "text": "宽脚高脚背、偏平足慎选",
       "quote": "宽脚高脚背、偏平足慎选",
-      "source_id": "S8"
+      "source_id": "S10"
     },
     {
-      "text": "正常选码易脚酸，稍大感受好",
-      "quote": "尺码稍大情况下感受还好，正常选码情况下很快就会脚酸",
+      "text": "正常选码情况下很快就会脚酸",
+      "quote": "正常选码情况下很快就会脚酸",
       "source_id": "S1"
     }
   ],
   "best_for": [
-    "抓地",
-    "支撑",
-    "颜值"
+    "透气",
+    "支撑"
   ],
   "not_for": [
     "轻量"
   ],
   "caveats": [
-    "缓震",
     "耐磨"
   ],
   "sources": [
@@ -367,6 +336,30 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5898138",
+      "platform": "识货",
+      "author": "Zyllll_阿力",
+      "author_id": "",
+      "published_at": "2026-06",
+      "title": "学生党多巴胺球鞋集合｜宁子的多方位矩阵",
+      "chars": 313,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8347606?goodsId=8347606&qa=4402591",
+      "platform": "识货·讨论",
+      "author": "绮良良太彪了",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "识货讨论：穿着耐磨吗",
+      "chars": 135,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1kh4y1H7Bb",
       "platform": "B站",
       "author": "S凹麦",
@@ -378,7 +371,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1Sm4y1C7Y6",
       "platform": "B站",
       "author": "JYHchok锋",
@@ -390,7 +383,19 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5791117",
+      "platform": "识货",
+      "author": "小雷同学不懂鞋",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "李宁深藏不露❓外场克星一点不宣传",
+      "chars": 71,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5970842",
       "platform": "识货",
       "author": "蜗牛 投三分球",
@@ -402,7 +407,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5975311",
       "platform": "识货",
       "author": "蜗牛 投三分球",
@@ -414,7 +419,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6171347",
       "platform": "识货",
       "author": "Whynot30",
@@ -424,116 +429,122 @@
       "chars": 110,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8347606?goodsId=8347606&qa=4384449",
+      "platform": "识货·讨论",
+      "author": "青锦阁中仙poor",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "识货讨论：夏天打球透气性够吗？",
+      "chars": 100,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8347606?goodsId=8347606&qa=4397807",
+      "platform": "识货·讨论",
+      "author": "无壳海牛N9x8",
+      "author_id": "",
+      "published_at": "2025-11",
+      "title": "识货讨论：多次徒步后鞋面耐磨吗，支撑性还够吗？",
+      "chars": 113,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 9,
+    "verified_claims": 6,
     "dropped_claims": 2,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2386,
-      "completion_tokens": 870,
-      "total_tokens": 3256,
+      "prompt_tokens": 3120,
+      "completion_tokens": 844,
+      "total_tokens": 3964,
       "prompt_tokens_details": {
-        "cached_tokens": 1152
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 1234
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 1840
     },
-    "latency_ms": 3780,
+    "latency_ms": 3041,
     "verifier": {
       "ok": true,
-      "claims_checked": 10,
+      "claims_checked": 7,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 2178,
-        "completion_tokens": 333,
-        "total_tokens": 2511,
+        "prompt_tokens": 1323,
+        "completion_tokens": 243,
+        "total_tokens": 1566,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2050
+        "prompt_cache_miss_tokens": 1195
       },
-      "latency_ms": 1697,
+      "latency_ms": 1620,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说反伍3高回弹"
+          "polarity": "con",
+          "reason": "明确说反伍3有点重"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "正常选码脚酸"
+          "polarity": "pro",
+          "reason": "明确说反伍3耐磨"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说鞋子有点重"
+          "polarity": "pro",
+          "reason": "明确说反伍3耐磨抗造"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确外场耐磨抗造"
+          "polarity": "con",
+          "reason": "明确说鞋底寿命不长"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确适合水泥地耐磨"
+          "reason": "明确说透气够用"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "该配色不耐磨"
+          "polarity": "pro",
+          "reason": "明确说中帮支撑稳"
         },
         "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确防滑"
-        },
-        "c8": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确脚踝支撑"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称复古慵懒"
-        },
-        "c10": {
           "about_target": false,
           "entailed": false,
           "polarity": "neutral",
-          "reason": "标题指高帮版非目标"
+          "reason": "标题疑问句且指高帮版"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 4,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 1
+      "off_dim": 2,
+      "raw": 2
     },
-    "unknown_dims": 6,
-    "perf_claims": 5,
-    "covered_dims": 4,
+    "unknown_dims": 5,
+    "perf_claims": 4,
+    "covered_dims": 5,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "缓震",
     "包裹",
     "轻量",
-    "透气",
     "稳定",
     "颜值"
   ]

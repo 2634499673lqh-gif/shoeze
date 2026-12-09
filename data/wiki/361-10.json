@@ -7,7 +7,7 @@
     "big3 3.0",
     "big33.0"
   ],
-  "generated_at": "2026-12-08T08:44:57+0000",
+  "generated_at": "2026-12-09T03:15:03+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -15,14 +15,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "90acd97781d4467411fdd67350c6207ce238431adda06a9ae2e0972b34bde026",
+  "evidence_hash": "4b813245d9057550f9b60152d37ed67c4942d1c46e10568a7e3794b41e97cb69",
   "corpus": {
-    "sources": 6,
-    "chars": 4885,
+    "sources": 9,
+    "chars": 5203,
     "rich_sources": 6
   },
   "status": "ok",
-  "summary": "361°BIG3 3.0汇总 6 个真实来源、24 条可核验说法（覆盖 10/10 维）。优势：包裹、颜值。短板：轻量、透气。存在分歧：缓震、耐磨、抓地、支撑、稳定、回弹。",
+  "summary": "361°BIG3 3.0汇总 9 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：包裹、耐磨、支撑、回弹、颜值。短板：轻量、透气。存在分歧：缓震、抓地、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -32,7 +32,7 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "中底非常软弹，缓震极限高",
+          "text": "中底软弹，缓震极限高",
           "quote": "缓震极限非常高,是目前我穿的361度里头最软弹的",
           "source_id": "S3",
           "polarity": "pro",
@@ -48,7 +48,7 @@
           "kind": "perf"
         },
         {
-          "text": "中底偏软调教，适合中等体重",
+          "text": "中底偏软，适合中等体重",
           "quote": "中底方面选择了偏软的调教方案，个人认为适合中等体重的球友",
           "source_id": "S6",
           "polarity": "neutral",
@@ -66,24 +66,32 @@
       "label": "包裹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋面包裹锁定好，鞋楦宽容度高",
-          "quote": "前面的整个的锁定包括非常好,包括中断",
-          "source_id": "S3",
+          "text": "鞋楦宽容度高，宽脚瘦脚都能穿",
+          "quote": "鞋楦宽容度也比较高，故宽脚瘦脚都能穿",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         },
         {
-          "text": "鞋面填充充分，鞋带孔调节范围广",
-          "quote": "鞋面填充物较为充分，五对鞋带孔调节范围很广",
-          "source_id": "S6",
+          "text": "包裹贴合，鞋面锁定好",
+          "quote": "包裹确实属于361的鞋里最贴合我的脚型的了",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "fit"
+        },
+        {
+          "text": "鞋楦进步，包裹锁定好",
+          "quote": "整个鞋面再也不是有一个大收纸,这么空旷的感受",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
         }
       ],
       "coverage": "weak",
@@ -113,12 +121,12 @@
     "lightweight": {
       "label": "轻量",
       "level": "negative",
-      "confidence": 0.7,
+      "confidence": 0.6,
       "consensus": "3 个来源一致偏负面（另有 1 条中性）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "43码单只440克，重量控制一般",
+          "text": "43码单只440克，重量偏大",
           "quote": "原鞋单支43码,重量440克",
           "source_id": "S2",
           "polarity": "neutral",
@@ -126,7 +134,7 @@
           "kind": "perf"
         },
         {
-          "text": "44码单只465克，作为后卫鞋偏重",
+          "text": "44码单只465克，作为后卫鞋不合格",
           "quote": "44码单只重量465克，作为一双定位是后卫鞋的鞋款",
           "source_id": "S5",
           "polarity": "con",
@@ -134,7 +142,7 @@
           "kind": "perf"
         },
         {
-          "text": "425g作为后卫鞋略沉但可接受",
+          "text": "425克作为后卫鞋偏重",
           "quote": "425g,420g作为后卫鞋来说它可能缠了点",
           "source_id": "S3",
           "polarity": "con",
@@ -150,33 +158,25 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "外底橡胶耐磨程度中等偏上",
+          "text": "外底橡胶耐磨中等偏上",
           "quote": "外底橡胶的耐磨程度中等偏上",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "鞋底橡胶硬度中等，发力处磨损加剧",
-          "quote": "鞋底橡胶 硬度中等。由于这种刻槽的设计。虽然提升了前掌的中底脚感。但是同样加剧了重点。发力出的磨损情况",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.9,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -187,7 +187,7 @@
       "claims": [
         {
           "text": "鞋面透气表现一般",
-          "quote": "倒是这个看起来像网纱的鞋面。透气表现却显得一般",
+          "quote": "透气表现却显得一般",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
@@ -224,7 +224,7 @@
           "kind": "perf"
         },
         {
-          "text": "水晶底防滑一点问题没有",
+          "text": "水晶底防滑没问题",
           "quote": "鞋底别看是水晶键我这款,防滑一点问题没有",
           "source_id": "S3",
           "polarity": "pro",
@@ -232,7 +232,7 @@
           "kind": "perf"
         },
         {
-          "text": "室内场抓地十分优秀",
+          "text": "室内场抓地优秀",
           "quote": "抓地在室内场十分优秀",
           "source_id": "S6",
           "polarity": "pro",
@@ -250,7 +250,7 @@
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
@@ -262,12 +262,12 @@
           "kind": "fit"
         },
         {
-          "text": "中底内侧无足弓上翻硬质支撑",
-          "quote": "中底结构内侧没有足弓上翻的硬质支撑",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "抗扭没问题，有TPU补强",
+          "quote": "整个鞋的抗泳没有问题",
+          "source_id": "S3",
+          "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -298,8 +298,8 @@
       "label": "稳定",
       "level": "mixed",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 3,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "力线板正，足弓支撑够用",
@@ -310,57 +310,51 @@
           "kind": "fit"
         },
         {
-          "text": "中底软且落差小，对稳定力线帮助不大",
-          "quote": "但是呢它前后落差68毫米再加上中底又这么软。这个其实对稳定立线又没有更多的帮助了",
+          "text": "中底软且落差大，对稳定力线帮助不大",
+          "quote": "这个其实对稳定立线又没有更多的帮助了",
           "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "缓震材料全包，无立线不稳定因素",
-          "quote": "这回把整个缓震材料全部包在里面,再也不会有立线不稳定的这个因素",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.75,
-      "single_source": false
+      "trust_weight": 2.0,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "提供了侧向的抓地稳定型。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌启动不拖沓，反馈紧跟速度",
-          "quote": "但偏软的脚感并不会使得前掌启动过于拖沓，鞋子在反馈上能够紧跟球员的速度",
+          "text": "前掌启动不拖沓，反馈跟得上速度",
+          "quote": "偏软的脚感并不会使得前掌启动过于拖沓",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "材料回弹响应不是很快",
-          "quote": "但是材料回弹响应不是很快",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.9,
-      "single_source": false
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -370,7 +364,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋型设计巨帅，颜值高",
+          "text": "鞋型设计帅，大LOGO有速度感",
           "quote": "BIG3 3.0的鞋型设计巨帅好吗！",
           "source_id": "S5",
           "polarity": "pro",
@@ -378,7 +372,7 @@
           "kind": "perf"
         },
         {
-          "text": "外形秀气，大logo设计流畅",
+          "text": "外形秀气，设计流畅",
           "quote": "外形秀气，性能够用",
           "source_id": "S6",
           "polarity": "pro",
@@ -408,19 +402,6 @@
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "durability",
-      "topic": "耐磨",
-      "pro": {
-        "quote": "外底橡胶的耐磨程度中等偏上",
-        "source_id": "S6"
-      },
-      "con": {
-        "quote": "鞋底橡胶 硬度中等。由于这种刻槽的设计。虽然提升了前掌的中底脚感。但是同样加剧了重点。发力出的磨损情况",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
       "dim": "grip",
       "topic": "抓地",
       "pro": {
@@ -434,19 +415,6 @@
       "note": "同一来源前后说法不一"
     },
     {
-      "dim": "support",
-      "topic": "支撑",
-      "pro": {
-        "quote": "足弓支撑够用，但更适合于正常足弓的球友",
-        "source_id": "S6"
-      },
-      "con": {
-        "quote": "中底结构内侧没有足弓上翻的硬质支撑",
-        "source_id": "S2"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
       "dim": "stability",
       "topic": "稳定",
       "pro": {
@@ -454,21 +422,8 @@
         "source_id": "S6"
       },
       "con": {
-        "quote": "但是呢它前后落差68毫米再加上中底又这么软。这个其实对稳定立线又没有更多的帮助了",
+        "quote": "这个其实对稳定立线又没有更多的帮助了",
         "source_id": "S2"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "bounce",
-      "topic": "回弹",
-      "pro": {
-        "quote": "但偏软的脚感并不会使得前掌启动过于拖沓，鞋子在反馈上能够紧跟球员的速度",
-        "source_id": "S6"
-      },
-      "con": {
-        "quote": "但是材料回弹响应不是很快",
-        "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -480,13 +435,8 @@
       "source_id": "S3"
     },
     {
-      "text": "适合宽脚、普通脚和瘦脚",
-      "quote": "包裹和鞋楦宽容度很高,适合宽脚,普通脚和斩脚",
-      "source_id": "S2"
-    },
-    {
-      "text": "正常足弓且脚踝力量强者适合",
-      "quote": "这双鞋适合正常足弓且脚踝力量强的篮球爱好者",
+      "text": "适合正常足弓，低足弓或高足弓不太适合",
+      "quote": "但凡你是低足弓或者是高足弓立线不是正的",
       "source_id": "S2"
     },
     {
@@ -497,6 +447,9 @@
   ],
   "best_for": [
     "包裹",
+    "耐磨",
+    "支撑",
+    "回弹",
     "颜值"
   ],
   "not_for": [
@@ -505,11 +458,8 @@
   ],
   "caveats": [
     "缓震",
-    "耐磨",
     "抓地",
-    "支撑",
-    "稳定",
-    "回弹"
+    "稳定"
   ],
   "sources": [
     {
@@ -583,40 +533,77 @@
       "chars": 608,
       "rich": true,
       "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1582802?goodsId=1582802&qa=1149045",
+      "platform": "识货·讨论",
+      "author": "寧波彭于晏",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "识货讨论：买了一个礼拜了，有想买的可以问我",
+      "chars": 100,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1582802?goodsId=1582802&qa=1231312",
+      "platform": "识货·讨论",
+      "author": "鹿geigei",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "识货讨论：两个月了不懂来问",
+      "chars": 77,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1582802?goodsId=1582802&qa=2272354",
+      "platform": "识货·讨论",
+      "author": "七夏_she9u9iDQ5t7",
+      "author_id": "",
+      "published_at": "2023-05",
+      "title": "识货讨论：晴空买了一年，什么都知道，问点正常的",
+      "chars": 141,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 24,
-    "dropped_claims": 0,
+    "verified_claims": 22,
+    "dropped_claims": 2,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3989,
-      "completion_tokens": 1755,
-      "total_tokens": 5744,
+      "prompt_tokens": 4377,
+      "completion_tokens": 1631,
+      "total_tokens": 6008,
       "prompt_tokens_details": {
-        "cached_tokens": 2944
+        "cached_tokens": 3328
       },
-      "prompt_cache_hit_tokens": 2944,
-      "prompt_cache_miss_tokens": 1045
+      "prompt_cache_hit_tokens": 3328,
+      "prompt_cache_miss_tokens": 1049
     },
-    "latency_ms": 6198,
+    "latency_ms": 5454,
     "verifier": {
       "ok": true,
       "claims_checked": 24,
-      "dropped": 0,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 14980,
-        "completion_tokens": 827,
-        "total_tokens": 15807,
+        "prompt_tokens": 14858,
+        "completion_tokens": 853,
+        "total_tokens": 15711,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 14596
+        "prompt_cache_miss_tokens": 14474
       },
-      "latency_ms": 5032,
+      "latency_ms": 4940,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说目标鞋软弹缓震高"
+          "reason": "明确说BIG3 3.0软弹缓震高"
         },
         "c2": {
           "about_target": true,
@@ -628,147 +615,147 @@
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "描述偏软调教及适合体重"
+          "reason": "偏软调教适合中等体重"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说锁定包裹好"
+          "reason": "鞋楦宽容宽瘦脚可穿"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述填充与鞋带孔"
+          "reason": "包裹最贴合脚型"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅陈述重量数据"
+          "polarity": "pro",
+          "reason": "鞋面不再空旷锁定好"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说重量不合格偏重"
+          "polarity": "neutral",
+          "reason": "仅陈述440克重量"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "说后卫鞋略沉"
+          "reason": "465克后卫鞋不合格"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接说耐磨中等偏上"
+          "polarity": "con",
+          "reason": "425克后卫鞋偏重"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "指出发力处磨损加剧"
+          "polarity": "pro",
+          "reason": "耐磨中等偏上"
         },
         "c11": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "明确说目标鞋透气一般"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文仅说硬度中等，未提磨损"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "干净地面抓地没问题"
+          "polarity": "con",
+          "reason": "引文明确透气一般"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "纵向抓地不靠谱"
+          "polarity": "pro",
+          "reason": "引文支持干净地面抓地好"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "水晶底防滑没问题"
+          "polarity": "con",
+          "reason": "引文明确纵向抓地不靠谱"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "室内抓地十分优秀"
+          "reason": "引文称防滑没问题"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "足弓支撑够用"
+          "reason": "引文称室内抓地优秀"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "内侧无足弓上翻支撑"
+          "polarity": "pro",
+          "reason": "引文称足弓支撑够用"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "力线板正支撑够用"
+          "reason": "引文称抗扭没问题"
         },
         "c19": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "软且落差小不利稳定"
+          "polarity": "pro",
+          "reason": "引文称力线板正"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "全包无立线不稳定"
+          "polarity": "con",
+          "reason": "引文称对稳定力线无帮助"
         },
         "c21": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说前掌启动不拖沓反馈紧跟"
+          "reason": "引文明确说前掌启动不拖沓"
         },
         "c22": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "原文称材料回弹响应不快"
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文仅说反馈明显，未提澎湃"
         },
         "c23": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称鞋型巨帅颜值高"
+          "reason": "引文直接肯定鞋型帅"
         },
         "c24": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称外形秀气logo流畅"
+          "reason": "引文称外形秀气设计流畅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 16,
+      "perf": 13,
       "config": 3,
       "advice": 0,
-      "fit": 4,
+      "fit": 5,
       "comment": 0,
       "off_dim": 1,
-      "raw": 4
+      "raw": 5
     },
     "unknown_dims": 0,
-    "perf_claims": 16,
+    "perf_claims": 13,
     "covered_dims": 10,
     "thin_reason": null
   },

@@ -9,7 +9,7 @@
     "驭帅 13",
     "yushuai13"
   ],
-  "generated_at": "2026-12-08T08:47:38+0000",
+  "generated_at": "2026-12-09T03:13:38+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,26 +17,26 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "99f81e58d49fbb439fefb5cecbd0e65ecdb803e99a69075404a85ef7fab54358",
+  "evidence_hash": "a6c198ff4d8bff75a3324ce79a99b1709a9ca0395e2d73b3e26af144d6d7f90d",
   "corpus": {
-    "sources": 13,
-    "chars": 3069,
-    "rich_sources": 9
+    "sources": 18,
+    "chars": 4044,
+    "rich_sources": 12
   },
   "status": "ok",
-  "summary": "李宁驭帅13䨻汇总 13 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：轻量、支撑、稳定、颜值。短板：耐磨。存在分歧：缓震、包裹、抓地。",
+  "summary": "李宁驭帅13䨻汇总 18 个真实来源、22 条可核验说法（覆盖 9/10 维）。优势：缓震、轻量、支撑、稳定、颜值。短板：耐磨。存在分歧：包裹、抓地、回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 3,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "高配䨻韧弹，脚感顶级",
+          "text": "高配䨻顶级脚感，韧弹代表",
           "quote": "高配䨻顶级脚感！篮球领域最重要的是韧弹而不是软！高配䨻就是韧弹的代表作。",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -48,14 +48,6 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "䨻偏硬，轻体重慎选",
-          "quote": "很硬的䨻，轻体重慎选",
-          "source_id": "S9",
-          "polarity": "con",
-          "verified": true,
-          "kind": "advice"
         }
       ],
       "coverage": "known",
@@ -66,13 +58,29 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "包裹优秀",
+          "text": "编织鞋面强度与极致包裹，对宽脚友好",
+          "quote": "编织鞋面带来的强度与极致包裹，对宽脚非常友好",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "一体编织鞋面支撑防护优秀，内靴绑定不错",
+          "quote": "一体编织鞋面支撑、防护优秀，稳定可靠。再结合内靴设计，拉紧鞋带后绑定很不错。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "第一次上脚试穿包裹优秀",
           "quote": "第一次上脚试穿包裹优秀",
           "source_id": "S4",
           "polarity": "pro",
@@ -80,19 +88,37 @@
           "kind": "advice"
         },
         {
-          "text": "鞋面贴合不行，脚背空",
-          "quote": "鞋面贴合不行，就像你说的像个壳，脚背上完全是空的。",
+          "text": "前掌太宽，正常脚吃不住，鞋面贴合不行",
+          "quote": "前掌实在是太宽了 我正常脚完全吃不住，买小半码都没用。其次是鞋面贴合不行，就像你说的像个壳，脚背上完全是空的。",
           "source_id": "S5",
           "polarity": "con",
           "verified": true,
-          "kind": "fit"
+          "kind": "advice"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "买的第n双13䨻，个人感觉最近几年篮球鞋实战天花板，各个性能都是顶峰，比起这个全掌䨻，更吸引人的是编织鞋面带来的强度与极致包裹，对宽脚非常友好，放心入！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "但是脚踝和后跟就包裹很到位，基本可以锁定。",
+          "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -124,7 +150,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋底耐磨极差，像橡皮泥",
+          "text": "鞋底耐磨实在不敢恭维，比橡皮擦还橡皮擦",
           "quote": "鞋底耐磨实在不敢恭维，比橡皮擦还橡皮擦，橡皮泥？",
           "source_id": "S1",
           "polarity": "con",
@@ -132,9 +158,17 @@
           "kind": "perf"
         },
         {
-          "text": "外露䨻耐用性不足",
+          "text": "耐磨性没办法，橡皮擦都不是，是橡皮泥",
+          "quote": "耐磨性，真的没办法了。橡皮擦都不是，是橡皮泥了",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "外露䨻耐用性是缺陷",
           "quote": "13䨻的缺陷可能就是外露需的耐用性了",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
@@ -167,26 +201,26 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "抓地力差，能打球？",
-          "quote": "这抓地力，能打球[无语]？",
-          "source_id": "S4",
-          "polarity": "con",
+          "text": "新版本橡胶底适应各种场地，防滑抓地没问题",
+          "quote": "新版本这种橡胶底适应各种场地，防滑抓地没有问题！",
+          "source_id": "S9",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "抓地无敌舒服，有制动距离",
-          "quote": "抓地无敌舒服。13不是说它抓地多牢，它不是一脚抓死，而是有点滑动距离",
+          "text": "抓地无敌舒服，有滑动距离缓解冲击",
+          "quote": "抓地无敌舒服。13不是说它抓地多牢，它不是一脚抓死，而是有点滑动距离，这个距离又不是那种抓不住的滑，那点制动距离可以缓解",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "橡胶底防滑抓地没问题",
-          "quote": "新版本这种橡胶底适应各种场地，防滑抓地没有问题！",
-          "source_id": "S8",
-          "polarity": "pro",
+          "text": "抓地力差，能打球？",
+          "quote": "这抓地力，能打球[无语]？",
+          "source_id": "S4",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
@@ -200,14 +234,30 @@
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "一体编织鞋面支撑防护优秀",
+          "text": "一体编织鞋面支撑、防护优秀，稳定可靠",
           "quote": "一体编织鞋面支撑、防护优秀，稳定可靠。",
-          "source_id": "S8",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻设计很不错",
+          "quote": "防侧翻设计很不错。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "大碳板抗扭出色，刚性较强，力传导稳",
+          "quote": "大碳板抗扭出色，刚性较强。力传导很稳。",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -222,17 +272,25 @@
     "stability": {
       "label": "稳定",
       "level": "mixed",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
           "text": "防侧翻设计很不错",
           "quote": "防侧翻设计很不错。",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "大碳板抗扭出色，力传导稳",
+          "quote": "大碳板抗扭出色，刚性较强。力传导很稳。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -253,41 +311,40 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
-      "raw_evidence": [
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "篮球领域最重要的是韧弹而不是软！",
-          "source_id": "S8",
+          "text": "高配䨻韧弹代表作",
+          "quote": "高配䨻就是韧弹的代表作。",
+          "source_id": "S9",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "高配䨻就是韧弹的代表作。",
-          "source_id": "S8",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "text": "中底回弹反馈不行",
+          "quote": "13beng珠光紫的中底回弹的反馈不行",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "外观惊艳",
@@ -296,38 +353,33 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "配色帅",
+          "quote": "这个鞋子配色真是帅。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "高配䨻顶级脚感！篮球领域最重要的是韧弹而不是软！高配䨻就是韧弹的代表作。",
-        "source_id": "S8"
-      },
-      "con": {
-        "quote": "很硬的䨻，轻体重慎选",
-        "source_id": "S9"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
-    {
       "dim": "containment",
       "topic": "包裹",
       "pro": {
-        "quote": "第一次上脚试穿包裹优秀",
-        "source_id": "S4"
+        "quote": "编织鞋面带来的强度与极致包裹，对宽脚非常友好",
+        "source_id": "S8"
       },
       "con": {
-        "quote": "鞋面贴合不行，就像你说的像个壳，脚背上完全是空的。",
+        "quote": "前掌实在是太宽了 我正常脚完全吃不住，买小半码都没用。其次是鞋面贴合不行，就像你说的像个壳，脚背上完全是空的。",
         "source_id": "S5"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -336,34 +388,53 @@
       "dim": "grip",
       "topic": "抓地",
       "pro": {
-        "quote": "抓地无敌舒服。13不是说它抓地多牢，它不是一脚抓死，而是有点滑动距离",
-        "source_id": "S6"
+        "quote": "新版本这种橡胶底适应各种场地，防滑抓地没有问题！",
+        "source_id": "S9"
       },
       "con": {
         "quote": "这抓地力，能打球[无语]？",
         "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "高配䨻就是韧弹的代表作。",
+        "source_id": "S9"
+      },
+      "con": {
+        "quote": "13beng珠光紫的中底回弹的反馈不行",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "前掌略宽，宽脚适配，瘦脚需厚袜或买小",
-      "quote": "前掌略宽，正常脚型尤其是宽脚非常适配。所以可以选择正常码，但脚瘦的朋友必须得穿很厚的袜子（或者酌情买小点）。",
-      "source_id": "S8"
+      "text": "前掌略宽，正常脚型尤其是宽脚非常适配，可选正常码",
+      "quote": "前掌略宽，正常脚型尤其是宽脚非常适配。所以可以选择正常码",
+      "source_id": "S9"
     },
     {
-      "text": "前掌太宽，正常脚吃不住，买小半码也没用",
+      "text": "脚瘦的朋友必须穿很厚的袜子或酌情买小点",
+      "quote": "脚瘦的朋友必须得穿很厚的袜子（或者酌情买小点）",
+      "source_id": "S9"
+    },
+    {
+      "text": "前掌太宽，正常脚吃不住，买小半码都没用",
       "quote": "前掌实在是太宽了 我正常脚完全吃不住，买小半码都没用。",
       "source_id": "S5"
     },
     {
       "text": "低帮偏大一码",
       "quote": "低帮偏大一码",
-      "source_id": "S8"
+      "source_id": "S9"
     }
   ],
   "best_for": [
+    "缓震",
     "轻量",
     "支撑",
     "稳定",
@@ -373,9 +444,9 @@
     "耐磨"
   ],
   "caveats": [
-    "缓震",
     "包裹",
-    "抓地"
+    "抓地",
+    "回弹"
   ],
   "sources": [
     {
@@ -464,6 +535,18 @@
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2159318",
+      "platform": "识货",
+      "author": "SCurry的爆米花",
+      "author_id": "",
+      "published_at": "2022-08",
+      "title": "驭帅13䨻",
+      "chars": 185,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2165568",
       "platform": "识货",
       "author": "印度包租公",
@@ -475,7 +558,19 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2199191",
+      "platform": "识货",
+      "author": "James教练",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "驭帅13䨻Low晶体上脚",
+      "chars": 401,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2359898",
       "platform": "识货",
       "author": "小光的球鞋",
@@ -487,7 +582,19 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1573980?goodsId=1573980&qa=1848302",
+      "platform": "识货·讨论",
+      "author": "森森哥",
+      "author_id": "",
+      "published_at": "2023-03",
+      "title": "识货讨论：实战半年 随便问 还有别吵了 pebax材料是法国阿克玛公司生产的peba材料 调的比一般的peba材料好一点 但是就那几个原子的区别就你那个b球技也",
+      "chars": 208,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV12J411m7u2",
       "platform": "B站",
       "author": "大特兰克斯-",
@@ -499,7 +606,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://www.bilibili.com/video/BV1CU4y177DN",
       "platform": "B站",
       "author": "福气帅气拱拱来",
@@ -511,7 +618,7 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1ET4y1d7ru",
       "platform": "B站",
       "author": "陆家嘴老斑鸠",
@@ -523,7 +630,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1qJ4m1J7Zc",
       "platform": "B站",
       "author": "喷气式螺旋象拔蚌",
@@ -533,143 +640,257 @@
       "chars": 183,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1573980?goodsId=1573980&qa=1260867",
+      "platform": "识货·讨论",
+      "author": "我1怎么了",
+      "author_id": "",
+      "published_at": "2022-11",
+      "title": "识货讨论：已穿1年 个人感觉国产最强 想问什么随便问",
+      "chars": 109,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S18",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1573980?goodsId=1573980&qa=1995048",
+      "platform": "识货·讨论",
+      "author": "武号位",
+      "author_id": "",
+      "published_at": "2023-08",
+      "title": "识货讨论：13䨻，14䨻都穿过，随便问",
+      "chars": 72,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 14,
-    "dropped_claims": 1,
+    "verified_claims": 22,
+    "dropped_claims": 8,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3130,
-      "completion_tokens": 1222,
-      "total_tokens": 4352,
+      "prompt_tokens": 4066,
+      "completion_tokens": 2052,
+      "total_tokens": 6118,
       "prompt_tokens_details": {
         "cached_tokens": 1536
       },
       "prompt_cache_hit_tokens": 1536,
-      "prompt_cache_miss_tokens": 1594
+      "prompt_cache_miss_tokens": 2530
     },
-    "latency_ms": 3890,
+    "latency_ms": 6153,
     "verifier": {
       "ok": true,
-      "claims_checked": 15,
-      "dropped": 1,
+      "claims_checked": 30,
+      "dropped": 8,
       "usage": {
-        "prompt_tokens": 5531,
-        "completion_tokens": 569,
-        "total_tokens": 6100,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 5275
+        "prompt_tokens": 11496,
+        "completion_tokens": 1047,
+        "total_tokens": 12543,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 11112
       },
-      "latency_ms": 3348,
+      "latency_ms": 4438,
       "verdicts": {
         "c1": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说13䨻高配韧弹顶级脚感"
+          "reason": "引文为低帮衍生款"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说13䨻惊喜缓震"
+          "reason": "直接肯定韧弹脚感"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论说13䨻很硬轻体重慎选"
+          "polarity": "pro",
+          "reason": "评论明确肯定缓震"
         },
         "c4": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说13䨻包裹优秀"
+          "reason": "引文为低帮衍生款"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论说13䨻鞋面贴合不行脚背空"
+          "polarity": "pro",
+          "reason": "直接肯定包裹宽脚友好"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说13䨻轻质重量"
+          "reason": "直接肯定鞋面支撑绑定"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论说13䨻鞋底耐磨极差"
+          "polarity": "pro",
+          "reason": "评论明确肯定包裹"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "原文说13䨻外露䨻耐用性缺陷"
+          "reason": "明确批评前掌宽贴合差"
         },
         "c9": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论说13䨻抓地力差"
+          "reason": "引文为低帮衍生款"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论说13䨻抓地舒服有制动距离"
+          "reason": "评论明确肯定轻质"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说该鞋橡胶底抓地没问题"
+          "polarity": "con",
+          "reason": "评论明确说目标鞋耐磨差"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接肯定鞋面支撑防护"
+          "polarity": "con",
+          "reason": "评论明确说目标鞋耐磨差"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "直接肯定防侧翻设计"
+          "polarity": "con",
+          "reason": "原文称外露䨻耐用性是缺陷"
         },
         "c14": {
-          "about_target": true,
+          "about_target": false,
           "entailed": false,
-          "polarity": "neutral",
-          "reason": "碳板抗扭非回弹维度"
+          "polarity": "con",
+          "reason": "引文指低帮晶体版非目标款"
         },
         "c15": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指低帮晶体版非目标款"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定橡胶底抓地"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论肯定13䨻抓地舒服"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论吐槽目标鞋抓地差"
+        },
+        "c19": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "引文指低帮晶体版非目标款"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定鞋面支撑防护"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说目标鞋防侧翻好"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接描述碳板抗扭"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "防侧翻好属稳定正面"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "碳板抗扭稳属稳定正面"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接称韧弹代表作"
+        },
+        "c26": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "说的是低帮晶体版非目标"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论称回弹反馈不行"
+        },
+        "c28": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
           "reason": "评论称外观惊艳"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接称配色帅"
+        },
+        "c30": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "说的是低帮晶体版非目标"
         }
       }
     },
     "claim_kinds": {
-      "perf": 10,
+      "perf": 15,
       "config": 0,
       "advice": 2,
       "fit": 1,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 4,
       "raw": 3
     },
-    "unknown_dims": 2,
-    "perf_claims": 10,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 15,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
     "透气"
   ]
 }

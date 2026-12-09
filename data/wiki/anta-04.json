@@ -4,7 +4,7 @@
   "brand": "安踏",
   "model": "狂潮4 Pro",
   "aliases": [],
-  "generated_at": "2026-12-04T08:55:07+0000",
+  "generated_at": "2026-12-09T03:19:04+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,7 +19,7 @@
     "rich_sources": 5
   },
   "status": "ok",
-  "summary": "安踏狂潮4 Pro汇总 6 个真实来源、7 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹。",
+  "summary": "安踏狂潮4 Pro汇总 6 个真实来源、8 条可核验说法（覆盖 7/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -59,7 +59,7 @@
           "kind": "off_dim"
         },
         {
-          "text": "Pro版未出现普通版卷边问题",
+          "text": "Pro版未出现普通版的卷边问题",
           "quote": "普通版上诟病的这个卷边，我是没有在这双pro上出现过了",
           "source_id": "S5",
           "polarity": "pro",
@@ -240,15 +240,24 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "质感和颜值很不错",
+          "quote": "在质感和颜值这一块确实很不错",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     }
   },
@@ -256,17 +265,17 @@
   "fit_notes": [
     {
       "text": "正码选择，后跟稍有滑动",
-      "quote": "包裹方面还是正码选择后跟稍微有滑动情况",
+      "quote": "首先包裹方面还是正码选择后跟稍微有滑动情况",
       "source_id": "S5"
     },
     {
-      "text": "有驾驭门槛，挑脚型",
-      "quote": "但有驾驭门槛，而且挑脚型",
+      "text": "有驾驭门槛且挑脚型",
+      "quote": "但有驾驭门槛，而且挑脚型！",
       "source_id": "S3"
     },
     {
-      "text": "对腿部力量有要求，力量不足会板脚",
-      "quote": "对腿部力量有要求就像14䨻和CJ1力量不敢就会感觉板脚",
+      "text": "宽脚不推荐",
+      "quote": "普通版我正常脚都夹脚，宽脚真心不推荐",
       "source_id": "S3"
     }
   ],
@@ -276,7 +285,8 @@
     "抓地",
     "支撑",
     "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
   "not_for": [],
   "caveats": [],
@@ -290,7 +300,8 @@
       "published_at": "2023-01",
       "title": "劣势变优势，体验峰回路转 狂潮4PRO 来啦",
       "chars": 180,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -301,7 +312,8 @@
       "published_at": "2023-02",
       "title": "【亚当球鞋】PRO同样不能打 升级仅限强度 安踏狂潮4 PRO 实战测评",
       "chars": 217,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -312,7 +324,8 @@
       "published_at": "2023-02",
       "title": "遇强则强！狂潮4pro实战如何?适合哪些人？",
       "chars": 213,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -323,7 +336,8 @@
       "published_at": "2022-12",
       "title": "什么叫草根篮球天花板啊～安踏狂潮4Pro野球帝联名开箱｜作为姗姗来迟的狂潮4Pro首发配色，这双与野球帝的联名方方面面都可以说是国内草根篮球天花板之间的合作了！为什么选择野球帝来联名，我们觉得DDDD自不用多说，看完这双鞋你就懂了！ 这次的",
       "chars": 595,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -334,7 +348,8 @@
       "published_at": "2023-10",
       "title": "狂潮4 Pro实战测评：侧向很硬，缓震OK",
       "chars": 283,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -345,88 +360,90 @@
       "published_at": "2023-01",
       "title": "狂潮4pro初测实战感受，碳板拯救一切！",
       "chars": 85,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
-    "dropped_claims": 1,
+    "verified_claims": 8,
+    "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1877,
-      "completion_tokens": 888,
-      "total_tokens": 2765,
+      "prompt_tokens": 1961,
+      "completion_tokens": 883,
+      "total_tokens": 2844,
       "prompt_tokens_details": {
-        "cached_tokens": 896
+        "cached_tokens": 1664
       },
-      "prompt_cache_hit_tokens": 896,
-      "prompt_cache_miss_tokens": 981
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 297
     },
-    "latency_ms": 2648,
+    "latency_ms": 2864,
     "verifier": {
       "ok": true,
       "claims_checked": 8,
-      "dropped": 1,
+      "dropped": 0,
       "usage": {
         "prompt_tokens": 2347,
-        "completion_tokens": 260,
-        "total_tokens": 2607,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2219
+        "completion_tokens": 284,
+        "total_tokens": 2631,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 1707
       },
-      "latency_ms": 1140,
+      "latency_ms": 1390,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说缓震OK"
+          "reason": "引文明确说缓震非常ok"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文直接支持鞋面强度高"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文明确Pro未出现卷边"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文直接支持抓地稳"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文直接说足弓支撑还可以"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文直接支持安全感足"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持"
+          "reason": "引文直接说弹射感明显"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论非测评正文"
+          "reason": "评论明确说颜值质感不错"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 5,
       "config": 0,
       "advice": 0,
       "fit": 1,
@@ -434,14 +451,13 @@
       "off_dim": 2,
       "raw": 4
     },
-    "unknown_dims": 3,
-    "perf_claims": 4,
-    "covered_dims": 7,
+    "unknown_dims": 2,
+    "perf_claims": 5,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
     "轻量",
-    "透气",
-    "颜值"
+    "透气"
   ]
 }

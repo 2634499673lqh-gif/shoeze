@@ -8,7 +8,7 @@
     "毒牙 3",
     "毒牙3.0"
   ],
-  "generated_at": "2026-12-03T08:45:42+0000",
+  "generated_at": "2026-12-09T03:19:22+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -23,12 +23,12 @@
     "rich_sources": 4
   },
   "status": "ok",
-  "summary": "中乔体育毒牙3.0汇总 6 个真实来源、5 条可核验说法（覆盖 3/10 维）。优势：抓地、颜值。存在分歧：缓震。",
+  "summary": "中乔体育毒牙3.0汇总 6 个真实来源、6 条可核验说法（覆盖 3/10 维）。优势：抓地、颜值。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
@@ -51,9 +51,9 @@
       ],
       "coverage": "conflict",
       "source_count": 2,
-      "single_source": false,
       "authors": 2,
-      "trust_weight": 1.5
+      "trust_weight": 1.5,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -64,6 +64,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -74,9 +76,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -87,9 +87,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "durability": {
       "label": "耐磨",
@@ -100,9 +100,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -113,9 +113,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -135,9 +135,9 @@
       ],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
@@ -148,6 +148,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -158,9 +160,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "stability": {
       "label": "稳定",
@@ -171,9 +171,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "bounce": {
       "label": "回弹",
@@ -184,9 +184,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
@@ -196,7 +196,15 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "设计很帅，后跟牙齿配青色像竹叶青",
+          "text": "设计比毒牙3PRO高一筹",
+          "quote": "单论设计，毒牙3确实比毒牙3PRO高一筹",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "设计很帅，牙齿与青色搭配有竹叶青感",
           "quote": "毒牙3的设计个人感觉真的很帅，尤其是后面的牙齿，和青色搭配起来给人竹叶青的感觉",
           "source_id": "S4",
           "polarity": "pro",
@@ -214,9 +222,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     }
   },
   "controversies": [
@@ -248,98 +256,102 @@
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1MC4y177PY",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2023-11",
       "title": "毒牙3.0实战测评！宽脚后卫实战口粮好鞋！",
       "chars": 321,
       "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1yT421r7SM",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2024-07",
       "title": "【布拉格方程】中乔毒牙3.0『实战体验分享』｜吹爆它！近几个月最给我惊喜的球鞋！",
       "chars": 222,
       "rich": true,
-      "author": "布拉格方程0",
-      "author_id": "226360766"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1mpCUYeE9A",
       "platform": "B站",
+      "author": "叶全错_球鞋显V镜",
+      "author_id": "53432014",
       "published_at": "2024-10",
       "title": "毒牙3这双实战篮球鞋是我之前错过的“小宝藏”鞋款！这个性价比可以冲了！",
       "chars": 209,
       "rich": true,
-      "author": "叶全错_球鞋显V镜",
-      "author_id": "53432014"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV14xzvYnEoi",
       "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
       "published_at": "2024-11",
       "title": "毒牙3&PRO3对比测评｜究竟是什么造成销量的差距",
       "chars": 223,
       "rich": true,
-      "author": "高胜禹Jammy",
-      "author_id": "454017630"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV1K2ehekEw2",
       "platform": "B站",
+      "author": "球鞋榨汁机1991",
+      "author_id": "82575023",
       "published_at": "2024-07",
       "title": "毒牙3实战分享，穿第二场就已经脱胶了",
       "chars": 109,
       "rich": false,
-      "author": "球鞋榨汁机1991",
-      "author_id": "82575023"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV17MX9YQELU",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2025-03",
       "title": "【布拉格方程】中乔毒牙3.5｜3.0对比｜耐磨依旧是问题！",
       "chars": 111,
       "rich": false,
-      "author": "布拉格方程0",
-      "author_id": "226360766"
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
+    "verified_claims": 6,
     "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1603,
-      "completion_tokens": 643,
-      "total_tokens": 2246,
+      "prompt_tokens": 1687,
+      "completion_tokens": 690,
+      "total_tokens": 2377,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1408
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1603
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 279
     },
-    "latency_ms": 2084,
+    "latency_ms": 2187,
     "verifier": {
       "ok": true,
-      "claims_checked": 6,
+      "claims_checked": 7,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 1430,
-        "completion_tokens": 212,
-        "total_tokens": 1642,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1430
+        "prompt_tokens": 1644,
+        "completion_tokens": 241,
+        "total_tokens": 1885,
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 876
       },
-      "latency_ms": 958,
+      "latency_ms": 1408,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -363,25 +375,31 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接说摩擦力相当不错"
+          "reason": "直接说摩擦力不错"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确夸毒牙3设计帅"
+          "reason": "设计比PRO高一筹"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说德古拉配色好看"
+          "reason": "设计帅有竹叶青感"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "德古拉配色好看"
         }
       }
     },
     "claim_kinds": {
       "perf": 3,
-      "config": 1,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,

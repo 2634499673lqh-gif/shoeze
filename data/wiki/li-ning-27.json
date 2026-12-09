@@ -9,7 +9,7 @@
     "all city 10",
     "ac10"
   ],
-  "generated_at": "2026-12-08T08:33:49+0000",
+  "generated_at": "2026-12-09T03:08:46+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,67 +17,175 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "4d53aeb7ef394d5c44378b18f02850dbaaaee9cdaba61349d718952d372168ca",
+  "evidence_hash": "cf59e18a48369533bf4a31e87bb64c04b97c7e4a7d1fe57d001cc41b814c6aae",
   "corpus": {
-    "sources": 15,
-    "chars": 2862,
-    "rich_sources": 9
+    "sources": 21,
+    "chars": 7378,
+    "rich_sources": 14
   },
   "status": "ok",
-  "summary": "李宁全城10汇总 15 个真实来源、16 条可核验说法（覆盖 8/10 维）。优势：缓震、轻量、抓地、颜值。短板：稳定。存在分歧：包裹、耐磨、支撑。",
+  "summary": "李宁全城10汇总 21 个真实来源、27 条可核验说法（覆盖 10/10 维）。优势：轻量、抓地、稳定、回弹、颜值。短板：透气。存在分歧：缓震、包裹、耐磨、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "后跟缓震相比九代从差强人意到OK",
-          "quote": "后跟缓震在我这从差强人意到OK了",
+          "text": "中轻体重缓震够用，极限高",
+          "quote": "对于体重中等到偏轻的人来说是完全够用的,极限也很高",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "后跟一半李宁云，大体重可能踩穿",
+          "quote": "后跟还有一半是李宁云,大体中如果用纯厚跟剧烈杂地的话,可能会觉得缓震极限不足,有可能被踩穿",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟缓震比上一代有所提升",
+          "quote": "后根的缓震效果比上一代有所提升",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟缓震极限不足，外线够用",
+          "quote": "后跟缓震极限的不足。不过对于外线球员够用",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "初期包裹舒适性不如前作",
+          "quote": "出期包裹的舒适性不如前座",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "领口变大填充少，初期不跟脚",
+          "quote": "领口变大了,填充也变少了,导致出期会有不跟脚的情况",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "包裹随实战次数明显下降",
+          "quote": "鞋面的包裹体会随着实战次数的地增出现明显的下降",
           "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌两侧和上方贴合好",
+          "quote": "无论是前掌的两侧还是上方都能很好的贴合你的前掌",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
     },
-    "containment": {
-      "label": "包裹",
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "42码单只389克，非常轻质",
+          "quote": "42码的单车重量。经我测量下来是389克。非常轻质",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "单只重量控制在390克以内",
+          "quote": "单置重量被控制在了390克以内",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "比上一代减重超过10%",
+          "quote": "与上一代相比,减重超过了10%",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
       "level": "mixed",
       "confidence": 0.4,
       "consensus": "3 个来源说法不一（1 正 / 2 负）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌两侧和上方贴合很好",
-          "quote": "无论是前掌的两侧还是上方都能很好的贴合你的前掌",
-          "source_id": "S7",
+          "text": "存在开胶问题",
+          "quote": "第一个就是开胶 弯折点",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "塑胶地三个月发力点磨损严重",
+          "quote": "我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "非常耐磨",
+          "quote": "非常耐磨",
+          "source_id": "S12",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "脚踝填充物实打实少了",
-          "quote": "脚踝填充物是实打实的少了",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "刚开始觉得掉跟",
-          "quote": "刚开始觉得掉跟",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -86,18 +194,18 @@
       "trust_weight": 0.9,
       "single_source": true
     },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
       "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "相比九代重量变轻",
-          "quote": "和九代（无眠）相比重量变轻了",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "透气性一般，不适合炎夏",
+          "quote": "鞋子透气性一般，并不是很适合炎炎夏日",
+          "source_id": "S11",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
@@ -105,71 +213,28 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 3,
-      "claims": [
-        {
-          "text": "非常耐磨",
-          "quote": "非常耐磨",
-          "source_id": "S8",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "塑胶地三个月发力点磨损严重",
-          "quote": "全城10其实不怎么耐磨，我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
-          "source_id": "S5",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "长测出现开胶问题",
-          "quote": "第一个就是开胶 弯折点",
-          "source_id": "S3",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.65,
-      "single_source": false
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地从头到尾没有任何问题",
+          "text": "抓地性能近年李宁鞋中数一数二",
+          "quote": "属于属二的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "抓地从头到尾没有问题",
           "quote": "抓地从头到尾没有任何问题",
-          "source_id": "S3",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -183,31 +248,31 @@
     },
     "support": {
       "label": "支撑",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "足弓处贴合很不错",
-          "quote": "足弓处的贴合也做的很不错",
-          "source_id": "S7",
+          "text": "鞋面支撑强度对作者打法没问题",
+          "quote": "鞋面材料的支撑和强度对于我的打发计算来说是毫无问题的",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         },
         {
-          "text": "足弓支撑没了",
-          "quote": "我非常喜欢的足弓支撑也没了",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "足弓支撑初期明显，穿开后减弱",
+          "quote": "来自鞋面的足弓支撑就会弱上不少",
+          "source_id": "S1",
+          "polarity": "neutral",
           "verified": true,
           "kind": "fit"
         },
         {
           "text": "足弓支撑不够",
           "quote": "足弓支撑不够",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "fit"
@@ -217,10 +282,86 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true,
+      "single_source": true
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "防侧翻对比上一代明显进步",
+          "quote": "防侧翻对比上一代有明显的进步",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "支撑稳定性完全过关",
+          "quote": "整体的支撑稳定性是完全过关的",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "防侧翻和抗扭都很出色",
+          "quote": "鞋子的防侧翻和抗扭都很出色",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.65,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "全掌䨻脚感和场地感兼得",
+          "quote": "唯一坚骨 蹦脚感和场地感",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "前后掌过渡舒服",
+          "quote": "前后掌的过渡也非常舒服",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
       "raw_evidence": [
         {
-          "quote": "第一个就是开胶 弯折点 第二个就是强度下降 就这两个问题比较重要 ！",
+          "quote": "第二次就觉得要怎么脚趾可以在里面弹钢琴了。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "而李宁云的使用并不只在后根下层,通过主层拆解可以获支,李宁云在中底四周形成了一个大包围,从下往上拖住了这块蹦轻弹材料。",
           "source_id": "S3",
           "polarity": "pro",
           "kind": "raw",
@@ -229,68 +370,25 @@
         }
       ]
     },
-    "stability": {
-      "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "前掌弯折受阻",
-          "quote": "依样画葫芦就导致前掌弯折受阻",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "稍微有点内扣",
-          "quote": "还有就是稍微有点内扣",
-          "source_id": "S5",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
     "looks": {
       "label": "颜值",
-      "level": "positive",
+      "level": "negative",
       "confidence": 0.4,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "颜值担当",
-          "quote": "颜值担当",
-          "source_id": "S8",
+          "text": "造型配棉花糖配色让人心动",
+          "quote": "造型配棉花糖这样一个配色。确实让人很心动",
+          "source_id": "S2",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
         },
         {
-          "text": "浅薄荷绿太治愈",
-          "quote": "浅薄荷绿太治愈了",
-          "source_id": "S9",
+          "text": "鞋面设计亮眼，上脚好搭",
+          "quote": "鞋面设计非常亮眼，充满了电影中像素游戏的元素。上脚好搭衣服",
+          "source_id": "S11",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -300,20 +398,43 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.9,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这双全城10基本上是一双跟驭帅系列相差不大的团队鞋款，主打的也是水桶鞋的一个概念。",
+          "source_id": "S9",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "对于体重中等到偏轻的人来说是完全够用的,极限也很高",
+        "source_id": "S1"
+      },
+      "con": {
+        "quote": "后跟还有一半是李宁云,大体中如果用纯厚跟剧烈杂地的话,可能会觉得缓震极限不足,有可能被踩穿",
+        "source_id": "S1"
+      },
+      "note": "同一来源前后说法不一"
+    },
     {
       "dim": "containment",
       "topic": "包裹",
       "pro": {
         "quote": "无论是前掌的两侧还是上方都能很好的贴合你的前掌",
-        "source_id": "S7"
+        "source_id": "S8"
       },
       "con": {
-        "quote": "脚踝填充物是实打实的少了",
-        "source_id": "S2"
+        "quote": "出期包裹的舒适性不如前座",
+        "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -322,11 +443,11 @@
       "topic": "耐磨",
       "pro": {
         "quote": "非常耐磨",
-        "source_id": "S8"
+        "source_id": "S12"
       },
       "con": {
-        "quote": "全城10其实不怎么耐磨，我就在学校那种塑胶地打了三个月，发力点就已经剩下不到一毫米了",
-        "source_id": "S5"
+        "quote": "第一个就是开胶 弯折点",
+        "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -334,38 +455,50 @@
       "dim": "support",
       "topic": "支撑",
       "pro": {
-        "quote": "足弓处的贴合也做的很不错",
-        "source_id": "S7"
+        "quote": "鞋面材料的支撑和强度对于我的打发计算来说是毫无问题的",
+        "source_id": "S2"
       },
       "con": {
-        "quote": "我非常喜欢的足弓支撑也没了",
-        "source_id": "S2"
+        "quote": "足弓支撑不够",
+        "source_id": "S6"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "拉紧鞋带会压脚背，多打几场好转",
-      "quote": "拉紧了确实有压脚背的现象 多打了几场就好了",
+      "text": "适合正常及偏窄脚型",
+      "quote": "适合脚型正常以及偏窄的选手",
       "source_id": "S3"
     },
     {
-      "text": "两侧夹脚确实存在",
-      "quote": "两侧夹脚是确实有的",
-      "source_id": "S5"
+      "text": "大宽脚建议退避",
+      "quote": "但是大宽脚全退",
+      "source_id": "S1"
+    },
+    {
+      "text": "宽脚可能小拇指外侧挤脚",
+      "quote": "但有些宽脚人反应小拇指外侧挤脚",
+      "source_id": "S11"
+    },
+    {
+      "text": "不偏码，正码购入",
+      "quote": "鞋子不偏码，正码购入即可",
+      "source_id": "S11"
     }
   ],
   "best_for": [
-    "缓震",
     "轻量",
     "抓地",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [
-    "稳定"
+    "透气"
   ],
   "caveats": [
+    "缓震",
     "包裹",
     "耐磨",
     "支撑"
@@ -379,9 +512,9 @@
       "author_id": "177699597",
       "published_at": "2022-01",
       "title": "【ENZO】全城10深度实战测评——更纯粹的实战设定 但也有离谱的小问题",
-      "chars": 429,
+      "chars": 1561,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -391,12 +524,24 @@
       "author_id": "454017630",
       "published_at": "2022-01",
       "title": "李宁全城10实战测评：我凭什么要当韭菜？",
-      "chars": 340,
+      "chars": 1413,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Sq4y1C7vn",
+      "platform": "B站",
+      "author": "快传体育",
+      "author_id": "397486575",
+      "published_at": "2022-01",
+      "title": "快传拆解｜韦德全城10拆解报告",
+      "chars": 1287,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1kq4y1h74s",
       "platform": "B站",
       "author": "爱打球的老师",
@@ -408,7 +553,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1p341157Pi",
       "platform": "B站",
       "author": "S凹麦",
@@ -420,7 +565,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/video/BV19P4y1k7Pp",
       "platform": "B站",
       "author": "拾伍thGear",
@@ -432,7 +577,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV1oK41127od",
       "platform": "B站",
       "author": "S凹麦",
@@ -444,7 +589,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1946123",
       "platform": "识货",
       "author": "怡宝有点辣",
@@ -456,7 +601,43 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1959375",
+      "platform": "识货",
+      "author": "哈哈哈呵呵哈",
+      "author_id": "",
+      "published_at": "2022-04",
+      "title": "国产实战好鞋",
+      "chars": 162,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1964142",
+      "platform": "识货",
+      "author": "天都战神",
+      "author_id": "",
+      "published_at": "2022-04",
+      "title": "🏀上脚评测｜全城10“无敌破坏王”",
+      "chars": 157,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1964145",
+      "platform": "识货",
+      "author": "天都战神",
+      "author_id": "",
+      "published_at": "2022-04",
+      "title": "🏀上脚测评｜全城10“无敌破坏王”",
+      "chars": 411,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2058668",
       "platform": "识货",
       "author": "a心存侥幸",
@@ -468,7 +649,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5801187",
       "platform": "识货",
       "author": "不平凡的小毛",
@@ -480,19 +661,19 @@
       "asr": false
     },
     {
-      "id": "S10",
-      "url": "https://www.bilibili.com/video/BV1Sq4y1C7vn",
-      "platform": "B站",
-      "author": "快传体育",
-      "author_id": "397486575",
-      "published_at": "2022-01",
-      "title": "快传拆解｜韦德全城10拆解报告",
-      "chars": 104,
-      "rich": false,
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1482387?goodsId=1482387&qa=1142896",
+      "platform": "识货·讨论",
+      "author": "潮到得风湿的John",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "识货讨论：棉花糖600了，可以入手。白色、奇异博士、玫红三款是夏季版。v2版本即将推出，后跟提环改善，但弯折点硌脚的问题仍然存在，设计师说有全新体验，是去年最棒",
+      "chars": 234,
+      "rich": true,
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1F3411T7cr",
       "platform": "B站",
       "author": "-射手豌豆-",
@@ -504,7 +685,7 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1gP411E7Xg",
       "platform": "B站",
       "author": "伊川同学",
@@ -516,7 +697,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S17",
       "url": "https://www.bilibili.com/video/BV1UD4y1e7Qp",
       "platform": "B站",
       "author": "Steam__Core",
@@ -528,7 +709,7 @@
       "asr": false
     },
     {
-      "id": "S14",
+      "id": "S18",
       "url": "https://www.bilibili.com/video/BV1gUPKeuEBD",
       "platform": "B站",
       "author": "加点冰美式",
@@ -540,7 +721,7 @@
       "asr": false
     },
     {
-      "id": "S15",
+      "id": "S19",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5814052",
       "platform": "识货",
       "author": "鞋市小巴菲特",
@@ -550,162 +731,255 @@
       "chars": 95,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S20",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1482387?goodsId=1482387&qa=629390",
+      "platform": "识货·讨论",
+      "author": "H_pro",
+      "author_id": "",
+      "published_at": "2021-12",
+      "title": "识货讨论：感觉不如狂潮3pro",
+      "chars": 93,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S21",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1482387?goodsId=1482387&qa=1376778",
+      "platform": "识货·讨论",
+      "author": "独尊666",
+      "author_id": "",
+      "published_at": "2022-11",
+      "title": "识货讨论：买了俩月了，不懂来问",
+      "chars": 71,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 16,
-    "dropped_claims": 2,
+    "verified_claims": 27,
+    "dropped_claims": 5,
+    "dropped_asr_suspect": 2,
     "usage": {
-      "prompt_tokens": 2895,
-      "completion_tokens": 1182,
-      "total_tokens": 4077,
+      "prompt_tokens": 6165,
+      "completion_tokens": 1986,
+      "total_tokens": 8151,
       "prompt_tokens_details": {
-        "cached_tokens": 1152
+        "cached_tokens": 6016
       },
-      "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 1743
+      "prompt_cache_hit_tokens": 6016,
+      "prompt_cache_miss_tokens": 149
     },
-    "latency_ms": 7343,
+    "latency_ms": 6402,
     "verifier": {
       "ok": true,
-      "claims_checked": 18,
-      "dropped": 2,
+      "claims_checked": 30,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 4953,
-        "completion_tokens": 575,
-        "total_tokens": 5528,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 4441
+        "prompt_tokens": 17096,
+        "completion_tokens": 1035,
+        "total_tokens": 18131,
+        "prompt_cache_hit_tokens": 4224,
+        "prompt_cache_miss_tokens": 12872
       },
-      "latency_ms": 3666,
+      "latency_ms": 4996,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确全城10对比九代后跟缓震"
+          "reason": "明确说中轻体重够用极限高"
         },
         "c2": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "仅配置描述，弹飞为夸张宣传"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "大体重可能踩穿"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确全城10前掌贴合好"
+          "reason": "明确后跟缓震提升"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确全城10脚踝填充减少"
+          "reason": "后跟极限不足但外线够"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确全城10初期掉跟"
+          "reason": "初期舒适性不如前作"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确全城10比九代轻"
+          "polarity": "con",
+          "reason": "领口大填充少不跟脚"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确全城10非常耐磨"
+          "polarity": "con",
+          "reason": "包裹随实战下降"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确全城10塑胶地磨损严重"
+          "polarity": "pro",
+          "reason": "前掌贴合好"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确全城10长测开胶"
+          "polarity": "pro",
+          "reason": "389克非常轻质"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确全城10抓地无问题"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确全城10足弓贴合好"
+          "reason": "明确全城10减重超10%"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "对比全城9足弓支撑没了"
+          "reason": "明确说全城10开胶"
         },
         "c13": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论确认足弓支撑不够"
+          "reason": "引文未提鞋面，结论过度"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "前掌弯折受阻为负面"
+          "reason": "评论明确全城10不耐磨"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "内扣为负面评价"
+          "polarity": "pro",
+          "reason": "明确说非常耐磨"
         },
         "c16": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "夸张宣传非事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确透气一般"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "设计亮点称颜值担当"
+          "reason": "抓地数一数二"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "配色治愈为正面"
+          "reason": "评论称抓地无问题"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑强度对作者没问题"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "描述足弓支撑变化"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说全城10足弓支撑不够"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说防侧翻进步"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文未出现该句"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定支撑稳定"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定防侧翻抗扭"
+        },
+        "c26": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未提全掌䨻，仅说缓震回弹"
+        },
+        "c27": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文肯定脚感场地感"
+        },
+        "c28": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说过渡舒服"
+        },
+        "c29": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接说配色心动"
+        },
+        "c30": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文直接肯定设计好搭"
         }
       }
     },
     "claim_kinds": {
-      "perf": 7,
-      "config": 0,
+      "perf": 15,
+      "config": 1,
       "advice": 0,
-      "fit": 3,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 6,
-      "raw": 1
+      "off_dim": 9,
+      "raw": 3
     },
-    "unknown_dims": 3,
-    "perf_claims": 7,
-    "covered_dims": 7,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "透气",
-    "稳定",
-    "回弹"
-  ]
+  "unknown_dimensions": []
 }

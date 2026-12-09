@@ -9,7 +9,7 @@
     "flash4",
     "flash 4"
   ],
-  "generated_at": "2026-12-08T08:35:36+0000",
+  "generated_at": "2026-12-09T03:11:38+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,36 +17,54 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "7e3b9b1ccca1a6de6671edc95192d6aaeb9d4e23e196b90a97e3bf9e63c36412",
+  "evidence_hash": "9b81a470adfaaa8dcc6dc4495b55d8f8fc519ffb326261ce2dbd8e53b26bd93a",
   "corpus": {
     "sources": 15,
-    "chars": 3935,
-    "rich_sources": 10
+    "chars": 7044,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "匹克态极闪现4汇总 15 个真实来源、14 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、耐磨、抓地、支撑。存在分歧：稳定、回弹、颜值。",
+  "summary": "匹克态极闪现4汇总 15 个真实来源、19 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、抓地、支撑、稳定。短板：轻量。存在分歧：耐磨、回弹、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "中底调教偏软，稳定性不算差",
-          "quote": "整体调教偏软，但稳定性不算差",
-          "source_id": "S5",
+          "text": "全能版中底软弹，一改三代偏硬偏薄脚感",
+          "quote": "特别软弹,就一改三代偏硬又薄的脚感",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "中底体验与闪现3大差不差",
+          "quote": "整体的中底体验和闪线3大差不差",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "上了之后最直观感受到的就是特别软弹,就一改三代偏硬又薄的脚感,更有一代二代的感觉,但却更轻了。",
+          "source_id": "S4",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
@@ -56,7 +74,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "后跟内收猫舌布加强贴合限位",
+          "text": "后跟猫舌布加强贴合限位，未出现掉跟",
           "quote": "后跟内收采用了猫舌布材质加强了后跟的贴合限位",
           "source_id": "S1",
           "polarity": "pro",
@@ -64,9 +82,9 @@
           "kind": "perf"
         },
         {
-          "text": "180度环抱式TPU加小枕头锁定后跟",
-          "quote": "有180度环抱式tpu 细节小枕头设计仿佛有一双大手牢牢抓住你的后跟",
-          "source_id": "S7",
+          "text": "后跟填充厚实，未出现闪现3那样掉跟",
+          "quote": "后跟的这个填充也非常的厚实。内部是采用的这种猫蛇布的设计我目前体验下来是没有出现像闪线3那样子的掉根情况的",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
@@ -80,7 +98,7 @@
       "raw_evidence": [
         {
           "quote": "鞋码鞋楦的不合理导致大码丧失包裹，小码会顶脚趾。",
-          "source_id": "S4",
+          "source_id": "S5",
           "polarity": "con",
           "kind": "raw",
           "from_comment": false,
@@ -90,78 +108,94 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "42码重量375g",
-          "quote": "42码375g",
-          "source_id": "S7",
+          "text": "全能版单只重量398克",
+          "quote": "同尺码的情况下,单只重量是398克",
+          "source_id": "S4",
           "polarity": "neutral",
           "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.65,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "可能是迄今为止最好的闪现！| 匹克闪现4代力量版实战初体验！",
-          "source_id": "S12",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "kind": "perf"
         },
         {
-          "quote": "#超级大三角 #霍华德3复刻 #闪现4超轻",
-          "source_id": "S15",
+          "text": "鹊桥配色单只重量422-429克，偏重",
+          "quote": "这双闪线4的左脚单只重量是422克右脚的单只重量是429克。整体的重量并不算特别轻质还是稍微偏重的",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "耐磨中等，与闪现3持平，内侧人字纹可能断裂",
+          "quote": "耐磨表现属于中等水平。和闪现3的耐磨程度也就持平吧",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "室内木地板多场后磨损超出预期",
+          "quote": "部分着重受力区域的磨损程度完全是超出我的预期",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "大底材料变化不大，耐磨度应该不错",
+          "quote": "应该耐磨度还是不错的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.75,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "那透气性,就只能靠斜身上的透气光了。",
+          "source_id": "S4",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
         }
       ]
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "大底纹路延续前几代，耐磨度应该不错",
-          "quote": "应该耐磨度还是不错的",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -173,7 +207,7 @@
         {
           "text": "抓地力可以",
           "quote": "抓地力可以",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -188,74 +222,92 @@
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面支撑及强度都不错",
-          "quote": "鞋面支撑以及强度都挺不错的",
-          "source_id": "S5",
+          "text": "鞋面支撑强度对得起全能版定位",
+          "quote": "整个斜面的支撑强度完全对得起它全能版的面积",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "双层抗扭片拼接，抗扭足够",
-          "quote": "双层抗扭片拼接 由一张H形的异形抗扭片和一块正常的中足抗扭片组成 不用担心抗扭不够",
-          "source_id": "S7",
+          "text": "鞋面支撑及强度都挺不错",
+          "quote": "并且鞋面支撑以及强度都挺不错的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "stability": {
+      "label": "稳定",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "中段双层抗扭稳定设计，足弓外侧稳定支撑",
+          "quote": "中段是做了双层的抗扭稳定税,先是内置的一块加上电容板",
+          "source_id": "S4",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "双层抗扭片拼接，不用担心抗扭不够",
+          "quote": "双层抗扭片拼接 由一张H形的异形抗扭片和一块正常的中足抗扭片组成 不用担心抗扭不够四",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "表现的也更加稳定了。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "然后前后落差来说是相对降低但是前掌的重心稍微有所增加。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
-    "stability": {
-      "label": "稳定",
+    "bounce": {
+      "label": "回弹",
       "level": "mixed",
       "confidence": 0.5,
       "consensus": "1 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "稳定性不算差",
-          "quote": "但稳定性不算差",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "重心有点高",
-          "quote": "可惜重心有点高",
-          "source_id": "S5",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
           "text": "启动响应能力偏弱",
-          "quote": "启动响应能力偏弱",
-          "source_id": "S5",
+          "quote": "可惜启动响应能力偏弱",
+          "source_id": "S8",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -263,86 +315,94 @@
         {
           "text": "启动不会出现拖沓",
           "quote": "启动不会出现拖沓",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 2.0,
-      "single_source": false
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "整体颜值丑了点",
-          "quote": "虽然看起来整体颜值丑了点吧",
-          "source_id": "S5",
+          "text": "外观没有闪现3惊艳，更像前几代结合",
+          "quote": "这是闪线4的外观明显没有闪线3这么让人惊艳。整体来说更像是前几代的结合",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "闪现4外观很不错",
-          "quote": "闪现4外观很不错",
-          "source_id": "S7",
+          "text": "颜值低调但耐看",
+          "quote": "颜值虽然低调。但是耐看",
+          "source_id": "S1",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "整体颜值丑了点，但大多配色不错",
+          "quote": "虽然看起来整体颜值丑了点吧，但从目前来看，大多配色做的都挺不错",
+          "source_id": "S6",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 2.0,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.75,
       "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "stability",
-      "topic": "稳定",
+      "dim": "durability",
+      "topic": "耐磨",
       "pro": {
-        "quote": "但稳定性不算差",
-        "source_id": "S5"
+        "quote": "应该耐磨度还是不错的",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "可惜重心有点高",
-        "source_id": "S5"
+        "quote": "耐磨表现属于中等水平。和闪现3的耐磨程度也就持平吧",
+        "source_id": "S1"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     },
     {
       "dim": "bounce",
       "topic": "回弹",
       "pro": {
         "quote": "启动不会出现拖沓",
-        "source_id": "S7"
+        "source_id": "S8"
       },
       "con": {
-        "quote": "启动响应能力偏弱",
-        "source_id": "S5"
+        "quote": "可惜启动响应能力偏弱",
+        "source_id": "S8"
       },
-      "note": "来源之间存在分歧，未强行调和"
+      "note": "同一来源前后说法不一"
     },
     {
       "dim": "looks",
       "topic": "颜值",
       "pro": {
-        "quote": "闪现4外观很不错",
-        "source_id": "S7"
+        "quote": "颜值虽然低调。但是耐看",
+        "source_id": "S1"
       },
       "con": {
-        "quote": "虽然看起来整体颜值丑了点吧",
-        "source_id": "S5"
+        "quote": "这是闪线4的外观明显没有闪线3这么让人惊艳。整体来说更像是前几代的结合",
+        "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -350,25 +410,32 @@
   "fit_notes": [
     {
       "text": "内长偏长，建议选小一码或半码",
-      "quote": "内长总体还是偏长，建议选小一码或半码",
+      "quote": "但是内长总体还是偏长，建议选小一码或半码",
       "source_id": "S1"
+    },
+    {
+      "text": "鞋楦不太适合脚特别宽的朋友",
+      "quote": "还是不太适合那些脚特别宽的朋友",
+      "source_id": "S3"
     },
     {
       "text": "宽脚外选小一码，宽脚正常即可",
       "quote": "宽脚外还是选小一码 宽脚正常就可",
-      "source_id": "S7"
+      "source_id": "S8"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
-    "耐磨",
     "抓地",
-    "支撑"
+    "支撑",
+    "稳定"
   ],
-  "not_for": [],
+  "not_for": [
+    "轻量"
+  ],
   "caveats": [
-    "稳定",
+    "耐磨",
     "回弹",
     "颜值"
   ],
@@ -381,9 +448,9 @@
       "author_id": "12572013",
       "published_at": "2022-07",
       "title": "闪现4全能款：瑕不掩瑜，迭代中进步令人惊喜 | 闪现4开箱实战体验分享",
-      "chars": 440,
+      "chars": 1515,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -399,18 +466,30 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Mr4y1J7NV",
+      "platform": "B站",
+      "author": "伊川同学",
+      "author_id": "177961951",
+      "published_at": "2022-07",
+      "title": "匹克闪现4“鹊桥”简单开箱",
+      "chars": 938,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1r24y1o7DX",
       "platform": "B站",
       "author": "高胜禹Jammy",
       "author_id": "454017630",
       "published_at": "2022-09",
       "title": "闪现4全能版实战测评：这才是闪现系列该有的样子！",
-      "chars": 179,
+      "chars": 1329,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1sg4y1d7sk",
       "platform": "B站",
       "author": "S凹麦",
@@ -422,7 +501,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://www.bilibili.com/read/cv17854218",
       "platform": "B站·专栏",
       "author": "啥都会点的课代表Conrad",
@@ -434,7 +513,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://www.bilibili.com/read/cv18051964",
       "platform": "B站·专栏",
       "author": "啥都会点的课代表Conrad",
@@ -446,7 +525,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://www.bilibili.com/read/cv18199577",
       "platform": "B站·专栏",
       "author": "知月Run",
@@ -458,7 +537,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2135975",
       "platform": "识货",
       "author": "Soler球鞋兄弟",
@@ -470,7 +549,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2242284",
       "platform": "识货",
       "author": "福清市索伦之刃",
@@ -482,7 +561,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4924732",
       "platform": "识货",
       "author": "刺绣H9g",
@@ -491,18 +570,6 @@
       "title": "不只是一双篮球鞋！三个版本你更倾向于哪个呢？",
       "chars": 151,
       "rich": true,
-      "asr": false
-    },
-    {
-      "id": "S11",
-      "url": "https://www.bilibili.com/video/BV1Mr4y1J7NV",
-      "platform": "B站",
-      "author": "伊川同学",
-      "author_id": "177961951",
-      "published_at": "2022-07",
-      "title": "匹克闪现4“鹊桥”简单开箱",
-      "chars": 54,
-      "rich": false,
       "asr": false
     },
     {
@@ -555,134 +622,174 @@
     }
   ],
   "stats": {
-    "verified_claims": 14,
-    "dropped_claims": 1,
+    "verified_claims": 19,
+    "dropped_claims": 4,
+    "dropped_asr_suspect": 2,
     "usage": {
-      "prompt_tokens": 3640,
-      "completion_tokens": 1101,
-      "total_tokens": 4741,
+      "prompt_tokens": 5693,
+      "completion_tokens": 1665,
+      "total_tokens": 7358,
       "prompt_tokens_details": {
-        "cached_tokens": 1792
+        "cached_tokens": 128
       },
-      "prompt_cache_hit_tokens": 1792,
-      "prompt_cache_miss_tokens": 1848
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 5565
     },
-    "latency_ms": 4307,
+    "latency_ms": 5525,
     "verifier": {
       "ok": true,
-      "claims_checked": 14,
-      "dropped": 0,
+      "claims_checked": 21,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 5454,
-        "completion_tokens": 492,
-        "total_tokens": 5946,
-        "prompt_cache_hit_tokens": 640,
-        "prompt_cache_miss_tokens": 4814
+        "prompt_tokens": 12407,
+        "completion_tokens": 722,
+        "total_tokens": 13129,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 12023
       },
-      "latency_ms": 2691,
+      "latency_ms": 4022,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "力量版属闪现4，引文直接支持"
+          "reason": "全能版软弹，改三代偏硬"
         },
         "c2": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "全能款属闪现4，引文直接支持"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "力量版非目标全能版"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接描述后跟锁定"
+          "polarity": "neutral",
+          "reason": "中底体验与三代相近"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅陈述重量数据"
+          "polarity": "pro",
+          "reason": "猫舌布加强贴合未掉跟"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称耐磨度应该不错"
+          "reason": "填充厚实未掉跟"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接称抓地力可以"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接肯定鞋面支撑"
+          "polarity": "con",
+          "reason": "重量偏重为负面"
         },
         "c8": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文称不用担心抗扭不够"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "力量版非目标全能版"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文称稳定性不算差"
+          "polarity": "con",
+          "reason": "耐磨中等且可能断裂"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文指出重心偏高"
+          "reason": "磨损超出预期为负面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说闪现4力量版启动偏弱"
+          "polarity": "pro",
+          "reason": "力量版测评，明确说耐磨不错"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持启动不拖沓"
+          "reason": "明确说抓地力可以"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文直言颜值丑"
+          "polarity": "pro",
+          "reason": "全能版，支撑强度肯定"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直言外观很不错"
+          "reason": "力量版，鞋面支撑不错"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述双层抗扭配置"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说不用担心抗扭"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说启动响应偏弱"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说启动不拖沓"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "说外观不如三代惊艳"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说低调但耐看"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "引文兼有贬褒，结论基本对应"
         }
       }
     },
     "claim_kinds": {
-      "perf": 10,
-      "config": 2,
+      "perf": 15,
+      "config": 3,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 3
+      "off_dim": 0,
+      "raw": 5
     },
-    "unknown_dims": 2,
-    "perf_claims": 10,
-    "covered_dims": 8,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "缓震",
-    "透气"
-  ]
+  "unknown_dimensions": []
 }

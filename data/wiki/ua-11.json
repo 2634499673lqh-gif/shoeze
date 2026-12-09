@@ -10,7 +10,7 @@
     "curry 4",
     "curry 4 flotro"
   ],
-  "generated_at": "2026-12-04T02:33:15+0000",
+  "generated_at": "2026-12-09T03:11:58+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,29 +18,37 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "2aa626af9d41ce41ba554d52688a10f91e4867f7f9b34119adf02c4a9371845d",
+  "evidence_hash": "a22254995d834a450709f4e5078f5b11d92c438c79176e27468e75cf319c2ecb",
   "corpus": {
     "sources": 10,
-    "chars": 2933,
+    "chars": 5216,
     "rich_sources": 7
   },
   "status": "ok",
-  "summary": "UACurry 4 Flotro汇总 10 个真实来源、13 条可核验说法（覆盖 8/10 维）。优势：抓地、稳定、回弹、颜值。短板：耐磨。存在分歧：缓震、包裹、支撑。",
+  "summary": "UACurry 4 Flotro汇总 10 个真实来源、23 条可核验说法（覆盖 9/10 维）。优势：包裹、轻量、抓地、回弹。短板：耐磨、稳定。存在分歧：缓震、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "中底官方避而不谈，被指毫无科技感",
-          "quote": "中底官方避而不谈就看出来毫无诚意啊",
+          "text": "元年库里4缓震很差，中底偏硬",
+          "quote": "整个球鞋偏硬。而且基本上感受不到。这双鞋的缓震技术",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
+        },
+        {
+          "text": "Flotro版缓震回弹相当不错",
+          "quote": "缓震和回弹都是相当不错的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "这一版flow调教比之前软一点",
@@ -51,90 +59,105 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "7.静态鞋面包裹不紧致，但动态踩踏flow后，鞋仓材料降低参与提升包裹、增强防侧翻。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "特点鲜明的flow的无外底实现了抓地、鞋面仅需联动中底提高鞋脚一体、中底各各方向触地丝滑形变的功能，与市面所有产品做出了区分，被低估的低下限高上线好鞋。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "静态鞋面包裹不紧致",
-          "quote": "静态鞋面包裹不紧致",
-          "source_id": "S6",
-          "polarity": "con",
+          "text": "元年库里4包裹贴合一致",
+          "quote": "整个球鞋的包裹是非常的贴合",
+          "source_id": "S1",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "动态踩踏flow后鞋仓材料降低参与提升包裹",
-          "quote": "动态踩踏flow后，鞋仓材料降低参与提升包裹",
-          "source_id": "S6",
+          "text": "Flotro鞋面包裹像磨合后的四代",
+          "quote": "鞋面包裹的感受还是很像充分磨合之后的四代",
+          "source_id": "S3",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "静态鞋面包裹不紧致，动态提升",
+          "quote": "静态鞋面包裹不紧致，但动态踩踏flow后，鞋仓材料降低参与提升包裹",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "元年42码仅306克，年度最轻",
+          "quote": "42码的库里四的重量只有306克。应该是年度最轻智的千鸣篮球鞋跑不了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "Flotro 44.5码仅369克",
+          "quote": "44.5码 右脚只有369克",
+          "source_id": "S3",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
       "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏负面",
+      "evidence_sources": 3,
       "claims": [
         {
+          "text": "Flotro外底不耐磨，不能打外场",
+          "quote": "不能打外场 外底不耐磨",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "flow外底不耐磨",
-          "quote": "flow外底不耐磨",
+          "quote": "flow外底不耐磨，但抓地一流",
           "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "费鞋，肉眼可见的变矮",
+          "text": "鞋底肉眼可见变矮，费鞋",
           "quote": "这鞋就一个缺点。费鞋,肉眼可见的变矮",
           "source_id": "S9",
           "polarity": "con",
@@ -142,34 +165,61 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.3,
+      "consensus": "1 个来源提及，仅描述/不表态",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "Flotro透气性还可以但不算透气",
+          "quote": "至于透气性我觉得还可以。没觉得很温热 但也当然算不上透气",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "而且它还是用了全皮的鞋面 至于透气性我觉得还可以。",
+          "source_id": "S3",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地一流，无论有无灰尘",
+          "text": "Flotro外底抓地与八代一样好",
+          "quote": "这一点表现和八代也是一模一样。在室内目的版就是直接盯死",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "flow外底抓地一流，无论有无灰尘",
           "quote": "flow外底不耐磨，但抓地一流，无论有无灰尘",
           "source_id": "S6",
           "polarity": "pro",
@@ -177,7 +227,7 @@
           "kind": "perf"
         },
         {
-          "text": "各角度触底都有强悍抓地力",
+          "text": "flow各角度触底都有强悍抓地力",
           "quote": "flow各角度触底都有强悍抓地力",
           "source_id": "S6",
           "polarity": "pro",
@@ -204,64 +254,114 @@
     "support": {
       "label": "支撑",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 2 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "脚踝力量弱或有伤病直接劝退",
-          "quote": "脚踝力量弱的、有伤病的直接劝退",
-          "source_id": "S6",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋帮外侧皮革内侧袜套兼顾支撑与灵活",
+          "text": "鞋帮外侧皮革内侧袜套兼顾支撑灵活",
           "quote": "鞋帮外侧为皮革内侧为袜套，对脚踝的支撑和动态时的灵活兼顾得很好",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "极限状态下防侧翻支撑刚性不足",
+          "quote": "所以在极限状态下 它的防侧翻支撑刚性肯定是不足的",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "侧向鞋面形变较大",
+          "quote": "侧向能力鞋面形变比较大",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏负面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "动态踩踏flow后增强防侧翻",
-          "quote": "动态踩踏flow后，鞋仓材料降低参与提升包裹、增强防侧翻",
-          "source_id": "S6",
-          "polarity": "pro",
+          "text": "外底加宽和防侧翻结构",
+          "quote": "至于防侧翻 这个外底有做加宽和类似防侧翻脚的结构",
+          "source_id": "S3",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "perf"
+          "kind": "config"
+        },
+        {
+          "text": "防侧翻材质软，刚性不足",
+          "quote": "但是材质是比较软的 外侧还有一道勾槽 可以引导形变",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "脚踝力量弱者需谨慎",
+          "quote": "脚踝力量弱的、有伤病的直接劝退",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "所以在极限状态下 它的防侧翻支撑刚性肯定是不足的。",
+          "source_id": "S3",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "7.静态鞋面包裹不紧致，但动态踩踏flow后，鞋仓材料降低参与提升包裹、增强防侧翻。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌踮起发力传导顺畅，加成投篮",
+          "text": "前掌启动速度飞快",
+          "quote": "前掌启动速度飞快",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "前掌踮起发力传导顺畅",
           "quote": "前掌踮起的发力传导特别顺畅，能加成投篮力传导",
           "source_id": "S7",
           "polarity": "pro",
@@ -269,32 +369,23 @@
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "外观太帅了",
-          "quote": "外观太帅了",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 1.0,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "insufficient",
+      "confidence": 0.0,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     }
   },
@@ -303,27 +394,14 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "这一版flow调教比之前软一点",
-        "source_id": "S7"
+        "quote": "缓震和回弹都是相当不错的",
+        "source_id": "S3"
       },
       "con": {
-        "quote": "中底官方避而不谈就看出来毫无诚意啊",
+        "quote": "整个球鞋偏硬。而且基本上感受不到。这双鞋的缓震技术",
         "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
-    },
-    {
-      "dim": "containment",
-      "topic": "包裹",
-      "pro": {
-        "quote": "动态踩踏flow后，鞋仓材料降低参与提升包裹",
-        "source_id": "S6"
-      },
-      "con": {
-        "quote": "静态鞋面包裹不紧致",
-        "source_id": "S6"
-      },
-      "note": "同一来源前后说法不一"
     },
     {
       "dim": "support",
@@ -333,41 +411,46 @@
         "source_id": "S7"
       },
       "con": {
-        "quote": "脚踝力量弱的、有伤病的直接劝退",
-        "source_id": "S6"
+        "quote": "所以在极限状态下 它的防侧翻支撑刚性肯定是不足的",
+        "source_id": "S3"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
+      "text": "Flotro鞋楦偏八代，正常码即可",
+      "quote": "10码方面我选为了自己的正常码 也就是44.5码",
+      "source_id": "S3"
+    },
+    {
+      "text": "鞋很紧，宽脚高脚背可选大半码",
+      "quote": "不过也要提醒大家这双鞋还是很紧的。大半码 宽脚高脚背也是一样可以稍微选大一点",
+      "source_id": "S3"
+    },
+    {
       "text": "高脚背人群需试穿",
-      "quote": "高脚背人群需试穿",
+      "quote": "袜套弹力很好，但高脚背人群需试穿",
       "source_id": "S6"
     },
     {
-      "text": "瘦脚急停时脚在鞋内前冲导致顶脚趾",
-      "quote": "很多用全部动态飞线鞋带孔的鞋都会出现急停的时候脚在鞋内整体往前冲导致顶脚趾的问题",
-      "source_id": "S4"
-    },
-    {
-      "text": "大脚趾长的人穿库里鞋易顶脚趾",
-      "quote": "穿库里的鞋大脚趾遭罪（尤其是大脚趾长的）已经是老毛病了",
+      "text": "瘦脚可能顶脚趾，建议系紧鞋带",
+      "quote": "我跟up一样是瘦脚，很多用全部动态飞线鞋带孔的鞋都会出现急停的时候脚在鞋内整体往前冲导致顶脚趾的问题",
       "source_id": "S4"
     }
   ],
   "best_for": [
+    "包裹",
+    "轻量",
     "抓地",
-    "稳定",
-    "回弹",
-    "颜值"
+    "回弹"
   ],
   "not_for": [
-    "耐磨"
+    "耐磨",
+    "稳定"
   ],
   "caveats": [
     "缓震",
-    "包裹",
     "支撑"
   ],
   "sources": [
@@ -379,8 +462,9 @@
       "author_id": "107130503",
       "published_at": "2017-10",
       "title": "XCin | 安德玛 库里4 UA Curry4 实战测评",
-      "chars": 453,
-      "rich": true
+      "chars": 1529,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S2",
@@ -391,7 +475,8 @@
       "published_at": "2017-12",
       "title": "【ENZO】黑转粉！UA Curry 4(库里四代)详尽实战测评",
       "chars": 251,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -401,8 +486,9 @@
       "author_id": "177699597",
       "published_at": "2022-06",
       "title": "【ENZO】库里总冠军+FMVP战靴！年度Top席位订出？Curry 4 Flotro实战测评",
-      "chars": 543,
-      "rich": true
+      "chars": 1750,
+      "rich": true,
+      "asr": true
     },
     {
       "id": "S4",
@@ -413,7 +499,8 @@
       "published_at": "2024-09",
       "title": "【布拉格方程】库里4Flotro『开箱』顶脚趾！顶到不想拍上脚初体验！",
       "chars": 376,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S5",
@@ -424,7 +511,8 @@
       "published_at": "2024-10",
       "title": "「Curry4复刻长测拆解」鞋子有了滚动感，是进步还是牺牲健康？",
       "chars": 341,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S6",
@@ -435,7 +523,8 @@
       "published_at": "2026-03",
       "title": "2026了，还有人穿UA Curry 4 Flotro实战的吗？库里4flotro",
       "chars": 377,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S7",
@@ -446,7 +535,8 @@
       "published_at": "2026-03",
       "title": "2026了，还有穿库里4Flotro实战的吗？UA Curry 4 Flotro 沙尘暴配色",
       "chars": 190,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S8",
@@ -457,7 +547,8 @@
       "published_at": "2022-07",
       "title": "库里curry4 flotro实战测评：期望越高，失望越大！",
       "chars": 127,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S9",
@@ -468,7 +559,8 @@
       "published_at": "2023-01",
       "title": "【乐福测评】2022年终盘点大黑马❓FMVP战靴库里4 Flotro实战长测",
       "chars": 105,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S10",
@@ -479,133 +571,193 @@
       "published_at": "2023-11",
       "title": "💍Curry4 Flotro Low实战测评——抓地无解，鞋脚一体性十分出色，但腿部力量不强的小伙伴需要注意！",
       "chars": 170,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 13,
+    "verified_claims": 23,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2812,
-      "completion_tokens": 1136,
-      "total_tokens": 3948,
+      "prompt_tokens": 4317,
+      "completion_tokens": 1698,
+      "total_tokens": 6015,
       "prompt_tokens_details": {
-        "cached_tokens": 2048
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 2048,
-      "prompt_cache_miss_tokens": 764
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4317
     },
-    "latency_ms": 4105,
+    "latency_ms": 5398,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
+      "claims_checked": 23,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 4412,
-        "completion_tokens": 458,
-        "total_tokens": 4870,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4156
+        "prompt_tokens": 13261,
+        "completion_tokens": 785,
+        "total_tokens": 14046,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 12877
       },
-      "latency_ms": 2243,
+      "latency_ms": 4250,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确说库里4无科技"
+          "reason": "元年库里4中底偏硬无软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接描述flow调教更软"
+          "reason": "明确说缓震回弹相当不错"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原文直述静态包裹不紧致"
+          "polarity": "pro",
+          "reason": "flow调教比之前软一点"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直述动态提升包裹"
+          "reason": "包裹贴合且力度一致"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "原文直述flow外底不耐磨"
+          "polarity": "pro",
+          "reason": "包裹像磨合后四代"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论指费鞋变矮"
+          "polarity": "neutral",
+          "reason": "静态不紧动态提升"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文称抓地一流"
+          "reason": "42码306克年度最轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文称各角度抓地强悍"
+          "polarity": "neutral",
+          "reason": "仅陈述重量数据"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "原文劝退脚踝弱者"
+          "reason": "外底不耐磨不能打外场"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "原文称支撑灵活兼顾好"
+          "polarity": "con",
+          "reason": "flow外底不耐磨"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说目标鞋动态踩踏增强防侧翻"
+          "polarity": "con",
+          "reason": "明确说费鞋变矮"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说目标鞋前掌传导顺畅"
+          "polarity": "neutral",
+          "reason": "原话即还可以但不算透气"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论指库里4外观太帅"
+          "reason": "抓地与八代一样好"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地一流无论灰尘"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "各角度强悍抓地"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑灵活兼顾好"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "极限防侧翻刚性不足"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "侧向鞋面形变大"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述结构配置"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "材质软刚性不足"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文明确劝退脚踝弱者"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接称启动飞快"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接称传导顺畅"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
-      "config": 1,
+      "perf": 14,
+      "config": 3,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 4,
-      "raw": 3
+      "off_dim": 6,
+      "raw": 4
     },
-    "unknown_dims": 3,
-    "perf_claims": 8,
-    "covered_dims": 7,
+    "unknown_dims": 1,
+    "perf_claims": 14,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "透气",
-    "回弹"
+    "颜值"
   ]
 }

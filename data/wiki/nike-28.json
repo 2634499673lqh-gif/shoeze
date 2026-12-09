@@ -10,7 +10,7 @@
     "kobe 5",
     "zk5"
   ],
-  "generated_at": "2026-12-08T08:51:45+0000",
+  "generated_at": "2026-12-09T03:11:47+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -18,34 +18,126 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "89587c645058d9f0f12a8ec04e3715d466b87dd4080680226650170848b16114",
+  "evidence_hash": "365d0f117b9a0de3046440bc01747665dcee6095c721ffb268326f62de1c7914",
   "corpus": {
-    "sources": 9,
-    "chars": 2276,
+    "sources": 13,
+    "chars": 5904,
     "rich_sources": 7
   },
   "status": "ok",
-  "summary": "耐克Kobe 5 Protro汇总 9 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：抓地、稳定、颜值。存在分歧：缓震。",
+  "summary": "耐克Kobe 5 Protro汇总 13 个真实来源、18 条可核验说法（覆盖 9/10 维）。优势：包裹、轻量、抓地、支撑、稳定、颜值。短板：缓震、耐磨、透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "有脚感，整体好穿",
-          "quote": "有脚感，有抓地，有稳定性",
-          "source_id": "S3",
+          "text": "后掌缓震仅算差强人意，不如元年恰到好处",
+          "quote": "而后掌的缓震也算得上差强人意",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后掌泡棉会衰减，后期前高后低几乎必然",
+          "quote": "后掌的衰减,到后期前高后低的趋势,几乎就是必然",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "…中底我们都知道这次相比于原年的前额弹zoom后码提新的zoom,Copy 5 Pro-Chou升级成了前掌的zoom turbo,加全掌的pushline缓震泡棉。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "延续内嵌飞线，包裹极好",
+          "quote": "整个鞋子的包裹说好上了天也一点都不过分",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "底太软像趴睡枕，有点泄力",
-          "quote": "個人覺得科5底太軟了，像踩在嬰兒睡的趴睡枕上的那種感覺，有點洩力",
-          "source_id": "S6",
+          "text": "包裹很好但透气差导致较热",
+          "quote": "但是它包裹真的是很好,所以实际穿起来,它确实是比较热的",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "44.5码单只约365克，体感很轻",
+          "quote": "44.5码,右脚单支,365克,左脚,366克",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "外底耐磨属性差",
+          "quote": "除了相比差的耐磨属性",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐磨一般，不建议打水泥地",
+          "quote": "zk5顶级好鞋，但是耐磨一般",
+          "source_id": "S11",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -54,110 +146,200 @@
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.5,
-      "single_source": false
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "trust_weight": 1.2,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "提问（大鼻嘎dbg）：低强度，能打水泥地吗 回答： - 觉醒的（2021-08-08）：zk5顶级好鞋，但是耐磨一般，而且这个价你不心疼也行，性能没话。",
+          "source_id": "S11",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面整体完全不透气，实际穿较热",
+          "quote": "鞋面整体完全不透气",
+          "source_id": "S5",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "有抓地表现",
+          "text": "抓地力堪称变态",
+          "quote": "抓地力更是堪称变态",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有抓地，实战利器",
           "quote": "有脚感，有抓地，有稳定性",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "抓地强，实战拉满",
+          "quote": "包裹稳、抓地强，球场实战拉满",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.4,
+      "single_source": false
+    },
+    "support": {
+      "label": "支撑",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后跟硬质TPU保证支撑和锁定",
+          "quote": "脚踝处冲赢的填充跟鞋后跟大面积的硬质TPU,很好地保证了整双鞋子的后跟支撑性和锁定感",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "足弓支撑承托舒服有弹性",
+          "quote": "它的承托感非常舒服而且很有弹性",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
       "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "有稳定性",
-          "quote": "有脚感，有抓地，有稳定性",
+          "text": "防侧翻设计符合三要素，重心低",
+          "quote": "鞋底前掌宽大,重心低并且有合外的防侧翻片设计",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "有稳定性，没硬伤",
+          "quote": "有脚感，有抓地，有稳定性，够灵活，没硬伤",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "落地防侧翻保护性总体相当不错",
+          "quote": "总体来讲,安全性还是相当不错的",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "…中底我们都知道这次相比于原年的前额弹zoom后码提新的zoom,Copy 5 Pro-Chou升级成了前掌的zoom turbo,加全掌的pushline缓震泡棉。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "弹幕是不是还在飞。",
+          "source_id": "S4",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "高颜值是顶级篮球鞋认知之一",
+          "quote": "高颜值、安全感、轻智、恰到好处的缓震和合适的代言人",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "道奇蓝配色亮眼，质感很绝",
+          "quote": "亮眼皇家蓝配色",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -165,58 +347,9 @@
       "authors": 1,
       "trust_weight": 0.75,
       "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "道奇配色蓝色加棒球元素，看起来不乱",
-          "quote": "这个设计很直接地呼应了道奇队，但又没有堆太多球队标识，看起来不乱",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
     }
   },
-  "controversies": [
-    {
-      "dim": "cushion",
-      "topic": "缓震",
-      "pro": {
-        "quote": "有脚感，有抓地，有稳定性",
-        "source_id": "S3"
-      },
-      "con": {
-        "quote": "個人覺得科5底太軟了，像踩在嬰兒睡的趴睡枕上的那種感覺，有點洩力",
-        "source_id": "S6"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [
     {
       "text": "选对尺码后适合人群广泛",
@@ -224,20 +357,25 @@
       "source_id": "S3"
     },
     {
-      "text": "脚型不适配就别硬穿",
-      "quote": "脚型适配。不适配就别硬穿",
-      "source_id": "S6"
+      "text": "比Dunk空军要选大一码",
+      "quote": "比dunk空军要选大一码",
+      "source_id": "S13"
     }
   ],
   "best_for": [
+    "包裹",
+    "轻量",
     "抓地",
+    "支撑",
     "稳定",
     "颜值"
   ],
-  "not_for": [],
-  "caveats": [
-    "缓震"
+  "not_for": [
+    "缓震",
+    "耐磨",
+    "透气"
   ],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -247,9 +385,9 @@
       "author_id": "387223182",
       "published_at": "2020-09",
       "title": "科比5 protro 实战测评-时代的符号，一双哪怕减配都想拥有的神鞋",
-      "chars": 178,
+      "chars": 1242,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -283,9 +421,9 @@
       "author_id": "271176426",
       "published_at": "2025-01",
       "title": "开箱｜「画蛇添足」还是「锦上添花」？NIKE KOBE 5 Protro 曼巴之年 值得入手吗？",
-      "chars": 226,
+      "chars": 1309,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S5",
@@ -295,9 +433,9 @@
       "author_id": "177699597",
       "published_at": "2026-04",
       "title": "【ENZO】时隔6年！用新体系再次测评 Kobe 5 Protro",
-      "chars": 340,
+      "chars": 1398,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S6",
@@ -346,88 +484,231 @@
       "chars": 89,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6167632",
+      "platform": "识货",
+      "author": "gotsK4",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "一眼沦陷的科比5道奇蓝！",
+      "chars": 90,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/954323?goodsId=954323&qa=163747",
+      "platform": "识货·讨论",
+      "author": "大鼻嘎dbg",
+      "author_id": "",
+      "published_at": "2021-08",
+      "title": "识货讨论：低强度，能打水泥地吗",
+      "chars": 95,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/954323?goodsId=954323&qa=4122318",
+      "platform": "识货·讨论",
+      "author": "小鱼星星34",
+      "author_id": "",
+      "published_at": "2025-05",
+      "title": "识货讨论：如果送男朋友 是选这个还是科比8呀 这个款式他会喜欢吗 感觉科比8简单一点 但是我听说这个更好点",
+      "chars": 157,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/954323?goodsId=954323&qa=3888307",
+      "platform": "识货·讨论",
+      "author": "m1n9hen9",
+      "author_id": "",
+      "published_at": "2025-12",
+      "title": "识货讨论：买大一码还是正常码数",
+      "chars": 81,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 0,
+    "verified_claims": 18,
+    "dropped_claims": 5,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 2344,
-      "completion_tokens": 655,
-      "total_tokens": 2999,
+      "prompt_tokens": 4839,
+      "completion_tokens": 1547,
+      "total_tokens": 6386,
       "prompt_tokens_details": {
-        "cached_tokens": 2176
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 2176,
-      "prompt_cache_miss_tokens": 168
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4839
     },
-    "latency_ms": 2381,
+    "latency_ms": 4976,
     "verifier": {
       "ok": true,
-      "claims_checked": 5,
-      "dropped": 0,
+      "claims_checked": 22,
+      "dropped": 4,
       "usage": {
-        "prompt_tokens": 1953,
-        "completion_tokens": 183,
-        "total_tokens": 2136,
-        "prompt_cache_hit_tokens": 768,
-        "prompt_cache_miss_tokens": 1185
+        "prompt_tokens": 12827,
+        "completion_tokens": 753,
+        "total_tokens": 13580,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 12443
       },
-      "latency_ms": 1051,
+      "latency_ms": 4602,
       "verdicts": {
         "c1": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说Kobe5有脚感好穿"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "引文仅描述配置，未提后掌差"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论说科5底太软泄力"
+          "reason": "差强人意且不如元年"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说Kobe5有抓地"
+          "polarity": "con",
+          "reason": "明确说后掌衰减必然"
         },
         "c4": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "明确说Kobe5有稳定性"
+          "reason": "有脚感非缓震好直接证据"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "道奇配色蓝色棒球元素不乱"
+          "reason": "包裹好上天"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "包裹好但偏热"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "推广文案，非实测事实"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "轻质指鞋面非整鞋"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实测重量且体感轻"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说耐磨差"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "zk5耐磨一般"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "鞋面完全不透气"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地力堪称变态"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "有抓地实战利器"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地强实战拉满"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "TPU保证支撑锁定"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "承托舒服有弹性"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "符合防侧翻三要素"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "有稳定性没硬伤"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "安全性相当不错"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说ZK5符合顶级认知含高颜值"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称道奇蓝亮眼质感绝"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 14,
       "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 2,
+      "raw": 4
     },
-    "unknown_dims": 7,
-    "perf_claims": 4,
-    "covered_dims": 3,
+    "unknown_dims": 0,
+    "perf_claims": 14,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "包裹",
-    "轻量",
-    "耐磨",
-    "透气",
-    "支撑",
-    "回弹",
-    "颜值"
-  ]
+  "unknown_dimensions": []
 }

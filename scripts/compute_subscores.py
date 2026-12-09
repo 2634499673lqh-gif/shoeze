@@ -35,6 +35,8 @@ ENGINE_DIMS = [
     "grip", "support", "stability", "bounce", "looks",
 ]
 SOURCE_WEIGHTS = {"B站·专栏": 1.0, "识货": 0.9, "媒体": 0.8, "虎扑": 0.85, "B站": 0.75, "B站·评论": 0.45, "识货·讨论": 0.45}
+# 识货讨论区：整页问答合并成一个「讨论席」，总权重不超过单条评论的水平
+QA_SEAT_WEIGHT = SOURCE_WEIGHTS["识货·讨论"]
 # T1：长期实战长测/编辑型测评人；其视频按专栏级 1.0 计
 T1_AUTHORS = {
     "ENZO1204", "鞋道馆", "极客鞋谈", "庄维老师", "XCin", "xcin",
@@ -102,14 +104,23 @@ def llm_subscores() -> dict[str, dict[str, float]]:
             return m.get("up_mid") or m.get("up_name") or m.get("url")
 
         author_n: dict = defaultdict(int)
+        qa_n = 0
         for s in srcs:
-            author_n[author_key(meta[s["url"]])] += 1
+            m = meta[s["url"]]
+            if m.get("kind") == "shihuo_qa":
+                qa_n += 1
+            else:
+                author_n[author_key(m)] += 1
         tally: dict[str, list[tuple[float, float]]] = defaultdict(list)
         for s in srcs:
             m = meta[s["url"]]
-            kind_w = kind_weight(m["kind"], m.get("up_name"))
-            author_f = min(1.0, 2.0 / author_n[author_key(m)])
-            w = kind_w * s["conf"] * author_f
+            if m.get("kind") == "shihuo_qa":
+                # 识货讨论区：整页只算一个 0.45 的「讨论席」，不因问答条数叠加权重
+                w = QA_SEAT_WEIGHT / qa_n * s["conf"]
+            else:
+                kind_w = kind_weight(m["kind"], m.get("up_name"))
+                author_f = min(1.0, 2.0 / author_n[author_key(m)])
+                w = kind_w * s["conf"] * author_f
             for zh, val in s["dims"].items():
                 dim = DIM_MAP.get(zh)
                 if dim:

@@ -13,7 +13,7 @@
     "kyrie infinity 8",
     "infinity"
   ],
-  "generated_at": "2026-12-08T08:49:30+0000",
+  "generated_at": "2026-12-09T03:11:29+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -21,45 +21,129 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "8ac2f35096627e72a3b7007a24f9b8357af1f6395d3765958d88f91f2f1a832e",
+  "evidence_hash": "6340cc22a51a0f8a061b81359b4bf046d00ade8fba24157277dedb4484a9cba3",
   "corpus": {
-    "sources": 12,
-    "chars": 2806,
-    "rich_sources": 9
+    "sources": 16,
+    "chars": 6569,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "耐克Kyrie 8汇总 12 个真实来源、7 条可核验说法（覆盖 3/10 维）。优势：抓地。存在分歧：缓震、支撑。",
+  "summary": "耐克Kyrie 8汇总 16 个真实来源、25 条可核验说法（覆盖 9/10 维）。优势：轻量、回弹。短板：透气。存在分歧：缓震、包裹、耐磨、抓地、支撑、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "5 个来源说法不一（4 正 / 1 负）",
+      "evidence_sources": 5,
       "claims": [
         {
-          "text": "中底软弹脚感是突出优点",
-          "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-          "source_id": "S8",
+          "text": "前掌气垫太软导致刚性下降",
+          "quote": "前掌的内部由于气垫太软",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "静态脚感软且前后掌Zoom明显",
+          "quote": "前后掌的ZOOM非常明显",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "缓震是穿过欧文鞋中最好的",
+          "quote": "这是我穿过的缓震最好的欧文",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "气垫体验爽",
-          "quote": "气垫爽歪歪",
-          "source_id": "S8",
+          "text": "中底软弹脚感是突出优点",
+          "quote": "最突出的优点就是抓地性和中底软弹的脚感",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
-          "text": "真鞋后掌zoom不明显",
-          "quote": "真鞋后掌的zoom都没突出来不明显",
-          "source_id": "S7",
+          "text": "中底脚感更弹缓震更好",
+          "quote": "中底脚感更弹缓震更好重心也更低",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.4,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（2 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "前掌支撑锁定差，鞋面太软",
+          "quote": "前掌的支撑锁定性",
+          "source_id": "S1",
           "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
+        },
+        {
+          "text": "鞋帮锁不紧，脚踝处多余空间",
+          "quote": "鞋帮处也是永远记不紧",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "锁定没问题，支撑没问题",
+          "quote": "锁定没问题。支撑没问题",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面软但支撑其实挺强",
+          "quote": "鞋面软，但是支撑其实还是挺强的",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.75,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "positive",
+      "confidence": 0.3,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "上脚非常软又很轻",
+          "quote": "就是它上脚非常的软。又很轻",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -68,62 +152,52 @@
       "trust_weight": 0.75,
       "single_source": true
     },
-    "containment": {
-      "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "后跟区域很薄，耐久需注意",
+          "quote": "但是后跟如果用得多的话。那这一块很薄",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "全掌XDR大底耐磨顶级",
+          "quote": "全掌XDR大底抓地力耐磨都是顶级",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "国产轻武器，手机，电脑，电动车） 当up讲国产细节:设计师都没有想到。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
       "label": "透气",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "夏天打可能会比较热",
+          "quote": "夏天打可能会比较热",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -132,56 +206,80 @@
     },
     "grip": {
       "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "4 个来源说法不一（3 正 / 1 负）",
+      "evidence_sources": 4,
       "claims": [
         {
+          "text": "抓地力不理想，横向易滑",
+          "quote": "首先它的抓地力居然也不太理想",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地非常好但需磨合",
+          "quote": "但是抓地还很好。抓地非常好。不过有磨合器需要磨合一会",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "抓地性是突出优点",
-          "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-          "source_id": "S8",
+          "quote": "最突出的优点就是抓地性",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "全掌XDR大底抓地力顶级",
+          "quote": "全掌XDR大底抓地力耐磨都是顶级",
+          "source_id": "S13",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 4,
+      "authors": 4,
+      "trust_weight": 3.4,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
       "level": "mixed",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋面软但支撑仍强",
-          "quote": "鞋面软，但是支撑其实还是挺强的",
-          "source_id": "S8",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "鞋面太软不好穿",
-          "quote": "鞋面太软",
-          "source_id": "S8",
+          "text": "内侧足弓支撑不足，易酸痛",
+          "quote": "内侧足弓支撑也不足",
+          "source_id": "S1",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "fit"
         },
         {
-          "text": "皮质绑带单层皮感觉脆弱",
-          "quote": "因为是单层皮，感觉就很脆弱",
+          "text": "高足弓感觉足弓悬空无支撑",
+          "quote": "这双鞋子毫无足弓支撑好严",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "fit"
+        },
+        {
+          "text": "横移支撑性强，重心稳定",
+          "quote": "横移的支撑性还是非常强的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -192,28 +290,88 @@
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "中底抗扭弱，突破卸力",
+          "quote": "中断的抗扭转也是特别的弱",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "弧形鞋底易造成落地不稳",
+          "quote": "很容易会造成落地过程当中。不稳的感觉",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "跑动力线不偏移，动态防侧翻合理",
+          "quote": "跑动的时候力线也不会偏移",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.65,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "整体的一个重心的一个稳定性。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "中底脚感更弹缓震更好重心也更低，全掌XDR大底抓地力耐磨都是顶级！",
+          "source_id": "S13",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "前掌爆炸感与过渡感不错",
+          "quote": "前掌的这种爆炸感。尤其是它整个的过度感是非常不错的",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "中底脚感更弹",
+          "quote": "中底脚感更弹缓震更好",
+          "source_id": "S13",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "looks": {
@@ -235,12 +393,51 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "最突出的优点就是抓地性和中底软弹的脚感",
-        "source_id": "S8"
+        "quote": "前后掌的ZOOM非常明显",
+        "source_id": "S3"
       },
       "con": {
-        "quote": "真鞋后掌的zoom都没突出来不明显",
-        "source_id": "S7"
+        "quote": "前掌的内部由于气垫太软",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "锁定没问题。支撑没问题",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "前掌的支撑锁定性",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "全掌XDR大底抓地力耐磨都是顶级",
+        "source_id": "S13"
+      },
+      "con": {
+        "quote": "但是后跟如果用得多的话。那这一块很薄",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "grip",
+      "topic": "抓地",
+      "pro": {
+        "quote": "但是抓地还很好。抓地非常好。不过有磨合器需要磨合一会",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "首先它的抓地力居然也不太理想",
+        "source_id": "S1"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -248,35 +445,60 @@
       "dim": "support",
       "topic": "支撑",
       "pro": {
-        "quote": "鞋面软，但是支撑其实还是挺强的",
-        "source_id": "S8"
+        "quote": "横移的支撑性还是非常强的",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "鞋面太软",
-        "source_id": "S8"
+        "quote": "内侧足弓支撑也不足",
+        "source_id": "S1"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "跑动的时候力线也不会偏移",
+        "source_id": "S6"
+      },
+      "con": {
+        "quote": "中断的抗扭转也是特别的弱",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "适合中小型体重后卫",
-      "quote": "适合中小型体重的后卫们",
-      "source_id": "S8"
+      "text": "鞋楦偏小，建议试穿或选大半码",
+      "quote": "因为欧文穿过的人。都算是比较偏小的",
+      "source_id": "S3"
     },
     {
-      "text": "低强度够用，强度高足底酸",
-      "quote": "强度一高就足底酸",
-      "source_id": "S10"
+      "text": "内长足，高足弓悬空感强",
+      "quote": "我是那种大高足弓。所以我穿上去的玄空感比较强",
+      "source_id": "S6"
+    },
+    {
+      "text": "鞋楦更合理，尺码正常选",
+      "quote": "鞋楦也更合理尺码正常选即可",
+      "source_id": "S13"
     }
   ],
   "best_for": [
-    "抓地"
+    "轻量",
+    "回弹"
   ],
-  "not_for": [],
+  "not_for": [
+    "透气"
+  ],
   "caveats": [
     "缓震",
-    "支撑"
+    "包裹",
+    "耐磨",
+    "抓地",
+    "支撑",
+    "稳定"
   ],
   "sources": [
     {
@@ -287,9 +509,9 @@
       "author_id": "177699597",
       "published_at": "2021-11",
       "title": "【ENZO】连主人都看不下去了！最差欧文签名鞋？欧文8实战测评(Kyrie Infinity)",
-      "chars": 409,
+      "chars": 1527,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -305,6 +527,18 @@
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1uU4y1d7VL",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2022-03",
+      "title": "欧文8实战测评：欧文本人都在吐槽的欧文8，真的有那么拉？场外实战来帮你排雷！",
+      "chars": 1263,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1WZ4y147af",
       "platform": "B站",
       "author": "-司空千夜-",
@@ -316,7 +550,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1eW4y177Kc",
       "platform": "B站",
       "author": "XCin_",
@@ -328,7 +562,19 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
+      "url": "https://www.bilibili.com/video/BV1j44y1S7TC",
+      "platform": "B站",
+      "author": "沸才FC",
+      "author_id": "387223182",
+      "published_at": "2022-12",
+      "title": "Kyrie8实战测评：这是目前为止最好的欧文签名鞋？耐心看完这7分钟，你会发现我俩对这双鞋是有一个两种不同的感受！",
+      "chars": 1204,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S7",
       "url": "https://www.bilibili.com/video/BV17g411E7Wn",
       "platform": "B站",
       "author": "亚当球鞋",
@@ -340,7 +586,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1km4y1r7F4",
       "platform": "B站",
       "author": "秋天叶子ja",
@@ -352,7 +598,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV17m4y1B7gZ",
       "platform": "B站",
       "author": "国泰民安io",
@@ -364,7 +610,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV17g4y1m7dQ",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -376,7 +622,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=2237022",
       "platform": "识货",
       "author": "SneakerTeo",
@@ -385,30 +631,6 @@
       "title": "篮网战败，欧文赛前上脚欧文8⚡",
       "chars": 272,
       "rich": true,
-      "asr": false
-    },
-    {
-      "id": "S10",
-      "url": "https://www.bilibili.com/video/BV1uU4y1d7VL",
-      "platform": "B站",
-      "author": "沸才FC",
-      "author_id": "387223182",
-      "published_at": "2022-03",
-      "title": "欧文8实战测评：欧文本人都在吐槽的欧文8，真的有那么拉？场外实战来帮你排雷！",
-      "chars": 109,
-      "rich": false,
-      "asr": false
-    },
-    {
-      "id": "S11",
-      "url": "https://www.bilibili.com/video/BV1j44y1S7TC",
-      "platform": "B站",
-      "author": "沸才FC",
-      "author_id": "387223182",
-      "published_at": "2022-12",
-      "title": "Kyrie8实战测评：这是目前为止最好的欧文签名鞋？耐心看完这7分钟，你会发现我俩对这双鞋是有一个两种不同的感受！",
-      "chars": 117,
-      "rich": false,
       "asr": false
     },
     {
@@ -422,99 +644,252 @@
       "chars": 68,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6054119",
+      "platform": "识货",
+      "author": "四夕好菜",
+      "author_id": "",
+      "published_at": "2026-09",
+      "title": "依旧值得入手｜最强欧文系列⁉️",
+      "chars": 90,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1838318?goodsId=1838318&qa=1315738",
+      "platform": "识货·讨论",
+      "author": "低调过了头丶",
+      "author_id": "",
+      "published_at": "2022-11",
+      "title": "识货讨论：最后一代，买完就集齐欧文所以系列球鞋了",
+      "chars": 102,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1838318?goodsId=1838318&qa=2822182",
+      "platform": "识货·讨论",
+      "author": "令狐不冲a",
+      "author_id": "",
+      "published_at": "2023-11",
+      "title": "识货讨论：中底什么配置？前掌气垫还是全掌啊",
+      "chars": 78,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1838318?goodsId=1838318&qa=3471389",
+      "platform": "识货·讨论",
+      "author": "一日一斤99",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "识货讨论：国外版宽脚能买吗，买的话大几码",
+      "chars": 134,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 7,
+    "verified_claims": 25,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2847,
-      "completion_tokens": 747,
-      "total_tokens": 3594,
+      "prompt_tokens": 5508,
+      "completion_tokens": 1603,
+      "total_tokens": 7111,
       "prompt_tokens_details": {
-        "cached_tokens": 1664
+        "cached_tokens": 128
       },
-      "prompt_cache_hit_tokens": 1664,
-      "prompt_cache_miss_tokens": 1183
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 5380
     },
-    "latency_ms": 2563,
+    "latency_ms": 4692,
     "verifier": {
       "ok": true,
-      "claims_checked": 7,
+      "claims_checked": 25,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 2372,
-        "completion_tokens": 245,
-        "total_tokens": 2617,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 1860
+        "prompt_tokens": 15160,
+        "completion_tokens": 868,
+        "total_tokens": 16028,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 14776
       },
-      "latency_ms": 1446,
+      "latency_ms": 3829,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说欧文8中底软弹是优点"
+          "polarity": "con",
+          "reason": "明确说前掌气垫太软致刚性下降"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说气垫爽"
+          "reason": "静态软且前后掌Zoom明显"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "真鞋后掌zoom不明显"
+          "polarity": "pro",
+          "reason": "原话称缓震最好欧文"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说抓地是突出优点"
+          "reason": "明确称中底软弹为突出优点"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论称支撑仍强"
+          "reason": "称更弹缓震更好"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "标题称鞋面太软不好穿"
+          "reason": "称前掌支撑锁定差鞋面软"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "单层皮感觉脆弱"
+          "reason": "鞋帮锁不紧有空间"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确锁定支撑没问题"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论称鞋面软但支撑强"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "上脚软又很轻"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "后跟薄耐久需注意"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "XDR耐磨顶级"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "夏天热为负面"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "抓地不理想横向滑"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地好需磨合"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地是突出优点"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "XDR抓地顶级"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "内侧足弓支撑不足"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "高足弓悬空无支撑"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "横移支撑强重心稳"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说欧文8抗扭弱卸力"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "弧形鞋底落地不稳"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "力线不偏移防侧翻合理"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌爆炸感过渡感好"
+        },
+        "c25": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "中底更弹缓震更好"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
-      "config": 2,
+      "perf": 13,
+      "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 1
+      "off_dim": 10,
+      "raw": 2
     },
-    "unknown_dims": 6,
-    "perf_claims": 3,
-    "covered_dims": 4,
+    "unknown_dims": 2,
+    "perf_claims": 13,
+    "covered_dims": 8,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "耐磨",
     "透气",
-    "稳定",
-    "回弹",
     "颜值"
   ]
 }

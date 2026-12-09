@@ -4,7 +4,7 @@
   "brand": "UA",
   "model": "Curry 9",
   "aliases": [],
-  "generated_at": "2026-12-08T08:35:21+0000",
+  "generated_at": "2026-12-09T03:14:03+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,14 +12,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0e55fb0c3f95c96691f702dff7c91580cb574a9a249804c32141471128e7faee",
+  "evidence_hash": "e9bd4345ccb53a586a83ba586407d8e185d5ed7d88b2117c4633ab562c1fb3b6",
   "corpus": {
-    "sources": 10,
-    "chars": 2053,
-    "rich_sources": 7
+    "sources": 17,
+    "chars": 3337,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "UACurry 9汇总 10 个真实来源、14 条可核验说法（覆盖 7/10 维）。优势：包裹、轻量、透气、抓地、颜值。短板：耐磨。存在分歧：缓震。",
+  "summary": "UACurry 9汇总 17 个真实来源、16 条可核验说法（覆盖 7/10 维）。优势：包裹、轻量、透气、抓地、颜值。存在分歧：缓震、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -29,34 +29,34 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "Flow中底缓震刚够用",
-          "quote": "缓震觉得刚刚够用",
-          "source_id": "S5",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        },
-        {
-          "text": "上脚软弹，脚感偏硬朗",
-          "quote": "上脚的第一感受是特别软弹，有点像Yeezy那种脚感但更偏硬朗一些",
-          "source_id": "S6",
+          "text": "上脚软弹，缓震够用",
+          "quote": "上脚的第一感受是特别软弹",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "初上脚像缓震差版GH3",
+          "text": "缓震刚刚够用",
+          "quote": "缓震觉得刚刚够用",
+          "source_id": "S6",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "初上脚像缓震差版gh3",
           "quote": "初上脚感觉像重心低且鞋面强度加强但缓震差版的gh3",
-          "source_id": "S9",
+          "source_id": "S12",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.65,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.55,
       "single_source": false
     },
     "containment": {
@@ -67,20 +67,20 @@
       "evidence_sources": 2,
       "claims": [
         {
+          "text": "鞋面贴合，包裹恰到好处",
+          "quote": "整个鞋面的贴合度做得很舒服，包裹感恰到好处",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "鞋面能搂住脚",
           "quote": "鞋面能够搂住脚",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
-        },
-        {
-          "text": "鞋面贴合包裹恰到好处",
-          "quote": "整个鞋面的贴合度做得很舒服，包裹感恰到好处",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -114,54 +114,52 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "耐磨表现一般",
+          "text": "鞋底磨损明显，碳板露出",
+          "quote": "鞋底磨损比较明显，有一侧碳板已经露出来了",
+          "source_id": "S9",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "耐磨一般",
           "quote": "即便这双鞋的耐磨表现一般",
-          "source_id": "S6",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "只能打室内木地板",
-          "quote": "只能打室内木地板",
-          "source_id": "S5",
-          "polarity": "con",
+          "text": "较大磨损后仍抓地不错",
+          "quote": "即使有较大程度磨损，我这双库里9依然可以在无尘场地展现出不错的抓地力",
+          "source_id": "S4",
+          "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.35,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "评论(7赞)：真哥敢不敢穿这个去水泥地干一场[doge] 评论(3赞)：说真的，就没有一双内扣没有外侧硬直tpu包边缓震还好的篮球鞋么[笑哭]",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "comment",
-          "from_comment": true,
-          "verified": false
-        }
-      ]
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
           "text": "网眼鞋面透气不闷脚",
-          "quote": "网眼鞋面透气不闷脚，全场跑下来依然干爽",
-          "source_id": "S7",
+          "quote": "网眼鞋面透气不闷脚",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -176,31 +174,39 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "抓地力无敌",
           "quote": "抓地力无敌",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
           "text": "Flow抓地力在线",
-          "quote": "鞋底Flow科技抓地力在线，做交叉步时稳稳贴地",
-          "source_id": "S7",
+          "quote": "鞋底Flow科技抓地力在线",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "磨损后无尘场地抓地仍不错",
+          "quote": "依然可以在无尘场地展现出不错的抓地力",
+          "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
       "single_source": false
     },
     "support": {
@@ -241,21 +247,29 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "negative",
+      "level": "positive",
       "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "上脚的第一感受是特别软弹，有点像Yeezy那种脚感但更偏硬朗一些。",
-          "source_id": "S6",
+          "source_id": "S7",
           "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "上脚感受方面，低帮设计让脚踝活动更自由，脚感偏软弹，Curry系列的中底调校还是很有特点的。",
+          "source_id": "S9",
+          "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
           "verified": false
@@ -270,25 +284,25 @@
       "evidence_sources": 3,
       "claims": [
         {
+          "text": "黑白配色耐看",
+          "quote": "黑白配色确实很耐看",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
           "text": "配色中规中矩",
           "quote": "配色上中规中矩",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "neutral",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "既能实战又能穿搭",
-          "quote": "平时拿来日常出门搭配也完全没问题，属于既能实战又能穿搭的款式",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "黑白配色可搭运动裤出街",
-          "quote": "黑白配色居然能搭运动裤出街，从球场到日常无缝切换",
-          "source_id": "S7",
+          "text": "黑白配色能搭运动裤出街",
+          "quote": "黑白配色居然能搭运动裤出街",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
@@ -298,7 +312,17 @@
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.9,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "日常穿搭的话，耐穿程度就完全没问题，黑白配色真的很好驾驭。",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -306,11 +330,24 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "上脚的第一感受是特别软弹，有点像Yeezy那种脚感但更偏硬朗一些",
-        "source_id": "S6"
+        "quote": "上脚的第一感受是特别软弹",
+        "source_id": "S7"
       },
       "con": {
         "quote": "初上脚感觉像重心低且鞋面强度加强但缓震差版的gh3",
+        "source_id": "S12"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "即使有较大程度磨损，我这双库里9依然可以在无尘场地展现出不错的抓地力",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "鞋底磨损比较明显，有一侧碳板已经露出来了",
         "source_id": "S9"
       },
       "note": "来源之间存在分歧，未强行调和"
@@ -320,7 +357,7 @@
     {
       "text": "尺码正常",
       "quote": "尺码正常",
-      "source_id": "S5"
+      "source_id": "S6"
     }
   ],
   "best_for": [
@@ -330,11 +367,10 @@
     "抓地",
     "颜值"
   ],
-  "not_for": [
-    "耐磨"
-  ],
+  "not_for": [],
   "caveats": [
-    "缓震"
+    "缓震",
+    "耐磨"
   ],
   "sources": [
     {
@@ -375,6 +411,18 @@
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5488671",
+      "platform": "识货",
+      "author": "Reecemii11",
+      "author_id": "",
+      "published_at": "2025-09",
+      "title": "flow不耐磨可能是库里系列最无辜的缺点",
+      "chars": 214,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5517219",
       "platform": "识货",
       "author": "小潮62430",
@@ -386,7 +434,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5679692",
       "platform": "识货",
       "author": "香煎豆腐s9b8",
@@ -398,7 +446,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6165588",
       "platform": "识货",
       "author": "一只猫卡Monday",
@@ -410,7 +458,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6170732",
       "platform": "识货",
       "author": "分手快乐N5o5",
@@ -422,7 +470,31 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6170748",
+      "platform": "识货",
+      "author": "韩儿able",
+      "author_id": "",
+      "published_at": "2026-12",
+      "title": "穿到碳板都露出来了，这双Curry 9的真实感受",
+      "chars": 455,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1439370?goodsId=1439370&qa=1198328",
+      "platform": "识货·讨论",
+      "author": "讼师阳仔",
+      "author_id": "",
+      "published_at": "2022-07",
+      "title": "识货讨论：库里9挺好，就是不知道哪来的自信不降价，都是有价无市。这鞋就是800左右的水平，竞品这就是反伍2",
+      "chars": 217,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV1334y117Yb",
       "platform": "B站",
       "author": "爱德华鞋评",
@@ -434,7 +506,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1ba411y73g",
       "platform": "B站",
       "author": "S凹麦",
@@ -446,7 +518,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://m.hupu.com/bbs-share/45379806.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -456,144 +528,205 @@
       "chars": 143,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5697536",
+      "platform": "识货",
+      "author": "努力的阿涛",
+      "author_id": "",
+      "published_at": "2026-01",
+      "title": "300块库里9值得吗❓",
+      "chars": 68,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6098169",
+      "platform": "识货",
+      "author": "BoostQ3C8",
+      "author_id": "",
+      "published_at": "2026-10",
+      "title": "严重差评千万别买这一款！",
+      "chars": 69,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1439370?goodsId=1439370&qa=586657",
+      "platform": "识货·讨论",
+      "author": "墨菲ZK",
+      "author_id": "",
+      "published_at": "2021-12",
+      "title": "识货讨论：这是把库里当科比了?人家库里还活的好好的呢，搞得跟绝版了一样",
+      "chars": 119,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1439370?goodsId=1439370&qa=2328202",
+      "platform": "识货·讨论",
+      "author": "sNing",
+      "author_id": "",
+      "published_at": "2024-05",
+      "title": "识货讨论：库里1flow和库里8-10都入了并且打过高强度比赛，室内室外都打过，随便问，绝对真实",
+      "chars": 142,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 14,
+    "verified_claims": 16,
     "dropped_claims": 3,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2213,
-      "completion_tokens": 1146,
-      "total_tokens": 3359,
+      "prompt_tokens": 3343,
+      "completion_tokens": 1185,
+      "total_tokens": 4528,
       "prompt_tokens_details": {
         "cached_tokens": 768
       },
       "prompt_cache_hit_tokens": 768,
-      "prompt_cache_miss_tokens": 1445
+      "prompt_cache_miss_tokens": 2575
     },
-    "latency_ms": 4175,
+    "latency_ms": 3361,
     "verifier": {
       "ok": true,
-      "claims_checked": 16,
+      "claims_checked": 18,
       "dropped": 2,
       "usage": {
-        "prompt_tokens": 3883,
-        "completion_tokens": 561,
-        "total_tokens": 4444,
+        "prompt_tokens": 4454,
+        "completion_tokens": 606,
+        "total_tokens": 5060,
         "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 3627
+        "prompt_cache_miss_tokens": 4198
       },
-      "latency_ms": 2814,
+      "latency_ms": 2213,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "明确说库里9缓震刚够用"
+          "polarity": "pro",
+          "reason": "明确说库里9上脚软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说库里9软弹偏硬朗"
+          "polarity": "neutral",
+          "reason": "刚够用属中性偏弱"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称缓震差版gh3"
+          "reason": "评论称缓震差版"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "鞋面能搂住脚即包裹好"
+          "reason": "包裹恰到好处"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说包裹恰到好处"
+          "reason": "鞋面能搂住脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Warp鞋面提升轻量化"
+          "reason": "Warp提升轻量化"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说耐磨表现一般"
+          "reason": "磨损明显碳板露出"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "只能打室内木地板"
+          "reason": "耐磨表现一般"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "网眼鞋面透气不闷脚"
+          "reason": "磨损后抓地仍不错"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说抓地力无敌"
+          "reason": "透气不闷脚"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说库里9抓地在线"
+          "reason": "明确说库里9抓地无敌"
         },
         "c12": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "评论泛谈安德玛非目标鞋"
-        },
-        "c13": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "评论未明确指目标鞋"
-        },
-        "c14": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "neutral",
-          "reason": "配色中规中矩属中性"
-        },
-        "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说可实战可穿搭"
+          "reason": "库里9低帮Flow抓地在线"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "磨损后无尘场地抓地不错"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "灵活非稳定结论"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论非正文结论"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确黑白配色可出街"
+          "reason": "黑白配色耐看"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "中规中矩中性描述"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "黑白配色可搭运动裤"
         }
       }
     },
     "claim_kinds": {
-      "perf": 9,
+      "perf": 11,
       "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 3,
-      "raw": 3
+      "raw": 4
     },
     "unknown_dims": 1,
-    "perf_claims": 9,
+    "perf_claims": 11,
     "covered_dims": 9,
     "thin_reason": null
   },

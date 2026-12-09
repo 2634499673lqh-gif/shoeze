@@ -8,13 +8,13 @@
     "态极大三角4",
     "大三角 4"
   ],
-  "generated_at": "2026-12-08T02:19:52+0000",
+  "generated_at": "2026-12-09T03:19:14+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
     "prompt_version": "wiki-v0",
     "model": "deepseek-chat",
-    "mode": "llm+verify"
+    "mode": "llm"
   },
   "evidence_hash": "1b1330e3a4e72b4c6c37059a964146ea441dfab82deee8804f27cdee437fc512",
   "corpus": {
@@ -22,34 +22,26 @@
     "chars": 1313,
     "rich_sources": 3
   },
-  "status": "ok",
-  "summary": "匹克态极大三角4汇总 6 个真实来源、8 条可核验说法（覆盖 5/10 维）。优势：缓震、支撑、回弹、颜值。短板：包裹。",
+  "status": "thin",
+  "summary": "匹克态极大三角4汇总 6 个真实来源、0 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源提及，态度中性",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "轻弹+后跟太极+前掌psume，能抗大体重",
-          "quote": "轻弹+后跟太极+前掌psume,能抗住大体重",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "P-soon和态极组合脚感大差不差",
+          "text": "P-Soon与态极组合脚感大差不差",
           "quote": "P-soon和态极的搭配组合在匹克的各类实战鞋上层出不穷，其实脚感都大差不差",
           "source_id": "S6",
           "polarity": "neutral",
-          "verified": true,
-          "kind": "perf"
+          "verified": false,
+          "kind": "unverified"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
@@ -62,29 +54,37 @@
           "kind": "raw",
           "from_comment": false,
           "verified": false
+        },
+        {
+          "quote": "⚙️P-soon和态极的搭配组合在匹克的各类实战鞋上层出不穷，其实脚感都大差不差，换谁都腻。",
+          "source_id": "S6",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
         }
       ]
     },
     "containment": {
       "label": "包裹",
-      "level": "negative",
-      "confidence": 0.3,
+      "level": "insufficient",
+      "confidence": 0.0,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "非常不跟脚，包裹也不好",
-          "quote": "非常不跟脚，包裹也不好",
+          "text": "包裹不好",
+          "quote": "包裹也不好",
           "source_id": "S5",
           "polarity": "con",
-          "verified": true,
-          "kind": "perf"
+          "verified": false,
+          "kind": "unverified"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
+      "coverage": "unknown",
+      "source_count": 0,
+      "authors": 0,
+      "trust_weight": 0,
       "single_source": true
     },
     "lightweight": {
@@ -161,26 +161,9 @@
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "异形注碳尼龙板考究，功能性强",
-          "quote": "异形的注碳尼龙板做的都是挺考究的",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "板子比一般碳板功能性强，驾驭门槛低",
-          "quote": "我觉得这种板子比一般的碳板功能性强，驾驭门槛低",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "unknown",
       "source_count": 0,
       "authors": 0,
@@ -203,24 +186,25 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "启动反应性很快",
-          "quote": "启动反应性也很快",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 1.0,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "轻弹+后跟太极+前掌psume,能抗住大体重，启动反应性也很快。",
+          "source_id": "S1",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -230,41 +214,53 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "设计简洁，鞋型低趴有战斗感",
+          "text": "整体设计简洁，鞋型低趴有战斗感",
           "quote": "整体设计的是比较简洁的，鞋头Logo感觉很对，整体鞋型也是比较低趴有战斗感的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": true,
-          "kind": "config"
+          "verified": false,
+          "kind": "unverified"
         },
         {
-          "text": "史上最大三角，颜值有看头",
+          "text": "颜值是史上最大三角",
           "quote": "唯一有看头的是这个颜值，史上最大三角了吧应该是",
           "source_id": "S6",
           "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
+          "verified": false,
+          "kind": "unverified"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "大三角4代 & 5代对比丨颜值强了，脚感腻了",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [],
   "fit_notes": [
     {
-      "text": "宽脚、平足是否选小一码存疑",
-      "quote": "请问，宽脚、平足不需要选小一码吧？",
+      "text": "磨合后实力显现",
+      "quote": "熬过了磨合期之后它的实力才开始显现",
       "source_id": "S3"
+    },
+    {
+      "text": "非常不跟脚",
+      "quote": "非常不跟脚",
+      "source_id": "S5"
     }
   ],
   "best_for": [
-    "缓震",
-    "支撑",
-    "回弹",
     "颜值"
   ],
   "not_for": [
@@ -281,7 +277,8 @@
       "published_at": "2025-01",
       "title": "【ENZO】爆发力MAX！很强硬很纯粹：大三角4.0实战测评",
       "chars": 567,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -292,7 +289,8 @@
       "published_at": "2025-01",
       "title": "大三角4实战+拆解深度测评，国王队蒙克的暴力战靴",
       "chars": 308,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -303,7 +301,8 @@
       "published_at": "2025-09",
       "title": "篮球鞋实战测评：态极大三角4.0，磨合过后便是真香",
       "chars": 151,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
@@ -314,7 +313,8 @@
       "published_at": "2025-01",
       "title": "硬派爆发流！ 大三角4.0实战测评",
       "chars": 57,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S5",
@@ -325,7 +325,8 @@
       "published_at": "2025-01",
       "title": "大三角4.0实战评测",
       "chars": 95,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
       "id": "S6",
@@ -336,101 +337,47 @@
       "published_at": "2025-12",
       "title": "大三角4代 & 5代对比丨颜值强了，脚感腻了",
       "chars": 135,
-      "rich": false
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
+    "verified_claims": 0,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1639,
-      "completion_tokens": 894,
-      "total_tokens": 2533,
+      "prompt_tokens": 1723,
+      "completion_tokens": 671,
+      "total_tokens": 2394,
       "prompt_tokens_details": {
         "cached_tokens": 1408
       },
       "prompt_cache_hit_tokens": 1408,
-      "prompt_cache_miss_tokens": 231
+      "prompt_cache_miss_tokens": 315
     },
-    "latency_ms": 3200,
+    "latency_ms": 2427,
     "verifier": {
-      "ok": true,
-      "claims_checked": 8,
-      "dropped": 0,
-      "usage": {
-        "prompt_tokens": 2673,
-        "completion_tokens": 299,
-        "total_tokens": 2972,
-        "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 2545
-      },
-      "latency_ms": 1274,
-      "verdicts": {
-        "c1": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论明确说大三角4框架能抗大体重"
-        },
-        "c2": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "neutral",
-          "reason": "指匹克通用组合脚感趋同，非单鞋评价"
-        },
-        "c3": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "用户实穿反馈不跟脚包裹差"
-        },
-        "c4": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称注碳尼龙板考究"
-        },
-        "c5": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称板子功能性强门槛低"
-        },
-        "c6": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称启动反应性很快"
-        },
-        "c7": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "评论称设计简洁低趴有战斗感"
-        },
-        "c8": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "称颜值有看头史上最大三角"
-        }
-      }
+      "ok": false,
+      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 374 (char 373)",
+      "claims_checked": 4
     },
     "claim_kinds": {
-      "perf": 4,
-      "config": 1,
+      "perf": 0,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 3
+      "off_dim": 0,
+      "raw": 6,
+      "unverified": 4
     },
-    "unknown_dims": 5,
-    "perf_claims": 4,
-    "covered_dims": 5,
-    "thin_reason": null
+    "unknown_dims": 6,
+    "perf_claims": 0,
+    "covered_dims": 4,
+    "thin_reason": "unverified_claims=4"
   },
   "unknown_dimensions": [
+    "包裹",
     "耐磨",
     "透气",
     "抓地",

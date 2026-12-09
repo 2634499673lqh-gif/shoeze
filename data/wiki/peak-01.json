@@ -9,7 +9,7 @@
     "flash5",
     "flash 5"
   ],
-  "generated_at": "2026-12-03T08:45:06+0000",
+  "generated_at": "2026-12-09T03:19:11+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -24,7 +24,7 @@
     "rich_sources": 3
   },
   "status": "ok",
-  "summary": "匹克态极闪现5汇总 6 个真实来源、5 条可核验说法（覆盖 4/10 维）。优势：缓震、耐磨、抓地。存在分歧：稳定。",
+  "summary": "匹克态极闪现5汇总 6 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：缓震、耐磨、抓地。短板：稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -44,9 +44,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 0.75
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -57,9 +57,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "lightweight": {
       "label": "轻量",
@@ -70,6 +70,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -80,9 +82,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "durability": {
       "label": "耐磨",
@@ -102,9 +102,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 1.0
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "breathability": {
       "label": "透气",
@@ -115,9 +115,9 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "grip": {
       "label": "抓地",
@@ -137,9 +137,9 @@
       ],
       "coverage": "weak",
       "source_count": 1,
-      "single_source": true,
       "authors": 1,
-      "trust_weight": 1.0
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "support": {
       "label": "支撑",
@@ -150,25 +150,17 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
+      "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
-        {
-          "text": "步态引导不错",
-          "quote": "步态引导不错",
-          "source_id": "S3",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        },
         {
           "text": "内扣+压脚背很难磨合解决",
           "quote": "内扣+压脚背很难磨合解决",
@@ -180,6 +172,8 @@
       ],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
       "single_source": true,
       "raw_evidence": [
         {
@@ -190,9 +184,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 1.0
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -203,6 +195,8 @@
       "claims": [],
       "coverage": "weak",
       "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true,
       "raw_evidence": [
         {
@@ -213,9 +207,7 @@
           "from_comment": false,
           "verified": false
         }
-      ],
-      "authors": 1,
-      "trust_weight": 0.75
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -226,36 +218,17 @@
       "claims": [],
       "coverage": "unknown",
       "source_count": 0,
-      "single_source": true,
       "authors": 0,
-      "trust_weight": 0
+      "trust_weight": 0,
+      "single_source": true
     }
   },
-  "controversies": [
-    {
-      "dim": "stability",
-      "topic": "稳定",
-      "pro": {
-        "quote": "步态引导不错",
-        "source_id": "S3"
-      },
-      "con": {
-        "quote": "内扣+压脚背很难磨合解决",
-        "source_id": "S3"
-      },
-      "note": "同一来源前后说法不一"
-    }
-  ],
+  "controversies": [],
   "fit_notes": [
     {
-      "text": "瘦脚长时间穿小脚趾不舒服，宽脚劝退",
+      "text": "瘦脚时间长了小脚趾不舒服，宽脚劝退",
       "quote": "瘦脚时间长了小脚趾也会不舒服。宽脚劝退",
       "source_id": "S2"
-    },
-    {
-      "text": "压脚背很难磨合解决",
-      "quote": "内扣+压脚背很难磨合解决",
-      "source_id": "S3"
     }
   ],
   "best_for": [
@@ -263,107 +236,111 @@
     "耐磨",
     "抓地"
   ],
-  "not_for": [],
-  "caveats": [
+  "not_for": [
     "稳定"
   ],
+  "caveats": [],
   "sources": [
     {
       "id": "S1",
       "url": "https://www.bilibili.com/video/BV1aH4y1D7mL",
       "platform": "B站",
+      "author": "ENZO1204",
+      "author_id": "177699597",
       "published_at": "2023-09",
       "title": "【ENZO】非常大胆的步态引导！灵活稳定“老6”最爱：闪现5实战测评",
       "chars": 248,
       "rich": true,
-      "author": "ENZO1204",
-      "author_id": "177699597"
+      "asr": false
     },
     {
       "id": "S2",
       "url": "https://www.bilibili.com/video/BV1Bw411y7ji",
       "platform": "B站",
+      "author": "S凹麦",
+      "author_id": "67258294",
       "published_at": "2023-10",
       "title": "闪现5 实战测评！确实好穿，但只值200！",
       "chars": 148,
       "rich": true,
-      "author": "S凹麦",
-      "author_id": "67258294"
+      "asr": false
     },
     {
       "id": "S3",
       "url": "https://www.bilibili.com/video/BV1a6421M7Wi",
       "platform": "B站",
+      "author": "猫炳聊鞋",
+      "author_id": "11041374",
       "published_at": "2024-02",
       "title": "【购买不推荐】匹克闪现5实战分享 步态引导不错，但内扣+压脚背很难磨合解决",
       "chars": 175,
       "rich": true,
-      "author": "猫炳聊鞋",
-      "author_id": "11041374"
+      "asr": false
     },
     {
       "id": "S4",
       "url": "https://www.bilibili.com/video/BV1qj41187s7",
       "platform": "B站",
+      "author": "奉天Manu",
+      "author_id": "435214310",
       "published_at": "2023-09",
       "title": "闪现5测评",
       "chars": 64,
       "rich": false,
-      "author": "奉天Manu",
-      "author_id": "435214310"
+      "asr": false
     },
     {
       "id": "S5",
       "url": "https://www.bilibili.com/video/BV1A84y1m7wg",
       "platform": "B站",
+      "author": "布拉格方程0",
+      "author_id": "226360766",
       "published_at": "2023-10",
       "title": "【布拉格方程】匹克闪现5『开箱+上脚初体验』｜真的是最强一代？",
       "chars": 85,
       "rich": false,
-      "author": "布拉格方程0",
-      "author_id": "226360766"
+      "asr": false
     },
     {
       "id": "S6",
       "url": "https://www.bilibili.com/video/BV1Eg4y1X7PZ",
       "platform": "B站",
+      "author": "极客鞋谈",
+      "author_id": "15047978",
       "published_at": "2023-11",
       "title": "EP1015_闪现5长测拆解：脱胎换骨！变相狂魔欧文不考虑一下？",
       "chars": 122,
       "rich": false,
-      "author": "极客鞋谈",
-      "author_id": "15047978"
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 5,
-    "dropped_claims": 0,
+    "verified_claims": 4,
+    "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1349,
-      "completion_tokens": 645,
-      "total_tokens": 1994,
+      "prompt_tokens": 1433,
+      "completion_tokens": 608,
+      "total_tokens": 2041,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 1152
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1349
+      "prompt_cache_hit_tokens": 1152,
+      "prompt_cache_miss_tokens": 281
     },
-    "latency_ms": 2081,
+    "latency_ms": 1885,
     "verifier": {
       "ok": true,
       "claims_checked": 5,
-      "dropped": 0,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 1086,
-        "completion_tokens": 175,
-        "total_tokens": 1261,
-        "prompt_tokens_details": {
-          "cached_tokens": 0
-        },
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1086
+        "prompt_tokens": 1113,
+        "completion_tokens": 174,
+        "total_tokens": 1287,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 601
       },
-      "latency_ms": 993,
+      "latency_ms": 929,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -385,15 +362,15 @@
         },
         "c4": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "pro",
-          "reason": "标题明确步态引导不错"
+          "reason": "仅标题口号，非正文事实"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "标题明确内扣难解决"
+          "reason": "标题明确负面结论"
         }
       }
     },
@@ -403,7 +380,7 @@
       "advice": 0,
       "fit": 1,
       "comment": 0,
-      "off_dim": 1,
+      "off_dim": 0,
       "raw": 3
     },
     "unknown_dims": 4,

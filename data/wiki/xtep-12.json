@@ -7,7 +7,7 @@
     "逆天2",
     "逆天 2"
   ],
-  "generated_at": "2026-12-08T04:36:18+0000",
+  "generated_at": "2026-12-09T03:19:26+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -22,7 +22,7 @@
     "rich_sources": 5
   },
   "status": "ok",
-  "summary": "特步逆天2汇总 6 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、稳定、颜值。短板：包裹。存在分歧：轻量。",
+  "summary": "特步逆天2汇总 6 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、抓地、稳定、颜值。存在分歧：包裹、轻量。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -32,7 +32,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "缓震软大于弹，舒适度不错",
+          "text": "脚感软大于弹，舒适度不错",
           "quote": "软大于弹,但是又没有那么软",
           "source_id": "S2",
           "polarity": "pro",
@@ -60,19 +60,19 @@
       "label": "包裹",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面强度是当前最大问题",
-          "quote": "最大问题就一个,就是我刚才说的色墙鞋面这个强度",
-          "source_id": "S1",
-          "polarity": "con",
+          "text": "系紧鞋带后包裹无明显问题",
+          "quote": "反正我是帮紧鞋带,我没有什么感受",
+          "source_id": "S2",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "体验上后跟有些滑动感",
+          "text": "体验上后跟存在滑动感",
           "quote": "体验上还是后跟有些滑动感",
           "source_id": "S3",
           "polarity": "con",
@@ -195,7 +195,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外底大波浪设计稳路还可以",
+          "text": "外底大波浪设计，稳路还可以",
           "quote": "外底看起来还是比较稳的,这种大波浪的感觉,稳路还可以啊",
           "source_id": "S4",
           "polarity": "pro",
@@ -275,6 +275,19 @@
   },
   "controversies": [
     {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "反正我是帮紧鞋带,我没有什么感受",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "体验上还是后跟有些滑动感",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "lightweight",
       "topic": "轻量",
       "pro": {
@@ -295,10 +308,9 @@
     "稳定",
     "颜值"
   ],
-  "not_for": [
-    "包裹"
-  ],
+  "not_for": [],
   "caveats": [
+    "包裹",
     "轻量"
   ],
   "sources": [
@@ -377,42 +389,43 @@
   ],
   "stats": {
     "verified_claims": 8,
-    "dropped_claims": 2,
+    "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2300,
-      "completion_tokens": 792,
-      "total_tokens": 3092,
+      "prompt_tokens": 2384,
+      "completion_tokens": 740,
+      "total_tokens": 3124,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 2300
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 336
     },
-    "latency_ms": 3261,
+    "latency_ms": 2329,
     "verifier": {
       "ok": true,
       "claims_checked": 9,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 3634,
-        "completion_tokens": 322,
-        "total_tokens": 3956,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 3634
+        "prompt_tokens": 3552,
+        "completion_tokens": 314,
+        "total_tokens": 3866,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 3424
       },
-      "latency_ms": 1208,
+      "latency_ms": 1313,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说逆天二代且评价软弹舒适"
+          "reason": "明确说逆天二代脚感软大于弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "作者自述鞋面强度是最大问题"
+          "polarity": "pro",
+          "reason": "系紧鞋带无不适感"
         },
         "c3": {
           "about_target": true,
@@ -424,19 +437,19 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "上脚口播称还挺轻"
+          "reason": "口播称上脚还挺轻"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "开箱称重量不算特别轻质"
+          "reason": "明确说重量不算轻质"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "口播称抓地性能更好"
+          "reason": "称抓地性能更好"
         },
         "c7": {
           "about_target": true,
@@ -448,7 +461,7 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "称黑武士配色质感非常OK"
+          "reason": "黑武士配色质感OK"
         },
         "c9": {
           "about_target": true,

@@ -4,7 +4,7 @@
   "brand": "李宁",
   "model": "驭帅17",
   "aliases": [],
-  "generated_at": "2026-12-08T08:34:11+0000",
+  "generated_at": "2026-12-09T03:12:13+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,37 +12,29 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a103efcbcc445147887cb70787d579a1d366d5c8edbb7e8acbfd82af75276c68",
+  "evidence_hash": "f10e86ba960ea6e9dd55db86c5f5829182692c891ddc4e83c0a252086800eb4f",
   "corpus": {
-    "sources": 11,
-    "chars": 3208,
-    "rich_sources": 8
+    "sources": 16,
+    "chars": 4199,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "李宁驭帅17汇总 11 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹。",
+  "summary": "李宁驭帅17汇总 16 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、透气、抓地、稳定、回弹、颜值。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "缓震极限较高，适合大体重锋线",
+          "text": "缓震极限高，适合大体重锋线",
           "quote": "较大的缓震极限适合大体重锋线才是驭帅的主要特征",
           "source_id": "S2",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "前掌重心不贴地，有一定肉感",
-          "quote": "前掌的重心不算特别贴地，有一定肉感",
-          "source_id": "S6",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -53,7 +45,7 @@
       "raw_evidence": [
         {
           "quote": "😣 👟外侧用来固定中底的tpu加强片太硬了，鞋子内里里面又没有太多的填充，就有一点压小脚趾。",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "con",
           "kind": "raw",
           "from_comment": false,
@@ -69,7 +61,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "包裹基础层面做得很不错",
+          "text": "包裹基础层面做得不错",
           "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错",
           "source_id": "S6",
           "polarity": "pro",
@@ -85,7 +77,7 @@
       "raw_evidence": [
         {
           "quote": "👟鞋舌填充比较单薄，鞋带系紧会比较勒，不系紧包裹又不够。",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "con",
           "kind": "raw",
           "from_comment": false,
@@ -114,14 +106,22 @@
       "evidence_sources": 0,
       "claims": [],
       "coverage": "weak",
-      "source_count": 1,
+      "source_count": 2,
       "authors": 1,
       "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
           "quote": "✨鞋底依旧采用tuff rb的材质，防滑和耐磨还是不错的。",
-          "source_id": "S8",
+          "source_id": "S9",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "👟大底材质:采用TUFF RB防滑科技材料，耐磨和防滑还不错 个人感受: 👦🏻鞋面透气和强度不错，但是鞋舌处的填充比较单薄，系紧鞋带后会有勒脚背的现象。",
+          "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -131,15 +131,24 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "鞋面透气性和强度不错",
+          "quote": "鞋面透气和强度不错",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
@@ -150,7 +159,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "抓地基础层面做得很不错",
+          "text": "抓地基础层面做得不错",
           "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错",
           "source_id": "S6",
           "polarity": "pro",
@@ -166,7 +175,7 @@
       "raw_evidence": [
         {
           "quote": "外底抓地还可以，但是侧向偶尔会出现打滑的现象。",
-          "source_id": "S7",
+          "source_id": "S8",
           "polarity": "con",
           "kind": "raw",
           "from_comment": false,
@@ -178,9 +187,17 @@
       "label": "支撑",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "足弓支撑良好",
+          "quote": "抗扭片内侧有明显的足弓上翻，提供良好的足弓支撑",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
         {
           "text": "整体保护表现非常出色",
           "quote": "整体的保护表现，非常出色",
@@ -190,10 +207,10 @@
           "kind": "off_dim"
         },
         {
-          "text": "足弓支撑良好",
-          "quote": "抗扭片内侧有明显的足弓上翻，提供良好的足弓支撑",
-          "source_id": "S5",
-          "polarity": "pro",
+          "text": "足弓支撑片过高，力线外顶",
+          "quote": "足弓处的加强支撑片过高，把重心力线向外顶很难受",
+          "source_id": "S10",
+          "polarity": "con",
           "verified": true,
           "kind": "fit"
         }
@@ -206,7 +223,7 @@
       "raw_evidence": [
         {
           "quote": "👟足弓处的支撑片强度是够的，但是有一点太高了，有一点向外顶，重心向外偏离，有的小伙伴有说在中底衰减之后重心又向内扣，反正这双鞋子的重心是有点问题的。",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -269,36 +286,41 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.55,
-      "single_source": false,
-      "raw_evidence": [
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
         {
-          "quote": "李宁驭帅17实战测评！依旧稳！如！老！狗！",
-          "source_id": "S1",
+          "text": "颜值长在G点",
+          "quote": "又是一双长在了我的颜值G点的李宁球鞋",
+          "source_id": "S2",
           "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "包裹，抓地，支撑，这些基础层面，驭帅17都做得很不错。",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "抗扭片内侧有明显的足弓上翻，提供良好的足弓支撑",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "足弓处的加强支撑片过高，把重心力线向外顶很难受",
+        "source_id": "S10"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
       "text": "楦型适中，宽脚磨合后可穿",
@@ -306,21 +328,29 @@
       "source_id": "S6"
     },
     {
-      "text": "瘦脚和正常脚型直接穿没问题",
+      "text": "瘦脚和正常脚型直接穿",
       "quote": "瘦脚和正常脚型直接穿，没毛病",
       "source_id": "S6"
+    },
+    {
+      "text": "尺码不偏，正常选择",
+      "quote": "鞋子的尺码没有偏码现象，正常尺码选择即可",
+      "source_id": "S10"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
+    "透气",
     "抓地",
-    "支撑",
     "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
   "not_for": [],
-  "caveats": [],
+  "caveats": [
+    "支撑"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -396,6 +426,18 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3975043",
+      "platform": "识货",
+      "author": "纳米皮卡",
+      "author_id": "",
+      "published_at": "2024-03",
+      "title": "驭帅17和闪击10的这两个配色⭐等等党别着急入❗",
+      "chars": 230,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4356918",
       "platform": "识货",
       "author": "喔室啊哈",
@@ -407,7 +449,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4726927",
       "platform": "识货",
       "author": "蚊香今天穿啥鞋",
@@ -419,7 +461,31 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4726937",
+      "platform": "识货",
+      "author": "蚊香今天穿啥鞋",
+      "author_id": "",
+      "published_at": "2024-10",
+      "title": "【上脚实测】🔥一代网红鞋，问题有点多啊❗",
+      "chars": 424,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6115855",
+      "platform": "识货",
+      "author": "风信子January",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "！这双驭帅17 LOW淡奶紫真的好绝✨",
+      "chars": 206,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1jw411a7TD",
       "platform": "B站",
       "author": "小Q鞋狗",
@@ -431,7 +497,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5605129",
       "platform": "识货",
       "author": "爱看郭德纲",
@@ -443,7 +509,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6099319",
       "platform": "识货",
       "author": "L._YH",
@@ -453,131 +519,215 @@
       "chars": 81,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3467619?goodsId=3467619&qa=2626817",
+      "platform": "识货·讨论",
+      "author": "摩天伦aC8",
+      "author_id": "",
+      "published_at": "2023-08",
+      "title": "识货讨论：80斤会感受到弹吗？",
+      "chars": 72,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3467619?goodsId=3467619&qa=2720132",
+      "platform": "识货·讨论",
+      "author": "火山灰cT0",
+      "author_id": "",
+      "published_at": "2023-09",
+      "title": "识货讨论：已买，随便问",
+      "chars": 59,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
-    "dropped_claims": 5,
+    "verified_claims": 10,
+    "dropped_claims": 13,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3065,
-      "completion_tokens": 1087,
-      "total_tokens": 4152,
+      "prompt_tokens": 3977,
+      "completion_tokens": 1594,
+      "total_tokens": 5571,
       "prompt_tokens_details": {
         "cached_tokens": 1280
       },
       "prompt_cache_hit_tokens": 1280,
-      "prompt_cache_miss_tokens": 1785
+      "prompt_cache_miss_tokens": 2697
     },
-    "latency_ms": 4023,
+    "latency_ms": 4653,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
-      "dropped": 5,
+      "claims_checked": 23,
+      "dropped": 13,
       "usage": {
-        "prompt_tokens": 5101,
-        "completion_tokens": 471,
-        "total_tokens": 5572,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4845
+        "prompt_tokens": 8496,
+        "completion_tokens": 854,
+        "total_tokens": 9350,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 8112
       },
-      "latency_ms": 2943,
+      "latency_ms": 4556,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说驭帅缓震极限适合大体重"
+          "reason": "评论明确说驭帅缓震极限高适合大体重"
         },
         "c2": {
           "about_target": false,
-          "entailed": false,
+          "entailed": true,
           "polarity": "con",
           "reason": "测评对象为驭帅17low非目标款"
         },
         "c3": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述前掌重心与肉感，中性"
+          "polarity": "con",
+          "reason": "测评对象为驭帅17low非目标款"
         },
         "c4": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "测评对象为驭帅17low非目标款"
+        },
+        "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确肯定包裹基础层面不错"
-        },
-        "c5": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "测评对象为驭帅17low非目标款"
+          "reason": "明确说驭帅17包裹基础不错"
         },
         "c6": {
           "about_target": false,
-          "entailed": false,
-          "polarity": "pro",
+          "entailed": true,
+          "polarity": "con",
           "reason": "测评对象为驭帅17low非目标款"
         },
         "c7": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确肯定抓地基础层面不错"
+          "polarity": "con",
+          "reason": "测评对象为驭帅17low非目标款"
         },
         "c8": {
-          "about_target": true,
+          "about_target": false,
           "entailed": true,
           "polarity": "pro",
-          "reason": "原文直接称保护表现非常出色"
+          "reason": "测评对象为驭帅17low非目标款"
         },
         "c9": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "测评对象为驭帅17low非目标款"
+        },
+        "c10": {
+          "about_target": false,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "测评对象为驭帅17low非目标款"
+        },
+        "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说提供良好足弓支撑"
+          "reason": "明确说驭帅17鞋面透气强度不错"
         },
-        "c10": {
+        "c12": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "说的是驭帅17 LOW低帮版"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确驭帅17抓地做得不错"
+        },
+        "c14": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "说的是驭帅17 LOW低帮版"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确足弓上翻提供良好支撑"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "原文称整体保护表现非常出色"
+        },
+        "c17": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "说的是驭帅17low低帮版"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "原文称支撑片过高外顶难受"
+        },
+        "c19": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
           "reason": "原文称后跟稳定性未减分"
         },
-        "c11": {
-          "about_target": false,
-          "entailed": true,
-          "polarity": "con",
-          "reason": "引文说的是驭帅17low"
-        },
-        "c12": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持回弹好"
-        },
-        "c13": {
+        "c20": {
           "about_target": false,
           "entailed": false,
           "polarity": "pro",
-          "reason": "引文是评论非正文"
+          "reason": "说的是驭帅17 LOW低帮版"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说驭帅17启动回弹好"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论明确夸驭帅17颜值"
+        },
+        "c23": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "pro",
+          "reason": "引文指驭帅17low非目标款"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
+      "perf": 7,
       "config": 0,
       "advice": 0,
-      "fit": 1,
+      "fit": 2,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 8
+      "off_dim": 1,
+      "raw": 7
     },
-    "unknown_dims": 2,
-    "perf_claims": 5,
-    "covered_dims": 8,
+    "unknown_dims": 1,
+    "perf_claims": 7,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "轻量",
-    "透气"
+    "轻量"
   ]
 }

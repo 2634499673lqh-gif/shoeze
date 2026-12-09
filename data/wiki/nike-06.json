@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "G.T. Hustle 2",
   "aliases": [],
-  "generated_at": "2026-12-04T06:25:59+0000",
+  "generated_at": "2026-12-09T03:22:32+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,21 +12,21 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0f05c8091a8bb5fb81dd118c9edca9106771dab1a795ef45132b79d29d98644b",
+  "evidence_hash": "eeae4f591eb4ed81ae10ed2d4c48e204156e5a95ffd61df73d67d5ec53a781f1",
   "corpus": {
-    "sources": 5,
-    "chars": 1511,
-    "rich_sources": 3
+    "sources": 13,
+    "chars": 3685,
+    "rich_sources": 7
   },
   "status": "ok",
-  "summary": "耐克G.T. Hustle 2汇总 5 个真实来源、4 条可核验说法（覆盖 4/10 维）。优势：轻量、颜值。短板：缓震、支撑。",
+  "summary": "耐克G.T. Hustle 2汇总 13 个真实来源、18 条可核验说法（覆盖 9/10 维）。优势：轻量、稳定、回弹、颜值。短板：耐磨。存在分歧：缓震、包裹、透气、支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "有体重缓震要求者不推荐",
@@ -35,34 +35,85 @@
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "气垫反馈很足，上脚即感受到",
+          "quote": "气垫反馈很足，本人120体重上脚就感受到全掌气垫",
+          "source_id": "S12",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "拆解显示，前掌气垫区域软弹，后跟形变达 **36%**，能有效吸收冲击力。",
+          "source_id": "S6",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "内里加厚填充，包裹性提升",
+          "quote": "内里进行了加厚填充，使整体包裹性提升",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面支撑拉胯，侧向支撑不足",
+          "quote": "鞋面支撑拉胯，高强度对抗易翻车",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "脚感和包裹性都很不错",
+          "quote": "脚感和包裹性都很不错",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "单只44码仅366g，重量控制出色",
+          "quote": "单只 44 码仅 366g",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "超轻重量达到复刻科8水平",
           "quote": "超轻的重量也是我比较喜欢的甚至已经达到复刻科8的水平了",
@@ -72,37 +123,71 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "durability": {
       "label": "耐磨",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "negative",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "耐磨性一般，更适合内场",
+          "quote": "相对于耐磨性一般，更适合内场吧",
+          "source_id": "S11",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "夏天穿有点闷热",
+          "quote": "但夏天穿感觉还是有点闷热",
+          "source_id": "S4",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气性特别好",
+          "quote": "透气性特别好",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气性一般，夏季闷脚",
+          "quote": "透气性一般，夏季闷脚预警",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.25,
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
@@ -119,11 +204,27 @@
     },
     "support": {
       "label": "支撑",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "鞋面支撑拉胯，侧向支撑不足",
+          "quote": "鞋面支撑拉胯，高强度对抗易翻车",
+          "source_id": "S6",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋垫后段加硬提供足弓支撑",
+          "quote": "鞋垫后段是加硬材质正好可以提供足弓支撑和整体刚性",
+          "source_id": "S2",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
         {
           "text": "有支撑要求者不推荐",
           "quote": "有体重缓震要求的和有支撑要求都不推荐",
@@ -133,49 +234,23 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "looks": {
-      "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "颜值个人觉得不错",
-          "quote": "颜值这块个人觉得也不错",
-          "source_id": "S2",
+          "text": "低重心，防侧翻角度合理降低崴脚风险",
+          "quote": "贴地感强且防侧翻角度合理（约 59 度），降低崴脚风险",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -184,21 +259,138 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "缓震回弹表现优秀，启动不拖沓",
+          "quote": "缓震回弹表现优秀，落地时缓冲感明显，启动时又不会拖沓",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "颜值非常高",
+          "quote": "颜值非常高",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "水晶底颜值高，日常穿搭也不错",
+          "quote": "水晶底颜值敲高",
+          "source_id": "S11",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
     }
   },
-  "controversies": [],
-  "fit_notes": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "气垫反馈很足，本人120体重上脚就感受到全掌气垫",
+        "source_id": "S12"
+      },
+      "con": {
+        "quote": "有体重缓震要求的和有支撑要求都不推荐",
+        "source_id": "S1"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "containment",
+      "topic": "包裹",
+      "pro": {
+        "quote": "内里进行了加厚填充，使整体包裹性提升",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "鞋面支撑拉胯，高强度对抗易翻车",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "breathability",
+      "topic": "透气",
+      "pro": {
+        "quote": "透气性特别好",
+        "source_id": "S7"
+      },
+      "con": {
+        "quote": "但夏天穿感觉还是有点闷热",
+        "source_id": "S4"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "鞋垫后段是加硬材质正好可以提供足弓支撑和整体刚性",
+        "source_id": "S2"
+      },
+      "con": {
+        "quote": "鞋面支撑拉胯，高强度对抗易翻车",
+        "source_id": "S6"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
+  "fit_notes": [
+    {
+      "text": "鞋头尖窄，宽脚或高脚背需选大半码",
+      "quote": "鞋头设计偏尖，宽脚或高脚背人群上脚初期可能挤压不适，需磨合或选大半码",
+      "source_id": "S6"
+    }
+  ],
   "best_for": [
     "轻量",
+    "稳定",
+    "回弹",
     "颜值"
   ],
   "not_for": [
+    "耐磨"
+  ],
+  "caveats": [
     "缓震",
+    "包裹",
+    "透气",
     "支撑"
   ],
-  "caveats": [],
   "sources": [
     {
       "id": "S1",
@@ -209,7 +401,8 @@
       "published_at": "2023-10",
       "title": "【亚当球鞋】Nike G.T. Hustle 2 实战测评：令人失望的鞋款！",
       "chars": 348,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S2",
@@ -220,7 +413,8 @@
       "published_at": "2023-10",
       "title": "【ENZO】GT RUN烂关我什么事？低重心版KD14？GT Hustle 2 实战测评",
       "chars": 520,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S3",
@@ -231,10 +425,59 @@
       "published_at": "2024-06",
       "title": "文班的最爱、不到4折❗️ GT Hustle 2实战评测:这双篮球跑鞋有什么特殊魅力❓",
       "chars": 382,
-      "rich": true
+      "rich": true,
+      "asr": false
     },
     {
       "id": "S4",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4238329",
+      "platform": "识货",
+      "author": "嘴泡哥",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "高颜值球鞋分享 | Air Zoom Hustle 2",
+      "chars": 369,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4834340",
+      "platform": "识货",
+      "author": "小心O_O",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "Nike Air Zoom G.T. Hustle 2",
+      "chars": 207,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5083215",
+      "platform": "识货",
+      "author": "失败的慢--",
+      "author_id": "",
+      "published_at": "2025-04",
+      "title": "🌟 **Nike Air Zoom G.T. Hustle 2 深度测评 | 一双「矛盾体」实战鞋",
+      "chars": 872,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3755678?goodsId=3755678&qa=3280211",
+      "platform": "识货·讨论",
+      "author": "反弹e4X",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "识货讨论：500多捡漏拿下46，感觉挺不错的，鞋面没有网上说的那么软，抗扭没有网上说的那么差，对于普通以及进阶篮球爱好者，完全是一双合格的球鞋，颜值非常高，透气",
+      "chars": 242,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://www.bilibili.com/video/BV1ch4y1h7Kk",
       "platform": "B站",
       "author": "Niko-鞋评",
@@ -242,10 +485,11 @@
       "published_at": "2023-09",
       "title": "Zoom G.T. Hustle 2 # Niko鞋评",
       "chars": 85,
-      "rich": false
+      "rich": false,
+      "asr": false
     },
     {
-      "id": "S5",
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1iH4y1L77d",
       "platform": "B站",
       "author": "价格美丽好物",
@@ -253,35 +497,85 @@
       "published_at": "2024-02",
       "title": "109_Nike G.T. Hustle 2 实战测评：令人失望的鞋款！#亚当球鞋 #球鞋测评 #gthustle",
       "chars": 176,
-      "rich": false
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6114074",
+      "platform": "识货",
+      "author": "uncle黄鞋🐶",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "黑皮篮球🏀boy喜欢穿黑袜🧦",
+      "chars": 122,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6115989",
+      "platform": "识货",
+      "author": "蘑蘑菇P5u9",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "光这颜值就把我拿捏住了🤩",
+      "chars": 105,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3755678?goodsId=3755678&qa=4033695",
+      "platform": "识货·讨论",
+      "author": "简禾～",
+      "author_id": "",
+      "published_at": "2025-02",
+      "title": "识货讨论：这个买不用看网上，没有抗扭但180斤以下打球鞋面不会变形，气垫反馈很足，本人120体重上脚就感受到全掌气垫3开价位没有对手",
+      "chars": 182,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3755678?goodsId=3755678&qa=3912925",
+      "platform": "识货·讨论",
+      "author": "叉字蝠F7S",
+      "author_id": "",
+      "published_at": "2025-07",
+      "title": "识货讨论：已买上脚实战十场随便问",
+      "chars": 75,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 4,
-    "dropped_claims": 0,
+    "verified_claims": 18,
+    "dropped_claims": 2,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 1721,
-      "completion_tokens": 574,
-      "total_tokens": 2295,
+      "prompt_tokens": 3543,
+      "completion_tokens": 1363,
+      "total_tokens": 4906,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 896
       },
-      "prompt_cache_hit_tokens": 0,
-      "prompt_cache_miss_tokens": 1721
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 2647
     },
-    "latency_ms": 1915,
+    "latency_ms": 4403,
     "verifier": {
       "ok": true,
-      "claims_checked": 4,
+      "claims_checked": 18,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 1657,
-        "completion_tokens": 137,
-        "total_tokens": 1794,
-        "prompt_cache_hit_tokens": 0,
-        "prompt_cache_miss_tokens": 1657
+        "prompt_tokens": 7584,
+        "completion_tokens": 608,
+        "total_tokens": 8192,
+        "prompt_cache_hit_tokens": 512,
+        "prompt_cache_miss_tokens": 7072
       },
-      "latency_ms": 1048,
+      "latency_ms": 2360,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -293,42 +587,121 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说该鞋超轻"
+          "reason": "明确说气垫反馈足"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "明确说支撑要求不推荐"
+          "polarity": "pro",
+          "reason": "明确说包裹性提升"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "明确说支撑拉胯"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "评论明确说颜值不错"
+          "reason": "明确说包裹不错"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说重量控制出色"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说超轻重量"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说耐磨一般"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说夏天闷热"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说透气特别好"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说目标鞋透气一般"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说鞋面支撑拉胯"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "鞋垫加硬提供足弓支撑"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确不推荐有支撑要求者"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "低重心防侧翻降低崴脚"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确缓震回弹优秀"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说颜值非常高"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "水晶底颜值高穿搭不错"
         }
       }
     },
     "claim_kinds": {
-      "perf": 4,
+      "perf": 15,
       "config": 0,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 0
+      "off_dim": 2,
+      "raw": 1
     },
-    "unknown_dims": 6,
-    "perf_claims": 4,
-    "covered_dims": 4,
+    "unknown_dims": 1,
+    "perf_claims": 15,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "包裹",
-    "耐磨",
-    "透气",
-    "抓地",
-    "稳定",
-    "回弹"
+    "抓地"
   ]
 }

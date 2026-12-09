@@ -8,7 +8,7 @@
     "利刃 4",
     "利刃四"
   ],
-  "generated_at": "2026-12-08T08:47:45+0000",
+  "generated_at": "2026-12-09T03:14:08+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,14 +16,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "6ac73add49f4bebda5d3c254794888e27e6d016a318962c47ba3ab7a2851a055",
+  "evidence_hash": "9a6261560a8b26d2d511f117e9d4ac3f483ea59a0b1ab13f1d9a53a0623bb5a1",
   "corpus": {
-    "sources": 13,
-    "chars": 3019,
-    "rich_sources": 9
+    "sources": 16,
+    "chars": 3508,
+    "rich_sources": 10
   },
   "status": "ok",
-  "summary": "李宁利刃4汇总 13 个真实来源、9 条可核验说法（覆盖 6/10 维）。优势：包裹、支撑、回弹、颜值。短板：透气。存在分歧：缓震。",
+  "summary": "李宁利刃4汇总 16 个真实来源、7 条可核验说法（覆盖 5/10 维）。优势：包裹、支撑、颜值。短板：透气。存在分歧：缓震。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -33,7 +33,7 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌䨻搭配超临界中底布，上脚韧弹不卸力",
+          "text": "全掌䨻加超临界中底布，脚感韧弹不卸力",
           "quote": "全掌䨻搭配超临界中底布外加䨻鞋垫，上脚踩起来是韧弹的感受，蹬地不卸力",
           "source_id": "S7",
           "polarity": "pro",
@@ -41,12 +41,12 @@
           "kind": "perf"
         },
         {
-          "text": "䨻缓震需磨合，运动后右脚外侧中部酸痛",
+          "text": "运动后右脚外侧中部有酸痛感，需适应",
           "quote": "但我运动一段时间后有感到右脚外侧中部有酸痛感",
           "source_id": "S7",
           "polarity": "con",
           "verified": true,
-          "kind": "config"
+          "kind": "off_dim"
         },
         {
           "text": "缓震极限一般，适合三四五号位",
@@ -71,27 +71,29 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌包裹紧致，宽脚高脚背建议买大半码",
-          "quote": "鞋楦前掌包裹感就挺紧致；如果喜欢穿厚篮球袜的小伙伴但怕挤脚的，建议买大半码，宽脚高脚背的也建议买大半码。",
+          "text": "前掌包裹紧致，瘦脚正常足弓合适",
+          "quote": "鞋楦前掌包裹感就挺紧致",
           "source_id": "S7",
           "polarity": "pro",
           "verified": true,
-          "kind": "advice"
-        },
-        {
-          "text": "包裹良好，高帮设计有安全感",
-          "quote": "包裹良好，高帮的设计对我这种外踝骨折过的人群来说有安全感",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
+          "kind": "fit"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.9,
-      "single_source": true
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "这双鞋我只能说六边形战士，因为他太无敌了，不管是真好包裹还是鞋底耐磨以及全掌科技！",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "lightweight": {
       "label": "轻量",
@@ -138,7 +140,7 @@
       "claims": [
         {
           "text": "实战中挺闷脚，透气性一般",
-          "quote": "实战中还是挺闷脚的，主要鞋面是针眼透气孔，冬天穿着就当暖脚啦！",
+          "quote": "实战中还是挺闷脚的，主要鞋面是针眼透气孔",
           "source_id": "S7",
           "polarity": "con",
           "verified": true,
@@ -172,7 +174,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "高帮设计对外踝有安全感",
+          "text": "高帮设计对外踝骨折过的人有安全感",
           "quote": "高帮的设计对我这种外踝骨折过的人群来说有安全感",
           "source_id": "S7",
           "polarity": "pro",
@@ -212,24 +214,25 @@
     "bounce": {
       "label": "回弹",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "鞋底重心偏前，利于启动",
-          "quote": "鞋底重心偏前，利于启动。",
-          "source_id": "S9",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "trust_weight": 1.0,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "三层超临界缓震中底，双模一体TPU，PEBAX弹射板，双螺旋TPU丝鞋面。",
+          "source_id": "S2",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
@@ -271,15 +274,24 @@
   ],
   "fit_notes": [
     {
-      "text": "前掌包裹紧致，宽脚高脚背建议买大半码",
-      "quote": "鞋楦前掌包裹感就挺紧致；如果喜欢穿厚篮球袜的小伙伴但怕挤脚的，建议买大半码，宽脚高脚背的也建议买大半码。",
+      "text": "瘦脚正常足弓前掌包裹紧致",
+      "quote": "我是正常足弓瘦脚，穿普通勾子的长袜，鞋楦前掌包裹感就挺紧致",
       "source_id": "S7"
+    },
+    {
+      "text": "宽脚高脚背建议买大半码",
+      "quote": "宽脚高脚背的也建议买大半码",
+      "source_id": "S7"
+    },
+    {
+      "text": "鞋楦偏小半码，宽脚初穿微挤",
+      "quote": "鞋楦偏小半码，我个人感觉是正常楦，我脚偏宽一点，第一次有一点点点挤",
+      "source_id": "S10"
     }
   ],
   "best_for": [
     "包裹",
     "支撑",
-    "回弹",
     "颜值"
   ],
   "not_for": [
@@ -399,6 +411,18 @@
     },
     {
       "id": "S10",
+      "url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=3724763&styleId=76303402&qa=2810677",
+      "platform": "识货·讨论",
+      "author": "青衿._upDkpQ",
+      "author_id": "",
+      "published_at": "2024-04",
+      "title": "识货讨论：买了，试了一下，鞋楦偏小半码，我个人感觉是正常楦，我脚偏宽一点，第一次有一点点点挤，磨合几场应该没有任何影响了，初上脚脚感就很不错了。不过穿脱是真的难",
+      "chars": 253,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV15m4y1E7Ec",
       "platform": "B站",
       "author": "沸才FC",
@@ -410,7 +434,7 @@
       "asr": false
     },
     {
-      "id": "S11",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV1iN4y1D7Ao",
       "platform": "B站",
       "author": "布拉格方程0",
@@ -422,7 +446,7 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1aA4m1L7xy",
       "platform": "B站",
       "author": "斑斑和花花",
@@ -434,7 +458,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6068739",
       "platform": "识货",
       "author": "胡鸽来啦",
@@ -444,102 +468,121 @@
       "chars": 104,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=3724763&styleId=76303402&qa=2913827",
+      "platform": "识货·讨论",
+      "author": "暮挽城",
+      "author_id": "",
+      "published_at": "2024-02",
+      "title": "识货讨论：买了俩配色，一个纯白一个草莓熊，实战感受不一样，跟大家分享一下吧，也算是个小测评。",
+      "chars": 139,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://www.shihuo.cn/page/pcGoodsDetail?goodsId=3724763&styleId=76303402&qa=2927753",
+      "platform": "识货·讨论",
+      "author": "爱意随风起-R",
+      "author_id": "",
+      "published_at": "2024-02",
+      "title": "识货讨论：利刃4，穿了5个月了，有什么问题随便问。",
+      "chars": 97,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 9,
-    "dropped_claims": 0,
+    "verified_claims": 7,
+    "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3054,
-      "completion_tokens": 969,
-      "total_tokens": 4023,
+      "prompt_tokens": 3624,
+      "completion_tokens": 953,
+      "total_tokens": 4577,
       "prompt_tokens_details": {
-        "cached_tokens": 1024
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 1024,
-      "prompt_cache_miss_tokens": 2030
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 1576
     },
-    "latency_ms": 3013,
+    "latency_ms": 3537,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
-      "dropped": 0,
+      "claims_checked": 8,
+      "dropped": 1,
       "usage": {
-        "prompt_tokens": 4291,
-        "completion_tokens": 339,
-        "total_tokens": 4630,
+        "prompt_tokens": 4013,
+        "completion_tokens": 298,
+        "total_tokens": 4311,
         "prompt_cache_hit_tokens": 128,
-        "prompt_cache_miss_tokens": 4163
+        "prompt_cache_miss_tokens": 3885
       },
-      "latency_ms": 1582,
+      "latency_ms": 1388,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确利刃4实战，引文支持韧弹不卸力"
+          "reason": "明确利刃4实战，引文直述韧弹不卸力"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文直接支持酸痛与需磨合"
+          "reason": "引文直述酸痛，属负面体验"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文直接支持缓震极限一般及位置"
+          "reason": "引文直述缓震极限一般"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持前掌紧致及尺码建议"
+          "reason": "引文直述前掌包裹紧致"
         },
         "c5": {
           "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持包裹良好有安全感"
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "属购买尺码建议，非性能事实"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文直接支持闷脚透气一般"
+          "reason": "引文直述闷脚透气一般"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持高帮有安全感"
+          "reason": "引文直述高帮有安全感"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接支持重心偏前利于启动"
-        },
-        "c9": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文直接支持白珍珠颜值8分"
+          "reason": "引文直述颜值8分"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 2,
-      "advice": 1,
-      "fit": 0,
+      "perf": 4,
+      "config": 1,
+      "advice": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 2
+      "off_dim": 1,
+      "raw": 4
     },
     "unknown_dims": 3,
-    "perf_claims": 6,
+    "perf_claims": 4,
     "covered_dims": 7,
     "thin_reason": null
   },

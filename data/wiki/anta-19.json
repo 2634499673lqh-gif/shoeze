@@ -9,7 +9,7 @@
     "汤普森6",
     "汤普森 6"
   ],
-  "generated_at": "2026-12-08T08:46:01+0000",
+  "generated_at": "2026-12-09T03:13:22+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,14 +17,14 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "23adbea5827ea08dd8645f682d10ad8cb522afe5056ffdee718b3083e704f362",
+  "evidence_hash": "faede5264f7e8e8c029c93a4d31facf84886a282f39e80984f372a808f874769",
   "corpus": {
-    "sources": 20,
-    "chars": 6005,
-    "rich_sources": 13
+    "sources": 23,
+    "chars": 6644,
+    "rich_sources": 15
   },
   "status": "ok",
-  "summary": "安踏KT6汇总 20 个真实来源、16 条可核验说法（覆盖 8/10 维）。优势：耐磨、抓地、支撑、颜值。短板：轻量、稳定。存在分歧：缓震、包裹。",
+  "summary": "安踏KT6汇总 23 个真实来源、17 条可核验说法（覆盖 8/10 维）。优势：包裹、耐磨、抓地、支撑、颜值。短板：轻量。存在分歧：缓震、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -50,7 +50,7 @@
           "kind": "perf"
         },
         {
-          "text": "鞋底硬，缓震差",
+          "text": "鞋底硬，缓震差，打完脚底疼",
           "quote": "鞋底真的挺硬的，缓震太差了呀每次打完球之后都感觉脚底疼",
           "source_id": "S13",
           "polarity": "con",
@@ -58,7 +58,7 @@
           "kind": "perf"
         },
         {
-          "text": "软有余而韧不足",
+          "text": "软有余而韧不足，启动拖沓",
           "quote": "还是显得软有余而韧不足",
           "source_id": "S9",
           "polarity": "con",
@@ -75,12 +75,12 @@
     "containment": {
       "label": "包裹",
       "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "3 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 3,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "包裹紧致，鞋脚一体",
+          "text": "包裹紧致，填充厚实",
           "quote": "感觉只有两个字——紧致",
           "source_id": "S9",
           "polarity": "pro",
@@ -94,14 +94,6 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "前掌硬质安踏标挤脚",
-          "quote": "前掌硬质安踏标挤的我想死",
-          "source_id": "S2",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
         }
       ],
       "coverage": "conflict",
@@ -128,7 +120,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋子重",
+          "text": "鞋子偏重",
           "quote": "不跟脚，重",
           "source_id": "S11",
           "polarity": "con",
@@ -145,7 +137,7 @@
     "durability": {
       "label": "耐磨",
       "level": "mixed",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -190,7 +182,7 @@
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -213,19 +205,27 @@
       "label": "支撑",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "保护性高，高帮设计更具保护性",
-          "quote": "安全性是它最大的优点，尤其是高帮的设计更具保护性",
+          "text": "保护性出色",
+          "quote": "保护性（9分）",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "高帮设计更具保护性",
+          "quote": "尤其是高帮的设计更具保护性",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
         },
         {
-          "text": "防侧翻很有安全感",
+          "text": "防侧翻有安全感",
           "quote": "防侧翻真的可以，很有安全感",
           "source_id": "S13",
           "polarity": "pro",
@@ -243,9 +243,17 @@
       "label": "稳定",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
+        {
+          "text": "安全性是最大优点",
+          "quote": "安全性是它最大的优点",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
         {
           "text": "鞋底像板，动作时鞋子上下窜",
           "quote": "鞋底像一块板，虽然柔韧，但是鞋面好像带不动这个鞋底，在做动作时，鞋子会上下窜",
@@ -304,19 +312,11 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
-      "confidence": 0.7,
-      "consensus": "3 个来源一致偏正面（另有 1 条中性）",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
       "evidence_sources": 3,
       "claims": [
-        {
-          "text": "颜值高，国风设计有故事",
-          "quote": "有故事、有情怀、有由来，这个是有设计语言的",
-          "source_id": "S7",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        },
         {
           "text": "颜值和可玩性高",
           "quote": "颜值和可玩性挺高的",
@@ -326,19 +326,37 @@
           "kind": "perf"
         },
         {
-          "text": "颜值算不上惊艳，简约",
-          "quote": "整体颜值算不上惊艳，用简约来形容我觉得很合适",
-          "source_id": "S10",
-          "polarity": "neutral",
+          "text": "中国风配色适合装饰",
+          "quote": "中国风配色，像山水觉和千里江山图都很适合当装饰品放在桌子上",
+          "source_id": "S6",
+          "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "off_dim"
+        },
+        {
+          "text": "黑白配色有太极八卦气质",
+          "quote": "带着太极八卦图般的玄妙气质",
+          "source_id": "S9",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "known",
+      "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.75,
-      "single_source": false
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "鞋子属于那种能让别人惊艳一眼，低调但是经得起推敲的颜值，鞋面不像安踏前几代（某代）那种低端容易磨损的感觉，我查了官网说叫莱卡面料，可能跟徕卡沾点关系的比较牛逼。",
+          "source_id": "S10",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     }
   },
   "controversies": [
@@ -356,15 +374,15 @@
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "containment",
-      "topic": "包裹",
+      "dim": "stability",
+      "topic": "稳定",
       "pro": {
-        "quote": "感觉只有两个字——紧致",
-        "source_id": "S9"
+        "quote": "安全性是它最大的优点",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "前掌硬质安踏标挤的我想死",
-        "source_id": "S2"
+        "quote": "鞋底像一块板，虽然柔韧，但是鞋面好像带不动这个鞋底，在做动作时，鞋子会上下窜",
+        "source_id": "S11"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -382,23 +400,23 @@
     },
     {
       "text": "个人感觉偏大半码",
-      "quote": "这双鞋44.5合适，个人感觉偏大半码",
+      "quote": "个人感觉偏大半码",
       "source_id": "S11"
     }
   ],
   "best_for": [
+    "包裹",
     "耐磨",
     "抓地",
     "支撑",
     "颜值"
   ],
   "not_for": [
-    "轻量",
-    "稳定"
+    "轻量"
   ],
   "caveats": [
     "缓震",
-    "包裹"
+    "稳定"
   ],
   "sources": [
     {
@@ -559,6 +577,30 @@
     },
     {
       "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/698999?goodsId=698999&qa=69518",
+      "platform": "识货·讨论",
+      "author": "卡卡西0yZ",
+      "author_id": "",
+      "published_at": "2021-03",
+      "title": "识货讨论：兄弟们，低帮的到底有没有碳板啊，我跟着识货链接去淘宝问的店家，说有碳板，但这评论区都是没碳板，我懵了",
+      "chars": 194,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/698999?goodsId=698999&qa=1490090",
+      "platform": "识货·讨论",
+      "author": "skyq3v",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "识货讨论：买了接近一年了，有要问的就问吧",
+      "chars": 349,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S16",
       "url": "https://www.bilibili.com/video/BV1ih411X7Rp",
       "platform": "B站",
       "author": "沸才FC",
@@ -570,7 +612,7 @@
       "asr": false
     },
     {
-      "id": "S15",
+      "id": "S17",
       "url": "https://www.bilibili.com/video/BV1pa411A7bH",
       "platform": "B站",
       "author": "亚当球鞋",
@@ -582,7 +624,7 @@
       "asr": false
     },
     {
-      "id": "S16",
+      "id": "S18",
       "url": "https://www.bilibili.com/video/BV1Ci4y1L7ct",
       "platform": "B站",
       "author": "法国玄宗齐达内",
@@ -594,7 +636,7 @@
       "asr": false
     },
     {
-      "id": "S17",
+      "id": "S19",
       "url": "https://www.bilibili.com/video/BV1dA411M7oa",
       "platform": "B站",
       "author": "MannoSports",
@@ -606,7 +648,7 @@
       "asr": false
     },
     {
-      "id": "S18",
+      "id": "S20",
       "url": "https://www.bilibili.com/video/BV1Uy4y1t7fM",
       "platform": "B站",
       "author": "球鞋线报",
@@ -618,7 +660,7 @@
       "asr": false
     },
     {
-      "id": "S19",
+      "id": "S21",
       "url": "https://www.bilibili.com/video/BV12y4y1p7q4",
       "platform": "B站",
       "author": "不想学习上班",
@@ -630,7 +672,7 @@
       "asr": false
     },
     {
-      "id": "S20",
+      "id": "S22",
       "url": "https://m.hupu.com/bbs-share/34758536.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -640,94 +682,107 @@
       "chars": 50,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S23",
+      "url": "https://m.shihuo.cn/page/goodsDetail/698999?goodsId=698999&qa=63152",
+      "platform": "识货·讨论",
+      "author": "lowsr",
+      "author_id": "",
+      "published_at": "2021-03",
+      "title": "识货讨论：兄弟们低帮出了真香！！！！",
+      "chars": 96,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 16,
-    "dropped_claims": 1,
+    "verified_claims": 17,
+    "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 4890,
-      "completion_tokens": 1216,
-      "total_tokens": 6106,
+      "prompt_tokens": 5526,
+      "completion_tokens": 1199,
+      "total_tokens": 6725,
       "prompt_tokens_details": {
-        "cached_tokens": 3200
+        "cached_tokens": 3712
       },
-      "prompt_cache_hit_tokens": 3200,
-      "prompt_cache_miss_tokens": 1690
+      "prompt_cache_hit_tokens": 3712,
+      "prompt_cache_miss_tokens": 1814
     },
-    "latency_ms": 4240,
+    "latency_ms": 3689,
     "verifier": {
       "ok": true,
       "claims_checked": 17,
-      "dropped": 1,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 5751,
-        "completion_tokens": 602,
-        "total_tokens": 6353,
-        "prompt_cache_hit_tokens": 768,
-        "prompt_cache_miss_tokens": 4983
+        "prompt_tokens": 5691,
+        "completion_tokens": 609,
+        "total_tokens": 6300,
+        "prompt_cache_hit_tokens": 1024,
+        "prompt_cache_miss_tokens": 4667
       },
-      "latency_ms": 3542,
+      "latency_ms": 2690,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明说KT6软弹不震脚"
+          "reason": "引文明确说KT6软弹不震脚"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接称缓震非常优秀"
+          "reason": "引文直接评价缓震非常优秀"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文称鞋底硬缓震差"
+          "reason": "引文明确说鞋底硬缓震差"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "引文指软有余韧不足"
+          "reason": "引文指出软有余韧不足启动拖沓"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称紧致且鞋脚一体"
+          "reason": "引文称包裹紧致填充厚实"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文直接称包裹性很强"
+          "reason": "引文直接说包裹性很强"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称前掌标挤脚"
+          "reason": "引文缺点明确写重"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文缺点列重"
+          "polarity": "pro",
+          "reason": "引文直接说耐磨也很好"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称耐磨也很好"
+          "reason": "引文直接说抓地特别棒"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文称抓地特别棒"
+          "reason": "引文给保护性9分属正面"
         },
         "c11": {
           "about_target": true,
@@ -739,51 +794,51 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KT6防侧翻好"
+          "reason": "KT6防侧翻有安全感"
         },
         "c13": {
           "about_target": true,
-          "entailed": false,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "标题式表述非正文事实"
+          "reason": "KT6安全性最大优点"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确KT6鞋底板不跟脚"
+          "reason": "KT6鞋底板不跟脚"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "肯定KT6国风设计语言"
+          "reason": "KT6颜值可玩性高"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确KT6颜值可玩性高"
+          "reason": "评论称KT6配色适合装饰"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "称简约不惊艳偏中性"
+          "polarity": "pro",
+          "reason": "KT6黑白配色有气质"
         }
       }
     },
     "claim_kinds": {
-      "perf": 8,
-      "config": 2,
+      "perf": 7,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 6,
-      "raw": 5
+      "off_dim": 9,
+      "raw": 6
     },
     "unknown_dims": 3,
-    "perf_claims": 8,
+    "perf_claims": 7,
     "covered_dims": 7,
     "thin_reason": null
   },

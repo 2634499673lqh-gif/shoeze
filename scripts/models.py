@@ -194,6 +194,14 @@ SHOPPING_SHELF_RE = re.compile(r"篮球鞋.*战靴")
 SHOPPING_SHELF_WORDS = ("低帮", "薄底", "运动鞋", "高帮")
 # 假鞋对比/鉴定内容：正文主体是仿鞋批次而不是这双鞋的实战表现
 REPLICA_COMPARE_RE = re.compile(r"真假(对比|细节对比|鉴定)")
+# 抽奖/赠品导流：真实测评不会在正文里搞「揪 N 位送同款」
+GIVEAWAY_RE = re.compile(r"(送同款|免费送|送福利|揪\s*\d*\s*[位个名]|抽奖)")
+# AI 生成的营销模板笔记：固定栏目名 + 互动引导，正文不是作者本人的实战记录
+AI_TEMPLATE_MARKERS = ("硬核实测干货", "真心话提醒", "互动环节", "👇")
+AI_TEMPLATE_MIN_HITS = 2
+# 识货上的批量生成账号：该账号的笔记是 AI 模板 + 抽奖导流（已由 GIVEAWAY_RE 拦下），
+# 同账号其余笔记同样不是作者本人的实战记录，整号不进语料。昵称转小写后精确匹配。
+BLOCKED_AUTHORS = ("识货ae198",)
 
 
 # B 站商品视频的自动评论固定以「今日推荐：」开头（测评人自己贴的购买链接不是这个形态，
@@ -220,6 +228,8 @@ def is_low_quality_source(title: str, text: str, author: str = "", comments: str
         return "fake_shoe_ad"
     if any(m in low_author for m in FAKE_AUTHOR_MARKERS):
         return "fake_shoe_ad"
+    if low_author in BLOCKED_AUTHORS:
+        return "ai_template"
     if REPLICA_CODE_RE.search(title) or REPLICA_CODE_RE.search(author):
         return "fake_shoe_ad"
     if REPLICA_STAR_RE.search(title) and any(w in title for w in REPLICA_STAR_CONTEXT):
@@ -248,6 +258,10 @@ def is_low_quality_source(title: str, text: str, author: str = "", comments: str
         return "shopping_listing"
     if REPLICA_COMPARE_RE.search(title):
         return "fake_shoe_ad"
+    if GIVEAWAY_RE.search(text) or GIVEAWAY_RE.search(title):
+        return "promo"
+    if sum(1 for m in AI_TEMPLATE_MARKERS if m in text) >= AI_TEMPLATE_MIN_HITS:
+        return "ai_template"
     for line in comments.split("\n"):
         if MALL_COMMENT_RE.match(line.strip()):
             return "mall_video"

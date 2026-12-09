@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Book 2",
   "aliases": [],
-  "generated_at": "2026-12-08T08:35:43+0000",
+  "generated_at": "2026-12-09T03:08:57+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,34 +12,34 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "46266a53c34b9b209b49a50292d257195ce485029364029bce22e1d02b82becb",
+  "evidence_hash": "8c46a62d516e527dab040870a0cb7029f54da7bf7b247dba9442c09568f71d25",
   "corpus": {
-    "sources": 15,
-    "chars": 2750,
-    "rich_sources": 6
+    "sources": 18,
+    "chars": 6490,
+    "rich_sources": 8
   },
   "status": "ok",
-  "summary": "耐克Book 2汇总 15 个真实来源、12 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、抓地、支撑、稳定、回弹。短板：轻量。存在分歧：耐磨、颜值。",
+  "summary": "耐克Book 2汇总 18 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：缓震、耐磨、抓地、支撑、稳定、回弹、颜值。短板：轻量。存在分歧：包裹、透气。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌气垫回弹支撑清晰，反馈直接迅猛",
-          "quote": "静态站立时，前掌能清晰地感觉到气垫的回弹支撑。前掌的反馈直接且迅猛",
-          "source_id": "S5",
+          "text": "前掌气垫反馈明显，后掌扎实不震",
+          "quote": "前掌落地没有成绩感。能够感受到气垫的反馈。后掌我踩着纯认坦",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
         },
         {
-          "text": "后掌落地吸震扎实，不震脑仁",
-          "quote": "后掌落地时的吸震感依然扎实，不会震脑仁",
-          "source_id": "S5",
+          "text": "前掌韧且反馈迅猛，后掌吸震扎实",
+          "quote": "上脚第一感觉是韧。静态站立时，前掌能清晰地感觉到气垫的回弹支撑。前掌的反馈直接且迅猛。后掌落地时的吸震感依然扎实",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -53,29 +53,45 @@
     },
     "containment": {
       "label": "包裹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "鞋楦偏窄，中足包裹紧致，脚不滑动",
+          "text": "鞋楦偏窄，中足包裹紧致无滑动",
           "quote": "鞋楦整体偏窄，中足的包裹十分紧致，双脚在鞋内不会出现任何滑动",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
+        },
+        {
+          "text": "买大后鞋仓浅导致锁定不足",
+          "quote": "带来的另外一个问题。就在于它的锁定不足",
+          "source_id": "S2",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋头压迫感强，顶脚趾甚至麻木",
+          "quote": "鞋头处的压迫感会顶脚趾",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "鞋面好打理，上脚贴合，兼顾实战与日常穿搭，颜值性能双在线。",
-          "source_id": "S13",
+          "source_id": "S14",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -86,99 +102,130 @@
     "lightweight": {
       "label": "轻量",
       "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏负面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "单只重量约440g-470g，偏沉",
+          "text": "重量偏沉，单只约440-470克",
           "quote": "偏沉的重量（单只约440g-470g）",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "durability": {
-      "label": "耐磨",
-      "level": "mixed",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "耐磨纹路较深，外场水泥地也不含糊",
-          "quote": "耐磨较深的纹路加上偏硬的橡胶材质，应对外场水泥地也毫不含糊",
-          "source_id": "S5",
-          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "有评论反馈已开胶",
-          "quote": "已开胶，大家的还好吗？",
-          "source_id": "S4",
+          "text": "上脚感觉重，降低跑动欲望",
+          "quote": "就是重量有些沉。小板脚的缺点。降低了跑动的欲望",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "比老款球鞋都要重",
+          "quote": "上脚后就是觉得真的好重。比老Zen的球鞋都要重",
+          "source_id": "S2",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false
     },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+    "durability": {
+      "label": "耐磨",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "抓地咬地，急停跳投几乎没有延迟",
-          "quote": "抓地咬地，急停跳投时几乎没有延迟",
-          "source_id": "S5",
+          "text": "耐磨纹路较深，外场水泥地可行",
+          "quote": "耐磨较深的纹路加上偏硬的橡胶材质，应对外场水泥地也毫不含糊",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐磨相比一代提升明显",
+          "quote": "耐磨提升明显",
+          "source_id": "S17",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
+      "coverage": "weak",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.25,
+      "single_source": false
+    },
+    "breathability": {
+      "label": "透气",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
         {
-          "quote": "耐磨较深的纹路加上偏硬的橡胶材质，应对外场水泥地也毫不含糊。",
-          "source_id": "S5",
+          "text": "该配色透气孔多，不算闷脚",
+          "quote": "这个配色的透气性还算是不错它。鞋面大面积的透气孔",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "网面版填充厚实，透气体验不佳",
+          "quote": "即使是网面版,布克尔填充也很厚实,可以说是没有太好的透气体验",
+          "source_id": "S3",
           "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.5,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "抓地咬地，急停跳投几乎零延迟",
+          "quote": "抓地咬地，急停跳投时几乎没有延迟",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "急停跳投稳，刹车到发力零延迟",
+          "quote": "尤其是急停跳头。稳如老狗。从刹车到发力。零延迟",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.55,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -188,55 +235,53 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "前掌中底加宽并加粗壮防侧翻角，抗翻转提升",
-          "quote": "前掌中底明显加宽，并加入了一个粗壮的防侧翻角，抗翻转能力显著提升",
-          "source_id": "S5",
+          "text": "鞋面强度与内侧支撑比上一代强",
+          "quote": "但是强度和支撑反而比上一该强不少。尤其是内侧因为有勾字存在。能够提供强有力的支撑",
+          "source_id": "S1",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.55,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "只要斜面的韧性和强度到了，根本就没什么事。",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "静态站立时，前掌能清晰地感觉到气垫的回弹支撑。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌中底加宽并加粗壮防侧翻角，抗翻转提升",
+          "text": "前掌中底加宽并加防侧翻角，抗翻转提升",
           "quote": "前掌中底明显加宽，并加入了一个粗壮的防侧翻角，抗翻转能力显著提升",
-          "source_id": "S5",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
+        },
+        {
+          "text": "前掌重心加宽，防侧翻角明显",
+          "quote": "前站重心加宽了许多。中地有明显的外延。以及终于终于终于给了防则翻脚了",
+          "source_id": "S1",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "二代不会内扣，整体非常平衡",
+          "quote": "二代不会，一代可能有点",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
@@ -256,40 +301,38 @@
       "label": "回弹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌反馈直接且迅猛",
-          "quote": "前掌的反馈直接且迅猛",
-          "source_id": "S5",
+          "text": "前掌发力有明显弹一下的回馈",
+          "quote": "真的非常喜欢前掌发力,有明显弹一下的回馈感",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
+        },
+        {
+          "text": "前掌气垫反馈直接迅猛",
+          "quote": "前掌的反馈直接且迅猛",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "静态站立时，前掌能清晰地感觉到气垫的回弹支撑。",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.75,
+      "single_source": true
     },
     "looks": {
       "label": "颜值",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "颜值与质感都很打动我",
@@ -300,75 +343,86 @@
           "kind": "perf"
         },
         {
-          "text": "颜值难get，感觉呆呆的像棉鞋",
-          "quote": "有点难get到布克的颜值，感觉呆呆的像棉鞋",
-          "source_id": "S2",
-          "polarity": "con",
+          "text": "颜值帅爆，配色清爽",
+          "quote": "这个颜值说白了 真的帅爆了",
+          "source_id": "S7",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     }
   },
   "controversies": [
     {
-      "dim": "durability",
-      "topic": "耐磨",
+      "dim": "containment",
+      "topic": "包裹",
       "pro": {
-        "quote": "耐磨较深的纹路加上偏硬的橡胶材质，应对外场水泥地也毫不含糊",
-        "source_id": "S5"
+        "quote": "鞋楦整体偏窄，中足的包裹十分紧致，双脚在鞋内不会出现任何滑动",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "已开胶，大家的还好吗？",
-        "source_id": "S4"
+        "quote": "带来的另外一个问题。就在于它的锁定不足",
+        "source_id": "S2"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "looks",
-      "topic": "颜值",
+      "dim": "breathability",
+      "topic": "透气",
       "pro": {
-        "quote": "布克2的颜值与质感都很打动我",
-        "source_id": "S2"
+        "quote": "这个配色的透气性还算是不错它。鞋面大面积的透气孔",
+        "source_id": "S1"
       },
       "con": {
-        "quote": "有点难get到布克的颜值，感觉呆呆的像棉鞋",
-        "source_id": "S2"
+        "quote": "即使是网面版,布克尔填充也很厚实,可以说是没有太好的透气体验",
+        "source_id": "S3"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "鞋楦整体偏窄",
+      "text": "鞋楦偏窄，建议试穿或选宽",
       "quote": "鞋楦整体偏窄",
-      "source_id": "S5"
+      "source_id": "S6"
     },
     {
-      "text": "鞋头处压迫感会顶脚趾",
+      "text": "鞋头压迫顶脚趾，需注意尺码",
       "quote": "鞋头处的压迫感会顶脚趾",
       "source_id": "S1"
+    },
+    {
+      "text": "卡脚踝，建议穿厚袜子",
+      "quote": "卡脚踝 要穿厚袜子 大半码",
+      "source_id": "S18"
+    },
+    {
+      "text": "非网面版本适合瘦脚且需磨合",
+      "quote": "适合且寝适合法棍式的瘦角兄弟。而且想要有舒适的体验,还需要一滴磨合",
+      "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
-    "包裹",
+    "耐磨",
     "抓地",
     "支撑",
     "稳定",
-    "回弹"
+    "回弹",
+    "颜值"
   ],
   "not_for": [
     "轻量"
   ],
   "caveats": [
-    "耐磨",
-    "颜值"
+    "包裹",
+    "透气"
   ],
   "sources": [
     {
@@ -379,9 +433,9 @@
       "author_id": "307146265",
       "published_at": "2026-02",
       "title": "【Sunzz潮课】不崴脚 Nike BOOK2 惊喜大于失望！",
-      "chars": 417,
+      "chars": 1490,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S2",
@@ -391,12 +445,24 @@
       "author_id": "12572013",
       "published_at": "2026-03",
       "title": "布克2买不买！劝一个是一个！nike布克2实战测评：颜值可以，实战堪忧",
-      "chars": 174,
+      "chars": 1255,
       "rich": true,
-      "asr": false
+      "asr": true
     },
     {
       "id": "S3",
+      "url": "https://www.bilibili.com/video/BV1Dr9xBZEP5",
+      "platform": "B站",
+      "author": "果哥拆解_",
+      "author_id": "244792227",
+      "published_at": "2026-04",
+      "title": "评价两级反转❓❗️实际感受可以和科比4代5代五五开|耐克布克2代拆解",
+      "chars": 1244,
+      "rich": true,
+      "asr": true
+    },
+    {
+      "id": "S4",
       "url": "https://www.bilibili.com/video/BV1vTLe68Eaz",
       "platform": "B站",
       "author": "鞋会说",
@@ -408,7 +474,7 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
       "url": "https://www.bilibili.com/video/BV1ig4k6SEhG",
       "platform": "B站",
       "author": "鞋会说",
@@ -420,7 +486,7 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S6",
       "url": "https://m.toutiao.com/article/7639207440751378984/",
       "platform": "媒体",
       "author": "鲜芋味的猫",
@@ -432,7 +498,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5909749",
       "platform": "识货",
       "author": "TTsy22",
@@ -444,7 +510,19 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8494599?goodsId=8494599&qa=4603291",
+      "platform": "识货·讨论",
+      "author": "执着dX4",
+      "author_id": "",
+      "published_at": "04-25",
+      "title": "识货讨论：会内扣吗",
+      "chars": 185,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://www.bilibili.com/video/BV1XV6BBbEdd",
       "platform": "B站",
       "author": "鹄途道长爱篮球",
@@ -456,7 +534,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S10",
       "url": "https://www.bilibili.com/video/BV1THzCBvEQZ",
       "platform": "B站",
       "author": "剁手TALKSHOES",
@@ -468,7 +546,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S11",
       "url": "https://www.bilibili.com/video/BV11TA4zVEoU",
       "platform": "B站",
       "author": "球鞋乌托邦Utopia",
@@ -480,19 +558,7 @@
       "asr": false
     },
     {
-      "id": "S10",
-      "url": "https://www.bilibili.com/video/BV1Dr9xBZEP5",
-      "platform": "B站",
-      "author": "果哥拆解_",
-      "author_id": "244792227",
-      "published_at": "2026-04",
-      "title": "评价两级反转❓❗️实际感受可以和科比4代5代五五开|耐克布克2代拆解",
-      "chars": 113,
-      "rich": false,
-      "asr": false
-    },
-    {
-      "id": "S11",
+      "id": "S12",
       "url": "https://www.bilibili.com/video/BV136Lv6oELe",
       "platform": "B站",
       "author": "Joker_Inkkxx",
@@ -504,7 +570,7 @@
       "asr": false
     },
     {
-      "id": "S12",
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1Du5G6RE51",
       "platform": "B站",
       "author": "球鞋榨汁机1991",
@@ -516,7 +582,7 @@
       "asr": false
     },
     {
-      "id": "S13",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6159279",
       "platform": "识货",
       "author": "陌生hR7",
@@ -528,7 +594,7 @@
       "asr": false
     },
     {
-      "id": "S14",
+      "id": "S15",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6162391",
       "platform": "识货",
       "author": "萧景桓i4l1",
@@ -540,7 +606,7 @@
       "asr": false
     },
     {
-      "id": "S15",
+      "id": "S16",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6169949",
       "platform": "识货",
       "author": "爱说鞋的小虎",
@@ -550,124 +616,219 @@
       "chars": 111,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S17",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8494599?goodsId=8494599&qa=4546424",
+      "platform": "识货·讨论",
+      "author": "揉捻时光",
+      "author_id": "",
+      "published_at": "02-06",
+      "title": "识货讨论：5-6开吧，比一代强点",
+      "chars": 131,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S18",
+      "url": "https://m.shihuo.cn/page/goodsDetail/8494599?goodsId=8494599&qa=4706457",
+      "platform": "识货·讨论",
+      "author": "Cellc9n6",
+      "author_id": "",
+      "published_at": "10-20",
+      "title": "识货讨论：卡脚踝 要穿厚袜子 大半码",
+      "chars": 139,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 12,
-    "dropped_claims": 0,
+    "verified_claims": 22,
+    "dropped_claims": 4,
+    "dropped_asr_suspect": 1,
     "usage": {
-      "prompt_tokens": 2834,
-      "completion_tokens": 1101,
-      "total_tokens": 3935,
+      "prompt_tokens": 5381,
+      "completion_tokens": 1886,
+      "total_tokens": 7267,
       "prompt_tokens_details": {
-        "cached_tokens": 1024
+        "cached_tokens": 5247
       },
-      "prompt_cache_hit_tokens": 1024,
-      "prompt_cache_miss_tokens": 1810
+      "prompt_cache_hit_tokens": 5247,
+      "prompt_cache_miss_tokens": 134
     },
-    "latency_ms": 3804,
+    "latency_ms": 6111,
     "verifier": {
       "ok": true,
-      "claims_checked": 12,
-      "dropped": 0,
+      "claims_checked": 24,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 3481,
-        "completion_tokens": 442,
-        "total_tokens": 3923,
+        "prompt_tokens": 11935,
+        "completion_tokens": 865,
+        "total_tokens": 12800,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 3097
+        "prompt_cache_miss_tokens": 11551
       },
-      "latency_ms": 2721,
+      "latency_ms": 3837,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说布克2前掌气垫回弹"
+          "reason": "引文明确说Book2前掌气垫反馈后掌软弹"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说布克2后掌吸震扎实"
+          "reason": "引文直接支持前掌韧后掌吸震"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说布克2包裹紧致"
+          "reason": "引文直接支持鞋楦窄包裹紧"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "明确说布克2偏沉"
+          "reason": "买大后锁定不足属负面"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说布克2耐磨外场"
+          "polarity": "con",
+          "reason": "顶脚趾麻木属负面"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论指该联名款开胶"
+          "reason": "偏沉重量属负面"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说布克2抓地咬地"
+          "polarity": "con",
+          "reason": "重量沉降低跑动欲望"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确说布克2抗翻转提升"
+          "polarity": "con",
+          "reason": "比老款重属负面"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说布克2抗翻转提升"
+          "reason": "耐磨深可打外场属正面"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说布克2前掌反馈迅猛"
+          "reason": "耐磨提升明显属正面"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说布克2颜值质感"
+          "reason": "明确说该配色透气不错"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论明确说布克2颜值难get"
+          "reason": "网面版填充厚不透气"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地咬地零延迟"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "急停稳刹车零延迟"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "强度支撑强于上代"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "仅描述环状TPU未提支撑"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "加宽防侧翻抗翻转提升"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌加宽有防侧翻角"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "二代不内扣平衡"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "前掌发力有回弹"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说布克2前掌反馈直接迅猛"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接肯定布克2颜值质感"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确夸布克2颜值帅爆"
+        },
+        "c24": {
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确指布克2，仅泛称实战鞋"
         }
       }
     },
     "claim_kinds": {
-      "perf": 6,
-      "config": 2,
+      "perf": 15,
+      "config": 3,
       "advice": 0,
       "fit": 1,
       "comment": 0,
       "off_dim": 3,
-      "raw": 6
+      "raw": 2
     },
-    "unknown_dims": 1,
-    "perf_claims": 6,
-    "covered_dims": 9,
+    "unknown_dims": 0,
+    "perf_claims": 15,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "透气"
-  ]
+  "unknown_dimensions": []
 }

@@ -362,7 +362,8 @@ COMPILE_PROMPT = """你是篮球鞋知识库编译器。请只依据下面给定
 4. 来源只有标题、没有正文时视为弱证据：只能提取标题中明确出现的说法，不要补全。
 5. 评论区可能在对其他鞋款（如利刃3V2、利刃4V2、AJ37、耐克欧文）发言；只有明确提到目标鞋款或其别名的句子才能作为证据，否则不要使用。
 6. 不要写购买建议、价格判断或未被来源提及的结论。
-7. confidence 表示该维度结论的可信度（0-1），单来源不要超过 0.5。"""
+7. confidence 表示该维度结论的可信度（0-1），单来源不要超过 0.5。
+8. 标注「ASR 转写」的来源是机器转写的作者口播，可能有同音错字。quote 必须逐字照抄转写原文（不要替它改错字），但 claim 的 text 只能写原文能支撑的意思：若转写片段本身语义不通、只是疑似同音错字，不要据此下任何性能结论，直接放弃该 claim。"""
 
 
 def _extract_json(raw: str) -> dict:
@@ -378,6 +379,86 @@ def _extract_json(raw: str) -> dict:
 
 def normalize(s: str) -> str:
     return re.sub(r"\s+", "", s or "")
+
+
+def _is_cjk(ch: str) -> bool:
+    return "\u4e00" <= ch <= "\u9fff"
+
+
+_REF_CACHE: tuple[set[str], set[str]] | None = None
+
+
+def _ref_bigrams() -> tuple[set[str], set[str]]:
+    """参考 bigram 集合：(真实测评语料里出现过的相邻汉字对, 鞋名/别名白名单)。
+
+    只用非 ASR 的真实文本（review-texts + 识货笔记正文/评论），用来判断
+    某个词是不是「只在机器转写里出现过」的疑似同音错字。
+    """
+    global _REF_CACHE
+    if _REF_CACHE is not None:
+        return _REF_CACHE
+    ref: set[str] = set()
+    for name in ("review-texts.jsonl", "shihuo-notes.jsonl"):
+        path = ROOT / "data" / name
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                r = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if r.get("kind") == "shihuo_qa":
+                continue
+            txt = (r.get("title") or "") + " " + (r.get("desc") or "") + " " + " ".join(
+                c.get("text") or "" for c in (r.get("comments") or [])
+            )
+            for i in range(len(txt) - 1):
+                if _is_cjk(txt[i]) and _is_cjk(txt[i + 1]):
+                    ref.add(txt[i : i + 2])
+    white: set[str] = set()
+    seed_path = ROOT / "data" / "shoes.seed.json"
+    if seed_path.exists():
+        for s in json.loads(seed_path.read_text(encoding="utf-8")).get("shoes", []):
+            for w in (s.get("brand") or "", s.get("model") or ""):
+                for i in range(len(w) - 1):
+                    if _is_cjk(w[i]) and _is_cjk(w[i + 1]):
+                        white.add(w[i : i + 2])
+    if _ALIAS_FILE.exists():
+        for rule in json.loads(_ALIAS_FILE.read_text(encoding="utf-8")).values():
+            for w in list(rule.get("any") or []) + list(rule.get("none") or []):
+                for i in range(len(w) - 1):
+                    if _is_cjk(w[i]) and _is_cjk(w[i + 1]):
+                        white.add(w[i : i + 2])
+    _REF_CACHE = (ref, white)
+    return _REF_CACHE
+
+
+def asr_suspect_words(text: str, quote: str) -> list[str]:
+    """结论文本里是否抄进了 ASR 转写的疑似同音错字词。
+
+    判定：text 中某个相邻汉字对既不在真实测评语料里、也不在鞋名白名单里，
+    且原样出现在引文（转写原文）中；同时它不是「跨词边界」造成的偶然组合
+    （前后各自都能在语料里接上别的字）。命中即认为结论建立在错字上。
+    """
+    ref, white = _ref_bigrams()
+    out: list[str] = []
+    for i in range(len(text) - 1):
+        a, b = text[i], text[i + 1]
+        if not (_is_cjk(a) and _is_cjk(b)):
+            continue
+        bg = a + b
+        if bg in ref or bg in white or bg not in quote:
+            continue
+        prev = text[i - 1] if i > 0 else ""
+        nxt = text[i + 2] if i + 2 < len(text) else ""
+        prev_ok = (not prev) or (not _is_cjk(prev)) or (prev + a) in ref or (prev + a) in white
+        next_ok = (not nxt) or (not _is_cjk(nxt)) or (b + nxt) in ref or (b + nxt) in white
+        if prev_ok and next_ok:  # 跨词边界，属于正常切分
+            continue
+        out.append(bg)
+    return out
 
 
 def find_source(quote: str, sources: list[dict], preferred: str | None = None) -> str | None:
@@ -400,7 +481,9 @@ def validate_page(
 ) -> dict:
     dims: dict[str, dict] = {}
     dropped = 0
+    asr_dropped = 0
     all_claims = 0
+    src_by_id = {s["id"]: s for s in sources}
 
     for dim in DIMS:
         obj = (parsed.get("dimensions") or {}).get(dim) or {}
@@ -419,6 +502,14 @@ def validate_page(
             text = (c.get("text") or "").strip()[:80]
             if not text:
                 continue
+            # ASR 同音错字闸门：机器转写的口播会有同音错字，若结论文本把转写里的
+            # 错字词原样抄进来（该词在真实测评语料里从不出现），这条结论不可信，直接丢弃。
+            if (src_by_id.get(sid) or {}).get("asr"):
+                bad = asr_suspect_words(text, quote)
+                if bad:
+                    asr_dropped += 1
+                    dropped += 1
+                    continue
             pol = c.get("polarity")
             if pol not in ("pro", "con", "neutral"):
                 pol = "neutral"
@@ -568,6 +659,7 @@ def validate_page(
         "stats": {
             "verified_claims": all_claims,
             "dropped_claims": dropped,
+            "dropped_asr_suspect": asr_dropped,
             "usage": usage,
             "latency_ms": latency_ms,
         },

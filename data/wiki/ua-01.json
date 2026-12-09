@@ -8,7 +8,7 @@
     "curry11",
     "库里11"
   ],
-  "generated_at": "2026-12-08T08:37:03+0000",
+  "generated_at": "2026-12-09T03:22:19+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -16,79 +16,26 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "c3bc41845e20da2c10de0aeffc9cf57c1cfeeb3158175fdc8450c26a3158c46e",
+  "evidence_hash": "bd2699095385c1b801a0ec13d041649412a87affc93c9591cb9e69c3c4d9b387",
   "corpus": {
-    "sources": 9,
-    "chars": 2101,
-    "rich_sources": 8
+    "sources": 14,
+    "chars": 3123,
+    "rich_sources": 12
   },
   "status": "ok",
-  "summary": "UACurry 11汇总 9 个真实来源、8 条可核验说法（覆盖 6/10 维）。优势：轻量、支撑。短板：耐磨、颜值。存在分歧：缓震、抓地。",
+  "summary": "UACurry 11汇总 14 个真实来源、10 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、轻量、透气、支撑。短板：耐磨。存在分歧：抓地、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "缓震配置升级",
-          "quote": "缓震配置升级",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "flow中底体验最拉",
-          "quote": "算是4代正代flow中底最拉的",
-          "source_id": "S4",
-          "polarity": "con",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true
-    },
-    "containment": {
-      "label": "包裹",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.75,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "curry11实战测评！室内抓地还是那么可靠！宽脚、高足弓、投射型后卫必备！",
-          "source_id": "S5",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "lightweight": {
-      "label": "轻量",
-      "level": "positive",
-      "confidence": 0.3,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "球鞋整体非常轻质",
-          "quote": "球鞋整体非常轻质",
-          "source_id": "S6",
+          "text": "Flow中底高回弹，落地缓冲舒服",
+          "quote": "Flow中底的高回弹科技，165斤的我跳抢篮板时，落地缓冲很舒服",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -100,17 +47,71 @@
       "trust_weight": 0.9,
       "single_source": true
     },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "包裹感强，突破变向脚不晃动",
+          "quote": "包裹感是真的顶，鞋舌+后跟的填充把脚锁得死死的，尤其是突破变向时，脚在鞋里几乎不晃动",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "球鞋整体非常轻质",
+          "quote": "球鞋整体非常轻质",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "回答： - 昵称正在加载中……（2024-06-18）：和桀骜差不多，但是比水泥克星差一点",
+          "source_id": "S14",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
     "durability": {
       "label": "耐磨",
       "level": "negative",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "外场不耐磨像橡皮擦",
-          "quote": "可惜还是橡皮擦 我这种外场穷人根本穿不了",
-          "source_id": "S8",
+          "text": "库里11不耐磨但可以接受",
+          "quote": "库里11是不耐磨但是可以接受的地步",
+          "source_id": "S6",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
@@ -124,15 +125,24 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "Flow网眼鞋面透气，久穿不闷",
+          "quote": "这双库里11的透气表现真的惊喜！Flow网眼鞋面能带走脚汗，久穿也不会闷出脚气",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "grip": {
@@ -143,15 +153,15 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "室内抓地可靠",
-          "quote": "室内抓地还是那么可靠",
-          "source_id": "S5",
+          "text": "室内抓地可靠，沾灰不影响变向",
+          "quote": "室内木地板打球时，外底纹路抓地拉满，偶尔沾灰也不影响变向，止滑表现在线",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "室内木地板有灰就溜冰",
+          "text": "室内木地板有灰就开始溜冰",
           "quote": "室内木地板有一点灰就开始溜冰",
           "source_id": "S4",
           "polarity": "con",
@@ -162,20 +172,20 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.75,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "support": {
       "label": "支撑",
       "level": "positive",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "支撑结构升级",
-          "quote": "支撑结构升级",
-          "source_id": "S1",
+          "text": "三段式后跟设计提供足够支撑力",
+          "quote": "三段式后跟设计不仅耐看，还能给到足够的支撑力",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -184,7 +194,7 @@
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true
     },
     "stability": {
@@ -202,64 +212,82 @@
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "positive",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "提问（菲谢尔可爱）：鞋底有碳板吗 回答： - 绿皮火车玩2k（2025-04-27）：没有 - 长尾怪手叠了（2024-12-09）：有碳板，后掌特别软弹。",
+          "source_id": "S12",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "中国行配色没特色",
-          "quote": "可以说这是我见过最没特色的中国行配色了",
+          "text": "个人觉得11是库里系列里最好看的",
+          "quote": "个人觉得11是库里系列里最好看的",
           "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中国行配色最没特色",
+          "quote": "可以说这是我见过最没特色的中国行配色了",
+          "source_id": "S7",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
       "single_source": true
     }
   },
   "controversies": [
     {
-      "dim": "cushion",
-      "topic": "缓震",
+      "dim": "grip",
+      "topic": "抓地",
       "pro": {
-        "quote": "缓震配置升级",
-        "source_id": "S1"
+        "quote": "室内木地板打球时，外底纹路抓地拉满，偶尔沾灰也不影响变向，止滑表现在线",
+        "source_id": "S10"
       },
       "con": {
-        "quote": "算是4代正代flow中底最拉的",
+        "quote": "室内木地板有一点灰就开始溜冰",
         "source_id": "S4"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
     {
-      "dim": "grip",
-      "topic": "抓地",
+      "dim": "looks",
+      "topic": "颜值",
       "pro": {
-        "quote": "室内抓地还是那么可靠",
-        "source_id": "S5"
+        "quote": "个人觉得11是库里系列里最好看的",
+        "source_id": "S6"
       },
       "con": {
-        "quote": "室内木地板有一点灰就开始溜冰",
-        "source_id": "S4"
+        "quote": "可以说这是我见过最没特色的中国行配色了",
+        "source_id": "S7"
       },
       "note": "来源之间存在分歧，未强行调和"
     }
@@ -272,16 +300,18 @@
     }
   ],
   "best_for": [
+    "缓震",
+    "包裹",
     "轻量",
+    "透气",
     "支撑"
   ],
   "not_for": [
-    "耐磨",
-    "颜值"
+    "耐磨"
   ],
   "caveats": [
-    "缓震",
-    "抓地"
+    "抓地",
+    "颜值"
   ],
   "sources": [
     {
@@ -346,6 +376,18 @@
     },
     {
       "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4771733",
+      "platform": "识货",
+      "author": "阿浩2012",
+      "author_id": "",
+      "published_at": "2024-11",
+      "title": "安德玛库里11代篮球鞋",
+      "chars": 252,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4811717",
       "platform": "识货",
       "author": "wxp小广东",
@@ -357,7 +399,7 @@
       "asr": false
     },
     {
-      "id": "S7",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4815352",
       "platform": "识货",
       "author": "爱说鞋的拉梅洛",
@@ -369,7 +411,7 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5344145",
       "platform": "识货",
       "author": "爱说鞋的小虎",
@@ -381,7 +423,43 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5846858",
+      "platform": "识货",
+      "author": "小何爱打篮球⛹️",
+      "author_id": "",
+      "published_at": "2026-05",
+      "title": "穿了小半年的库里11，终于敢说它是我的实战本命战靴🏀",
+      "chars": 275,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3886793?goodsId=3886793&qa=2677707",
+      "platform": "识货·讨论",
+      "author": "30有stephen",
+      "author_id": "",
+      "published_at": "2023-09",
+      "title": "识货讨论：又是flow，虽然库里喜欢，不过连做四代了吧，每代都吃场地，有灰还滑，压马路都不耐磨，只能说，希望12代可以加个外底",
+      "chars": 269,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3886793?goodsId=3886793&qa=3934587",
+      "platform": "识货·讨论",
+      "author": "菲谢尔可爱",
+      "author_id": "",
+      "published_at": "2024-12",
+      "title": "识货讨论：鞋底有碳板吗",
+      "chars": 140,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
       "url": "https://www.bilibili.com/video/BV1BKhZzpEdZ",
       "platform": "B站",
       "author": "瑰来之日",
@@ -391,109 +469,131 @@
       "chars": 127,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/3886793?goodsId=3886793&qa=2961188",
+      "platform": "识货·讨论",
+      "author": "Nick47",
+      "author_id": "",
+      "published_at": "2024-06",
+      "title": "识货讨论：flow外场耐磨吗？",
+      "chars": 86,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 8,
+    "verified_claims": 10,
     "dropped_claims": 1,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2197,
-      "completion_tokens": 769,
-      "total_tokens": 2966,
+      "prompt_tokens": 3150,
+      "completion_tokens": 962,
+      "total_tokens": 4112,
       "prompt_tokens_details": {
         "cached_tokens": 896
       },
       "prompt_cache_hit_tokens": 896,
-      "prompt_cache_miss_tokens": 1301
+      "prompt_cache_miss_tokens": 2254
     },
-    "latency_ms": 3068,
+    "latency_ms": 3009,
     "verifier": {
       "ok": true,
-      "claims_checked": 9,
+      "claims_checked": 11,
       "dropped": 1,
       "usage": {
-        "prompt_tokens": 2209,
-        "completion_tokens": 311,
-        "total_tokens": 2520,
-        "prompt_cache_hit_tokens": 512,
-        "prompt_cache_miss_tokens": 1697
+        "prompt_tokens": 3342,
+        "completion_tokens": 380,
+        "total_tokens": 3722,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 3086
       },
-      "latency_ms": 1076,
+      "latency_ms": 2418,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说库里11缓震升级"
+          "reason": "明确说库里11缓震舒服"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称11代flow最拉"
+          "polarity": "pro",
+          "reason": "明确说库里11包裹强"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说球鞋整体轻质"
+          "reason": "明确说库里11轻质"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "评论称外场像橡皮擦"
+          "reason": "评论说库里11不耐磨"
         },
         "c5": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "标题称室内抓地可靠"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "评论未明确指库里11"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论称有灰就溜冰"
+          "polarity": "pro",
+          "reason": "明确说库里11透气好"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说支撑结构升级"
+          "reason": "明确说库里11抓地好"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "pro",
-          "reason": "标题感叹非回弹事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论说库里11有灰溜冰"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说库里11支撑足"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论说库里11好看"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "con",
-          "reason": "称中国行配色没特色"
+          "reason": "明确说中国行配色没特色"
         }
       }
     },
     "claim_kinds": {
-      "perf": 5,
-      "config": 1,
+      "perf": 8,
+      "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 2,
-      "raw": 1
+      "raw": 2
     },
-    "unknown_dims": 4,
-    "perf_claims": 5,
-    "covered_dims": 6,
+    "unknown_dims": 1,
+    "perf_claims": 8,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "透气",
-    "稳定",
-    "回弹",
-    "颜值"
+    "稳定"
   ]
 }

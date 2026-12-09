@@ -38,6 +38,8 @@ from compute_subscores import SOURCE_WEIGHTS, T1_AUTHORS  # noqa: E402
 KNOWN_MIN_AUTHORS = 2
 KNOWN_MIN_TRUST = 1.4
 COMMENT_TRUST = SOURCE_WEIGHTS.get("B站·评论", 0.45)
+# 识货讨论区问答：与评论同级的弱证据，整页只算一个「讨论席」，永不单独把维度顶成 known
+QA_TRUST = SOURCE_WEIGHTS.get("识货·讨论", 0.45)
 # 薄页门槛：至少 3 条可用性能 claim、至少 2 个维度有据
 MIN_PERF_CLAIMS = 3
 MIN_COVERED_DIMS = 2
@@ -359,7 +361,9 @@ def support_profile(by_id: dict, rows: list[dict]) -> tuple[int, float]:
     """作者去重后的独立作者数与可信度之和。
 
     - 同一作者跨平台只算一次，取其最高权重；
-    - 评论句子按 0.45 计，且同一视频下的评论合并成一个“评论席”，不算独立作者。
+    - 评论句子按 0.45 计，且同一视频下的评论合并成一个“评论席”，不算独立作者；
+    - 识货讨论区问答同属弱证据：整页合并成一个“讨论席”（0.45，1 个作者），
+      避免 3 条不同提问者的问答被当成 3 个独立作者而把维度顶成 known。
     """
     best: dict[str, float] = {}
     for row in rows:
@@ -369,6 +373,9 @@ def support_profile(by_id: dict, rows: list[dict]) -> tuple[int, float]:
         if row.get("from_comment"):
             key = f"comment:{src.get('url') or row.get('source_id')}"
             weight = COMMENT_TRUST
+        elif (src.get("platform") or "") == "识货·讨论":
+            key = "shihuo_qa_seat"
+            weight = QA_TRUST
         else:
             key = author_key(src)
             weight = source_trust(src)
@@ -423,6 +430,11 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
         claims = d.get("claims") or []
         perf: list[dict] = []
         for c in claims:
+            # 事实核查失败/未通过的 claim 不能当证据：既不计入性能证据，也不参与覆盖判定
+            if c.get("verified") is False:
+                c["kind"] = "unverified"
+                counts["unverified"] = counts.get("unverified", 0) + 1
+                continue
             kind = classify_claim(c, dim)
             # 引文本身没谈到该维度：不能作为该维度的性能证据（编译期偶有错位）
             if kind == "perf" and _dim_score(c.get("quote") or "", dim) == 0:
@@ -515,7 +527,11 @@ def annotate_page(page: dict, sources: list[dict]) -> dict:
         if (dims.get(dim) or {}).get("coverage") in ("known", "weak", "conflict")
     )
     stats["covered_dims"] = covered
-    if perf_total < MIN_PERF_CLAIMS:
+    if counts.get("unverified"):
+        # 事实核查没跑通：页面里留着未核验的说法，一律按薄页处理，不能当 ok 展示
+        page["status"] = "thin"
+        stats["thin_reason"] = f"unverified_claims={counts['unverified']}"
+    elif perf_total < MIN_PERF_CLAIMS:
         page["status"] = "thin"
         stats["thin_reason"] = f"perf_claims<{MIN_PERF_CLAIMS}"
     elif covered < MIN_COVERED_DIMS:

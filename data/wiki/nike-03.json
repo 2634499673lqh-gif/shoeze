@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "LeBron 20",
   "aliases": [],
-  "generated_at": "2026-12-08T08:32:13+0000",
+  "generated_at": "2026-12-09T03:14:19+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,54 +12,62 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "4499aeb27fce7320aa3b9b6b5981615cf3c4c958db534db3ccfcb719c2c029b6",
+  "evidence_hash": "2db058a3969d5b781b49e9d3ab34deff200476a2205583635ecf892197c86992",
   "corpus": {
-    "sources": 10,
-    "chars": 2441,
-    "rich_sources": 7
+    "sources": 16,
+    "chars": 3630,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "耐克LeBron 20汇总 10 个真实来源、12 条可核验说法（覆盖 8/10 维）。优势：缓震、耐磨、颜值。短板：透气、稳定。存在分歧：包裹。",
+  "summary": "耐克LeBron 20汇总 16 个真实来源、24 条可核验说法（覆盖 9/10 维）。优势：缓震、抓地、支撑、颜值。短板：透气。存在分歧：包裹、耐磨、稳定。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前后掌大气垫，外包框架提升保护性",
-          "quote": "采用了前后掌的大气垫设计，虽然还是会有不稳定的可能性存在，但是整体因为有外包材料的框架支撑肯定保护性会上升很多",
+          "text": "前后掌大气垫，保护性因外包框架上升",
+          "quote": "采用了前后掌的大气垫设计",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "config"
         },
         {
-          "text": "前后掌气垫，后跟软",
-          "quote": "前后掌气垫 有抗扭片 后跟软 有点掉跟",
-          "source_id": "S10",
-          "polarity": "neutral",
+          "text": "缓震性能超出常人预料，独一档",
+          "quote": "缓震性能真是超出常人预料，独一档的存在",
+          "source_id": "S9",
+          "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
+        },
+        {
+          "text": "缓震评分8分",
+          "quote": "缓震：8",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "mixed",
       "confidence": 0.5,
-      "consensus": "2 个来源说法不一（1 正 / 1 负 / 1 中性）",
-      "evidence_sources": 2,
+      "consensus": "4 个来源说法不一（2 正 / 1 负 / 1 中性）",
+      "evidence_sources": 4,
       "claims": [
         {
-          "text": "鞋面软但外侧支撑尚可",
+          "text": "鞋面软但外侧支撑还算可以",
           "quote": "这个鞋面真只因吧软，完全就是为了追求贴合度的设计，但是还好，外侧的支撑还算可以",
           "source_id": "S3",
           "polarity": "neutral",
@@ -67,31 +75,69 @@
           "kind": "config"
         },
         {
-          "text": "中后端锁定差因材质太滑",
+          "text": "皮质版本鞋面强度包裹好太多",
+          "quote": "鞋面强度支撑包裹比起编织鞋面版本强度都好了太多",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹评分8分",
+          "quote": "包裹：8",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中后端锁定拉胯，材质太滑",
           "quote": "整双鞋拉夸的就是中后端锁定了，因为材质太滑了",
           "source_id": "S1",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
+      "single_source": false
+    },
+    "lightweight": {
+      "label": "轻量",
+      "level": "mixed",
+      "confidence": 0.3,
+      "consensus": "2 个来源提及，仅描述/不表态",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "43码重400g",
+          "quote": "43码400g",
+          "source_id": "S3",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
         },
         {
-          "text": "鞋面适配性广且贴合",
-          "quote": "鞋面适配性广且贴合",
-          "source_id": "S1",
-          "polarity": "pro",
+          "text": "重量评分6分",
+          "quote": "重量：6",
+          "source_id": "S10",
+          "polarity": "neutral",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         }
       ],
       "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 1.0,
+      "trust_weight": 0.9,
       "single_source": true,
       "raw_evidence": [
         {
-          "quote": "力线和步态适配多打几场后几乎是完美了，鞋面适配性广且贴合，穿精英袜再在最后一个鞋带孔穿两次几乎是今年最强的实战鞋了。",
-          "source_id": "S1",
+          "quote": "重量稍微会有点，但实际上脚也还好。",
+          "source_id": "S10",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -99,39 +145,93 @@
         }
       ]
     },
-    "lightweight": {
-      "label": "轻量",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "43码单只400克",
-          "quote": "43码400g",
-          "source_id": "S3",
+          "text": "水晶底相对其他配色更耐磨",
+          "quote": "水晶底相对于其他配色，更耐磨",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐磨评分8分",
+          "quote": "耐磨：8",
+          "source_id": "S10",
           "polarity": "neutral",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "评论区质疑鞋面耐用性",
+          "quote": "这鞋面耐用吗",
+          "source_id": "S5",
+          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
-    "durability": {
-      "label": "耐磨",
+    "breathability": {
+      "label": "透气",
+      "level": "negative",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "皮质鞋面透气性基本丧失",
+          "quote": "透气性基本丧失了",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "透气评分仅5分",
+          "quote": "透气：5",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "grip": {
+      "label": "抓地",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "水晶底相对其他配色更耐磨",
-          "quote": "水晶底相对于其他配色，更耐磨",
-          "source_id": "S7",
+          "text": "水晶底抓地没问题",
+          "quote": "这个配色采用我喜欢的水晶底，抓地没问题",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "抓地评分8分",
+          "quote": "抓地：8",
+          "source_id": "S10",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -143,117 +243,124 @@
       "trust_weight": 0.9,
       "single_source": true
     },
-    "breathability": {
-      "label": "透气",
-      "level": "negative",
+    "support": {
+      "label": "支撑",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "皮质鞋面透气性基本丧失",
-          "quote": "鞋面也是皮质 透气性基本丧失了",
+          "text": "外包材料框架支撑使保护性上升",
+          "quote": "整体因为有外包材料的框架支撑肯定保护性会上升很多",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "皮质版本鞋面强度支撑更好",
+          "quote": "鞋面强度支撑包裹比起编织鞋面版本强度都好了太多",
           "source_id": "S7",
-          "polarity": "con",
+          "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "2 个来源提及，仅描述/不表态",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "足弓处有异形碳板支撑结构",
-          "quote": "足弓处也有一个异形的支撑结构那么很明显就是个碳板",
-          "source_id": "S3",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "fit"
-        },
-        {
-          "text": "有抗扭片",
-          "quote": "有抗扭片",
-          "source_id": "S10",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.9,
+      "single_source": false
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "4 个来源说法不一（1 正 / 3 负）",
+      "evidence_sources": 4,
       "claims": [
         {
           "text": "后跟材料裸露会有一些不稳",
-          "quote": "因为后跟材料的裸露会有一些不稳，但是肯定还是在能够接受的",
+          "quote": "因为后跟材料的裸露会有一些不稳",
           "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
+        },
+        {
+          "text": "后跟稳定性一般",
+          "quote": "除了后跟稳定性一般和水晶底不够完美外",
+          "source_id": "S7",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "后跟软有点掉跟",
+          "quote": "后跟软 有点掉跟",
+          "source_id": "S14",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "稳定评分8分",
+          "quote": "稳定: 8",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "bounce": {
       "label": "回弹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "证据不足",
       "evidence_sources": 0,
       "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "提问（新窝VmL）：本人已买，挂完咸鱼了，不懂的可以问我 回答： - 半岛铁盒oD1（2022-10-16）：包裹是不是非常差呀😭 启动是不是非常拖沓😱",
+          "source_id": "S16",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "looks": {
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "皮质鞋面更具穿搭属性",
           "quote": "但是又更加具备穿搭属性",
-          "source_id": "S7",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "皮面设计可防水保暖，出街实战皆可",
+          "quote": "加上皮面的设计，可以防水，也可以保暖。打球，出街都可以",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "config"
@@ -271,14 +378,40 @@
       "dim": "containment",
       "topic": "包裹",
       "pro": {
-        "quote": "鞋面适配性广且贴合",
-        "source_id": "S1"
+        "quote": "鞋面强度支撑包裹比起编织鞋面版本强度都好了太多",
+        "source_id": "S7"
       },
       "con": {
         "quote": "整双鞋拉夸的就是中后端锁定了，因为材质太滑了",
         "source_id": "S1"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "水晶底相对于其他配色，更耐磨",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "这鞋面耐用吗",
+        "source_id": "S5"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "stability",
+      "topic": "稳定",
+      "pro": {
+        "quote": "稳定: 8",
+        "source_id": "S10"
+      },
+      "con": {
+        "quote": "因为后跟材料的裸露会有一些不稳",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
@@ -288,22 +421,24 @@
       "source_id": "S1"
     },
     {
-      "text": "鞋带孔穿两次可提升锁定",
-      "quote": "在最后一个鞋带孔穿两次几乎是今年最强的实战鞋了",
-      "source_id": "S1"
+      "text": "皮质鞋面随打球次数越来越贴合脚",
+      "quote": "皮质鞋面虽然不透气，但是它会随着打球的次数越来越贴合脚",
+      "source_id": "S10"
     }
   ],
   "best_for": [
     "缓震",
-    "耐磨",
+    "抓地",
+    "支撑",
     "颜值"
   ],
   "not_for": [
-    "透气",
-    "稳定"
+    "透气"
   ],
   "caveats": [
-    "包裹"
+    "包裹",
+    "耐磨",
+    "稳定"
   ],
   "sources": [
     {
@@ -380,6 +515,18 @@
     },
     {
       "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3873710",
+      "platform": "识货",
+      "author": "四夕好菜",
+      "author_id": "",
+      "published_at": "2023-12",
+      "title": "詹姆斯20不能错过的两个鞋面版本！",
+      "chars": 251,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3989063",
       "platform": "识货",
       "author": "逸文说鞋",
@@ -391,7 +538,43 @@
       "asr": false
     },
     {
-      "id": "S8",
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5024212",
+      "platform": "识货",
+      "author": "James教练",
+      "author_id": "",
+      "published_at": "2025-03",
+      "title": "这鞋是詹20吗？和19代区别太大了",
+      "chars": 205,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5981274",
+      "platform": "识货",
+      "author": "熊zhong",
+      "author_id": "",
+      "published_at": "2026-08",
+      "title": "LBJ20",
+      "chars": 298,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1904950?goodsId=1904950&qa=1861434",
+      "platform": "识货·讨论",
+      "author": "DE7",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "识货讨论：跪求适配球鞋！\n体重：175  低足弓 宽脚 高脚背，突投结合，突破一步突破为主，投射三分跳投为主，喜欢急停，上篮和内线吃饼，主打外场塑胶地，需要缓震",
+      "chars": 248,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
       "url": "https://m.hupu.com/bbs-share/631868923.html",
       "platform": "虎扑",
       "author": "虎扑用户",
@@ -403,7 +586,7 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S13",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=3936128",
       "platform": "识货",
       "author": "Peter彼得SUN",
@@ -415,7 +598,7 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S14",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4845118",
       "platform": "识货",
       "author": "UA2020",
@@ -425,142 +608,221 @@
       "chars": 82,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1904950?goodsId=1904950&qa=1411252",
+      "platform": "识货·讨论",
+      "author": "新窝VmL",
+      "author_id": "",
+      "published_at": "2022-09",
+      "title": "识货讨论：已经买了，有什么不懂的可以问我",
+      "chars": 84,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/1904950?goodsId=1904950&qa=1422166",
+      "platform": "识货·讨论",
+      "author": "新窝VmL",
+      "author_id": "",
+      "published_at": "2022-10",
+      "title": "识货讨论：本人已买，挂完咸鱼了，不懂的可以问我",
+      "chars": 103,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 12,
-    "dropped_claims": 2,
+    "verified_claims": 24,
+    "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2381,
-      "completion_tokens": 1108,
-      "total_tokens": 3489,
+      "prompt_tokens": 3476,
+      "completion_tokens": 1472,
+      "total_tokens": 4948,
       "prompt_tokens_details": {
-        "cached_tokens": 1024
+        "cached_tokens": 1280
       },
-      "prompt_cache_hit_tokens": 1024,
-      "prompt_cache_miss_tokens": 1357
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 2196
     },
-    "latency_ms": 6299,
+    "latency_ms": 4607,
     "verifier": {
       "ok": true,
-      "claims_checked": 14,
-      "dropped": 2,
+      "claims_checked": 24,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 4459,
-        "completion_tokens": 483,
-        "total_tokens": 4942,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4203
+        "prompt_tokens": 7059,
+        "completion_tokens": 849,
+        "total_tokens": 7908,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 6675
       },
-      "latency_ms": 2950,
+      "latency_ms": 3799,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说目标鞋款，引文支持"
+          "reason": "明确说LeBron20前后掌气垫且框架支撑提升保护"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述配置与脚感，中性"
+          "polarity": "pro",
+          "reason": "引文直接肯定缓震独一档"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "鞋面软但支撑尚可，中性描述"
+          "polarity": "pro",
+          "reason": "评分表明确缓震8分"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论指出锁定差，负面"
+          "polarity": "neutral",
+          "reason": "鞋面软但外侧支撑尚可，中性描述"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论肯定鞋面贴合，正面"
+          "reason": "皮质版本包裹强度好于编织版"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅陈述重量数据"
+          "polarity": "pro",
+          "reason": "评分表明确包裹8分"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "称更耐磨，正面"
+          "polarity": "con",
+          "reason": "引文批评中后端锁定拉胯"
         },
         "c8": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "con",
-          "reason": "评论猜测，非直接支持"
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅陈述43码400g重量数据"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "透气性丧失，负面"
+          "polarity": "neutral",
+          "reason": "重量评分6分，中性偏低"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "仅描述碳板配置"
+          "polarity": "pro",
+          "reason": "称水晶底相对其他配色更耐磨"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "neutral",
-          "reason": "明确说詹20有抗扭片"
+          "reason": "评分表直接给出耐磨8分"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "原文承认后跟裸露不稳"
+          "reason": "评论质疑鞋面耐用性"
         },
         "c13": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "评论个人建议非事实"
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说透气性基本丧失"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
+          "polarity": "con",
+          "reason": "评分表透气仅5分"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
           "polarity": "pro",
-          "reason": "皮质鞋面更具穿搭属性"
+          "reason": "明确说抓地没问题"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评分表抓地8分"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "框架支撑使保护性上升"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "皮质版支撑包裹更好"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "后跟材料裸露导致不稳"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说后跟稳定性一般"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "明确说詹20后跟软掉跟"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "打分表稳定项8分"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "皮质鞋面具穿搭属性"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "皮面防水保暖可出街实战"
         }
       }
     },
     "claim_kinds": {
-      "perf": 3,
+      "perf": 16,
       "config": 4,
       "advice": 0,
-      "fit": 2,
+      "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 1
+      "off_dim": 4,
+      "raw": 2
     },
-    "unknown_dims": 7,
-    "perf_claims": 3,
-    "covered_dims": 3,
+    "unknown_dims": 1,
+    "perf_claims": 16,
+    "covered_dims": 9,
     "thin_reason": null
   },
   "unknown_dimensions": [
-    "缓震",
-    "轻量",
-    "抓地",
-    "支撑",
-    "稳定",
-    "回弹",
     "颜值"
   ]
 }
