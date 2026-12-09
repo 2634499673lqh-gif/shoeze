@@ -1,7 +1,7 @@
 {
   "project": "ShoeZe",
   "updated": "2026-12-09",
-  "current": "p11-tool-loop",
+  "current": "p12-interview-docs",
   "overall_percent": 99,
   "milestones": [
     {
@@ -743,6 +743,30 @@
           "done": true
         }
       ]
+    },
+    {
+      "id": "M20",
+      "name": "P12 面试文档重排（数据来源 + LLM Wiki 编译为主线；系统设计只答不做）",
+      "status": "done",
+      "percent": 100,
+      "items": [
+        {
+          "name": "高频题 28→38：新增 Q29–Q38 系统设计题，均标注未做（只给设计答案）",
+          "done": true
+        },
+        {
+          "name": "达标手册主线重排：多源采集/来源闸门 → LLM Wiki 逐字核验 → 确定性推荐/解释 → 评测",
+          "done": true
+        },
+        {
+          "name": "3 分钟/10 分钟稿重写；3 条简历 bullet 以数据来源、Wiki 编译为先",
+          "done": true
+        },
+        {
+          "name": "补强计划新增 P1.5：多租户/并发/断点恢复只答不做，0 元/0 代码",
+          "done": true
+        }
+      ]
     }
   ],
   "blockers": [
@@ -766,7 +790,7 @@
   "checks": {
     "typecheck": "pass",
     "tests": "71/71 pass",
-    "evals": "确定性：解析 100% / 硬约束 100% / 确定性 100% / 完整性 100% / 追问 5/5；Recall@10 83.5%（334/400），金标Top1进Top10 97.5%；检索召回@10 78.0%，最终Top10有召回信号 78.7%；平均有效维度 9.5；NDCG@10 0.910（40画像）；解释有据率 100%（100/100，含ASR/长评原文口径）；工具调用（Mock）成功率 100%（78/78）、回答锚定 100%、P95 33ms；人工盲评≥200 pair 未做",
+    "evals": "确定性：解析 100% / 硬约束 100% / 确定性 100% / 完整性 100% / 追问 5/5；Recall@10 83.5%（334/400），金标Top1进Top10 97.5%；检索召回@10 78.0%，最终Top10有召回信号 78.7%；平均有效维度 9.5；NDCG@10 0.910（40画像）；解释有据率 100%（100/100，含ASR/长评原文口径）；工具调用（Mock）成功率 100%（78/78）、回答锚定 100%、P95 36.5ms；人工盲评≥200 pair 未做",
     "pipeline": "152 shoes / 9 brands；DB evidence 4258（真实 2448 / Mock 1810）；B站视频 896 / 热评 439 / 专栏 51 / 虎扑 88 / 识货 601 / 识货讨论 347 / 媒体 26；向量 152/152；Wiki 150 页，known 350 / weak 593 / conflict 290 / unknown 267（1500 维）；ASR 152 条 / 51 双；P10 约 ¥0.51，P11 Mock 0 API + live 冒烟约 ¥0.01–0.02",
     "data_health": "pass（2 条既有告警：5 条评论无作者、2 个 thin 页；72/150 页 evidence_hash 过期见缺口清单）",
     "security": "SHOOZE_API_TOKEN 可选；/api/agent + /api/ask + /api/feedback 401 守卫；演示级共享令牌；输入体积/prev 有界"
