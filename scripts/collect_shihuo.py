@@ -15,6 +15,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from models import is_low_quality_source
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 SEEDS = DATA / "sources" / "shihuo-seeds.json"
 ALIASES_PATH = DATA / "sources" / "shoe-aliases.json"
@@ -105,6 +107,49 @@ def parse_note(note_id: str) -> dict | None:
     }
 
 
+def parse_faq(goods_html: str, goods_id: str, base_url: str) -> list[dict]:
+    """商品页 SSR 的「识货讨论」区块：只有 3 个置顶问题 + 每题若干回答（App 内才是全量）。
+
+    按现行口径，讨论区问答只能当弱证据（权重 0.45，永不升 known），因此单列平台「识货·讨论」。
+    """
+    try:
+        pp = next_data(goods_html)
+    except Exception:
+        return []
+    faq = (((pp.get("data") or {}).get("data") or {}).get("faq_items")) or {}
+    out: list[dict] = []
+    for q in (faq.get("question_list") or [])[:3]:
+        title = (q.get("title") or "").strip()
+        asker = (q.get("nickname") or "").strip()
+        answers = []
+        for a in (q.get("answer_list") or [])[:10]:
+            nick = (a.get("nickname") or "").strip()
+            content = (a.get("content") or "").strip()
+            if not content or nick.startswith("AI"):
+                continue
+            answers.append(f"{nick}（{(a.get('pub_time') or '')[:10]}）：{content}")
+        if not title or not answers:
+            continue
+        desc = f"提问（{asker}）：{title}\n回答：\n" + "\n".join(f"- {a}" for a in answers)
+        if len(desc) < 40:
+            continue
+        out.append(
+            {
+                "url": f"{base_url}{'&' if '?' in base_url else '?'}qa={q.get('id')}",
+                "shoe_id": "",
+                "kind": "shihuo_qa",
+                "ok": True,
+                "title": f"识货讨论：{title}"[:80],
+                "desc": desc[:1800],
+                "up_name": asker,
+                "published_at": (q.get("pub_time") or "")[:10],
+                "comments": [],
+                "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            }
+        )
+    return out
+
+
 def rule_extract(text: str) -> tuple[list[str], str]:
     dims = [zh for zh in ("缓震", "包裹", "轻量", "耐磨", "透气", "支撑", "抓地", "颜值") if zh in text]
     pos = sum(w in text for w in ("好", "强", "顶", "稳", "弹", "推荐", "优秀", "舒服"))
@@ -117,15 +162,20 @@ def load_aliases() -> dict:
     return json.loads(ALIASES_PATH.read_text(encoding="utf-8")) if ALIASES_PATH.exists() else {}
 
 
+def _norm(s: str) -> str:
+    """别名比对归一化：去空格/点/横线/中点并转小写（锋刺 Rise 3 → 锋刺rise3）。"""
+    return re.sub(r"[\s.\-·—]", "", s or "").lower()
+
+
 def matched(sid: str, text: str, aliases: dict) -> bool:
     """只保留确实谈到目标型号的笔记，避免商品页关联笔记串代。"""
     rule = aliases.get(sid)
     if not rule:
         return True
-    low = text.lower()
-    if any(n and n in low for n in rule.get("none", [])):
+    low = _norm(text)
+    if any(_norm(n) and _norm(n) in low for n in rule.get("none", [])):
         return False
-    return any(a.lower() in low for a in rule.get("any", []))
+    return any(_norm(a) and _norm(a) in low for a in rule.get("any", []))
 
 
 def main() -> None:
@@ -161,6 +211,32 @@ def main() -> None:
             try:
                 html = get(gurl)
                 ids += note_ids_from_goods(html)
+                # 讨论区（弱证据）：只取商品页 SSR 暴露的 3 个置顶问题
+                gid = re.search(r"goodsDetail/(\d+)", gurl)
+                for qa in parse_faq(html, gid.group(1) if gid else "", gurl):
+                    qa["shoe_id"] = sid
+                    qtext = qa["desc"]
+                    # 讨论区在商品页内，天然属于该商品；只做衍生款排除，不要求正文出现型号别名
+                    rule = aliases.get(sid) or {}
+                    if any(_norm(n) and _norm(n) in _norm(qtext) for n in rule.get("none", [])):
+                        continue
+                    if is_low_quality_source(qa["title"], qtext, qa["up_name"]):
+                        continue
+                    notes.append(qa)
+                    dims, sentiment = rule_extract(qtext)
+                    evidence.append(
+                        {
+                            "id": f"{sid}-qa{re.search(r'qa=(\d+)', qa['url']).group(1)}",
+                            "shoe_id": sid,
+                            "platform": "识货·讨论",
+                            "url": qa["url"],
+                            "published_at": qa["published_at"][:7],
+                            "snippet": f"{qa['title']}｜{qtext}"[:240],
+                            "dimensions": dims,
+                            "sentiment": sentiment,
+                            "mock": False,
+                        }
+                    )
             except Exception as e:
                 print(f"[{sid}] goods FAIL {e}")
         ids = list(dict.fromkeys(ids))[: args.max_notes]

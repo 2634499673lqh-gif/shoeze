@@ -34,7 +34,7 @@ ENGINE_DIMS = [
     "cushion", "containment", "lightweight", "durability", "breathability",
     "grip", "support", "stability", "bounce", "looks",
 ]
-SOURCE_WEIGHTS = {"B站·专栏": 1.0, "识货": 0.9, "媒体": 0.8, "虎扑": 0.85, "B站": 0.75, "B站·评论": 0.45}
+SOURCE_WEIGHTS = {"B站·专栏": 1.0, "识货": 0.9, "媒体": 0.8, "虎扑": 0.85, "B站": 0.75, "B站·评论": 0.45, "识货·讨论": 0.45}
 # T1：长期实战长测/编辑型测评人；其视频按专栏级 1.0 计
 T1_AUTHORS = {
     "ENZO1204", "鞋道馆", "极客鞋谈", "庄维老师", "XCin", "xcin",
@@ -48,6 +48,8 @@ def kind_weight(kind: str, author: str | None) -> float:
         return 1.0
     if kind == "shihuo":
         return 0.9
+    if kind == "shihuo_qa":
+        return 0.45  # 识货讨论区问答：弱证据，与评论同级
     if kind == "hupu":
         return 0.85
     if kind == "web":

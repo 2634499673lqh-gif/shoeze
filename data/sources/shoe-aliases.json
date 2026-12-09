@@ -175,7 +175,11 @@
       "kyrie infinity 8",
       "infinity"
     ],
-    "none": []
+    "none": [
+      "欧文9",
+      "kyrie 9",
+      "kyrie9"
+    ]
   },
   "nike-15": {
     "any": [
@@ -295,7 +299,11 @@
       "yushuai14",
       "yushuai 14"
     ],
-    "none": []
+    "none": [
+      "驭帅14低帮",
+      "低帮low",
+      "高低帮"
+    ]
   },
   "li-ning-30": {
     "any": [
@@ -304,7 +312,14 @@
       "wow9",
       "韦9"
     ],
-    "none": []
+    "none": [
+      "韦德之道9无限",
+      "wow9无限",
+      "无限版",
+      "韦德之道10",
+      "wow10",
+      "vs10"
+    ]
   },
   "li-ning-24": {
     "any": [
@@ -322,7 +337,13 @@
       "all city 10",
       "ac10"
     ],
-    "none": []
+    "none": [
+      "全城10v2",
+      "全城10 v2",
+      "全城10v2.0",
+      "女生专属版",
+      "青年版"
+    ]
   },
   "li-ning-04": {
     "any": [
@@ -412,7 +433,9 @@
       "wiggins1",
       "aw1"
     ],
-    "none": []
+    "none": [
+      "大三角"
+    ]
   },
   "peak-02": {
     "any": [
@@ -421,7 +444,9 @@
       "flash4",
       "flash 4"
     ],
-    "none": []
+    "none": [
+      "力量版"
+    ]
   },
   "peak-01": {
     "any": [
@@ -953,6 +978,19 @@
   "peak-10": {
     "none": [
       "将军"
+    ]
+  },
+  "nike-24": {
+    "any": [],
+    "none": [
+      "surface",
+      "galaxy",
+      "笔记本",
+      "平板",
+      "surface book",
+      "galaxy book",
+      "yoga",
+      "联想"
     ]
   }
 }

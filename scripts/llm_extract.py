@@ -44,7 +44,7 @@ def build_sources(rows: list[dict]) -> list[str]:
     asr_map = load_asr_map()
     out = []
     for r in rows:
-        kind = {"article": "专栏", "hupu": "虎扑长帖", "shihuo": "识货笔记", "web": "媒体测评"}.get(r["kind"], "视频")
+        kind = {"article": "专栏", "hupu": "虎扑长帖", "shihuo": "识货笔记", "shihuo_qa": "识货讨论（弱证据）", "web": "媒体测评"}.get(r["kind"], "视频")
         parts = [f"标题：{r['title']}"]
         if r.get("desc"):
             parts.append(("正文：" if r["kind"] in ("article", "hupu", "shihuo", "web") else "简介：") + r["desc"])
@@ -106,7 +106,7 @@ def main() -> None:
             ):
                 by_shoe[r["shoe_id"]].append(r)
     # 专栏排前面（权重高，LLM 先看长文）；识货/虎扑长文次之
-    rank = {"article": 0, "shihuo": 1, "web": 1, "hupu": 2, "video": 3}
+    rank = {"article": 0, "shihuo": 1, "web": 1, "hupu": 2, "video": 3, "shihuo_qa": 4}
     for rows in by_shoe.values():
         rows.sort(key=lambda r: rank.get(r["kind"], 3))
 

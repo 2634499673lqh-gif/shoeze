@@ -165,49 +165,56 @@ def main() -> None:
             queries.append(f"{alias} 实战")
         got = 0
         for q in queries:
-            try:
-                videos = bili.fetch(q, limit=16)
-            except Exception as e:
-                print(f"  {shoe['id']} bili FAIL {e}")
-                time.sleep(2)
-                continue
-            for v in videos:
-                if v["url"] in seen or got >= args.bili_per:
-                    continue
-                title_n = norm(v["title"])
-                if not any(k in title_n for k in keys):
-                    continue
-                text = f"{v['title']} {v['snippet']}"
-                if not any(w in text for w in REVIEW_WORDS):
-                    continue
-                # 泛化别名（如「无双」「将军」）会命中游戏/卡牌等同名内容：
-                # 只有「含品牌或系列词的强别名」命中时才放行，否则要求正文里出现品牌名。
-                strong = [k for k in keys if norm(shoe["brand"]) in k or "态极" in k]
-                if not any(k in title_n for k in strong) and norm(shoe["brand"]) not in norm(text):
-                    continue
-                # 质量闸门：假鞋广告 / 谍照新闻 / 搬运总结 / 带货 一律不收
-                if is_low_quality_source(v["title"], text):
-                    continue
-                # 衍生款（Pro/Quick/TD/Lite/ICON/X 等）不是正代，不收
-                if is_derivative(shoe["id"], v["title"], v["snippet"]):
-                    continue
-                seen.add(v["url"])
-                dims, sentiment = rule_extract(text)
-                bili_out.append(
-                    {
-                        "id": f"{shoe['id']}-gap{v['url'].rstrip('/').split('/')[-1]}",
-                        "shoe_id": shoe["id"],
-                        "platform": "B站",
-                        "url": v["url"],
-                        "published_at": v["published_at"],
-                        "snippet": f"{v['title']}｜{v['snippet']}"[:240],
-                        "dimensions": dims,
-                        "sentiment": sentiment,
-                        "mock": False,
-                    }
-                )
-                got += 1
-            time.sleep(1.5)
+            # 搜索接口支持翻页（实测 20 条/页，page=2/3 正常）：翻页只为补漏，
+            # 命中闸门/别名/衍生款过滤后才入库，不放宽任何收录口径。
+            for page in (1, 2, 3):
+                if got >= args.bili_per:
+                    break
+                try:
+                    videos = bili.fetch(q, limit=20, page=page)
+                except Exception as e:
+                    print(f"  {shoe['id']} bili FAIL p{page} {e}")
+                    time.sleep(2)
+                    break
+                if not videos:
+                    break
+                for v in videos:
+                    if v["url"] in seen or got >= args.bili_per:
+                        continue
+                    title_n = norm(v["title"])
+                    if not any(k in title_n for k in keys):
+                        continue
+                    text = f"{v['title']} {v['snippet']}"
+                    if not any(w in text for w in REVIEW_WORDS):
+                        continue
+                    # 泛化别名（如「无双」「将军」）会命中游戏/卡牌等同名内容：
+                    # 只有「含品牌或系列词的强别名」命中时才放行，否则要求正文里出现品牌名。
+                    strong = [k for k in keys if norm(shoe["brand"]) in k or "态极" in k]
+                    if not any(k in title_n for k in strong) and norm(shoe["brand"]) not in norm(text):
+                        continue
+                    # 质量闸门：假鞋广告 / 谍照新闻 / 搬运总结 / 带货 一律不收
+                    if is_low_quality_source(v["title"], text):
+                        continue
+                    # 衍生款（Pro/Quick/TD/Lite/X 等）不是正代，不收
+                    if is_derivative(shoe["id"], v["title"], v["snippet"]):
+                        continue
+                    seen.add(v["url"])
+                    dims, sentiment = rule_extract(text)
+                    bili_out.append(
+                        {
+                            "id": f"{shoe['id']}-gap{v['url'].rstrip('/').split('/')[-1]}",
+                            "shoe_id": shoe["id"],
+                            "platform": "B站",
+                            "url": v["url"],
+                            "published_at": v["published_at"],
+                            "snippet": f"{v['title']}｜{v['snippet']}"[:240],
+                            "dimensions": dims,
+                            "sentiment": sentiment,
+                            "mock": False,
+                        }
+                    )
+                    got += 1
+                time.sleep(1.5)
 
         # 虎扑：别名 + 实战/测评
         hgot = 0

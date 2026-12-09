@@ -141,11 +141,11 @@ class BilibiliAdapter(SourceAdapter):
         # 先访问首页拿 buvid cookie，规避搜索风控
         self.opener.open("https://www.bilibili.com/", timeout=15).read()
 
-    def fetch(self, query: str, limit: int = 10) -> list[dict]:
+    def fetch(self, query: str, limit: int = 10, page: int = 1) -> list[dict]:
         url = (
             "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword="
             + urllib.parse.quote(query)
-            + "&page=1"
+            + f"&page={page}"
         )
         with self.opener.open(url, timeout=15) as r:
             payload = json.load(r)
