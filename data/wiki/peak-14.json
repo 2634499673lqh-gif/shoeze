@@ -11,7 +11,7 @@
     "轻灵三代",
     "qingling3"
   ],
-  "generated_at": "2026-12-08T08:49:48+0000",
+  "generated_at": "2026-12-09T03:28:51+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -19,70 +19,52 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "0d61e5afc37a468ee342a2bdb11a91da51f4f23ef0c5ec3489d3bbe3bb44e530",
+  "evidence_hash": "30a70038666b98260a98ce300384ff7b09e116bdd5dee23f6b0219afa9f168b9",
   "corpus": {
-    "sources": 6,
-    "chars": 4860,
-    "rich_sources": 6
+    "sources": 10,
+    "chars": 5682,
+    "rich_sources": 9
   },
   "status": "ok",
-  "summary": "匹克态极轻灵3.0汇总 6 个真实来源、19 条可核验说法（覆盖 10/10 维）。优势：轻量、透气、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震、包裹、耐磨。",
+  "summary": "匹克态极轻灵3.0汇总 10 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：轻量、透气、抓地、支撑、稳定、回弹、颜值。存在分歧：缓震、包裹、耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "2 个来源说法不一（2 正 / 1 负）",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "前掌态极模块回弹缓冲直接不泄力",
-          "quote": "回弹和缓冲直接，没有泄力软塌",
-          "source_id": "S6",
+          "text": "前掌态极回弹韧弹，缓震直接",
+          "quote": "物理发泡态极科技中底，缓震效果韧弹",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "后掌无填充，缓震有缺憾",
-          "quote": "不过后掌位置没有填充，希望后续能加上吧",
+          "text": "后掌无填充，缓震偏弱",
+          "quote": "唯一不足就是缓震偏弱，我大体重打球会有点震脚",
           "source_id": "S6",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         },
         {
-          "text": "前掌贴地不影响启动速度",
-          "quote": "它前掌这种贴地性也是完全不影响你的启动速度",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "后掌位置没有填充",
+          "quote": "不过后掌位置没有填充，希望后续能加上吧",
+          "source_id": "S8",
+          "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.9,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "中底则是匹克轻弹科技的基础框架，加上前掌位置叠加了，高弹物理发泡态极模块，不管是蹬地发力还是起跳落地，回弹和缓冲直接，没有泄力软塌！",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "它的中底配置是全掌的清弹泡棉。",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
@@ -92,34 +74,34 @@
       "evidence_sources": 3,
       "claims": [
         {
-          "text": "中段八爪鱼锁定包裹到位",
+          "text": "中段八爪鱼锁定，包裹到位",
           "quote": "包括中段的八爪鱼锁定结构，整体的包裹锁定到位",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋面透气，包裹锁住双脚",
+          "quote": "鞋面透气不闷脚，包裹牢牢锁住双脚，鞋脚一体",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "中后段锁定无问题，鞋面加固到位",
-          "quote": "然后在支撑性以及中后段的锁定上。它都没有任何的问题。它的鞋面加固非常的到位",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "前掌脚面贴合度未达要求",
-          "quote": "但是前张脚面对我来说还不够完美啊",
-          "source_id": "S3",
+          "text": "瘦脚前掌鞋仓有点空",
+          "quote": "前掌甚至有点空",
+          "source_id": "S9",
           "polarity": "con",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "fit"
         }
       ],
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.9,
+      "trust_weight": 1.8,
       "single_source": false
     },
     "lightweight": {
@@ -132,15 +114,15 @@
         {
           "text": "42码单只约295克，很轻",
           "quote": "42码单只才295克左右的确很轻",
-          "source_id": "S6",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "整鞋极致轻量化，上脚几乎无感",
-          "quote": "整鞋极致的轻量化，上脚几乎无感",
-          "source_id": "S5",
+          "text": "上脚第一感觉特别轻",
+          "quote": "我上脚第一感觉就是特别轻",
+          "source_id": "S6",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -160,8 +142,8 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外底swr橡胶内外场抓地靠谱",
-          "quote": "外底则是swr耐磨橡胶，内外场实战抓地都很靠谱",
+          "text": "外底防滑耐磨",
+          "quote": "外底防滑耐磨",
           "source_id": "S6",
           "polarity": "pro",
           "verified": true,
@@ -184,57 +166,63 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.5,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "尼龙网纱包裹透气性好",
-          "quote": "鞋面是尼龙网纱包裹透气性很好，长时间打球双脚干爽不闷汗",
-          "source_id": "S5",
+          "text": "鞋面透气不闷脚",
+          "quote": "鞋面透气不闷脚",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "大面积网纱配合底部开孔透气",
+          "quote": "大面积透气网纱鞋面，配合底部开孔立体循环透气",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "conflict",
+      "coverage": "known",
       "source_count": 2,
       "authors": 2,
       "trust_weight": 1.8,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "大面积透气网纱鞋面，配合底部开孔立体循环透气，长时间打球不会闷热捂汗！",
-          "source_id": "S6",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "single_source": false
     },
     "grip": {
       "label": "抓地",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "内外场实战抓地都很靠谱",
+          "text": "橡胶大底人字纹防滑耐磨",
+          "quote": "橡胶大底搭配人字纹防滑耐磨都是没问题哒",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "内外场抓地靠谱",
           "quote": "内外场实战抓地都很靠谱",
-          "source_id": "S6",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
@@ -244,97 +232,87 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "全掌异形TPU抗扭片保证足弓刚性",
-          "quote": "内嵌一块全掌异形TPU抗扭板，而且是向两侧做了延伸包裹，保证足弓位置刚性充足",
-          "source_id": "S6",
+          "text": "全掌异形TPU抗扭板提升支撑",
+          "quote": "全掌异性TPU抗扭板，提升支撑稳定性",
+          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
-          "kind": "fit"
+          "kind": "perf"
         },
         {
-          "text": "内侧足弓支撑完全没问题",
-          "quote": "所以内侧足弓的支撑完全没问题",
-          "source_id": "S1",
+          "text": "足弓刚性充足，提升抗扭",
+          "quote": "保证足弓位置刚性充足，提升支撑和稳定抗扭",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "fit"
         }
       ],
       "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.9,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "另外内嵌一块全掌异形TPU抗扭板，而且是向两侧做了延伸包裹，保证足弓位置刚性充足，提升支撑和稳定抗扭！",
-          "source_id": "S6",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "同时鞋面部分也有了外的加固层强度相当不错。",
-          "source_id": "S1",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "防侧翻保护到位，不容易崴脚",
+          "text": "防侧翻保护到位，不易崴脚",
           "quote": "急停变向落地稳，防侧翻保护到位，不容易崴脚",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "中底内侧不塌陷造成外翻",
-          "quote": "整双鞋中底内侧都不会塌陷造成外翻的问题",
-          "source_id": "S1",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "config"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "中底偏韧弹启动迅速",
-          "quote": "中底是偏刃弹的启动迅速",
-          "source_id": "S5",
+          "text": "包裹锁定稳住力线防侧翻",
+          "quote": "整体的包裹锁定到位，能稳住脚部力线防侧翻",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "positive",
+      "confidence": 0.5,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "蹬地回弹干脆，启动不拖沓",
+          "quote": "蹬地回弹干脆，突破启动一点不拖沓",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "回弹缓冲直接，没有泄力软塌",
+          "quote": "回弹和缓冲直接，没有泄力软塌",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "looks": {
       "label": "颜值",
@@ -344,17 +322,17 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "黑武士配色百搭耐看",
+          "text": "黑武士配色酷，颜值在线",
           "quote": "黑武士配色上脚百搭又耐看",
-          "source_id": "S5",
+          "source_id": "S7",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "修长低趴版型颜值在线",
-          "quote": "再加上修长低趴的版型，球场实战、日常穿搭的颜值都很在线",
-          "source_id": "S6",
+          "text": "修长低趴版型，颜值在线",
+          "quote": "修长低趴的版型，球场实战、日常穿搭的颜值都很在线",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -372,25 +350,25 @@
       "dim": "cushion",
       "topic": "缓震",
       "pro": {
-        "quote": "回弹和缓冲直接，没有泄力软塌",
-        "source_id": "S6"
+        "quote": "物理发泡态极科技中底，缓震效果韧弹",
+        "source_id": "S5"
       },
       "con": {
-        "quote": "不过后掌位置没有填充，希望后续能加上吧",
+        "quote": "唯一不足就是缓震偏弱，我大体重打球会有点震脚",
         "source_id": "S6"
       },
-      "note": "同一来源前后说法不一"
+      "note": "来源之间存在分歧，未强行调和"
     },
     {
       "dim": "containment",
       "topic": "包裹",
       "pro": {
         "quote": "包括中段的八爪鱼锁定结构，整体的包裹锁定到位",
-        "source_id": "S6"
+        "source_id": "S8"
       },
       "con": {
-        "quote": "但是前张脚面对我来说还不够完美啊",
-        "source_id": "S3"
+        "quote": "前掌甚至有点空",
+        "source_id": "S9"
       },
       "note": "来源之间存在分歧，未强行调和"
     },
@@ -398,7 +376,7 @@
       "dim": "durability",
       "topic": "耐磨",
       "pro": {
-        "quote": "外底则是swr耐磨橡胶，内外场实战抓地都很靠谱",
+        "quote": "外底防滑耐磨",
         "source_id": "S6"
       },
       "con": {
@@ -412,17 +390,22 @@
     {
       "text": "正常脚型正码合适",
       "quote": "我是正常脚型正码选刚好合适",
-      "source_id": "S6"
+      "source_id": "S8"
     },
     {
       "text": "宽胖脚高脚背建议选大一码",
       "quote": "宽胖脚高脚背建议选大一码",
-      "source_id": "S6"
+      "source_id": "S8"
     },
     {
-      "text": "建议正常码，宽脚可试",
-      "quote": "我肯定还是会建议大家买正常的码数",
-      "source_id": "S2"
+      "text": "尺码标准，包裹不错",
+      "quote": "尺码标准，我李宁耐克都43这个也43，包裹不错",
+      "source_id": "S10"
+    },
+    {
+      "text": "高脚背不适合，压脚背",
+      "quote": "高脚背不太适合，因为我在放入一个较厚的鞋垫后，很压脚背",
+      "source_id": "S9"
     }
   ],
   "best_for": [
@@ -491,6 +474,30 @@
     },
     {
       "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6123229",
+      "platform": "识货",
+      "author": "勘九郎i人",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "🏀是心动的感觉呀!!!黑武士匹克 轻灵3.0‼️",
+      "chars": 202,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6128008",
+      "platform": "识货",
+      "author": "爱穿球鞋的Ww",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "匹克轻灵3.0｜黑武士速度战靴",
+      "chars": 184,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S7",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6142531",
       "platform": "识货",
       "author": "拓海只想开86",
@@ -502,7 +509,7 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S8",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6159674",
       "platform": "识货",
       "author": "大大纳mi",
@@ -512,154 +519,179 @@
       "chars": 564,
       "rich": true,
       "asr": false
+    },
+    {
+      "id": "S9",
+      "url": "https://m.shihuo.cn/page/goodsDetail/7417402?goodsId=7417402&qa=4176779",
+      "platform": "识货·讨论",
+      "author": "Nicol580",
+      "author_id": "",
+      "published_at": "2025-06",
+      "title": "识货讨论：发表一些我的观点（事先声明一下，我的篮球鞋只有361的big3 4Pro和这双）包裹方面，我的脚比较瘦，因为鞋面较薄，所以鞋仓空间比较充足，前掌甚至有",
+      "chars": 343,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/7417402?goodsId=7417402&qa=4158105",
+      "platform": "识货·讨论",
+      "author": "⊙▽⊙",
+      "author_id": "",
+      "published_at": "2025-06",
+      "title": "识货讨论：已买，等我看看能不能打羽毛球",
+      "chars": 93,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 19,
-    "dropped_claims": 5,
+    "verified_claims": 22,
+    "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 3989,
-      "completion_tokens": 1682,
-      "total_tokens": 5671,
+      "prompt_tokens": 4807,
+      "completion_tokens": 1570,
+      "total_tokens": 6377,
       "prompt_tokens_details": {
         "cached_tokens": 2688
       },
       "prompt_cache_hit_tokens": 2688,
-      "prompt_cache_miss_tokens": 1301
+      "prompt_cache_miss_tokens": 2119
     },
-    "latency_ms": 5517,
+    "latency_ms": 4997,
     "verifier": {
       "ok": true,
       "claims_checked": 22,
-      "dropped": 3,
+      "dropped": 0,
       "usage": {
-        "prompt_tokens": 11756,
-        "completion_tokens": 797,
-        "total_tokens": 12553,
+        "prompt_tokens": 8073,
+        "completion_tokens": 809,
+        "total_tokens": 8882,
         "prompt_cache_hit_tokens": 384,
-        "prompt_cache_miss_tokens": 11372
+        "prompt_cache_miss_tokens": 7689
       },
-      "latency_ms": 4378,
+      "latency_ms": 4136,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说前掌态极回弹缓冲直接不泄力"
+          "reason": "明确目标鞋款，引文支持韧弹缓震"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "后掌无填充为负面评价"
+          "reason": "明确目标鞋款，引文称缓震偏弱"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "贴地不影响启动速度"
+          "polarity": "con",
+          "reason": "明确目标鞋款，后掌无填充"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "八爪鱼锁定包裹到位"
+          "reason": "明确目标鞋款，包裹锁定到位"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "中后段锁定无问题鞋面加固到位"
+          "reason": "明确目标鞋款，包裹锁住双脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "前掌脚面贴合不够完美"
+          "reason": "瘦脚前掌鞋仓空"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "42码295克很轻"
+          "reason": "明确目标鞋款，295克很轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "极致轻量化上脚无感"
+          "reason": "明确目标鞋款，上脚特别轻"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "swr橡胶内外场抓地靠谱"
+          "reason": "明确目标鞋款，外底耐磨"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "con",
-          "reason": "耐用性有待商榷为负面"
+          "reason": "明确目标鞋款，耐用性存疑"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说轻灵3鞋面透气好"
+          "reason": "明确目标鞋款且直接肯定透气"
         },
         "c12": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未提中底透气有效"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "目标鞋款且描述透气结构"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说内外场抓地靠谱"
+          "reason": "目标鞋款且肯定防滑耐磨"
         },
         "c14": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未提前掌抓地力"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "目标鞋款且肯定内外场抓地"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说TPU保证足弓刚性"
+          "reason": "目标鞋款且肯定TPU提升支撑"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说内侧足弓支撑没问题"
+          "reason": "目标鞋款且肯定足弓抗扭"
         },
         "c17": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说防侧翻到位不易崴脚"
+          "reason": "目标鞋款且肯定防侧翻"
         },
         "c18": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说中底内侧不塌陷外翻"
+          "reason": "目标鞋款且肯定包裹防侧翻"
         },
         "c19": {
           "about_target": true,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文未提前掌态极回弹"
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "目标鞋款且肯定回弹启动"
         },
         "c20": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说中底韧弹启动迅速"
+          "reason": "目标鞋款且肯定回弹缓冲"
         },
         "c21": {
           "about_target": true,
@@ -676,16 +708,16 @@
       }
     },
     "claim_kinds": {
-      "perf": 10,
-      "config": 1,
+      "perf": 17,
+      "config": 0,
       "advice": 0,
       "fit": 2,
       "comment": 0,
-      "off_dim": 6,
-      "raw": 5
+      "off_dim": 3,
+      "raw": 0
     },
     "unknown_dims": 0,
-    "perf_claims": 10,
+    "perf_claims": 17,
     "covered_dims": 10,
     "thin_reason": null
   },

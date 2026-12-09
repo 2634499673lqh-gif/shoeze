@@ -4,13 +4,13 @@
   "brand": "UA",
   "model": "Curry 13",
   "aliases": [],
-  "generated_at": "2026-12-09T03:21:49+0000",
+  "generated_at": "2026-12-09T03:27:54+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
     "prompt_version": "wiki-v0",
     "model": "deepseek-chat",
-    "mode": "llm"
+    "mode": "llm+verify"
   },
   "evidence_hash": "9e0de734e5e7f7c2941e39d6e2a6320b3968fdf5414ce850d3a94a00f69a5497",
   "corpus": {
@@ -18,8 +18,8 @@
     "chars": 2490,
     "rich_sources": 8
   },
-  "status": "thin",
-  "summary": "UACurry 13汇总 15 个真实来源、0 条可核验说法（覆盖 8/10 维）。优势：缓震、耐磨、抓地、支撑、稳定。短板：轻量、颜值。",
+  "status": "ok",
+  "summary": "UACurry 13汇总 15 个真实来源、14 条可核验说法（覆盖 8/10 维）。优势：缓震、抓地、支撑、稳定。短板：轻量、颜值。存在分歧：耐磨。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
@@ -29,45 +29,27 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "超临界缓震韧弹，前掌有向上助力",
+          "text": "超临界缓震韧弹，前掌有助力感",
           "quote": "说是给了超临界，但是并没有 FLOW 明显，属于韧弹的类型，前掌落地能够体验到向上助力的感受",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         },
         {
           "text": "后掌更韧但缓震极限乐观，大体重可试",
           "quote": "后掌不管是厚度还是脚感都更韧了，但是缓震极限还算乐观，所以大体重也能尝试",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.3,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "防侧翻方面：中底虽然不低，但是外侧有夸张的补强包边和大底的上翻，降低了翻过去的风险。",
-          "source_id": "S3",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        },
-        {
-          "quote": "回答： - 友情出演P97（2025-12-24）：弯折时中底挺得住，抗扭不错，外场打一周没塌陷感。",
-          "source_id": "S15",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "containment": {
       "label": "包裹",
@@ -84,41 +66,33 @@
     },
     "lightweight": {
       "label": "轻量",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "3 个来源一致偏负面",
-      "evidence_sources": 3,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "45码单只约473克，重量偏沉",
           "quote": "我的 45 码单只 473 克左右",
           "source_id": "S3",
           "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "text": "橡胶底版本43码近一斤，太重",
-          "quote": "43码的后卫鞋重量将近一斤",
-          "source_id": "S6",
+          "text": "重量沉，不适合轻薄快灵后卫",
+          "quote": "重量又很沉，不太适合轻薄快灵的后卫",
+          "source_id": "S3",
           "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
-        },
-        {
-          "text": "橡胶底版本重量太大，不像后卫鞋",
-          "quote": "实际它的重量太大了，简直不是后卫鞋的范畴",
-          "source_id": "S8",
-          "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 1.0,
-      "single_source": true,
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.85,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "还记得flow第一次带给我的惊艳，一直到今天，那种又轻又韧的感受没有品牌带给我过了，包括吹爆了的伽马。",
@@ -132,99 +106,81 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "大底硬度65，比之前耐磨但水泥地不推荐",
           "quote": "大底硬度值 65 左右，对比之前肯定是耐磨了，但水泥地依旧不推荐",
           "source_id": "S3",
-          "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "config"
         },
         {
-          "text": "AP橡胶底版本防滑耐磨，可打外场",
-          "quote": "整双鞋子不仅防滑耐磨，而且稳定表现也很出色",
+          "text": "橡胶底AP版本更耐磨，可打外场",
+          "quote": "它是一个橡胶底，我觉得这样的一个外底就会受到非常多实战党的喜爱了，因为不仅仅只能打内场，外场也可以去尝试",
           "source_id": "S5",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.75,
-      "single_source": false,
-      "raw_evidence": [
-        {
-          "quote": "抓地方面：终于给了大底，更耐磨，花纹沿袭 FLOW 的逻辑，室内抓地依旧是没有声音的，但并没有说会打滑，还是优秀且过关的，只是不再灵活。",
-          "source_id": "S3",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         },
         {
-          "quote": "不知道是不是安德玛的球鞋被说不耐磨太多了 所以说他非得去整一个橡胶底的版本来证明自己。",
-          "source_id": "S6",
+          "text": "橡胶底版本重量太大，非后卫鞋范畴",
+          "quote": "另一个橡胶底版本，你别看它更耐磨，但是实际它的重量太大了，简直不是后卫鞋的范畴",
+          "source_id": "S8",
           "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
+          "verified": true,
+          "kind": "perf"
         }
-      ]
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源提及，态度中性",
+      "level": "neutral",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
         {
           "text": "网面偏密实，透气中等，前掌微热",
-          "quote": "网面偏密实，两场打下来前掌微热，透气算中等",
+          "quote": "网面偏密实，两场打下来前掌微热，透气算中等，适合秋夏初打室内",
           "source_id": "S14",
           "polarity": "neutral",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
       "single_source": true
     },
     "grip": {
       "label": "抓地",
-      "level": "negative",
-      "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "室内抓地无声音但不打滑，优秀过关",
-          "quote": "室内抓地依旧是没有声音的，但并没有说会打滑，还是优秀且过关的",
+          "text": "室内抓地优秀过关但不再灵活",
+          "quote": "室内抓地依旧是没有声音的，但并没有说会打滑，还是优秀且过关的，只是不再灵活",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
-        },
-        {
-          "text": "AP橡胶底版本防滑耐磨",
-          "quote": "整双鞋子不仅防滑耐磨，而且稳定表现也很出色",
-          "source_id": "S5",
-          "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.85,
@@ -252,33 +208,23 @@
           "quote": "保护性安全性是这次明显升级的地方",
           "source_id": "S1",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "off_dim"
         },
         {
           "text": "鞋面强度足，大框架安全稳固",
           "quote": "鞋面强度给的很足，整体的大框架属于那种既安全又稳固的类型",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
       "source_count": 1,
       "authors": 1,
-      "trust_weight": 0.45,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "回答： - 友情出演P97（2025-12-24）：弯折时中底挺得住，抗扭不错，外场打一周没塌陷感。",
-          "source_id": "S15",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
+      "trust_weight": 0.85,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -292,16 +238,16 @@
           "quote": "外侧有夸张的补强包边和大底的上翻，降低了翻过去的风险",
           "source_id": "S3",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "off_dim"
         },
         {
-          "text": "AP版本稳定表现也很出色",
-          "quote": "整双鞋子不仅防滑耐磨，而且稳定表现也很出色",
-          "source_id": "S5",
+          "text": "弯折时中底挺得住，抗扭不错",
+          "quote": "弯折时中底挺得住，抗扭不错，外场打一周没塌陷感",
+          "source_id": "S15",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -337,24 +283,16 @@
       "label": "颜值",
       "level": "insufficient",
       "confidence": 0.0,
-      "consensus": "2 个来源一致偏负面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏负面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "外观像童鞋，被指像成人版稳稳鞋",
-          "quote": "它像童鞋的外表也有一定原因",
-          "source_id": "S7",
-          "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
-        },
-        {
-          "text": "外观被调侃像泰兰尼斯稳稳鞋成人版",
+          "text": "被调侃像泰兰尼斯稳稳鞋成人版",
           "quote": "你说它是泰兰尼斯出的稳稳鞋成人版我都信",
           "source_id": "S2",
           "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "unknown",
@@ -364,7 +302,21 @@
       "single_source": true
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "它是一个橡胶底，我觉得这样的一个外底就会受到非常多实战党的喜爱了，因为不仅仅只能打内场，外场也可以去尝试",
+        "source_id": "S5"
+      },
+      "con": {
+        "quote": "另一个橡胶底版本，你别看它更耐磨，但是实际它的重量太大了，简直不是后卫鞋的范畴",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
       "text": "微宽脚先试穿，大宽脚不推荐",
@@ -377,14 +329,13 @@
       "source_id": "S4"
     },
     {
-      "text": "内侧顶足弓，扁平足穿着难受",
+      "text": "内侧顶足弓，扁平足难受",
       "quote": "内侧顶足弓，扁平足穿着有点难受",
       "source_id": "S3"
     }
   ],
   "best_for": [
     "缓震",
-    "耐磨",
     "抓地",
     "支撑",
     "稳定"
@@ -393,7 +344,9 @@
     "轻量",
     "颜值"
   ],
-  "caveats": [],
+  "caveats": [
+    "耐磨"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -577,43 +530,141 @@
     }
   ],
   "stats": {
-    "verified_claims": 0,
-    "dropped_claims": 0,
+    "verified_claims": 14,
+    "dropped_claims": 1,
     "dropped_asr_suspect": 0,
     "usage": {
       "prompt_tokens": 2666,
-      "completion_tokens": 1327,
-      "total_tokens": 3993,
+      "completion_tokens": 1354,
+      "total_tokens": 4020,
       "prompt_tokens_details": {
-        "cached_tokens": 640
+        "cached_tokens": 2432
       },
-      "prompt_cache_hit_tokens": 640,
-      "prompt_cache_miss_tokens": 2026
+      "prompt_cache_hit_tokens": 2432,
+      "prompt_cache_miss_tokens": 234
     },
-    "latency_ms": 3965,
+    "latency_ms": 4849,
     "verifier": {
-      "ok": false,
-      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 554 (char 553)",
-      "claims_checked": 16
+      "ok": true,
+      "claims_checked": 15,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 4790,
+        "completion_tokens": 537,
+        "total_tokens": 5327,
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 4534
+      },
+      "latency_ms": 3205,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说前掌有向上助力"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接支持后掌韧且极限乐观"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称很沉，重量偏负面"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称沉且不适合轻快后卫"
+        },
+        "c5": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "耐磨提升但不推荐水泥地"
+        },
+        "c6": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称外场可尝试且耐磨"
+        },
+        "c7": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "引文称重量太大非后卫鞋"
+        },
+        "c8": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "透气中等，前掌微热"
+        },
+        "c9": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称抓地优秀过关"
+        },
+        "c10": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文称保护安全性升级"
+        },
+        "c11": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说鞋面强度足且稳固"
+        },
+        "c12": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持降低侧翻风险"
+        },
+        "c13": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "直接支持抗扭不错"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "con",
+          "reason": "仅说像童鞋，未提稳稳鞋"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "调侃像稳稳鞋成人版"
+        }
+      }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 0,
+      "perf": 9,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 0,
-      "raw": 8,
-      "unverified": 16
+      "off_dim": 4,
+      "raw": 3
     },
-    "unknown_dims": 4,
-    "perf_claims": 0,
-    "covered_dims": 6,
-    "thin_reason": "unverified_claims=16"
+    "unknown_dims": 3,
+    "perf_claims": 9,
+    "covered_dims": 7,
+    "thin_reason": null
   },
   "unknown_dimensions": [
     "包裹",
-    "透气",
     "回弹",
     "颜值"
   ]

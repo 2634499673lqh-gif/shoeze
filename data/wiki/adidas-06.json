@@ -4,7 +4,7 @@
   "brand": "adidas",
   "model": "Dame 7",
   "aliases": [],
-  "generated_at": "2026-12-08T08:38:38+0000",
+  "generated_at": "2026-12-09T03:30:05+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,42 +12,80 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "749ca407c94ffd3f13263d91377aad58cd3b84a55812cb8489bda86bd06827d2",
+  "evidence_hash": "0354fd25dd216e15d62341cc380c9fa5e5d044b51ca1f194fb21f1c0fcdafd20",
   "corpus": {
-    "sources": 6,
-    "chars": 2525,
-    "rich_sources": 5
+    "sources": 16,
+    "chars": 5295,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "adidasDame 7汇总 6 个真实来源、16 条可核验说法（覆盖 8/10 维）。优势：缓震、包裹、轻量、稳定、回弹、颜值。存在分歧：抓地。",
+  "summary": "adidasDame 7汇总 16 个真实来源、23 条可核验说法（覆盖 9/10 维）。优势：包裹、透气、支撑、稳定、颜值。存在分歧：缓震、耐磨、抓地、回弹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.6,
-      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
-      "evidence_sources": 2,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
           "text": "后掌用料增加，脚感更明显，缓震极限提升",
           "quote": "增加了后掌用料之后确实可以感受到脚感更加明显，同时缓震极限也相应的有所增加",
-          "source_id": "S2",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "前掌薄贴地，场地感好但无反馈",
-          "quote": "前掌还是很薄很贴地，场地感不错，但是相应得，并没有什么反馈性",
-          "source_id": "S2",
-          "polarity": "neutral",
+          "text": "Lightstrike缓震衰减较快",
+          "quote": "缓震在开始的时候还是很有感觉的，但是衰减比较快",
+          "source_id": "S8",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底衰减很快，一两个月基本没缓震",
+          "quote": "中底衰减很快，一两个月差不多基本没什么缓震了",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.15,
+      "single_source": false
+    },
+    "containment": {
+      "label": "包裹",
+      "level": "positive",
+      "confidence": 0.6,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "包裹相比6代明显进步，脚踝锁定舒适",
+          "quote": "7代最直观的进步毫无疑问就是包裹",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "鞋带孔增加，能牢牢抓住脚",
+          "quote": "首先就是鞋带孔的增加，明显能牢牢抓住脚了",
+          "source_id": "S5",
+          "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "Lightstrike缓震更轻，回弹积极",
-          "quote": "采用了目前阿迪达斯主流的Light stirke缓震结构，不仅更轻，回弹也更积极",
-          "source_id": "S3",
+          "text": "飞线动态调节，鞋面贴合脚面",
+          "quote": "经过飞线的动态调节，我感觉鞋面贴合我的脚面",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -59,47 +97,78 @@
       "trust_weight": 1.7,
       "single_source": false
     },
-    "containment": {
-      "label": "包裹",
+    "lightweight": {
+      "label": "轻量",
       "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.3,
+      "consensus": "证据不足",
+      "evidence_sources": 0,
+      "claims": [],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "🧊2⃣：中底采用Adidas的新科技light strike缓震材料，这种材料相对boost来说轻一点✨，但是衰减相对强一点。",
+          "source_id": "S8",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "durability": {
+      "label": "耐磨",
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "3 个来源说法不一（1 正 / 2 负）",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "包裹相比6代明显进步，脚踝锁定舒适",
-          "quote": "7代最直观的进步毫无疑问就是包裹",
-          "source_id": "S2",
+          "text": "厚实纹路在塑胶地和外场很好用",
+          "quote": "这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
+          "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "最后一组鞋带扣靠后，脚踝锁定舒适",
-          "quote": "这次对于脚踝的锁定可以说是阿迪今年实战鞋最为舒适的一双了",
-          "source_id": "S2",
-          "polarity": "pro",
+          "text": "水晶底耐磨性一般",
+          "quote": "但是水晶底的话大家都知道，不是很耐磨",
+          "source_id": "S8",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "塑胶地使用一年鞋底边框磨平",
+          "quote": "鞋底边框磨平了，中间部分还有很薄一层纹路",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "config"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
-    "lightweight": {
-      "label": "轻量",
+    "breathability": {
+      "label": "透气",
       "level": "positive",
       "confidence": 0.4,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "Lightstrike缓震结构更轻",
-          "quote": "不仅更轻，回弹也更积极",
-          "source_id": "S3",
+          "text": "网布鞋面透气孔多，透气性较好",
+          "quote": "鞋面采用网布材料，超多的透气孔使得在透气性方面较好",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -111,143 +180,63 @@
       "trust_weight": 0.9,
       "single_source": true
     },
-    "durability": {
-      "label": "耐磨",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true,
-      "raw_evidence": [
-        {
-          "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的。",
-          "source_id": "S2",
-          "polarity": "pro",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
-        }
-      ]
-    },
-    "breathability": {
-      "label": "透气",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
-    },
     "grip": {
       "label": "抓地",
       "level": "mixed",
-      "confidence": 0.5,
-      "consensus": "1 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 1,
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（2 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
           "text": "保养一般的内场抓地力不优秀，偶有打滑",
           "quote": "对于保养一般的内场来说，这双鞋的抓地力并不能说优秀，偶尔还是会有一些打滑的情况出现",
-          "source_id": "S2",
+          "source_id": "S3",
           "polarity": "con",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "厚实纹路在塑胶地及外场很好用",
-          "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
-          "source_id": "S2",
+          "text": "外场抓地好用",
+          "quote": "去到塑胶地以及外场其实是很好用的",
+          "source_id": "S3",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "抓地方面没得说，强",
+          "quote": "抓地方面没得说，强",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "conflict",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
     },
     "support": {
       "label": "支撑",
-      "level": "neutral",
-      "confidence": 0.35,
-      "consensus": "1 个来源提及，仅描述/不表态",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "支撑方面中规中矩",
-          "quote": "支撑方面，还是一贯的中规中矩",
-          "source_id": "S2",
-          "polarity": "neutral",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "stability": {
-      "label": "稳定",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "防侧翻有进步，重心低，防侧翻过关",
-          "quote": "7代的防侧翻是有进步的，加上这双鞋的重心比较低，这双鞋的防侧翻还是过关的",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "左右角度刚性过关，抗扭合格",
-          "quote": "抗扭方面，球鞋左右角度的刚性也还算过关",
-          "source_id": "S2",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "off_dim"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.8,
-      "single_source": true
-    },
-    "bounce": {
-      "label": "回弹",
       "level": "positive",
       "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "整体稳中带弹",
-          "quote": "依旧稳中带弹",
-          "source_id": "S1",
-          "polarity": "pro",
+          "text": "支撑中规中矩",
+          "quote": "支撑方面，还是一贯的中规中矩",
+          "source_id": "S3",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "Lightstrike回弹更积极",
-          "quote": "不仅更轻，回弹也更积极",
-          "source_id": "S3",
+          "text": "皮质长条加固侧向支撑",
+          "quote": "鞋面上皮质的长条加固了鞋面的侧向支撑",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -256,39 +245,107 @@
       "coverage": "known",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 1.65,
+      "trust_weight": 1.7,
       "single_source": false
     },
-    "looks": {
-      "label": "颜值",
+    "stability": {
+      "label": "稳定",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.6,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "鞋面编织材质质感满满",
-          "quote": "高密度、超坚固的编织材质组合而成的鞋面，不仅质感满满",
+          "text": "防侧翻有进步，重心低，防侧翻过关",
+          "quote": "7代的防侧翻是有进步的，加上这双鞋的重心比较低，这双鞋的防侧翻还是过关的",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
-          "kind": "config"
+          "kind": "perf"
         },
         {
-          "text": "金色线条点缀，蓝金搭配高贵",
-          "quote": "用金色的线条作为点缀，让这朴素的浅蓝中多了一份闪耀和高贵",
+          "text": "抗扭左右角度刚性过关",
+          "quote": "抗扭方面，球鞋左右角度的刚性也还算过关",
           "source_id": "S3",
           "polarity": "pro",
           "verified": true,
           "kind": "off_dim"
         },
         {
-          "text": "纱线编织鞋面有闪光感，配色好看",
-          "quote": "到手后发现纱线编制在鞋面里有一闪一闪的感觉 ，夏天这个配色无敌好看",
+          "text": "后跟泡棉填充和硬港宝加强稳定",
+          "quote": "后跟内处的类似于抱枕的泡棉填充和较硬的港宝，使得后跟的稳定水平得以加强",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "known",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.7,
+      "single_source": false
+    },
+    "bounce": {
+      "label": "回弹",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "Lightstrike更轻，回弹更积极",
+          "quote": "不仅更轻，回弹也更积极",
           "source_id": "S4",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
+        },
+        {
+          "text": "前掌薄贴地，场地感不错但无反馈",
+          "quote": "前掌还是很薄很贴地，场地感不错，但是相应得，并没有什么反馈性",
+          "source_id": "S3",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.9,
+      "single_source": true
+    },
+    "looks": {
+      "label": "颜值",
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "鞋面编织材质质感满满，配色清新耐看",
+          "quote": "高密度、超坚固的编织材质组合而成的鞋面，不仅质感满满",
+          "source_id": "S4",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "config"
+        },
+        {
+          "text": "纱线编织有一闪一闪的感觉，夏天好看",
+          "quote": "纱线编制在鞋面里有一闪一闪的感觉 ，夏天这个配色无敌好看",
+          "source_id": "S6",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "冰蓝色调清爽，金色点缀提升质感",
+          "quote": "冰蓝的色调让人第一眼就感觉特别清爽",
+          "source_id": "S7",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "off_dim"
         }
       ],
       "coverage": "weak",
@@ -300,41 +357,94 @@
   },
   "controversies": [
     {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "增加了后掌用料之后确实可以感受到脚感更加明显，同时缓震极限也相应的有所增加",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "缓震在开始的时候还是很有感觉的，但是衰减比较快",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "durability",
+      "topic": "耐磨",
+      "pro": {
+        "quote": "这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
+        "source_id": "S3"
+      },
+      "con": {
+        "quote": "但是水晶底的话大家都知道，不是很耐磨",
+        "source_id": "S8"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
       "dim": "grip",
       "topic": "抓地",
       "pro": {
-        "quote": "但是这种厚实的纹路，去到塑胶地以及外场其实是很好用的",
-        "source_id": "S2"
+        "quote": "去到塑胶地以及外场其实是很好用的",
+        "source_id": "S3"
       },
       "con": {
         "quote": "对于保养一般的内场来说，这双鞋的抓地力并不能说优秀，偶尔还是会有一些打滑的情况出现",
-        "source_id": "S2"
+        "source_id": "S3"
       },
       "note": "同一来源前后说法不一"
+    },
+    {
+      "dim": "bounce",
+      "topic": "回弹",
+      "pro": {
+        "quote": "不仅更轻，回弹也更积极",
+        "source_id": "S4"
+      },
+      "con": {
+        "quote": "前掌还是很薄很贴地，场地感不错，但是相应得，并没有什么反馈性",
+        "source_id": "S3"
+      },
+      "note": "来源之间存在分歧，未强行调和"
     }
   ],
   "fit_notes": [
     {
-      "text": "前掌较宽，穿着舒服",
+      "text": "前掌比较宽，穿着舒服",
       "quote": "前掌比较宽，非常舒服",
-      "source_id": "S3"
+      "source_id": "S4"
     }
   ],
   "best_for": [
-    "缓震",
     "包裹",
-    "轻量",
+    "透气",
+    "支撑",
     "稳定",
-    "回弹",
     "颜值"
   ],
   "not_for": [],
   "caveats": [
-    "抓地"
+    "缓震",
+    "耐磨",
+    "抓地",
+    "回弹"
   ],
   "sources": [
     {
       "id": "S1",
+      "url": "https://www.bilibili.com/video/BV1qi4y1c78Y",
+      "platform": "B站",
+      "author": "MannoSports",
+      "author_id": "613836272",
+      "published_at": "2020-12",
+      "title": "Adidas Dame7 利拉德7代实战测评",
+      "chars": 174,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S2",
       "url": "https://www.bilibili.com/video/BV1cx4y1s7Ff",
       "platform": "B站",
       "author": "Sunzz潮课",
@@ -346,7 +456,7 @@
       "asr": false
     },
     {
-      "id": "S2",
+      "id": "S3",
       "url": "https://new.qq.com/rain/a/20201029A0FFDM00",
       "platform": "媒体",
       "author": "WEN鞋评",
@@ -358,7 +468,7 @@
       "asr": false
     },
     {
-      "id": "S3",
+      "id": "S4",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=889786",
       "platform": "识货",
       "author": "洋不乐",
@@ -370,7 +480,19 @@
       "asr": false
     },
     {
-      "id": "S4",
+      "id": "S5",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=932649",
+      "platform": "识货",
+      "author": "户县战神再世",
+      "author_id": "",
+      "published_at": "2020-12",
+      "title": "｜DAME 7 ，很马卡龙糖果色的一双鞋，蓝色鞋面还有一丝丝bling的感觉，跟糖纸一样，鞋垫上雪花和爆炸糖果的logo，我猜这肯定是一双圣诞主题配色的鞋。鞋外侧tpu上面写明了鞋的名称DME7：DCRTE THE GAME，我发现每双配色",
+      "chars": 416,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S6",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1019909",
       "platform": "识货",
       "author": "Leoooo37",
@@ -382,7 +504,31 @@
       "asr": false
     },
     {
-      "id": "S5",
+      "id": "S7",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1318756",
+      "platform": "识货",
+      "author": "Leoooo37",
+      "author_id": "",
+      "published_at": "2021-05",
+      "title": "夏日必备色系球鞋—700元的冰雪奇缘",
+      "chars": 377,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1533347",
+      "platform": "识货",
+      "author": "没有鞋墙的鞋狗儿",
+      "author_id": "",
+      "published_at": "2021-08",
+      "title": "600元的冰雪奇缘🧊🧊|adidas Dame 7 Christmas",
+      "chars": 679,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=1789257",
       "platform": "识货",
       "author": "Leoooo37",
@@ -394,7 +540,67 @@
       "asr": false
     },
     {
-      "id": "S6",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/goodsDetail/713225?goodsId=713225&qa=1828479",
+      "platform": "识货·讨论",
+      "author": "姜服服服",
+      "author_id": "",
+      "published_at": "2023-01",
+      "title": "识货讨论：穿了一年了，有什么尽管问",
+      "chars": 447,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/goodsDetail/713225?goodsId=713225&qa=1899685",
+      "platform": "识货·讨论",
+      "author": "神经刀mX3",
+      "author_id": "",
+      "published_at": "2023-02",
+      "title": "识货讨论：已买，随便问",
+      "chars": 244,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.bilibili.com/video/BV1F5411P7YP",
+      "platform": "B站",
+      "author": "高胜禹Jammy",
+      "author_id": "454017630",
+      "published_at": "2021-03",
+      "title": "Adidas Dame 7 利拉德7代实战测评",
+      "chars": 107,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bilibili.com/video/BV1ng411A7fi",
+      "platform": "B站",
+      "author": "森哥球鞋测评",
+      "author_id": "67908707",
+      "published_at": "2021-12",
+      "title": "300元价位高性价比篮球鞋推荐！Adidas Dame 7 EXTPLY开箱测评！利拉德7.5代实战性能有升级吗？",
+      "chars": 175,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bilibili.com/video/BV1BR4y1274g",
+      "platform": "B站",
+      "author": "沧海遗尘_",
+      "author_id": "37408001",
+      "published_at": "2023-01",
+      "title": "adidas Dame 7 EXTPLY 开箱！（重发）",
+      "chars": 67,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
       "url": "https://www.bilibili.com/video/BV1RM4m1Z78j",
       "platform": "B站",
       "author": "球鞋說",
@@ -404,148 +610,201 @@
       "chars": 145,
       "rich": false,
       "asr": false
+    },
+    {
+      "id": "S16",
+      "url": "https://m.shihuo.cn/page/goodsDetail/713225?goodsId=713225&qa=4140",
+      "platform": "识货·讨论",
+      "author": "虎扑JR0085127778",
+      "author_id": "",
+      "published_at": "2021-01",
+      "title": "识货讨论：缓震衰减太快了咋办",
+      "chars": 84,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 16,
+    "verified_claims": 23,
     "dropped_claims": 0,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2398,
-      "completion_tokens": 1265,
-      "total_tokens": 3663,
+      "prompt_tokens": 4654,
+      "completion_tokens": 1599,
+      "total_tokens": 6253,
       "prompt_tokens_details": {
-        "cached_tokens": 384
+        "cached_tokens": 0
       },
-      "prompt_cache_hit_tokens": 384,
-      "prompt_cache_miss_tokens": 2014
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 4654
     },
-    "latency_ms": 4713,
+    "latency_ms": 4642,
     "verifier": {
       "ok": true,
-      "claims_checked": 16,
+      "claims_checked": 23,
       "dropped": 0,
       "usage": {
-        "prompt_tokens": 6211,
-        "completion_tokens": 558,
-        "total_tokens": 6769,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 5955
+        "prompt_tokens": 9807,
+        "completion_tokens": 812,
+        "total_tokens": 10619,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9423
       },
-      "latency_ms": 2799,
+      "latency_ms": 4783,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说Dame7后掌缓震提升"
+          "reason": "明确Dame7后掌脚感缓震提升"
         },
         "c2": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "描述前掌薄贴地无反馈"
+          "polarity": "con",
+          "reason": "明确说缓震衰减快"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Dame7用Lightstrike更轻回弹"
+          "polarity": "con",
+          "reason": "明确说中底衰减快"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说7代包裹进步"
+          "reason": "明确包裹进步脚踝舒适"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "脚踝锁定舒适为正面"
+          "reason": "鞋带孔增加抓脚"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Lightstrike更轻为正面"
+          "reason": "飞线调节鞋面贴合"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "内场抓地不优秀打滑"
+          "polarity": "pro",
+          "reason": "厚纹路外场好用"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "外场纹路好用为正面"
+          "polarity": "con",
+          "reason": "水晶底不耐磨"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "neutral",
-          "reason": "中规中矩为中性描述"
+          "polarity": "con",
+          "reason": "一年鞋底边框磨平"
         },
         "c10": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "防侧翻过关为正面"
+          "reason": "网布透气孔多透气好"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "明确Dame7抗扭过关"
+          "polarity": "con",
+          "reason": "明确说Dame7内场抓地不优秀偶打滑"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "直接评价稳中带弹"
+          "reason": "明确说外场很好用"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "Lightstrike回弹更积极"
+          "reason": "明确说抓地强"
         },
         "c14": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "鞋面质感满满"
+          "polarity": "neutral",
+          "reason": "中规中矩为中性描述"
         },
         "c15": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "蓝金搭配高贵"
+          "reason": "皮质长条加固侧向支撑"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "配色无敌好看"
+          "reason": "防侧翻过关为肯定"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抗扭刚性过关为肯定"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "泡棉港宝加强稳定"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "Lightstrike更轻回弹积极"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "前掌无反馈性为负面"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文明确说Dame7鞋面质感满满清新耐看"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文直接描述该配色好看"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "引文说冰蓝清爽金色点缀"
         }
       }
     },
     "claim_kinds": {
-      "perf": 12,
-      "config": 1,
+      "perf": 16,
+      "config": 2,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
+      "off_dim": 5,
       "raw": 1
     },
-    "unknown_dims": 1,
-    "perf_claims": 12,
-    "covered_dims": 9,
+    "unknown_dims": 0,
+    "perf_claims": 16,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "透气"
-  ]
+  "unknown_dimensions": []
 }

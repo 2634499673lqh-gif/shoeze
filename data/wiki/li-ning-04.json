@@ -9,7 +9,7 @@
     "sonic12",
     "sonic 12"
   ],
-  "generated_at": "2026-12-08T08:37:24+0000",
+  "generated_at": "2026-12-09T03:30:28+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -17,66 +17,98 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "b029bae58912f713bc1dd52ebbc680f6dd404c4a6e74b5c5269d9f129a115e81",
+  "evidence_hash": "45b5e5a4492ba78add33a6dc3cf82430a82a5c105d8163e165ad1b14b1141bc9",
   "corpus": {
-    "sources": 10,
-    "chars": 2939,
-    "rich_sources": 9
+    "sources": 15,
+    "chars": 4839,
+    "rich_sources": 14
   },
   "status": "ok",
-  "summary": "李宁音速12汇总 10 个真实来源、12 条可核验说法（覆盖 9/10 维）。优势：缓震、包裹、轻量、耐磨、透气、抓地、回弹、颜值。短板：稳定。",
+  "summary": "李宁音速12汇总 15 个真实来源、22 条可核验说法（覆盖 10/10 维）。优势：包裹、轻量、耐磨、透气、抓地、回弹。短板：稳定。存在分歧：缓震、支撑、颜值。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "脚感相对韧弹",
-          "quote": "脚感相对韧弹",
-          "source_id": "S9",
+          "text": "中底偏韧，重心低，脚感不如音速11反馈明显",
+          "quote": "整体脚感不如音速11反馈来的明显，但是更硬得中底",
+          "source_id": "S10",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "脚感相对韧弹，前低后高",
+          "quote": "脚感相对韧弹，前低后高的重心",
+          "source_id": "S11",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源一致偏正面（另有 1 条中性）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "包裹性还可以，鞋带绑得很紧",
-          "quote": "包裹性还是可以的，特别是这个鞋带，这种鞋带我是第一次见，真的绑的很紧，完全不会松。",
-          "source_id": "S8",
+          "text": "包裹性还可以，鞋带绑得很紧不会松",
+          "quote": "包裹性还是可以的，特别是这个鞋带，这种鞋带我是第一次见，真的绑的很紧，完全不会松",
+          "source_id": "S9",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "包裹中等",
+          "quote": "包裹中等",
+          "source_id": "S13",
+          "polarity": "neutral",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
     },
     "lightweight": {
       "label": "轻量",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
+        {
+          "text": "42码仅354g，属于轻质档",
+          "quote": "42码只有354g，属于轻质那一档",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "重量很轻，上脚几乎无感",
+          "quote": "重量是真的很轻，上脚根本没有什么感觉",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
         {
           "text": "又轻又透气",
           "quote": "又轻又透气",
@@ -84,72 +116,80 @@
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
-        },
-        {
-          "text": "整双鞋重量控制出色",
-          "quote": "整双鞋重量控制出色，上脚毫无累赘感",
-          "source_id": "S10",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.9,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.8,
       "single_source": false
     },
     "durability": {
       "label": "耐磨",
       "level": "positive",
-      "confidence": 0.3,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "confidence": 0.4,
+      "consensus": "2 个来源一致偏正面",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "深纹橡胶底水泥地耐磨抗造",
-          "quote": "深纹橡胶底水泥地耐磨抗造",
+          "text": "TUFF RB高耐磨橡胶，两场室外+一场室内毫无磨损",
+          "quote": "鞋底TUFF RB高耐磨橡胶，硬度72，纹路非常深，两场室外+一场室内，毫无磨损",
           "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "耐磨还行，介于全城系列差不多",
+          "quote": "耐磨还行，介于全城系列差不多",
+          "source_id": "S13",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
     },
     "breathability": {
       "label": "透气",
       "level": "positive",
-      "confidence": 0.5,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "confidence": 0.7,
+      "consensus": "3 个来源一致偏正面",
+      "evidence_sources": 3,
       "claims": [
         {
-          "text": "透气性极佳，没有之一",
+          "text": "透气性极佳，肉眼可见",
           "quote": "透气性我敢说是我见过所有的球鞋里面最透气的，没有之一",
-          "source_id": "S8",
+          "source_id": "S9",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         },
         {
-          "text": "超薄网面透气满分",
-          "quote": "超薄网面透气满分",
+          "text": "鞋面轻薄透气",
+          "quote": "鞋面非常轻薄透气",
           "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "较大孔洞硬质编织，鞋舌轻薄透气",
+          "quote": "鞋面用上了较大孔洞的硬质编织，鞋舌也非常轻薄透气",
+          "source_id": "S8",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
         }
       ],
       "coverage": "known",
-      "source_count": 2,
-      "authors": 2,
-      "trust_weight": 1.8,
+      "source_count": 3,
+      "authors": 3,
+      "trust_weight": 2.7,
       "single_source": false
     },
     "grip": {
@@ -161,7 +201,7 @@
       "claims": [
         {
           "text": "抓地效果属于第一梯队",
-          "quote": "抓地效果和跑动成绩绝对属于第一梯队！",
+          "quote": "抓地效果和跑动成绩绝对属于第一梯队",
           "source_id": "S5",
           "polarity": "pro",
           "verified": true,
@@ -176,38 +216,91 @@
     },
     "support": {
       "label": "支撑",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "证据不足",
-      "evidence_sources": 0,
-      "claims": [],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "level": "positive",
+      "confidence": 0.4,
+      "consensus": "3 个来源说法不一（1 正 / 1 负 / 1 中性）",
+      "evidence_sources": 3,
+      "claims": [
+        {
+          "text": "支撑到位，扁平足高足弓都能支撑",
+          "quote": "支撑方面这代给的很到位，外侧tpu收拢加上内侧鞋垫上方，扁平足高足弓都能支撑到位",
+          "source_id": "S8",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "fit"
+        },
+        {
+          "text": "没有防侧翻角但有额外加宽",
+          "quote": "没有防侧翻角但有额外加宽",
+          "source_id": "S14",
+          "polarity": "neutral",
+          "verified": true,
+          "kind": "off_dim"
+        },
+        {
+          "text": "落地不稳，崴脚隐患严重",
+          "quote": "到篮下落地真的不稳，我一下午不低于三次下落感觉到没站稳，崴脚隐患太严重",
+          "source_id": "S13",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面䨻丝加热熔压胶，强度还可以，没有防侧翻角但有额外加宽，此结构跟cut2确实很像。",
+          "source_id": "S14",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "stability": {
       "label": "稳定",
-      "level": "insufficient",
-      "confidence": 0.0,
-      "consensus": "1 个来源一致偏负面",
-      "evidence_sources": 1,
+      "level": "mixed",
+      "confidence": 0.6,
+      "consensus": "2 个来源一致偏负面",
+      "evidence_sources": 2,
       "claims": [
         {
+          "text": "滚动感太强导致不够稳定，投手劝退",
+          "quote": "球鞋滚动感太强了，以至于不够稳定，投手劝退",
+          "source_id": "S13",
+          "polarity": "con",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
           "text": "严重内扣和过度上翘带来副作用",
-          "quote": "但是严重的内扣和过度上翘带来的副作用不能忽视！",
+          "quote": "但是严重的内扣和过度上翘带来的副作用不能忽视",
           "source_id": "S5",
           "polarity": "con",
           "verified": true,
           "kind": "off_dim"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 1,
+      "trust_weight": 0.45,
+      "single_source": true,
+      "raw_evidence": [
+        {
+          "quote": "鞋面䨻丝加热熔压胶，强度还可以，没有防侧翻角但有额外加宽，此结构跟cut2确实很像。",
+          "source_id": "S14",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "bounce": {
       "label": "回弹",
@@ -217,20 +310,20 @@
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "前掌很翘，突破启动有推力",
-          "quote": "音速12前掌很翘，可以在突破的启动瞬间给#一股推力，第一步真的很快！",
+          "text": "前掌起翘配合铲型TPU，推进感和滚动感明显",
+          "quote": "非常夸张的前掌起翘，配合近乎全掌的铲型TPU加持，上脚第一感觉就是推进感和滚动感相当明显",
           "source_id": "S8",
           "polarity": "pro",
           "verified": true,
-          "kind": "perf"
+          "kind": "config"
         },
         {
-          "text": "滚动感很强，像跑鞋爆改篮球鞋",
-          "quote": "上脚感觉滚动感很强，就像是把一双跑鞋爆改成篮球鞋一样。",
+          "text": "前掌很翘，突破启动给推力，第一步快",
+          "quote": "音速12前掌很翘，可以在突破的启动瞬间给#一股推力，第一步真的很快",
           "source_id": "S9",
           "polarity": "pro",
           "verified": true,
-          "kind": "off_dim"
+          "kind": "perf"
         }
       ],
       "coverage": "weak",
@@ -241,59 +334,114 @@
     },
     "looks": {
       "label": "颜值",
-      "level": "positive",
+      "level": "mixed",
       "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
       "claims": [
         {
-          "text": "颜值非常耐看型，越看越帅",
-          "quote": "我个人认为音速12属于非常耐看型，真的是越看越喜欢，越看越帅！",
-          "source_id": "S8",
+          "text": "颜值耐看，越看越喜欢",
+          "quote": "我个人认为音速12属于非常耐看型，真的是越看越喜欢，越看越帅",
+          "source_id": "S9",
           "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "颜值见仁见智，不如CJ2大鲨鱼",
+          "quote": "虽然抢了cj系列的大鲨鱼配色（大概率因为cj不做了，cj开始穿音速），但是比起cj2大鲨鱼差远了颜值",
+          "source_id": "S13",
+          "polarity": "con",
           "verified": true,
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false
     }
   },
-  "controversies": [],
+  "controversies": [
+    {
+      "dim": "cushion",
+      "topic": "缓震",
+      "pro": {
+        "quote": "脚感相对韧弹，前低后高的重心",
+        "source_id": "S11"
+      },
+      "con": {
+        "quote": "整体脚感不如音速11反馈来的明显，但是更硬得中底",
+        "source_id": "S10"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "support",
+      "topic": "支撑",
+      "pro": {
+        "quote": "支撑方面这代给的很到位，外侧tpu收拢加上内侧鞋垫上方，扁平足高足弓都能支撑到位",
+        "source_id": "S8"
+      },
+      "con": {
+        "quote": "到篮下落地真的不稳，我一下午不低于三次下落感觉到没站稳，崴脚隐患太严重",
+        "source_id": "S13"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    },
+    {
+      "dim": "looks",
+      "topic": "颜值",
+      "pro": {
+        "quote": "我个人认为音速12属于非常耐看型，真的是越看越喜欢，越看越帅",
+        "source_id": "S9"
+      },
+      "con": {
+        "quote": "虽然抢了cj系列的大鲨鱼配色（大概率因为cj不做了，cj开始穿音速），但是比起cj2大鲨鱼差远了颜值",
+        "source_id": "S13"
+      },
+      "note": "来源之间存在分歧，未强行调和"
+    }
+  ],
   "fit_notes": [
     {
-      "text": "前掌比较宽，李宁通病",
-      "quote": "前掌比较宽，李宁通病了。",
+      "text": "尺码偏大半码，宽脚正常码，瘦脚选小半码到一码",
+      "quote": "尺码方面的选购感觉会偏大半码，大宽脚正常尺码穿着，正常脚型以及偏瘦脚型选小半码到一码比较合适",
       "source_id": "S8"
     },
     {
-      "text": "尺码偏大需要留意",
-      "quote": "尺码偏大需要留意",
+      "text": "前掌比较宽，李宁通病",
+      "quote": "前掌比较宽，李宁通病了",
       "source_id": "S9"
     },
     {
-      "text": "正常脚穿同码，前掌略微宽",
-      "quote": "平时李宁42码这个也是42，但是穿上去并没有宽到离谱（我是正常脚）",
-      "source_id": "S3"
+      "text": "鞋舌薄，勒紧鞋带可能压脚背，建议穿精英袜",
+      "quote": "鞋舌有点薄，需要穿精英袜，不然如果你勒紧鞋带可能会觉得压脚背",
+      "source_id": "S10"
+    },
+    {
+      "text": "2E大宽脚也能轻松适配",
+      "quote": "本人2E的大宽脚也能轻松适配",
+      "source_id": "S8"
     }
   ],
   "best_for": [
-    "缓震",
     "包裹",
     "轻量",
     "耐磨",
     "透气",
     "抓地",
-    "回弹",
-    "颜值"
+    "回弹"
   ],
   "not_for": [
     "稳定"
   ],
-  "caveats": [],
+  "caveats": [
+    "缓震",
+    "支撑",
+    "颜值"
+  ],
   "sources": [
     {
       "id": "S1",
@@ -381,6 +529,18 @@
     },
     {
       "id": "S8",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4199763",
+      "platform": "识货",
+      "author": "ST的简测频道",
+      "author_id": "",
+      "published_at": "2024-05",
+      "title": "宽脚好鞋 李宁音速12篮球鞋上脚展示",
+      "chars": 667,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S9",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4287712",
       "platform": "识货",
       "author": "小小丸同鞋",
@@ -392,7 +552,19 @@
       "asr": false
     },
     {
-      "id": "S9",
+      "id": "S10",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=4454647",
+      "platform": "识货",
+      "author": "真寻本寻",
+      "author_id": "",
+      "published_at": "2024-09",
+      "title": "音速12实战了三场，简单说一下感受",
+      "chars": 419,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S11",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6107671",
       "platform": "识货",
       "author": "沼王细品",
@@ -404,7 +576,43 @@
       "asr": false
     },
     {
-      "id": "S10",
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5028781?goodsId=5028781&qa=3049973",
+      "platform": "识货·讨论",
+      "author": "深渊水影___7",
+      "author_id": "",
+      "published_at": "2024-03",
+      "title": "识货讨论：兄弟们听我一句劝，我买了很多双李宁的篮球鞋了，都挺不错的。音速系列就是3开的鞋子，不要溢价去追了，没有意义。家里又不是没有篮球鞋可以穿了。等等党万岁",
+      "chars": 297,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5028781?goodsId=5028781&qa=3060919",
+      "platform": "识货·讨论",
+      "author": "误闯少年心",
+      "author_id": "",
+      "published_at": "2024-03",
+      "title": "识货讨论：已实战，怎么说呢；\n1，首先颜值方面，见仁见智，虽然抢了cj系列的大鲨鱼配色（大概率因为cj不做了，cj开始穿音速），但是比起cj2大鲨鱼差远了颜值\n",
+      "chars": 290,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5028781?goodsId=5028781&qa=3181858",
+      "platform": "识货·讨论",
+      "author": "虎哥eY3",
+      "author_id": "",
+      "published_at": "2024-04",
+      "title": "识货讨论：先说优点：重心降低，缓震极限提高，不会一脚踩到底，初次穿可能感受不到䨻，打上一两场就差不多了，本人才100斤。鞋面䨻丝加热熔压胶，强度还可以，没有防侧",
+      "chars": 227,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S15",
       "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6107670",
       "platform": "识货",
       "author": "我爱罗叠了",
@@ -417,128 +625,192 @@
     }
   ],
   "stats": {
-    "verified_claims": 12,
-    "dropped_claims": 1,
+    "verified_claims": 22,
+    "dropped_claims": 4,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2921,
-      "completion_tokens": 1231,
-      "total_tokens": 4152,
+      "prompt_tokens": 4568,
+      "completion_tokens": 1928,
+      "total_tokens": 6496,
       "prompt_tokens_details": {
         "cached_tokens": 1536
       },
       "prompt_cache_hit_tokens": 1536,
-      "prompt_cache_miss_tokens": 1385
+      "prompt_cache_miss_tokens": 3032
     },
-    "latency_ms": 4311,
+    "latency_ms": 6441,
     "verifier": {
       "ok": true,
-      "claims_checked": 13,
-      "dropped": 1,
+      "claims_checked": 24,
+      "dropped": 2,
       "usage": {
-        "prompt_tokens": 4299,
-        "completion_tokens": 482,
-        "total_tokens": 4781,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 4043
+        "prompt_tokens": 9519,
+        "completion_tokens": 843,
+        "total_tokens": 10362,
+        "prompt_cache_hit_tokens": 384,
+        "prompt_cache_miss_tokens": 9135
       },
-      "latency_ms": 2177,
+      "latency_ms": 4619,
       "verdicts": {
         "c1": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说音速12脚感韧弹"
+          "polarity": "con",
+          "reason": "明确说音速12脚感不如11"
         },
         "c2": {
-          "about_target": true,
-          "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说包裹可以鞋带紧"
+          "about_target": false,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "未明确指音速12"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说音速12又轻又透气"
+          "reason": "明确音速12韧弹前低后高"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说重量控制出色"
+          "reason": "明确音速12包裹可以"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "引文明确说耐磨抗造"
+          "polarity": "neutral",
+          "reason": "实战帖指音速12包裹中等"
         },
         "c6": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说最透气没有之一"
+          "reason": "明确音速12 42码354g"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说透气满分"
+          "reason": "明确音速12重量很轻"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "引文明确说抓地第一梯队"
+          "reason": "音速12又轻又透气"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "引文明确说内扣上翘副作用"
+          "polarity": "pro",
+          "reason": "明确音速12耐磨无磨损"
         },
         "c10": {
-          "about_target": false,
-          "entailed": false,
-          "polarity": "neutral",
-          "reason": "引文为评论非正文且未明确目标鞋"
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "实战帖指音速12耐磨还行"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说音速12前掌翘有推力"
+          "reason": "明确音速12透气最透"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说音速12滚动感强"
+          "reason": "音速12鞋面轻薄透气"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
+          "reason": "音速12鞋舌轻薄透气"
+        },
+        "c14": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "抓地属第一梯队"
+        },
+        "c15": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "支撑到位明确肯定"
+        },
+        "c16": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "仅描述结构无表态"
+        },
+        "c17": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "落地不稳崴脚隐患"
+        },
+        "c18": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "滚动强致不稳定"
+        },
+        "c19": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "内扣上翘副作用"
+        },
+        "c20": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "推进滚动感明显"
+        },
+        "c21": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "明确说音速12前掌翘启动快"
+        },
+        "c22": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "标题疑问句，非事实陈述"
+        },
+        "c23": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
           "reason": "明确说音速12耐看越看越帅"
+        },
+        "c24": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "说不如CJ2大鲨鱼颜值"
         }
       }
     },
     "claim_kinds": {
-      "perf": 10,
-      "config": 0,
+      "perf": 17,
+      "config": 1,
       "advice": 0,
-      "fit": 0,
+      "fit": 1,
       "comment": 0,
-      "off_dim": 2,
-      "raw": 0
+      "off_dim": 3,
+      "raw": 2
     },
-    "unknown_dims": 2,
-    "perf_claims": 10,
-    "covered_dims": 8,
+    "unknown_dims": 0,
+    "perf_claims": 17,
+    "covered_dims": 10,
     "thin_reason": null
   },
-  "unknown_dimensions": [
-    "支撑",
-    "稳定"
-  ]
+  "unknown_dimensions": []
 }

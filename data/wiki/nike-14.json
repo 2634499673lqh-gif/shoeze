@@ -4,7 +4,7 @@
   "brand": "耐克",
   "model": "Sabrina 2",
   "aliases": [],
-  "generated_at": "2026-12-08T08:32:04+0000",
+  "generated_at": "2026-12-09T03:28:36+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
@@ -12,19 +12,19 @@
     "model": "deepseek-chat",
     "mode": "llm+verify"
   },
-  "evidence_hash": "a89119446f8fa0c40811e13d7bc390df4508b1e8a98bdb7c838add3576dbeb09",
+  "evidence_hash": "18fa09f5bceb01445ec230e124719cfd2e4fc997d1feb1a9de3b6c4bc53825af",
   "corpus": {
-    "sources": 10,
-    "chars": 2806,
-    "rich_sources": 10
+    "sources": 15,
+    "chars": 3335,
+    "rich_sources": 11
   },
   "status": "ok",
-  "summary": "耐克Sabrina 2汇总 10 个真实来源、16 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、轻量、透气、抓地、稳定、回弹、颜值。存在分歧：耐磨、支撑。",
+  "summary": "耐克Sabrina 2汇总 15 个真实来源、14 条可核验说法（覆盖 10/10 维）。优势：缓震、包裹、轻量、耐磨、透气、抓地、稳定、回弹、颜值。存在分歧：支撑。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
@@ -37,21 +37,31 @@
           "kind": "perf"
         }
       ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "提问（阿白_BYbMqi）：坏鞋，防滑不好，胡明轩绝杀球打滑了😭😭😭 回答： - Kyrie🐒（2025-08-19）：人家那是踩到汗了",
+          "source_id": "S15",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
     },
     "containment": {
       "label": "包裹",
       "level": "positive",
-      "confidence": 0.4,
+      "confidence": 0.5,
       "consensus": "2 个来源一致偏正面",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "横移急停时鞋身锁定在线，脚不晃",
+          "text": "横移急停时鞋身锁定感在线",
           "quote": "做横移、急停变向的时候，鞋身的锁定感在线，脚不会在鞋里晃",
           "source_id": "S10",
           "polarity": "pro",
@@ -59,7 +69,7 @@
           "kind": "perf"
         },
         {
-          "text": "包裹还行，强度也够",
+          "text": "包裹还行",
           "quote": "包裹还行，强度也够吧",
           "source_id": "S5",
           "polarity": "pro",
@@ -81,7 +91,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "轻量贴地的脚感",
+          "text": "轻量贴地脚感",
           "quote": "它轻量贴地的脚感",
           "source_id": "S9",
           "polarity": "pro",
@@ -97,21 +107,13 @@
     },
     "durability": {
       "label": "耐磨",
-      "level": "mixed",
+      "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源说法不一（1 正 / 1 负）",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
-          "text": "鞋面衰减非常快，支撑会下降",
-          "quote": "鞋面的衰减也是非常非常快的，也就意味着穿着次数多了之后支撑也一定会有所下降的",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "XDR外底室内稳，外场也扛磨损",
+          "text": "XDR外底偶尔打外场扛得住磨损",
           "quote": "XDR外底，室内木地板抓地稳，偶尔打外场也扛得住磨损",
           "source_id": "S10",
           "polarity": "pro",
@@ -127,75 +129,15 @@
     },
     "breathability": {
       "label": "透气",
-      "level": "positive",
-      "confidence": 0.4,
+      "level": "mixed",
+      "confidence": 0.5,
       "consensus": "1 个来源一致偏正面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "轻薄织物鞋面透气不错，脚不闷",
+          "text": "轻薄织物鞋面透气性不错",
           "quote": "鞋面是轻薄织物，透气性不错，长时间打球脚不会闷得难受",
           "source_id": "S10",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "grip": {
-      "label": "抓地",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源一致偏正面",
-      "evidence_sources": 1,
-      "claims": [
-        {
-          "text": "室内木地板抓地稳",
-          "quote": "室内木地板抓地稳",
-          "source_id": "S10",
-          "polarity": "pro",
-          "verified": true,
-          "kind": "perf"
-        }
-      ],
-      "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true
-    },
-    "support": {
-      "label": "支撑",
-      "level": "mixed",
-      "confidence": 0.6,
-      "consensus": "2 个来源说法不一（1 正 / 2 负）",
-      "evidence_sources": 2,
-      "claims": [
-        {
-          "text": "中底刚性不够是特别大的硬伤",
-          "quote": "中底刚性不够是一个特别大的硬伤",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "off_dim"
-        },
-        {
-          "text": "鞋面衰减快导致支撑下降",
-          "quote": "鞋面的衰减也是非常非常快的，也就意味着穿着次数多了之后支撑也一定会有所下降的",
-          "source_id": "S1",
-          "polarity": "con",
-          "verified": true,
-          "kind": "perf"
-        },
-        {
-          "text": "强度也够",
-          "quote": "强度也够吧",
-          "source_id": "S5",
           "polarity": "pro",
           "verified": true,
           "kind": "perf"
@@ -204,8 +146,80 @@
       "coverage": "conflict",
       "source_count": 2,
       "authors": 2,
-      "trust_weight": 2.0,
-      "single_source": false
+      "trust_weight": 1.35,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "提问（阿白_BYbMqi）：坏鞋，防滑不好，胡明轩绝杀球打滑了😭😭😭 回答： - Kyrie🐒（2025-08-19）：人家那是踩到汗了",
+          "source_id": "S15",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "grip": {
+      "label": "抓地",
+      "level": "mixed",
+      "confidence": 0.5,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
+      "claims": [
+        {
+          "text": "室内木地板抓地稳",
+          "quote": "XDR外底，室内木地板抓地稳",
+          "source_id": "S10",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        }
+      ],
+      "coverage": "conflict",
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.35,
+      "single_source": false,
+      "raw_evidence": [
+        {
+          "quote": "识货讨论：坏鞋，防滑不好，胡明轩绝杀球打滑了😭😭😭",
+          "source_id": "S15",
+          "polarity": "con",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        }
+      ]
+    },
+    "support": {
+      "label": "支撑",
+      "level": "mixed",
+      "confidence": 0.4,
+      "consensus": "2 个来源说法不一（1 正 / 1 负）",
+      "evidence_sources": 2,
+      "claims": [
+        {
+          "text": "强度够",
+          "quote": "强度也够吧",
+          "source_id": "S5",
+          "polarity": "pro",
+          "verified": true,
+          "kind": "perf"
+        },
+        {
+          "text": "中底刚性不够是硬伤",
+          "quote": "中底刚性不够是一个特别大的硬伤",
+          "source_id": "S1",
+          "polarity": "con",
+          "verified": true,
+          "kind": "off_dim"
+        }
+      ],
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 1.0,
+      "single_source": true
     },
     "stability": {
       "label": "稳定",
@@ -215,7 +229,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "贴地，稳定，有回馈",
+          "text": "贴地稳定",
           "quote": "贴地，稳定，有回馈",
           "source_id": "S4",
           "polarity": "pro",
@@ -237,7 +251,7 @@
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "贴地，稳定，有回馈",
+          "text": "有回馈",
           "quote": "贴地，稳定，有回馈",
           "source_id": "S4",
           "polarity": "pro",
@@ -246,14 +260,22 @@
         }
       ],
       "coverage": "weak",
-      "source_count": 1,
-      "authors": 1,
-      "trust_weight": 0.9,
-      "single_source": true,
+      "source_count": 2,
+      "authors": 2,
+      "trust_weight": 1.8,
+      "single_source": false,
       "raw_evidence": [
         {
           "quote": "低帮剪裁自由度很高，脚踝没有束缚感，突破第一步启动干脆，贴地感很好。",
           "source_id": "S10",
+          "polarity": "pro",
+          "kind": "raw",
+          "from_comment": false,
+          "verified": false
+        },
+        {
+          "quote": "上脚那叫一个舒适，鞋底软弹，贴合脚部。",
+          "source_id": "S11",
           "polarity": "pro",
           "kind": "raw",
           "from_comment": false,
@@ -264,12 +286,12 @@
     "looks": {
       "label": "颜值",
       "level": "positive",
-      "confidence": 0.6,
+      "confidence": 0.65,
       "consensus": "2 个来源一致偏正面（另有 1 条中性）",
       "evidence_sources": 2,
       "claims": [
         {
-          "text": "外观依旧是最大卖点",
+          "text": "外观是最大卖点",
           "quote": "外观依旧是他的最大卖点",
           "source_id": "S1",
           "polarity": "pro",
@@ -285,7 +307,7 @@
           "kind": "perf"
         },
         {
-          "text": "侧面真帅，俯视不好看",
+          "text": "侧面帅但俯视不好看",
           "quote": "这鞋侧面是真帅，就是俯视不好看",
           "source_id": "S6",
           "polarity": "neutral",
@@ -301,19 +323,6 @@
     }
   },
   "controversies": [
-    {
-      "dim": "durability",
-      "topic": "耐磨",
-      "pro": {
-        "quote": "XDR外底，室内木地板抓地稳，偶尔打外场也扛得住磨损",
-        "source_id": "S10"
-      },
-      "con": {
-        "quote": "鞋面的衰减也是非常非常快的，也就意味着穿着次数多了之后支撑也一定会有所下降的",
-        "source_id": "S1"
-      },
-      "note": "来源之间存在分歧，未强行调和"
-    },
     {
       "dim": "support",
       "topic": "支撑",
@@ -335,15 +344,16 @@
       "source_id": "S10"
     },
     {
-      "text": "较宽脚感两边很紧",
-      "quote": "较宽感觉两边很紧",
-      "source_id": "S7"
+      "text": "码数买大会不跟脚",
+      "quote": "码数买大了会出现不跟脚的情况",
+      "source_id": "S14"
     }
   ],
   "best_for": [
     "缓震",
     "包裹",
     "轻量",
+    "耐磨",
     "透气",
     "抓地",
     "稳定",
@@ -352,7 +362,6 @@
   ],
   "not_for": [],
   "caveats": [
-    "耐磨",
     "支撑"
   ],
   "sources": [
@@ -475,34 +484,95 @@
       "chars": 344,
       "rich": true,
       "asr": false
+    },
+    {
+      "id": "S11",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=6115951",
+      "platform": "识货",
+      "author": "日向花火楔楔",
+      "author_id": "",
+      "published_at": "2026-11",
+      "title": "我去！NiKe这双球鞋的颜值❤️！狠狠拿捏我了",
+      "chars": 150,
+      "rich": true,
+      "asr": false
+    },
+    {
+      "id": "S12",
+      "url": "https://m.shihuo.cn/page/findCommunityDetail?id=5805308",
+      "platform": "识货",
+      "author": "周鱼鲲",
+      "author_id": "",
+      "published_at": "2026-04",
+      "title": "沉浸式体验篮球男孩练球的一天",
+      "chars": 74,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S13",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5535074?goodsId=5535074&qa=3602878",
+      "platform": "识货·讨论",
+      "author": "舍不得096",
+      "author_id": "",
+      "published_at": "2024-07",
+      "title": "识货讨论：有气垫吗？脚感怎么样？",
+      "chars": 78,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S14",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5535074?goodsId=5535074&qa=4036572",
+      "platform": "识货·讨论",
+      "author": "刘邦Y90",
+      "author_id": "",
+      "published_at": "2025-01",
+      "title": "识货讨论：水晶底在外场的抓地怎么样？",
+      "chars": 130,
+      "rich": false,
+      "asr": false
+    },
+    {
+      "id": "S15",
+      "url": "https://m.shihuo.cn/page/goodsDetail/5535074?goodsId=5535074&qa=4257764",
+      "platform": "识货·讨论",
+      "author": "阿白_BYbMqi",
+      "author_id": "",
+      "published_at": "2025-08",
+      "title": "识货讨论：坏鞋，防滑不好，胡明轩绝杀球打滑了😭😭😭",
+      "chars": 97,
+      "rich": false,
+      "asr": false
     }
   ],
   "stats": {
-    "verified_claims": 16,
-    "dropped_claims": 1,
+    "verified_claims": 14,
+    "dropped_claims": 3,
+    "dropped_asr_suspect": 0,
     "usage": {
-      "prompt_tokens": 2741,
-      "completion_tokens": 1242,
-      "total_tokens": 3983,
+      "prompt_tokens": 3361,
+      "completion_tokens": 1187,
+      "total_tokens": 4548,
       "prompt_tokens_details": {
-        "cached_tokens": 1152
+        "cached_tokens": 2048
       },
-      "prompt_cache_hit_tokens": 1152,
-      "prompt_cache_miss_tokens": 1589
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 1313
     },
-    "latency_ms": 7135,
+    "latency_ms": 3500,
     "verifier": {
       "ok": true,
       "claims_checked": 17,
-      "dropped": 1,
+      "dropped": 3,
       "usage": {
-        "prompt_tokens": 5450,
-        "completion_tokens": 605,
-        "total_tokens": 6055,
-        "prompt_cache_hit_tokens": 256,
-        "prompt_cache_miss_tokens": 5194
+        "prompt_tokens": 5221,
+        "completion_tokens": 595,
+        "total_tokens": 5816,
+        "prompt_cache_hit_tokens": 640,
+        "prompt_cache_miss_tokens": 4581
       },
-      "latency_ms": 2816,
+      "latency_ms": 2262,
       "verdicts": {
         "c1": {
           "about_target": true,
@@ -511,76 +581,76 @@
           "reason": "明确说Sabrina2前掌气垫"
         },
         "c2": {
-          "about_target": false,
+          "about_target": true,
           "entailed": false,
           "polarity": "con",
-          "reason": "评论泛谈扇形zoom非特指"
+          "reason": "标题疑问句，评论非直接结论"
         },
         "c3": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说该鞋锁定在线"
+          "reason": "引文直接支持锁定感"
         },
         "c4": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "评论说包裹还行强度够"
+          "reason": "评论明确说包裹还行"
         },
         "c5": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说轻量贴地脚感"
+          "reason": "引文直接支持轻量贴地"
         },
         "c6": {
           "about_target": true,
-          "entailed": true,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论说鞋面衰减快支撑降"
+          "reason": "鞋面衰减非耐磨维度"
         },
         "c7": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说XDR外底耐磨"
+          "reason": "引文直接支持耐磨"
         },
         "c8": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说透气不错不闷"
+          "reason": "引文直接支持透气"
         },
         "c9": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "明确说室内抓地稳"
+          "reason": "引文直接支持抓地"
         },
         "c10": {
-          "about_target": true,
-          "entailed": true,
+          "about_target": false,
+          "entailed": false,
           "polarity": "con",
-          "reason": "评论说中底刚性硬伤"
+          "reason": "讨论水晶底，未提目标鞋"
         },
         "c11": {
           "about_target": true,
           "entailed": true,
-          "polarity": "con",
-          "reason": "评论明确说Sabrina2鞋面衰减快支撑下降"
+          "polarity": "pro",
+          "reason": "评论明确说Sabrina2强度够"
         },
         "c12": {
           "about_target": true,
           "entailed": true,
-          "polarity": "pro",
-          "reason": "评论说Sabrina2强度也够"
+          "polarity": "con",
+          "reason": "评论称中底刚性不够是硬伤"
         },
         "c13": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题正文明确说Sabrina2贴地稳定"
+          "reason": "正文明确说Sabrina2贴地稳定"
         },
         "c14": {
           "about_target": true,
@@ -592,13 +662,13 @@
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "标题明确说外观是最大卖点"
+          "reason": "标题称外观是最大卖点"
         },
         "c16": {
           "about_target": true,
           "entailed": true,
           "polarity": "pro",
-          "reason": "正文明确说颜值确实不错"
+          "reason": "正文称橙色配色颜值不错"
         },
         "c17": {
           "about_target": true,
@@ -609,16 +679,16 @@
       }
     },
     "claim_kinds": {
-      "perf": 13,
+      "perf": 12,
       "config": 0,
       "advice": 0,
       "fit": 0,
       "comment": 0,
-      "off_dim": 3,
-      "raw": 1
+      "off_dim": 2,
+      "raw": 5
     },
     "unknown_dims": 0,
-    "perf_claims": 13,
+    "perf_claims": 12,
     "covered_dims": 10,
     "thin_reason": null
   },

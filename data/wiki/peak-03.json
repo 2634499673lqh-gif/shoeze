@@ -8,13 +8,13 @@
     "态极大三角4",
     "大三角 4"
   ],
-  "generated_at": "2026-12-09T03:19:14+0000",
+  "generated_at": "2026-12-09T03:27:49+0000",
   "compiler": {
     "name": "shoozewiki",
     "version": "0.1",
     "prompt_version": "wiki-v0",
     "model": "deepseek-chat",
-    "mode": "llm"
+    "mode": "llm+verify"
   },
   "evidence_hash": "1b1330e3a4e72b4c6c37059a964146ea441dfab82deee8804f27cdee437fc512",
   "corpus": {
@@ -23,25 +23,25 @@
     "rich_sources": 3
   },
   "status": "thin",
-  "summary": "匹克态极大三角4汇总 6 个真实来源、0 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：包裹。",
+  "summary": "匹克态极大三角4汇总 6 个真实来源、3 条可核验说法（覆盖 3/10 维）。优势：颜值。短板：包裹。",
   "dimensions": {
     "cushion": {
       "label": "缓震",
-      "level": "positive",
-      "confidence": 0.4,
-      "consensus": "1 个来源提及，态度中性",
+      "level": "mixed",
+      "confidence": 0.35,
+      "consensus": "1 个来源提及，仅描述/不表态",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "P-Soon与态极组合脚感大差不差",
+          "text": "P-soon与态极组合脚感各鞋款大差不差",
           "quote": "P-soon和态极的搭配组合在匹克的各类实战鞋上层出不穷，其实脚感都大差不差",
           "source_id": "S6",
           "polarity": "neutral",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "weak",
+      "coverage": "conflict",
       "source_count": 1,
       "authors": 1,
       "trust_weight": 0.75,
@@ -54,37 +54,29 @@
           "kind": "raw",
           "from_comment": false,
           "verified": false
-        },
-        {
-          "quote": "⚙️P-soon和态极的搭配组合在匹克的各类实战鞋上层出不穷，其实脚感都大差不差，换谁都腻。",
-          "source_id": "S6",
-          "polarity": "con",
-          "kind": "raw",
-          "from_comment": false,
-          "verified": false
         }
       ]
     },
     "containment": {
       "label": "包裹",
-      "level": "insufficient",
-      "confidence": 0.0,
+      "level": "negative",
+      "confidence": 0.3,
       "consensus": "1 个来源一致偏负面",
       "evidence_sources": 1,
       "claims": [
         {
-          "text": "包裹不好",
-          "quote": "包裹也不好",
+          "text": "穿着者反馈包裹不好",
+          "quote": "非常不跟脚，包裹也不好",
           "source_id": "S5",
           "polarity": "con",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "perf"
         }
       ],
-      "coverage": "unknown",
-      "source_count": 0,
-      "authors": 0,
-      "trust_weight": 0,
+      "coverage": "weak",
+      "source_count": 1,
+      "authors": 1,
+      "trust_weight": 0.75,
       "single_source": true
     },
     "lightweight": {
@@ -210,24 +202,16 @@
       "label": "颜值",
       "level": "positive",
       "confidence": 0.4,
-      "consensus": "2 个来源一致偏正面",
-      "evidence_sources": 2,
+      "consensus": "1 个来源一致偏正面",
+      "evidence_sources": 1,
       "claims": [
         {
           "text": "整体设计简洁，鞋型低趴有战斗感",
           "quote": "整体设计的是比较简洁的，鞋头Logo感觉很对，整体鞋型也是比较低趴有战斗感的",
           "source_id": "S2",
           "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
-        },
-        {
-          "text": "颜值是史上最大三角",
-          "quote": "唯一有看头的是这个颜值，史上最大三角了吧应该是",
-          "source_id": "S6",
-          "polarity": "pro",
-          "verified": false,
-          "kind": "unverified"
+          "verified": true,
+          "kind": "config"
         }
       ],
       "coverage": "weak",
@@ -250,14 +234,9 @@
   "controversies": [],
   "fit_notes": [
     {
-      "text": "磨合后实力显现",
-      "quote": "熬过了磨合期之后它的实力才开始显现",
+      "text": "宽脚平足是否需选小一码存疑",
+      "quote": "请问，宽脚、平足不需要选小一码吧？",
       "source_id": "S3"
-    },
-    {
-      "text": "非常不跟脚",
-      "quote": "非常不跟脚",
-      "source_id": "S5"
     }
   ],
   "best_for": [
@@ -342,42 +321,74 @@
     }
   ],
   "stats": {
-    "verified_claims": 0,
-    "dropped_claims": 0,
+    "verified_claims": 3,
+    "dropped_claims": 1,
     "dropped_asr_suspect": 0,
     "usage": {
       "prompt_tokens": 1723,
-      "completion_tokens": 671,
-      "total_tokens": 2394,
+      "completion_tokens": 623,
+      "total_tokens": 2346,
       "prompt_tokens_details": {
-        "cached_tokens": 1408
+        "cached_tokens": 1536
       },
-      "prompt_cache_hit_tokens": 1408,
-      "prompt_cache_miss_tokens": 315
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 187
     },
-    "latency_ms": 2427,
+    "latency_ms": 2785,
     "verifier": {
-      "ok": false,
-      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 374 (char 373)",
-      "claims_checked": 4
+      "ok": true,
+      "claims_checked": 4,
+      "dropped": 1,
+      "usage": {
+        "prompt_tokens": 1070,
+        "completion_tokens": 148,
+        "total_tokens": 1218,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 942
+      },
+      "latency_ms": 923,
+      "verdicts": {
+        "c1": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "neutral",
+          "reason": "泛指匹克各类实战鞋，脚感大差不差"
+        },
+        "c2": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "con",
+          "reason": "评论明确说不跟脚包裹不好"
+        },
+        "c3": {
+          "about_target": true,
+          "entailed": true,
+          "polarity": "pro",
+          "reason": "评论正面肯定简洁低趴有战斗感"
+        },
+        "c4": {
+          "about_target": true,
+          "entailed": false,
+          "polarity": "neutral",
+          "reason": "疑问句，无法确认史上最大"
+        }
+      }
     },
     "claim_kinds": {
-      "perf": 0,
-      "config": 0,
+      "perf": 2,
+      "config": 1,
       "advice": 0,
       "fit": 0,
       "comment": 0,
       "off_dim": 0,
-      "raw": 6,
-      "unverified": 4
+      "raw": 5
     },
-    "unknown_dims": 6,
-    "perf_claims": 0,
-    "covered_dims": 4,
-    "thin_reason": "unverified_claims=4"
+    "unknown_dims": 5,
+    "perf_claims": 2,
+    "covered_dims": 5,
+    "thin_reason": "perf_claims<3"
   },
   "unknown_dimensions": [
-    "包裹",
     "耐磨",
     "透气",
     "抓地",
